@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+.media/
+.expo/
+dist/
+web-build/
+ios/
+android/
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

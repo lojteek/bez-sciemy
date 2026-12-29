@@ -1,0 +1,192 @@
+# Znasz mnie? — każda osoba zapisuje własną odpowiedź i typ partnera. Z opcjami: rozstrzygane automatycznie.
+@knowme-0001 daily 1
+pl: Idealny poranek w weekend to… :: Długi sen / Śniadanie na mieście / Spacer albo sport / Kawa w łóżku || Zróbcie taki poranek w tę sobotę.
+en: The perfect weekend morning is… :: A long lie-in / Breakfast out / A walk or workout / Coffee in bed || Make that morning happen this Saturday.
+de: Der perfekte Wochenendmorgen ist … :: Lange ausschlafen / Frühstück auswärts / Spaziergang oder Sport / Kaffee im Bett || Macht diesen Samstag genau so einen Morgen.
+es: La mañana perfecta de fin de semana es… :: Dormir mucho / Desayunar fuera / Pasear o hacer deporte / Café en la cama || Haced esa mañana este sábado.
+pt: A manhã perfeita de fim de semana é… :: Dormir muito / Pequeno-almoço fora / Passeio ou exercício / Café na cama || Façam essa manhã este sábado.
+fr: Le matin parfait du week-end, c'est… :: Une grasse mat' / Un brunch dehors / Une balade ou du sport / Un café au lit || Offrez-vous ce matin-là samedi.
+
+@knowme-0002 conflict 2
+pl: Po kłótni najbardziej potrzebuję… :: Chwili ciszy / Przytulenia / Rozmowy od razu / Żartu na rozluźnienie || Zapiszcie to w swojej instrukcji obsługi.
+en: After a fight I need most… :: A moment of quiet / A hug / To talk it out right away / A joke to break the tension || Add it to your user manual.
+de: Nach einem Streit brauche ich am meisten … :: Einen Moment Ruhe / Eine Umarmung / Sofort zu reden / Einen Witz zur Entspannung || Schreibt es in eure Gebrauchsanweisung.
+es: Después de discutir necesito sobre todo… :: Un rato de silencio / Un abrazo / Hablarlo enseguida / Una broma para relajar || Apuntadlo en vuestro manual de instrucciones.
+pt: Depois de uma discussão preciso mais de… :: Um momento de silêncio / Um abraço / Falar logo / Uma piada para aliviar || Escrevam isto no vosso manual de instruções.
+fr: Après une dispute, j'ai surtout besoin… :: D'un moment de calme / D'un câlin / D'en parler tout de suite / D'une blague pour détendre || Notez-le dans votre mode d'emploi.
+
+@knowme-0003 daily 1
+pl: Moja ulubiona pora dnia to… :: Poranek / Popołudnie / Wieczór / Noc || Co robicie zwykle o tej porze?
+en: My favourite time of day is… :: Morning / Afternoon / Evening / Night || What do you usually do at that time?
+de: Meine Lieblingstageszeit ist … :: Morgen / Nachmittag / Abend / Nacht || Was macht ihr meistens um diese Zeit?
+es: Mi momento favorito del día es… :: La mañana / La tarde / La noche temprana / La madrugada || ¿Qué soléis hacer a esa hora?
+pt: A minha altura preferida do dia é… :: Manhã / Tarde / Noite / Madrugada || O que costumam fazer a essa hora?
+fr: Mon moment préféré de la journée, c'est… :: Le matin / L'après-midi / Le soir / La nuit || Vous faites quoi d'habitude à ce moment-là ?
+
+@knowme-0004 intimacy 2
+pl: Najbardziej czuję twoją miłość, gdy… :: Słyszę miłe słowa / Spędzamy czas razem / Dostaję drobny prezent / Ktoś mi pomaga / Jest bliskość fizyczna || Co możecie zrobić w tym tygodniu?
+en: I feel most loved when… :: I hear kind words / We spend time together / I get a small gift / Someone helps me out / There's physical closeness || What could you do this week?
+de: Ich fühle mich am meisten geliebt, wenn … :: Ich liebe Worte höre / Wir Zeit zusammen verbringen / Ich ein kleines Geschenk bekomme / Mir jemand hilft / Wir uns körperlich nah sind || Was könnt ihr diese Woche tun?
+es: Me siento más querido cuando… :: Escucho palabras bonitas / Pasamos tiempo juntos / Recibo un detalle / Alguien me ayuda / Hay cercanía física || ¿Qué podéis hacer esta semana?
+pt: Sinto-me mais amado quando… :: Ouço palavras bonitas / Passamos tempo juntos / Recebo um miminho / Alguém me ajuda / Há proximidade física || O que podem fazer esta semana?
+fr: Je me sens le plus aimé quand… :: J'entends des mots doux / On passe du temps ensemble / Je reçois une petite attention / On m'aide / Il y a de la tendresse physique || Que pourriez-vous faire cette semaine ?
+
+@knowme-0005 dreams 1
+pl: Gdyby dało się wyjechać jutro, wybieram… :: Góry / Morze / Wielkie miasto / Dzicz bez zasięgu || Zaplanujcie jedno takie miejsce.
+en: If I could leave tomorrow, I'd pick… :: Mountains / The sea / A big city / Wilderness with no signal || Plan one place like that.
+de: Wenn ich morgen losfahren könnte, wäre es … :: Berge / Meer / Eine Großstadt / Wildnis ohne Netz || Plant einen solchen Ort.
+es: Si pudiera irme mañana, elegiría… :: Montaña / Mar / Una gran ciudad / Naturaleza sin cobertura || Planead un sitio así.
+pt: Se pudesse partir amanhã, escolhia… :: Montanha / Mar / Uma grande cidade / Natureza sem rede || Planeiem um sítio assim.
+fr: Si je pouvais partir demain, je choisirais… :: La montagne / La mer / Une grande ville / La nature sans réseau || Planifiez un endroit comme ça.
+
+@knowme-0006 daily 1
+pl: Przy zmęczeniu najlepiej działa na mnie… :: Drzemka / Jedzenie / Cisza / Rozmowa || Jak możecie to sobie ułatwiać?
+en: When I'm tired, what works best is… :: A nap / Food / Quiet / A chat || How can you make that easier for each other?
+de: Wenn ich müde bin, hilft am besten … :: Ein Nickerchen / Essen / Ruhe / Ein Gespräch || Wie könnt ihr das einander leichter machen?
+es: Cuando estoy cansado, lo que mejor funciona es… :: Una siesta / Comer / Silencio / Charlar || ¿Cómo podéis facilitároslo?
+pt: Quando estou cansado, o que resulta melhor é… :: Uma sesta / Comer / Silêncio / Conversar || Como podem facilitar isso um ao outro?
+fr: Quand je suis fatigué, ce qui marche le mieux, c'est… :: Une sieste / Manger / Le calme / Discuter || Comment vous faciliter ça mutuellement ?
+
+@knowme-0007 money 2
+pl: Nagle 1000 zł ekstra na koncie? Wtedy… :: Odkładam / Wydaję na podróż / Kupuję coś wymarzonego / Dzielę po trochu na wszystko || Na co odłożylibyście razem?
+en: If I suddenly got 1,000 in cash, I'd… :: Save it / Spend it on travel / Buy something I've wanted / Split it a bit everywhere || What would you save for together?
+de: Wenn ich plötzlich 1.000 € bekäme, würde ich … :: Es sparen / Es für Reisen ausgeben / Mir einen Wunsch erfüllen / Es überall ein bisschen verteilen || Wofür würdet ihr gemeinsam sparen?
+es: Si de repente me dieran 1.000 €, yo… :: Lo ahorraría / Lo gastaría en viajar / Me compraría un capricho / Lo repartiría un poco en todo || ¿Para qué ahorraríais juntos?
+pt: Se de repente recebesse 1.000 €, eu… :: Poupava / Gastava numa viagem / Comprava algo que quero há muito / Dividia um pouco por tudo || Para o que poupariam juntos?
+fr: Si je touchais soudain 1 000 €, je… :: Les mettrais de côté / Partirais en voyage / M'offrirais un truc dont je rêve / Répartirais un peu partout || Pour quoi économiseriez-vous ensemble ?
+
+@knowme-0008 memories 1
+pl: Najlepsza część naszej pierwszej randki to… :: Rozmowa / Miejsce / Pożegnanie / Moment, gdy stres odpuścił || Opowiedzcie ją sobie z dwóch stron.
+en: The best part of our first date was… :: The conversation / The place / Saying goodbye / The moment I stopped being nervous || Tell it from both sides.
+de: Das Beste an unserem ersten Date war … :: Das Gespräch / Der Ort / Der Abschied / Der Moment, als die Nervosität wegging || Erzählt es aus beiden Perspektiven.
+es: Lo mejor de nuestra primera cita fue… :: La conversación / El sitio / La despedida / Cuando dejé de estar nervioso || Contadla desde los dos lados.
+pt: A melhor parte do nosso primeiro encontro foi… :: A conversa / O sítio / A despedida / O momento em que deixei de estar nervoso || Contem-no dos dois lados.
+fr: Le meilleur moment de notre premier rendez-vous, c'était… :: La conversation / L'endroit / L'au revoir / Le moment où j'ai arrêté de stresser || Racontez-le chacun de votre côté.
+
+@knowme-0009 daily 1
+pl: Moja idealna kolacja na wynos to… :: Pizza / Sushi / Kebab albo burger / Coś azjatyckiego || Zamówcie to w tym tygodniu.
+en: My ideal takeaway dinner is… :: Pizza / Sushi / Kebab or burger / Something Asian || Order it this week.
+de: Mein ideales Essen zum Mitnehmen ist … :: Pizza / Sushi / Döner oder Burger / Etwas Asiatisches || Bestellt es diese Woche.
+es: Mi cena a domicilio ideal es… :: Pizza / Sushi / Kebab o hamburguesa / Algo asiático || Pedidla esta semana.
+pt: O meu jantar take-away ideal é… :: Pizza / Sushi / Kebab ou hambúrguer / Algo asiático || Peçam-no esta semana.
+fr: Mon dîner à emporter idéal, c'est… :: Pizza / Sushi / Kebab ou burger / Un truc asiatique || Commandez-le cette semaine.
+
+@knowme-0010 deep 2
+pl: Najbardziej boję się… :: Samotności / Porażki / Utraty bliskich / Nudy i stagnacji || Jak możecie się w tym wspierać?
+en: What scares me most is… :: Loneliness / Failure / Losing loved ones / Boredom and standing still || How can you support each other with it?
+de: Am meisten Angst habe ich vor … :: Einsamkeit / Scheitern / Dem Verlust geliebter Menschen / Langeweile und Stillstand || Wie könnt ihr euch dabei unterstützen?
+es: Lo que más miedo me da es… :: La soledad / Fracasar / Perder a los míos / El aburrimiento y estancarme || ¿Cómo podéis apoyaros en eso?
+pt: O que mais me assusta é… :: A solidão / Falhar / Perder quem amo / O tédio e ficar parado || Como se podem apoiar nisso?
+fr: Ce qui me fait le plus peur, c'est… :: La solitude / L'échec / Perdre des proches / L'ennui et la stagnation || Comment vous soutenir là-dessus ?
+
+@knowme-0011 humor 1
+pl: Moja supermoc byłaby… :: Teleportacja / Czytanie w myślach / Niewidzialność / Zatrzymywanie czasu || Co byście z nią zrobili razem?
+en: My superpower would be… :: Teleporting / Reading minds / Invisibility / Stopping time || What would you do with it together?
+de: Meine Superkraft wäre … :: Teleportation / Gedankenlesen / Unsichtbarkeit / Zeit anhalten || Was würdet ihr zusammen damit machen?
+es: Mi superpoder sería… :: Teletransporte / Leer mentes / Invisibilidad / Parar el tiempo || ¿Qué haríais juntos con él?
+pt: O meu superpoder seria… :: Teletransporte / Ler mentes / Invisibilidade / Parar o tempo || O que fariam juntos com ele?
+fr: Mon superpouvoir serait… :: La téléportation / Lire dans les pensées / L'invisibilité / Arrêter le temps || Vous en feriez quoi ensemble ?
+
+@knowme-0012 future 2
+pl: Za pięć lat najbardziej chcę… :: Mieszkać gdzie indziej / Rozwijać karierę / Mieć więcej czasu wolnego / Założyć rodzinę albo dom || Które plany macie wspólne?
+en: In five years I most want to… :: Live somewhere else / Grow my career / Have more free time / Build a family or a home || Which plans do you share?
+de: In fünf Jahren möchte ich am liebsten … :: Woanders wohnen / Beruflich wachsen / Mehr Freizeit haben / Eine Familie oder ein Zuhause aufbauen || Welche Pläne teilt ihr?
+es: Dentro de cinco años, lo que más quiero es… :: Vivir en otro sitio / Crecer profesionalmente / Tener más tiempo libre / Formar una familia o un hogar || ¿Qué planes compartís?
+pt: Daqui a cinco anos, o que mais quero é… :: Viver noutro sítio / Crescer na carreira / Ter mais tempo livre / Construir família ou casa || Que planos partilham?
+fr: Dans cinq ans, je veux surtout… :: Vivre ailleurs / Évoluer dans ma carrière / Avoir plus de temps libre / Construire une famille ou un foyer || Quels projets partagez-vous ?
+
+@knowme-0013 daily 1
+pl: Najchętniej spędzam wolny wieczór… :: Na kanapie / Ze znajomymi / Na mieście / Na czymś kreatywnym || Zaplanujcie najbliższy wolny wieczór.
+en: I'd most like to spend a free evening… :: On the sofa / With friends / Out in town / On something creative || Plan your next free evening.
+de: Einen freien Abend verbringe ich am liebsten … :: Auf dem Sofa / Mit Freunden / In der Stadt / Mit etwas Kreativem || Plant euren nächsten freien Abend.
+es: Prefiero pasar una tarde libre… :: En el sofá / Con amigos / Por ahí / Haciendo algo creativo || Planead vuestra próxima noche libre.
+pt: Prefiro passar uma noite livre… :: No sofá / Com amigos / Na rua / A fazer algo criativo || Planeiem a próxima noite livre.
+fr: Je préfère passer une soirée libre… :: Dans le canapé / Avec des amis / En ville / Sur un truc créatif || Prévoyez votre prochaine soirée libre.
+
+@knowme-0014 trust 2
+pl: Gdy coś mnie gryzie, zwykle… :: Mówię od razu / Czekam, aż ktoś zapyta / Najpierw przemyślę to w ciszy / Udaję, że wszystko gra || Jak dać sobie znać, że warto zapytać?
+en: When something's bothering me, I usually… :: Say it right away / Wait to be asked / Think it through alone first / Pretend everything's fine || How can you signal it's worth asking?
+de: Wenn mich etwas beschäftigt, dann … :: Sage ich es sofort / Warte ich, bis jemand fragt / Denke ich erst allein nach / Tue ich, als wäre alles gut || Wie könnt ihr zeigen, dass Nachfragen sich lohnt?
+es: Cuando algo me preocupa, normalmente… :: Lo digo enseguida / Espero a que me pregunten / Primero lo pienso a solas / Hago como si todo fuera bien || ¿Cómo avisaros de que vale la pena preguntar?
+pt: Quando algo me preocupa, normalmente… :: Digo logo / Espero que me perguntem / Penso primeiro sozinho / Finjo que está tudo bem || Como mostrar que vale a pena perguntar?
+fr: Quand quelque chose me travaille, en général… :: Je le dis tout de suite / J'attends qu'on me demande / J'y réfléchis d'abord seul / Je fais comme si tout allait bien || Comment montrer que ça vaut le coup de demander ?
+
+@knowme-0015 humor 1
+pl: Moje zwierzęce alter ego to… :: Kot / Pies / Leniwiec / Wydra || Dlaczego właśnie tym?
+en: If I were an animal, I'd be… :: A cat / A dog / A sloth / An otter || Why that one?
+de: Wenn ich ein Tier wäre, wäre ich … :: Eine Katze / Ein Hund / Ein Faultier / Ein Otter || Warum gerade das?
+es: Si fuera un animal, sería… :: Un gato / Un perro / Un perezoso / Una nutria || ¿Por qué ese?
+pt: Se fosse um animal, seria… :: Um gato / Um cão / Uma preguiça / Uma lontra || Porquê esse?
+fr: Si j'étais un animal, je serais… :: Un chat / Un chien / Un paresseux / Une loutre || Pourquoi celui-là ?
+
+@knowme-0016 family 1
+pl: Święta najbardziej lubię spędzać… :: Z dużą rodziną / Tylko we dwoje / Ze znajomymi / W podróży || Jak chcecie spędzić najbliższe?
+en: I most like spending holidays… :: With the big family / Just the two of us / With friends / Travelling || How do you want to spend the next ones?
+de: Feiertage verbringe ich am liebsten … :: Mit der großen Familie / Nur zu zweit / Mit Freunden / Auf Reisen || Wie wollt ihr die nächsten verbringen?
+es: Las fiestas me gusta pasarlas… :: Con toda la familia / Solo los dos / Con amigos / De viaje || ¿Cómo queréis pasar las próximas?
+pt: Gosto mais de passar as festas… :: Com a família toda / Só os dois / Com amigos / Em viagem || Como querem passar as próximas?
+fr: Je préfère passer les fêtes… :: En grande famille / Juste à deux / Entre amis / En voyage || Comment voulez-vous passer les prochaines ?
+
+@knowme-0017 daily 1
+pl: Moja ukryta przyjemność to… :: Słodycze o północy / Reality show / Długie kąpiele / Śpiewanie w aucie || Kiedy ostatnio był na nią czas?
+en: My guilty pleasure is… :: Sweets at midnight / Reality TV / Long baths / Singing in the car || When did you last treat yourself?
+de: Mein heimliches Vergnügen ist … :: Süßes um Mitternacht / Reality-TV / Lange Bäder / Singen im Auto || Wann hast du es dir zuletzt gegönnt?
+es: Mi placer culpable es… :: Dulces a medianoche / Realities / Baños largos / Cantar en el coche || ¿Cuándo fue la última vez que te lo diste?
+pt: O meu prazer culposo é… :: Doces à meia-noite / Reality shows / Banhos longos / Cantar no carro || Quando foi a última vez que te deste esse gosto?
+fr: Mon plaisir coupable, c'est… :: Les sucreries à minuit / La télé-réalité / Les longs bains / Chanter en voiture || C'était quand la dernière fois ?
+
+@knowme-0018 boundaries 2
+pl: Najbardziej potrzebuję przestrzeni, gdy… :: Mam stres / Brakuje mi energii / Wracam z pracy / Czuję złość || Jak dać sobie tę przestrzeń bez urazy?
+en: I need space most when… :: I'm stressed / I'm tired / I've just got back from work / I'm angry || How can you give that space without hurt?
+de: Raum brauche ich am meisten, wenn … :: Ich gestresst bin / Ich müde bin / Ich gerade von der Arbeit komme / Ich wütend bin || Wie könnt ihr euch den Raum geben, ohne dass es kränkt?
+es: Necesito espacio sobre todo cuando… :: Estoy estresado / Estoy cansado / Acabo de volver del trabajo / Estoy enfadado || ¿Cómo daros ese espacio sin que duela?
+pt: Preciso mais de espaço quando… :: Estou stressado / Estou cansado / Acabei de chegar do trabalho / Estou zangado || Como dar esse espaço sem magoar?
+fr: J'ai le plus besoin d'espace quand… :: Je suis stressé / Je suis fatigué / Je rentre du travail / Je suis en colère || Comment se donner cet espace sans se blesser ?
+
+@knowme-0019 start 1
+pl: Pierwsze, co zwróciło twoją uwagę we mnie, to… :: Uśmiech / Oczy / Głos / Poczucie humoru || Przyznajcie się, co było naprawdę.
+en: The first thing you noticed about me was… :: My smile / My eyes / My voice / My sense of humour || Confess what it really was.
+de: Das Erste, was dir an mir aufgefallen ist, war … :: Mein Lächeln / Meine Augen / Meine Stimme / Mein Humor || Gebt zu, was es wirklich war.
+es: Lo primero que te llamó de mí fue… :: Mi sonrisa / Mis ojos / Mi voz / Mi sentido del humor || Confesad qué fue de verdad.
+pt: A primeira coisa que reparaste em mim foi… :: O sorriso / Os olhos / A voz / O sentido de humor || Confessem o que foi mesmo.
+fr: La première chose que tu as remarquée chez moi, c'est… :: Mon sourire / Mes yeux / Ma voix / Mon humour || Avouez ce que c'était vraiment.
+
+@knowme-0020 daily 1
+pl: Gdy nie mogę zasnąć, zwykle… :: Scrolluję telefon / Czytam / Myślę o wszystkim naraz / Wstaję coś zjeść || Jaki rytuał przed snem możecie wprowadzić?
+en: When I can't sleep, I usually… :: Scroll my phone / Read / Think about everything at once / Get up for a snack || What bedtime ritual could you try?
+de: Wenn ich nicht schlafen kann, dann … :: Scrolle ich am Handy / Lese ich / Denke ich an alles gleichzeitig / Stehe ich auf und esse was || Welches Abendritual könnt ihr einführen?
+es: Cuando no puedo dormir, normalmente… :: Miro el móvil / Leo / Pienso en todo a la vez / Me levanto a picar algo || ¿Qué ritual antes de dormir podríais probar?
+pt: Quando não consigo dormir, normalmente… :: Vejo o telemóvel / Leio / Penso em tudo ao mesmo tempo / Levanto-me para comer alguma coisa || Que ritual antes de dormir podem experimentar?
+fr: Quand je n'arrive pas à dormir, en général… :: Je scrolle / Je lis / Je pense à tout en même temps / Je me lève grignoter || Quel rituel du coucher pourriez-vous tester ?
+
+@knowme-0021 memories 2
+pl: Opisz jednym słowem nasz ostatni wspólny wyjazd. || Porównajcie słowa — skąd taka różnica albo zgodność?
+en: Describe our last trip together in one word. || Compare your words — why the match or the difference?
+de: Beschreibe unsere letzte gemeinsame Reise mit einem Wort. || Vergleicht eure Wörter — woher kommt der Unterschied oder die Übereinstimmung?
+es: Describe nuestro último viaje juntos con una palabra. || Comparad las palabras: ¿por qué coinciden o no?
+pt: Descreve a nossa última viagem juntos numa palavra. || Comparem as palavras — porque coincidem ou não?
+fr: Décris notre dernier voyage à deux en un mot. || Comparez vos mots — pourquoi ils se ressemblent ou pas ?
+
+@knowme-0022 dreams 2
+pl: Jedna rzecz, której chcę spróbować w tym roku. || Którą z nich zrobicie razem?
+en: One thing I want to try this year. || Which one will you do together?
+de: Eine Sache, die ich dieses Jahr ausprobieren will. || Welche davon macht ihr gemeinsam?
+es: Una cosa que quiero probar este año. || ¿Cuál vais a hacer juntos?
+pt: Uma coisa que quero experimentar este ano. || Qual delas vão fazer juntos?
+fr: Une chose que je veux tester cette année. || Laquelle ferez-vous ensemble ?
+
+@knowme-0023 daily 1
+pl: Moja ulubiona piosenka ostatnio to… || Puśćcie ją sobie teraz.
+en: My favourite song lately is… || Play it for each other now.
+de: Mein Lieblingslied gerade ist … || Spielt es euch jetzt vor.
+es: Mi canción favorita últimamente es… || Ponéosla ahora.
+pt: A minha música preferida ultimamente é… || Ponham-na agora.
+fr: Ma chanson préférée en ce moment, c'est… || Faites-la écouter maintenant.
+
+@knowme-0024 deep 2
+pl: Co daje mi ostatnio najwięcej dumy? || Powiedzcie sobie, z czego jesteście dumni nawzajem.
+en: What am I proudest of lately? || Tell each other what you're proud of in one another.
+de: Worauf bin ich in letzter Zeit am stolzesten? || Sagt einander, worauf ihr beieinander stolz seid.
+es: ¿De qué estoy más orgulloso últimamente? || Decíos de qué estáis orgullosos el uno del otro.
+pt: De que estou mais orgulhoso ultimamente? || Digam um ao outro do que se orgulham.
+fr: De quoi suis-je le plus fier ces derniers temps ? || Dites-vous de quoi vous êtes fiers l'un de l'autre.

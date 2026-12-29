@@ -1,0 +1,9 @@
+@makeup-0001 conflict 2
+pl: Co mnie zabolało?
+en: What hurt me?
+@makeup-0002 conflict 2
+pl: Czego teraz potrzebuję?
+en: What do I need now?
+@makeup-0003 conflict 2
+pl: Co mogę zrobić lepiej?
+en: What can I do better?

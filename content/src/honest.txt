@@ -1,0 +1,30 @@
+@honest-0001 deep 2
+pl: Co jest dla ciebie trudne w naszym związku, ale o tym nie mówisz? || Podziękujcie sobie za szczerość, zanim zaczniecie odpowiadać.
+en: What's hard for you in our relationship that you don't talk about? || Thank each other for the honesty before you respond.
+@honest-0002 trust 2
+pl: Kiedy ostatnio było ci przykro, że cię nie słucham? || Słuchajcie bez przerywania.
+en: When did you last feel I wasn't listening? || Listen without interrupting.
+@honest-0003 daily 1
+pl: Jaki mój nawyk najbardziej cię bawi, a jaki najbardziej męczy? || Jeden mały krok na ten tydzień?
+en: Which of my habits amuses you most, and which tires you most? || One small step for this week?
+@honest-0004 future 2
+pl: Czego się obawiasz, myśląc o naszej przyszłości? || Co może was uspokoić?
+en: What worries you when you think about our future? || What could reassure you?
+@honest-0005 intimacy 2
+pl: Czego chcesz więcej w codziennej czułości? || Wybierzcie po jednej rzeczy na ten tydzień.
+en: What do you want more of in everyday affection? || Pick one thing each for this week.
+@honest-0006 money 2
+pl: Co myślisz o tym, jak wydajemy pieniądze? || Co jedno zdanie mogłoby zmienić?
+en: What do you think about how we spend money? || What one change could help?
+@honest-0007 memories 1
+pl: Jaki moment z nami chcesz przeżyć jeszcze raz i dlaczego?
+en: Which moment with us would you relive, and why?
+@honest-0008 boundaries 2
+pl: Jaka granica jest dla ciebie ważna, a może jej nie widzę? || Jak dawać znać, gdy ją przekraczam?
+en: Which boundary matters to you that I might not see? || How can you tell me when I cross it?
+@honest-0009 jealousy 2
+pl: W jakiej sytuacji czujesz się niepewnie w naszej relacji? || Czego wtedy potrzebujesz?
+en: In what situation do you feel unsure in our relationship? || What do you need then?
+@honest-0010 family 2
+pl: Co z twojego domu rodzinnego chcesz przenieść do naszego, a czego nie?
+en: What from your family home do you want in ours, and what not?

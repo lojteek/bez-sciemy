@@ -1,0 +1,25 @@
+# Match pragnień — ujawniane wyłącznie wzajemne „tak”. Dopasowanie nie oznacza zgody na działanie.
+@desire-0001 intimacy 2
+pl: Wspólna kąpiel przy świecach
+en: A candlelit bath together
+@desire-0002 intimacy 2
+pl: Masaż całego ciała z olejkiem
+en: A full-body massage with oil
+@desire-0003 intimacy 2
+pl: Wieczór bez telefonów, tylko my
+en: An evening with no phones, just us
+@desire-0004 intimacy 3
+pl: Weekend w hotelu bez planu
+en: A hotel weekend with no plans
+@desire-0005 intimacy 3
+pl: Nowa bielizna jako niespodzianka
+en: New lingerie or underwear as a surprise
+@desire-0006 intimacy 2
+pl: Taniec przytulany w kuchni
+en: A slow dance in the kitchen
+@desire-0007 intimacy 3
+pl: Opaska na oczy
+en: A blindfold
+@desire-0008 intimacy 2
+pl: Długie całowanie bez pośpiechu
+en: Long, unhurried kissing

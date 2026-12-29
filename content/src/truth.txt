@@ -1,0 +1,18 @@
+@truth-0001 memories 1
+pl: Jaka była twoja pierwsza myśl o mnie po naszym spotkaniu?
+en: What did you think of me right after we first met?
+@truth-0002 humor 1
+pl: Jaka randkowa wpadka z twojej przeszłości jest najbardziej żenująca?
+en: What's the most embarrassing thing you've done on a date?
+@truth-0003 deep 2
+pl: Co od dawna chcesz mi powiedzieć, ale jeszcze nie padło?
+en: What have you never told me but want to?
+@truth-0004 daily 1
+pl: Jaki mój nawyk po cichu kopiujesz?
+en: Which of my habits do you secretly copy?
+@truth-0005 jealousy 2
+pl: Kiedy ostatnio pojawiła się u ciebie zazdrość?
+en: When did you last feel jealous?
+@truth-0006 dreams 1
+pl: Jakie marzenie z dzieciństwa wciąż chcesz spełnić?
+en: Which childhood dream do you still want to fulfil?

@@ -1,0 +1,16 @@
+# Kto ma rację? — fikcyjny spór, dwie perspektywy.
+@whoright-0001 daily 1
+pl: Ala chce zostawiać naczynia do rana, Bartek chce zmywać od razu. :: Ala — zmęczenie wieczorem jest ważniejsze / Bartek — rano lepiej mieć czystą kuchnię || A jak to wygląda u was?
+en: Alex wants to leave the dishes until morning, Sam wants them done now. :: Alex — evening tiredness matters more / Sam — a clean kitchen in the morning is better || And how is it for you?
+@whoright-0002 money 2
+pl: Kuba wydał wspólne oszczędności na drogi rower bez pytania. Ola jest zła. :: Kuba — to on najwięcej odłożył / Ola — wspólne pieniądze wymagają rozmowy || Jakie zasady chcecie mieć?
+en: Kai spent joint savings on a pricey bike without asking. Robin is upset. :: Kai — he saved the most / Robin — shared money needs a conversation || What rules do you want?
+@whoright-0003 family 2
+pl: Marta chce święta u swoich rodziców, Tomek chce u swoich. Trzeci rok z rzędu. :: Marta — jej rodzina jest dalej / Tomek — w zeszłym roku było u Marty || Jak dzielicie święta?
+en: Jordan wants the holidays with their parents, Casey with theirs. Third year in a row. :: Jordan — their family lives further away / Casey — last year was at Jordan's || How do you split holidays?
+@whoright-0004 jealousy 2
+pl: Igor lajkuje zdjęcia byłej. Zosia uważa, że to brak szacunku. :: Igor — to tylko lajk / Zosia — liczy się to, jak to odbiera partner || Gdzie jest wasza granica?
+en: Rowan likes their ex's photos. Taylor thinks it's disrespectful. :: Rowan — it's just a like / Taylor — what matters is how the partner feels || Where's your line?
+@whoright-0005 conflict 2
+pl: W trakcie kłótni Ewa wychodzi z pokoju. Paweł czuje się zostawiony. :: Ewa — potrzebuje przerwy, żeby się nie unieść / Paweł — wyjście bez słowa boli || Jak zrobić przerwę, która nie rani?
+en: Mid-argument, Eva leaves the room. Pat feels abandoned. :: Eva — needs a break to stay calm / Pat — walking out without a word hurts || How can a break not hurt?

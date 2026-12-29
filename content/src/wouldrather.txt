@@ -1,0 +1,72 @@
+@wouldrather-0001 daily 1
+pl: Co wolisz? :: Wieczór w domu / Wieczór na mieście || Zaplanujcie najbliższy piątek.
+en: Would you rather? :: A night in / A night out || Plan next Friday.
+@wouldrather-0002 dreams 1
+pl: Gdzie wolisz wakacje? :: Plecak i spontan / Hotel i plan co do godziny || Jak wyglądałby kompromis?
+en: Which holiday would you pick? :: Backpack and spontaneity / Hotel and an hour-by-hour plan || What would a compromise look like?
+@wouldrather-0003 humor 1
+pl: Co wolisz? :: Zawsze mówić tylko rymem / Zawsze śpiewać zamiast mówić || Spróbujcie przez minutę.
+en: Would you rather? :: Always speak in rhyme / Always sing instead of talking || Try it for one minute.
+@wouldrather-0004 future 1
+pl: Gdzie wolisz zamieszkać? :: Duże miasto / Dom pod lasem || Co was ciągnie w każde z tych miejsc?
+en: Where would you rather live? :: A big city / A house by the woods || What pulls you to each one?
+@wouldrather-0005 money 1
+pl: Co wolisz? :: Jeden wielki wyjazd w roku / Wiele krótkich weekendów || Policzcie, co jest realne.
+en: Would you rather? :: One big trip a year / Lots of short weekends away || Work out what's realistic.
+@wouldrather-0006 intimacy 1
+pl: Co wolisz? :: Długi pocałunek / Długie przytulenie || Wybierzcie teraz jedno.
+en: Would you rather? :: A long kiss / A long hug || Pick one right now.
+@wouldrather-0007 daily 1
+pl: Co wolisz rano? :: Kawa / Herbata || Kto komu dziś zrobi?
+en: In the morning? :: Coffee / Tea || Who's making it for whom today?
+@wouldrather-0008 humor 1
+pl: Co wolisz? :: Mieć ogon / Mieć skrzydła, ale tylko na 10 cm || Dokąd pierwszy lot?
+en: Would you rather? :: Have a tail / Have wings that only lift you 10 cm || Where would you go first?
+@wouldrather-0009 memories 1
+pl: Co wolisz? :: Przeżyć jeszcze raz pierwszą randkę / Zobaczyć nas za 10 lat || Co chcecie zobaczyć?
+en: Would you rather? :: Relive our first date / See us in 10 years || What do you hope to see?
+@wouldrather-0010 conflict 2
+pl: Po kłótni wolisz… :: Rozmowę od razu / Ochłonąć i wrócić jutro || Ustalcie wspólną zasadę.
+en: After a fight you'd rather… :: Talk right away / Cool off and come back tomorrow || Agree on a rule together.
+@wouldrather-0011 daily 1
+pl: Co wolisz? :: Planszówki / Gry wideo || Zagrajcie w tym tygodniu.
+en: Would you rather? :: Board games / Video games || Play one this week.
+@wouldrather-0012 dreams 1
+pl: Co wolisz? :: Podróż w czasie do przeszłości / Podróż w przyszłość || Dokąd dokładnie?
+en: Would you rather? :: Travel back in time / Travel to the future || Where exactly?
+@wouldrather-0013 family 1
+pl: Co wolisz? :: Niedzielny obiad z rodziną / Niedzielny brunch ze znajomymi || Jak często każde z nich?
+en: Would you rather? :: Sunday lunch with family / Sunday brunch with friends || How often for each?
+@wouldrather-0014 humor 1
+pl: Co wolisz? :: Rozumieć zwierzęta / Mówić każdym językiem świata || Pierwsza rozmowa byłaby z…?
+en: Would you rather? :: Understand animals / Speak every language in the world || Your first chat would be with…?
+@wouldrather-0015 daily 1
+pl: Co wolisz? :: Gotować razem / Zamówić jedzenie || A dziś?
+en: Would you rather? :: Cook together / Order in || And tonight?
+@wouldrather-0016 future 2
+pl: Co wolisz? :: Wspólne konto na wszystko / Każde swoje plus wspólne na rachunki || Jak to wygląda dziś u was?
+en: Would you rather? :: One joint account for everything / Separate ones plus a joint one for bills || How is it for you now?
+@wouldrather-0017 humor 1
+pl: Co wolisz? :: Zawsze 10 minut za wcześnie / Zawsze 10 minut za późno || Kto jest bliżej którego?
+en: Would you rather? :: Always 10 minutes early / Always 10 minutes late || Who's closer to which?
+@wouldrather-0018 deep 2
+pl: Co wolisz? :: Wiedzieć wszystko o przyszłości / Nie wiedzieć nic i dać się zaskoczyć || Dlaczego?
+en: Would you rather? :: Know everything about the future / Know nothing and be surprised || Why?
+@wouldrather-0019 daily 1
+pl: Co wolisz? :: Plaża w upale / Góry we mgle || Która wersja jest bardziej wasza?
+en: Would you rather? :: A beach in the heat / Mountains in the mist || Which one is more you?
+@wouldrather-0020 intimacy 2
+pl: Co wolisz? :: Liścik pod poduszką / Niespodziewaną wiadomość głosową || Zróbcie to sobie w tym tygodniu.
+en: Would you rather? :: A note under the pillow / A surprise voice message || Do it for each other this week.
+@wouldrather-0021 humor 1
+pl: Co wolisz? :: Rok bez muzyki / Rok bez seriali || Bez czego byłoby trudniej?
+en: Would you rather? :: A year without music / A year without TV shows || Which would be harder?
+@wouldrather-0022 dreams 1
+pl: Co wolisz? :: Kamper i rok w drodze / Mieszkanie w innym kraju przez rok || Który kraj?
+en: Would you rather? :: A camper van and a year on the road / A year living abroad || Which country?
+@wouldrather-0023 daily 1
+pl: Co wolisz? :: Pobudka o 6 i cały dzień przed tobą / Spanie do 11 || Kto co wybrał?
+en: Would you rather? :: Up at 6 with the whole day ahead / Sleep until 11 || Who picked what?
+@wouldrather-0024 trust 2
+pl: Co wolisz? :: Bolesną prawdę / Miłe przemilczenie || Gdzie jest dla was granica?
+en: Would you rather hear? :: A painful truth / A kind silence || Where's the line for you?

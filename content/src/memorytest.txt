@@ -1,0 +1,18 @@
+@memorytest-0001 memories 1
+pl: Jakie jest ulubione danie partnera?
+en: What is your partner's favourite dish?
+@memorytest-0002 memories 1
+pl: Jak miał na imię pierwszy zwierzak partnera (albo wymarzony)?
+en: What was your partner's first pet called (or the dream one)?
+@memorytest-0003 memories 1
+pl: W jakim mieście urodził się partner?
+en: Which city was your partner born in?
+@memorytest-0004 memories 1
+pl: Jaki jest ulubiony kolor partnera?
+en: What's your partner's favourite colour?
+@memorytest-0005 memories 1
+pl: Jaki film partner może oglądać w kółko?
+en: Which film can your partner watch over and over?
+@memorytest-0006 memories 1
+pl: Co partner zamawia w kawiarni?
+en: What does your partner order at a café?

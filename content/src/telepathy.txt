@@ -1,0 +1,30 @@
+@telepathy-0001 daily 1
+pl: Morze
+en: Sea
+@telepathy-0002 daily 1
+pl: Niedziela
+en: Sunday
+@telepathy-0003 memories 1
+pl: Pierwsza randka
+en: First date
+@telepathy-0004 daily 1
+pl: Śniadanie
+en: Breakfast
+@telepathy-0005 dreams 1
+pl: Wakacje
+en: Holiday
+@telepathy-0006 daily 1
+pl: Zima
+en: Winter
+@telepathy-0007 humor 1
+pl: Kot
+en: Cat
+@telepathy-0008 intimacy 1
+pl: Pocałunek
+en: Kiss
+@telepathy-0009 daily 1
+pl: Kolor
+en: Colour
+@telepathy-0010 daily 1
+pl: Owoc
+en: Fruit

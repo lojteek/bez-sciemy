@@ -1,0 +1,18 @@
+@forbidden-0001 daily 1
+pl: serio
+en: seriously
+@forbidden-0002 daily 1
+pl: dokładnie
+en: exactly
+@forbidden-0003 daily 1
+pl: generalnie
+en: basically
+@forbidden-0004 daily 1
+pl: okej
+en: okay
+@forbidden-0005 daily 1
+pl: kawa
+en: coffee
+@forbidden-0006 daily 1
+pl: zmęczony
+en: tired

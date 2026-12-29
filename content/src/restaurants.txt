@@ -1,0 +1,25 @@
+# Rodzaje miejsc — bez realnych lokali.
+@restaurants-0001 daily 1 italian
+pl: Włoska trattoria
+en: An Italian trattoria
+@restaurants-0002 daily 1 asian
+pl: Bar z ramenem
+en: A ramen bar
+@restaurants-0003 daily 1 cheap
+pl: Food trucki
+en: Food trucks
+@restaurants-0004 daily 1 fancy
+pl: Kolacja degustacyjna
+en: A tasting-menu dinner
+@restaurants-0005 daily 1 breakfast
+pl: Kawiarnia ze śniadaniami
+en: A brunch café
+@restaurants-0006 daily 1 polish
+pl: Bar mleczny
+en: A traditional milk bar
+@restaurants-0007 daily 1 vegan
+pl: Wegańska knajpka
+en: A vegan spot
+@restaurants-0008 daily 1 bar
+pl: Bar z przekąskami i planszówkami
+en: A board-game bar with snacks

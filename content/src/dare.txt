@@ -1,0 +1,18 @@
+@dare-0001 humor 1
+pl: Zaśpiewaj refren ulubionej piosenki partnera.
+en: Sing the chorus of your partner's favourite song.
+@dare-0002 intimacy 1
+pl: Daj partnerowi masaż dłoni przez minutę.
+en: Give your partner a one-minute hand massage.
+@dare-0003 humor 1
+pl: Przez 30 sekund mów jak lektor filmowy.
+en: Speak like a film-trailer narrator for 30 seconds.
+@dare-0004 memories 1
+pl: Pokaż najstarsze wspólne zdjęcie w telefonie.
+en: Show the oldest photo of you two on your phone.
+@dare-0005 daily 1
+pl: Napisz partnerowi trzy komplementy w ciągu minuty.
+en: Write your partner three compliments in one minute.
+@dare-0006 humor 1
+pl: Odegraj waszą pierwszą randkę w 20 sekund.
+en: Act out your first date in 20 seconds.

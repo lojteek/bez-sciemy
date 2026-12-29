@@ -1,0 +1,18 @@
+@challenge-0001 daily 1
+pl: Wyślijcie sobie zdjęcie tego, co teraz widzicie.
+en: Send each other a photo of what you see right now.
+@challenge-0002 intimacy 1
+pl: Przytulcie się przez pełne 20 sekund.
+en: Hug for a full 20 seconds.
+@challenge-0003 deep 1
+pl: Powiedzcie sobie jedną rzecz, którą w sobie podziwiacie.
+en: Tell each other one thing you admire.
+@challenge-0004 humor 1
+pl: Wymyślcie sobie nowe, głupie przezwisko na dziś.
+en: Come up with a new silly nickname for today.
+@challenge-0005 daily 1
+pl: Zjedzcie dziś posiłek bez telefonów.
+en: Have a meal today without phones.
+@challenge-0006 memories 1
+pl: Znajdźcie najstarsze wspólne zdjęcie i opowiedzcie jego historię.
+en: Find your oldest photo together and tell its story.

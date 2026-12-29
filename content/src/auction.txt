@@ -1,0 +1,12 @@
+@auction-0001 intimacy 1
+pl: Ile minut masażu stóp oferujesz?
+en: How many minutes of foot massage do you offer?
+@auction-0002 daily 1
+pl: Przez ile dni przejmujesz zmywanie?
+en: For how many days will you take over the dishes?
+@auction-0003 humor 1
+pl: Ile komplementów powiesz dziś bez powtórzeń?
+en: How many compliments can you give today without repeating?
+@auction-0004 daily 1
+pl: Ile śniadań do łóżka obiecujesz w tym miesiącu?
+en: How many breakfasts in bed do you promise this month?

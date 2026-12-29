@@ -1,0 +1,18 @@
+@roulette-0001 humor 1 task
+pl: Zadanie: opowiedz suchar, ale z pełną powagą.
+en: Task: tell a terrible joke with a completely straight face.
+@roulette-0002 intimacy 1 reward
+pl: Nagroda: 5 minut drapania po plecach.
+en: Reward: 5 minutes of back scratches.
+@roulette-0003 daily 1 task
+pl: Zadanie: zrób herbatę dla partnera w ciągu 3 minut.
+en: Task: make your partner tea within 3 minutes.
+@roulette-0004 daily 1 reward
+pl: Nagroda: wybierasz dzisiejszy film.
+en: Reward: you pick tonight's film.
+@roulette-0005 humor 1 task
+pl: Zadanie: naśladuj partnera przez 20 sekund.
+en: Task: impersonate your partner for 20 seconds.
+@roulette-0006 intimacy 1 reward
+pl: Nagroda: przytulenie na życzenie w dowolnym momencie dnia.
+en: Reward: a hug on demand any time today.

@@ -1,0 +1,12 @@
+@twotruths-0001 memories 1
+pl: Temat: dzieciństwo
+en: Theme: childhood
+@twotruths-0002 humor 1
+pl: Temat: najdziwniejsze wpadki
+en: Theme: strangest mishaps
+@twotruths-0003 dreams 1
+pl: Temat: podróże
+en: Theme: travel
+@twotruths-0004 daily 1
+pl: Temat: jedzenie
+en: Theme: food

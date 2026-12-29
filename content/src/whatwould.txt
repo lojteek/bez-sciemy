@@ -1,0 +1,24 @@
+@whatwould-0001 trust 2
+pl: Partner zapomina o ważnej dla ciebie dacie. Co robisz? :: Mówię wprost, że mi przykro / Udaję, że nic się nie stało / Żartuję i odpuszczam / Przypominam z wyprzedzeniem następnym razem || Co by wam najbardziej pomogło?
+en: Your partner forgets a date that matters to you. What do you do? :: Say directly that it hurt / Pretend nothing happened / Joke and let it go / Remind them ahead next time || What would help you most?
+@whatwould-0002 humor 1
+pl: Na imprezie ktoś myli cię z celebrytą. Co robisz? :: Wchodzę w rolę / Prostuję od razu / Rozdaję autografy / Uciekam || Która wersja jest najbardziej w twoim stylu?
+en: At a party someone mistakes you for a celebrity. What do you do? :: Play along / Correct them right away / Sign autographs / Run || Which is most your style?
+@whatwould-0003 money 2
+pl: Znajdujesz 200 zł na chodniku. Co robisz? :: Szukam właściciela / Oddaję na cel charytatywny / Zostawiam / Kolacja we dwoje || Co byście naprawdę zrobili?
+en: You find 50 on the pavement. What do you do? :: Look for the owner / Give it to charity / Leave it / Dinner for two || What would you really do?
+@whatwould-0004 family 2
+pl: Rodzina krytykuje twojego partnera przy stole. Co robisz? :: Staję w jego obronie od razu / Rozmawiam z rodziną później / Zmieniam temat / Pytam partnera, czego potrzebuje || Jak chcielibyście się wspierać?
+en: Family criticises your partner at the table. What do you do? :: Defend them right away / Talk to the family later / Change the subject / Ask my partner what they need || How would you like to back each other up?
+@whatwould-0005 daily 1
+pl: Jest piątek, oboje padnięci, a obiecaliście znajomym wyjście. Co robisz? :: Idziemy na godzinę / Odwołujemy / Zapraszamy ich do nas / Idzie jedno z nas
+en: It's Friday, you're both exhausted and you promised friends a night out. What do you do? :: Go for an hour / Cancel / Invite them over / One of us goes
+@whatwould-0006 jealousy 2
+pl: Ktoś bardzo flirtuje z twoim partnerem na imprezie. Co robisz? :: Podchodzę i dołączam do rozmowy / Mówię o tym później / Ufam i nie reaguję / Robię żart || Co jest dla was w porządku?
+en: Someone is flirting hard with your partner at a party. What do you do? :: Walk over and join in / Bring it up later / Trust them and do nothing / Make a joke of it || What feels okay for you both?
+@whatwould-0007 dreams 1
+pl: Dostajesz propozycję pracy marzeń w innym kraju. Co robisz? :: Od razu pytam partnera / Najpierw sprawdzam szczegóły / Odmawiam / Proponuję wyjazd razem || Jak podjęlibyście taką decyzję?
+en: You get a dream job offer abroad. What do you do? :: Ask my partner right away / Check the details first / Turn it down / Suggest we go together || How would you make that call together?
+@whatwould-0008 humor 1
+pl: Gotujesz dla partnera i wszystko się przypala. Co robisz? :: Podaję z dumą / Zamawiam pizzę / Robię kanapki / Ogłaszam piknik na podłodze
+en: You're cooking for your partner and everything burns. What do you do? :: Serve it proudly / Order pizza / Make sandwiches / Announce a floor picnic

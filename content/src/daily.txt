@@ -1,0 +1,24 @@
+@daily-0001 humor 1
+pl: Co ostatnio cię we mnie rozbawiło?
+en: What made you laugh about me recently?
+@daily-0002 deep 1
+pl: Za co chcesz mi dziś podziękować?
+en: What do you want to thank me for today?
+@daily-0003 memories 1
+pl: Jaki nasz wspólny moment z tego miesiąca zapamiętasz?
+en: Which moment of ours this month will you remember?
+@daily-0004 future 1
+pl: Co chcesz, żebyśmy zrobili razem w ten weekend?
+en: What do you want us to do together this weekend?
+@daily-0005 daily 1
+pl: Jaka mała rzecz poprawiłaby ci jutro dzień?
+en: What small thing would make your tomorrow better?
+@daily-0006 dreams 1
+pl: Gdzie chcesz pojechać ze mną następnym razem?
+en: Where do you want to go with me next?
+@daily-0007 intimacy 1
+pl: Kiedy ostatnio czuliśmy się naprawdę blisko?
+en: When did you last feel really close to me?
+@daily-0008 trust 1
+pl: Co dziś chodzi ci po głowie?
+en: What's on your mind today?

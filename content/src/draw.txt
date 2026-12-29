@@ -1,0 +1,24 @@
+@draw-0001 daily 1
+pl: Rower
+en: Bicycle
+@draw-0002 daily 1
+pl: Parasol
+en: Umbrella
+@draw-0003 humor 1
+pl: Pingwin
+en: Penguin
+@draw-0004 daily 1
+pl: Pizza
+en: Pizza
+@draw-0005 dreams 1
+pl: Latarnia morska
+en: Lighthouse
+@draw-0006 humor 1
+pl: Ślimak
+en: Snail
+@draw-0007 daily 1
+pl: Kanapa
+en: Sofa
+@draw-0008 dreams 1
+pl: Namiot
+en: Tent

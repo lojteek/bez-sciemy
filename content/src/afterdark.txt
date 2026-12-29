@@ -1,0 +1,19 @@
+# Po zmroku 18+ — wyłącznie po oddzielnej zgodzie obu dorosłych. Pominięcie bez tłumaczenia.
+@afterdark-0001 intimacy 2
+pl: Kiedy najmocniej czujesz, że cię pragnę?
+en: What makes you feel most desired by me?
+@afterdark-0002 intimacy 2
+pl: Jaki nasz wspólny moment wspominasz najczęściej, gdy myślisz o bliskości?
+en: Which moment of ours do you think back to most when you think about closeness?
+@afterdark-0003 boundaries 2
+pl: Jak mam pytać, zanim spróbujemy czegoś nowego?
+en: How do you want me to ask before we try something new?
+@afterdark-0004 intimacy 3
+pl: Jaki komplement na temat twojego ciała chcesz słyszeć częściej?
+en: What compliment about your body would you like to hear more often?
+@afterdark-0005 intimacy 3
+pl: Jaka atmosfera najbardziej cię nastraja: muzyka, światło, zapach — co dokładnie?
+en: What sets the mood most for you: music, light, scent — what exactly?
+@afterdark-0006 boundaries 3
+pl: Jaki sygnał oznacza dla ciebie „zwolnijmy” albo „stop”? || Ustalcie słowo, które zawsze działa.
+en: What signal means "slow down" or "stop" for you? || Agree on a word that always works.

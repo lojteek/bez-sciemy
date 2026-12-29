@@ -1,0 +1,25 @@
+# Tajna misja — prywatne zadanie na cały dzień, wieczorem partner zgaduje.
+@mission-0001 humor 1
+pl: Użyj w rozmowie słowa „flaming” trzy razy.
+en: Use the word "flamingo" three times in conversation.
+@mission-0002 intimacy 1
+pl: Dotknij ramienia partnera pięć razy w ciągu dnia.
+en: Touch your partner's shoulder five times during the day.
+@mission-0003 daily 1
+pl: Zrób partnerowi napój, o który nie prosił.
+en: Make your partner a drink they didn't ask for.
+@mission-0004 humor 1
+pl: Zanuć tę samą melodię co najmniej trzy razy.
+en: Hum the same tune at least three times.
+@mission-0005 deep 1
+pl: Zapytaj partnera o coś z jego dzieciństwa.
+en: Ask your partner something about their childhood.
+@mission-0006 daily 1
+pl: Zostaw partnerowi karteczkę w nieoczywistym miejscu.
+en: Leave your partner a note somewhere unexpected.
+@mission-0007 humor 1
+pl: Przybij partnerowi piątkę bez powodu dwa razy.
+en: High-five your partner for no reason, twice.
+@mission-0008 memories 1
+pl: Wspomnij przy partnerze wasz pierwszy wspólny wyjazd.
+en: Bring up your first trip together.

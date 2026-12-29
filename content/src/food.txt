@@ -1,0 +1,36 @@
+@food-0001 daily 1 italian
+pl: Pizza
+en: Pizza
+@food-0002 daily 1 japanese
+pl: Sushi
+en: Sushi
+@food-0003 daily 1 american
+pl: Burgery
+en: Burgers
+@food-0004 daily 1 asian,spicy
+pl: Pad thai
+en: Pad thai
+@food-0005 daily 1 polish
+pl: Pierogi
+en: Pierogi
+@food-0006 daily 1 mexican,spicy
+pl: Tacos
+en: Tacos
+@food-0007 daily 1 indian,spicy
+pl: Curry
+en: Curry
+@food-0008 daily 1 vegetarian
+pl: Wielka sałatka z grillowanym halloumi
+en: A big salad with grilled halloumi
+@food-0009 daily 1 japanese
+pl: Ramen
+en: Ramen
+@food-0010 daily 1 italian
+pl: Makaron carbonara
+en: Pasta carbonara
+@food-0011 daily 1 breakfast
+pl: Naleśniki
+en: Pancakes
+@food-0012 daily 1 middle-east,vegetarian
+pl: Falafel z hummusem
+en: Falafel with hummus

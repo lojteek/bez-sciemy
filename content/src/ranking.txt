@@ -1,0 +1,18 @@
+@ranking-0001 daily 1
+pl: Ułóż od najważniejszego: co sprawia, że dzień jest dobry? :: Sen / Jedzenie / Czas razem / Ruch / Spokój w pracy
+en: Rank from most important: what makes a day good? :: Sleep / Food / Time together / Exercise / A calm day at work
+@ranking-0002 future 1
+pl: Ułóż od najważniejszego plany na najbliższe lata :: Podróże / Mieszkanie / Kariera / Zdrowie / Rodzina
+en: Rank your plans for the next few years :: Travel / A home / Career / Health / Family
+@ranking-0003 humor 1
+pl: Ułóż od najgorszego zachowania w kinie :: Rozmowy / Telefon / Szeleszczenie / Kopanie w fotel
+en: Rank the worst cinema behaviour :: Talking / Phones / Rustling / Kicking the seat
+@ranking-0004 intimacy 2
+pl: Ułóż od najmilszego sposoby okazywania miłości :: Słowa / Dotyk / Prezenty / Pomoc / Wspólny czas
+en: Rank the sweetest ways to show love :: Words / Touch / Gifts / Help / Time together
+@ranking-0005 dreams 1
+pl: Ułóż od najbardziej kuszącego :: Safari / Zorza polarna / Rejs po Morzu Śródziemnym / Road trip po USA
+en: Rank from most tempting :: Safari / Northern lights / A Mediterranean cruise / A US road trip
+@ranking-0006 money 1
+pl: Ułóż od tego, na co najchętniej wydajecie :: Jedzenie na mieście / Podróże / Ubrania / Technologia / Hobby
+en: Rank what you most like spending on :: Eating out / Travel / Clothes / Tech / Hobbies

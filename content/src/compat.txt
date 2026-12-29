@@ -1,0 +1,36 @@
+@compat-0001 daily 1
+pl: Idealna niedziela :: W łóżku / Na wycieczce / Na mieście / Z rodziną
+en: The ideal Sunday :: In bed / On a day trip / Out in town / With family
+@compat-0002 money 1
+pl: Wspólne pieniądze to przede wszystkim… :: Bezpieczeństwo / Wolność / Przyjemności / Plany na przyszłość
+en: Shared money is mostly about… :: Security / Freedom / Treats / Future plans
+@compat-0003 future 1
+pl: Liczba zwierząt w przyszłym domu :: Zero / Jedno / Dwa / Mini zoo
+en: Number of pets in our future home :: Zero / One / Two / A mini zoo
+@compat-0004 daily 1
+pl: Temperatura w sypialni :: Chłodno / Średnio / Ciepło
+en: Bedroom temperature :: Cool / Medium / Warm
+@compat-0005 humor 1
+pl: Najlepszy gatunek filmu na wspólny wieczór :: Komedia / Horror / Romans / Dokument
+en: Best film genre for a night in :: Comedy / Horror / Romance / Documentary
+@compat-0006 family 1
+pl: Jak często odwiedzamy rodzinę? :: Co tydzień / Co miesiąc / Na święta / Kiedy wyjdzie
+en: How often should we visit family? :: Weekly / Monthly / For holidays / Whenever it happens
+@compat-0007 dreams 1
+pl: Wymarzony styl domu :: Minimalizm / Przytulny chaos / Industrialny / Boho z roślinami
+en: Dream home style :: Minimalist / Cosy chaos / Industrial / Boho with plants
+@compat-0008 conflict 2
+pl: Najlepszy sposób na rozwiązanie sporu :: Rozmowa / List / Spacer razem / Przerwa i powrót
+en: Best way to settle a disagreement :: Talking / Writing a letter / A walk together / A break, then back to it
+@compat-0009 daily 1
+pl: Prezenty urodzinowe :: Niespodzianka / Lista życzeń / Przeżycie zamiast rzeczy
+en: Birthday presents :: A surprise / A wish list / An experience instead of a thing
+@compat-0010 intimacy 2
+pl: Najlepszy moment na czułości :: Rano / W ciągu dnia / Wieczorem / Spontanicznie
+en: Best moment for affection :: Morning / During the day / Evening / Spontaneously
+@compat-0011 daily 1
+pl: Porządek w domu :: Wszystko na swoim miejscu / Kontrolowany bałagan / Sprzątamy raz w tygodniu
+en: Tidiness at home :: Everything in its place / Controlled mess / Big clean once a week
+@compat-0012 future 2
+pl: Gdzie za 10 lat? :: Tu, gdzie jesteśmy / Inne miasto / Inny kraj / Gdzie nas poniesie
+en: Where in 10 years? :: Right here / Another city / Another country / Wherever life takes us

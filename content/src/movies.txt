@@ -1,0 +1,24 @@
+@movies-0001 humor 1 comedy
+pl: Komedia romantyczna
+en: Romantic comedy
+@movies-0002 daily 1 horror
+pl: Horror na noc
+en: A late-night horror
+@movies-0003 deep 1 documentary
+pl: Dokument przyrodniczy
+en: A nature documentary
+@movies-0004 daily 1 animation
+pl: Animacja dla dorosłych dzieci
+en: An animation for grown-up kids
+@movies-0005 daily 1 thriller
+pl: Thriller kryminalny
+en: A crime thriller
+@movies-0006 dreams 1 scifi
+pl: Science fiction
+en: Science fiction
+@movies-0007 memories 1 classic
+pl: Klasyk sprzed 1990
+en: A classic from before 1990
+@movies-0008 humor 1 series
+pl: Sitcom na kilka odcinków
+en: A few episodes of a sitcom

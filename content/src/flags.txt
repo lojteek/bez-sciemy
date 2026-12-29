@@ -1,0 +1,36 @@
+@flags-0001 trust 1
+pl: Partner czyta twoje wiadomości bez pytania.
+en: Your partner reads your messages without asking.
+@flags-0002 daily 1
+pl: Ktoś zawsze robi ci herbatę, gdy wracasz bez sił.
+en: Someone always makes you tea when you get home tired.
+@flags-0003 conflict 2
+pl: Po kłótni ktoś znika na cały dzień bez słowa.
+en: After a fight someone disappears for a whole day without a word.
+@flags-0004 humor 1
+pl: Ktoś ma 47 otwartych kart w przeglądarce i każda jest „potrzebna”.
+en: Someone has 47 browser tabs open and every one is "needed".
+@flags-0005 family 1
+pl: Ktoś dzwoni do mamy codziennie.
+en: Someone calls their mum every day.
+@flags-0006 money 1
+pl: Ktoś dzieli rachunek co do grosza na pierwszej randce.
+en: Someone splits the bill to the cent on a first date.
+@flags-0007 jealousy 2
+pl: Ktoś pyta, z kim piszesz, za każdym razem, gdy bierzesz telefon.
+en: Someone asks who you're texting every time you pick up your phone.
+@flags-0008 deep 1
+pl: Ktoś pamięta drobiazgi z waszej rozmowy sprzed miesiąca.
+en: Someone remembers small things you mentioned a month ago.
+@flags-0009 daily 1
+pl: Ktoś nigdy nie odkłada telefonu przy wspólnym obiedzie.
+en: Someone never puts their phone down at dinner together.
+@flags-0010 boundaries 2
+pl: Ktoś mówi „nie” bez tłumaczenia się i bez wyrzutów.
+en: Someone says no without over-explaining or guilt-tripping.
+@flags-0011 humor 1
+pl: Ktoś wkłada ketchup do lodówki, a ktoś do szafki.
+en: One person keeps ketchup in the fridge, the other in the cupboard.
+@flags-0012 trust 1
+pl: Ktoś przyznaje się do błędu bez wymówek.
+en: Someone owns their mistake without excuses.

@@ -1,0 +1,36 @@
+@rapid-0001 daily 1
+pl: Szybko! :: Kawa / Herbata
+en: Quick! :: Coffee / Tea
+@rapid-0002 daily 1
+pl: Szybko! :: Pies / Kot
+en: Quick! :: Dog / Cat
+@rapid-0003 daily 1
+pl: Szybko! :: Pizza / Sushi
+en: Quick! :: Pizza / Sushi
+@rapid-0004 dreams 1
+pl: Szybko! :: Morze / Góry
+en: Quick! :: Sea / Mountains
+@rapid-0005 daily 1
+pl: Szybko! :: Rano / Wieczorem
+en: Quick! :: Morning / Evening
+@rapid-0006 humor 1
+pl: Szybko! :: Skarpetki do sandałów / Ananas na pizzy
+en: Quick! :: Socks with sandals / Pineapple on pizza
+@rapid-0007 daily 1
+pl: Szybko! :: Film / Serial
+en: Quick! :: Film / Series
+@rapid-0008 daily 1
+pl: Szybko! :: Słodkie / Słone
+en: Quick! :: Sweet / Salty
+@rapid-0009 daily 1
+pl: Szybko! :: Lato / Zima
+en: Quick! :: Summer / Winter
+@rapid-0010 daily 1
+pl: Szybko! :: Prysznic / Kąpiel
+en: Quick! :: Shower / Bath
+@rapid-0011 daily 1
+pl: Szybko! :: Książka / Podcast
+en: Quick! :: Book / Podcast
+@rapid-0012 humor 1
+pl: Szybko! :: Karaoke / Taniec
+en: Quick! :: Karaoke / Dancing

@@ -1,0 +1,15 @@
+@challenge30-0001 daily 1
+pl: Dzień 1: powiedzcie sobie, za co jesteście wdzięczni.
+en: Day 1: tell each other what you're grateful for.
+@challenge30-0002 daily 1
+pl: Dzień 2: 10 minut spaceru razem.
+en: Day 2: a 10-minute walk together.
+@challenge30-0003 humor 1
+pl: Dzień 3: wyślijcie sobie najgłupsze zdjęcie z galerii.
+en: Day 3: send each other the silliest photo in your gallery.
+@challenge30-0004 intimacy 1
+pl: Dzień 4: liścik z jednym zdaniem.
+en: Day 4: a note with one sentence.
+@challenge30-0005 deep 1
+pl: Dzień 5: zapytajcie się o największe marzenie.
+en: Day 5: ask each other about your biggest dream.
