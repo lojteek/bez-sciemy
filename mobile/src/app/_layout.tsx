@@ -2,11 +2,19 @@ import { BricolageGrotesque_600SemiBold, BricolageGrotesque_700Bold, BricolageGr
 import { Inter_400Regular, Inter_500Medium, Inter_600SemiBold } from '@expo-google-fonts/inter';
 import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
+import { useEffect } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
+import { useLang } from '@/i18n';
+import { useBoot, useSession } from '@/state/session';
+import { ReactionOverlay } from '@/ui/ReactionOverlay';
+import { ToastHost } from '@/ui/kit';
 import { C } from '@/ui/theme';
+
+void SplashScreen.preventAutoHideAsync().catch(() => {});
 
 export default function Root() {
   const [loaded] = useFonts({
@@ -17,12 +25,26 @@ export default function Root() {
     Inter_500Medium,
     Inter_600SemiBold,
   });
-  if (!loaded) return null;
+  useBoot();
+  const s = useSession();
+  const lang = useLang();
+  const ready = loaded && s.status !== 'boot';
+  useEffect(() => {
+    if (ready) void SplashScreen.hideAsync().catch(() => {});
+  }, [ready]);
+  if (!ready) return null;
   return (
     <GestureHandlerRootView style={{ flex: 1, backgroundColor: C.cream }}>
       <SafeAreaProvider>
         <StatusBar style="dark" />
-        <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: C.cream } }} />
+        <Stack key={lang} screenOptions={{ headerShown: false, contentStyle: { backgroundColor: C.cream }, animation: 'slide_from_right' }}>
+          <Stack.Screen name="game/[id]" options={{ animation: 'fade', gestureEnabled: false }} />
+          <Stack.Screen name="mood" options={{ presentation: 'modal' }} />
+          <Stack.Screen name="react" options={{ presentation: 'modal' }} />
+          <Stack.Screen name="premium" options={{ presentation: 'modal' }} />
+        </Stack>
+        {s.status === 'in' ? <ReactionOverlay /> : null}
+        <ToastHost />
       </SafeAreaProvider>
     </GestureHandlerRootView>
   );

@@ -216,12 +216,16 @@ async def rematch(sid: uuid.UUID, c: Ctx = Depends(paired)):
 
 
 @router.get("/{sid}/photo/{idx}")
-async def photo(sid: uuid.UUID, idx: int, c: Ctx = Depends(ctx)):
+async def photo(sid: uuid.UUID, idx: int, c: Ctx = Depends(ctx), fmt: str = "jpeg"):
     s = await _locked(c, sid)
     try:
-        data, _lvl = await engine.photo_for(c.db, s, c.user.id, idx)
+        data, lvl = await engine.photo_for(c.db, s, c.user.id, idx)
     except engine.GameError as e:
         raise _gerr(e) from e
+    if fmt == "data":  # dla klientów, które nie mogą dołączyć nagłówka autoryzacji do <Image>
+        import base64
+
+        return {"data": "data:image/jpeg;base64," + base64.b64encode(data).decode(), "level": lvl}
     return Response(data, media_type="image/jpeg", headers={"Cache-Control": "private, no-store"})
 
 

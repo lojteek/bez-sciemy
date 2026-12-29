@@ -118,7 +118,7 @@ async def react(b: ReactionIn, c: Ctx = Depends(paired)):
     c.db.add(Reaction(couple_id=c.couple.id, from_id=c.user.id, to_id=c.partner_id, kind=b.kind, idem_key=b.idem))
     await mark_active(c.db, c.couple.id, c.user.id)
     await c.db.commit()
-    await emit(c.couple.id, "reaction", {"kind": b.kind, "from": str(c.user.id)}, to=c.partner_id)
+    await emit(c.couple.id, "reaction", {"kind": b.kind, "from": str(c.user.id), "from_name": c.user.name, "incoming": True}, to=c.partner_id)
     await notify(c.db, c.partner_id, c.couple.id, "reaction", f"reaction_{b.kind}", "/today")
     return {"ok": True}
 

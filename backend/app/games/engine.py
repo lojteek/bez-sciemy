@@ -188,7 +188,9 @@ def _round_view(r: GameRound, uid: str, locale: str, answers: list[GameAnswer], 
     if "word_card" in v["private"]:
         v["private"]["word"] = card_view(v["private"]["word_card"], locale).get("q")
     if r.status in ("revealed", "skipped", "timed_out"):
-        v["result"] = r.result
+        v["result"] = dict(r.result)
+        if v["result"].get("word_card"):  # słowo w języku odbiorcy
+            v["result"]["word"] = card_view(v["result"]["word_card"], locale).get("q")
         if mine is not None:
             v["resolved"] = {str(x.user_id): x.resolved for x in answers}
     return v
@@ -210,7 +212,15 @@ async def snapshot(db: AsyncSession, s: GameSession, uid: uuid.UUID, locale: str
         "rematch_of": str(s.rematch_of) if s.rematch_of else None, "server_time": utcnow().isoformat(),
         "rounds": [_round_view(r, u, locale, by_round.get(r.id, []), mode) for r in visible],
         "kind": mode.kind, "score": mode.score,
+        "summary_cards": {cid: card_view(cid, locale) for cid in _summary_card_ids(s.summary)},
     }
+
+
+def _summary_card_ids(summary: dict | None) -> list[str]:
+    if not summary:
+        return []
+    ids = [x for x in (summary.get("matched_cards") or []) + (summary.get("mutual") or []) if isinstance(x, str)]
+    return [x for x in ids if not x.startswith(("custom:", "mem:"))]
 
 
 # ---------------- operacje ----------------

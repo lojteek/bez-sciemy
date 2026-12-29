@@ -49,6 +49,7 @@ async def email_start(b: EmailStart, db: AsyncSession = Depends(get_db)):
     await db.commit()
     if not get_settings().is_prod:
         dev_outbox[b.email.lower()] = code  # adapter dev: zamiast wysyłki e-mail
+        return {"sent": True, "dev_code": code}  # tylko poza produkcją, do testów lokalnych
     # TODO(prod): wysyłka przez dostawcę e-mail (wymaga klucza)
     return {"sent": True}
 
