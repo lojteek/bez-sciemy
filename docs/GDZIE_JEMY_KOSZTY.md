@@ -47,7 +47,7 @@ Darmowe limity miesięczne odjęte: 1000 wyszukiwań Enterprise, 5000 Pro, 1000 
 | 1 000 | ≈ 29 500/dzień · **≈ 8 800 USD/mies.** | ≈ 176 000/dzień · **≈ 53 000 USD/mies.** |
 | 10 000 | ≈ 295 000/dzień · **≈ 90 000 USD/mies.** | ≈ 1,76 mln/dzień · **≈ 536 000 USD/mies.** |
 
-„1 sesja na parę dziennie” to górna granica. Darmowy plan pozwala na 3 sesje po 10 kart tygodniowo, Premium na 4 dziennie. Gdyby restauracje wybierało dziennie 10% aktywnych par, koszty są dziesięć razy niższe.
+„1 sesja na parę dziennie” to górna granica, której obecne limity nie pozwalają osiągnąć: darmowo 1 sesja po 10 kart tygodniowo, w Premium 10 sesji miesięcznie. Gdyby restauracje wybierało dziennie 10% aktywnych par, koszty są dziesięć razy niższe.
 
 ## Wnioski i zalecenia przed włączeniem klucza
 
@@ -57,3 +57,12 @@ Darmowe limity miesięczne odjęte: 1000 wyszukiwań Enterprise, 5000 Pro, 1000 
 4. Rozważ Foursquare jako tańszy drugi adapter w krajach, gdzie ma dobre pokrycie.
 
 Źródła cen (zewnętrzne, do potwierdzenia): bizcollect.dev/blog/google-places-api-pricing, openplacesapi.com/blog/google-places-api-pricing, developers.google.com/maps/billing-and-pricing/sku-details/places.
+
+## Wprowadzone limity (30.12.2026)
+
+| Plan | Limit | Na karcie | Maks. koszt Google na parę / mies. | Typowo |
+|---|---|---|---|---|
+| Free | 1 sesja tygodniowo, 10 kart | 1 zdjęcie | ok. 0,65 USD | ok. 0,30 USD |
+| Premium | 10 sesji miesięcznie, do 40 kart | 1 zdjęcie | ok. 2,20 USD (sesje po 20 kart) | ok. 1,30 USD |
+
+Kolejne zdjęcia są pobierane dopiero w szczegółach lokalu, a szczegóły tylko po dotknięciu. Na parze Premium zostaje ok. 13,80 zł z planu miesięcznego (19,99 zł po VAT i prowizji 15%) i ok. 5,20 zł miesięcznie z planu rocznego. Plan miesięczny pokrywa koszt z zapasem; roczny wychodzi mniej więcej na zero przy typowym użyciu, licząc tylko „Gdzie jemy?”. Limity są w `backend/app/routers/eat.py` (`FREE_PER_WEEK`, `PREMIUM_PER_MONTH`) i łatwo je zmienić po pierwszym miesiącu na prawdziwych danych z `api_usage`.

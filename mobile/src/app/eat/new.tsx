@@ -158,7 +158,7 @@ function Setup({ cfg }: { cfg: Config }) {
         </View>
       ) : null}
       <Txt v="small" color={C.muted}>
-        {t(cfg.period === 'week' ? 'eat.left_week' : 'eat.left_day', { n: cfg.left })}
+        {t(cfg.period === 'week' ? 'eat.left_week' : 'eat.left_month', { n: cfg.left })}
       </Txt>
 
       <Section title={t('eat.where_from')}>

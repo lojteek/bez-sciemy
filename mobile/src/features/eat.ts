@@ -72,7 +72,7 @@ export type Config = {
   advanced: string[];
   advanced_locked: boolean;
   left: number;
-  period: 'day' | 'week';
+  period: 'month' | 'week';
   locations: { partner: boolean; midpoint: boolean; mine_shared: boolean };
 };
 export type Visit = {

@@ -29,9 +29,9 @@ from ..security import now
 router = APIRouter(prefix="/eat", tags=["eat"])
 
 SIZES = (10, 20, 40)
-FREE_PER_WEEK = 3
+FREE_PER_WEEK = 1  # darmowo: jedna sesja tygodniowo po 10 kart (koszt Google ≤ ok. 0,65 USD / parę / mies.)
 FREE_SIZE = 10
-PREMIUM_PER_DAY = 4  # limit przeciwdziałający nadużyciom
+PREMIUM_PER_MONTH = 10  # limit przeciwdziałający nadużyciom i kosztom (docs/GDZIE_JEMY_KOSZTY.md)
 RADII = (1000, 3000, 5000, 10000, 20000, 50000)
 MIN_RATINGS = (3.5, 4.0, 4.3, 4.5, 4.7)
 MIN_REVIEWS = (20, 50, 100, 500)
@@ -40,6 +40,10 @@ ADVANCED = ("min_reviews", "open_at", "reservable", "outdoor", "delivery", "take
 MAX_CALLS_PER_BATCH = 3
 PHOTO_CAP, DETAIL_CAP = 150, 40
 _photo_cache: dict[str, tuple[str, float]] = {}
+
+
+def _month_key(c: Ctx) -> str:
+    return f"eat_month:{c.today():%Y-%m}"
 
 
 def _week_key(c: Ctx) -> str:
@@ -64,7 +68,7 @@ async def config(c: Ctx = Depends(ctx)):
     prov = provider()
     cur = R.currency_for(c.couple.tz, c.user.locale)
     used_week = await _get(c.db, c.couple.id, _week_key(c))
-    used_day = await _get(c.db, c.couple.id, f"eat_day:{c.today()}")
+    used_month = await _get(c.db, c.couple.id, _month_key(c))
     me = await _fresh_share(c, c.user.id)
     pa = await _fresh_share(c, c.partner_id) if c.partner_id else None
     return {
@@ -72,7 +76,7 @@ async def config(c: Ctx = Depends(ctx)):
         "attribution": prov.attribution if prov else "", "premium": prem, "currency": cur, "budgets": R.BUDGETS.get(cur, R.BUDGETS["EUR"]),
         "radii": list(RADII), "min_ratings": list(MIN_RATINGS), "min_reviews": list(MIN_REVIEWS), "cuisines": list(CUISINES),
         "sizes": list(SIZES) if prem else [FREE_SIZE], "advanced": list(ADVANCED), "advanced_locked": not prem,
-        "left": max(0, PREMIUM_PER_DAY - used_day) if prem else max(0, FREE_PER_WEEK - used_week), "period": "day" if prem else "week",
+        "left": max(0, PREMIUM_PER_MONTH - used_month) if prem else max(0, FREE_PER_WEEK - used_week), "period": "month" if prem else "week",
         "locations": {"partner": pa is not None, "midpoint": bool(me and pa), "mine_shared": me is not None},
     }
 
@@ -304,8 +308,8 @@ async def create(b: SessionIn, c: Ctx = Depends(paired)):
         raise err(402 if b.size in SIZES else 400, "premium_required" if b.size in SIZES else "bad_size")
     f = _validate_filters(b.filters, prem)
     center = await _resolve_center(c, b.center)
-    # limit sesji: free 3 / tydzień, Premium 4 / dzień (bezpiecznik)
-    key, cap = (f"eat_day:{c.today()}", PREMIUM_PER_DAY) if prem else (_week_key(c), FREE_PER_WEEK)
+    # limit sesji: free 1 / tydzień, Premium 10 / miesiąc (bezpiecznik kosztów)
+    key, cap = (_month_key(c), PREMIUM_PER_MONTH) if prem else (_week_key(c), FREE_PER_WEEK)
     if await _bump(c.db, c.couple.id, key) > cap:
         raise err(402 if not prem else 429, "eat_session_limit")
     old = await _open_session(c)

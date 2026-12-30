@@ -8,6 +8,7 @@ from sqlalchemy import func, select, update
 from app import db as dbmod
 from app.eat import providers as P
 from app.eat import ranking as R
+from app.routers import eat as E
 from app.models import Job, Memory, Notification
 from app.security import now
 from app.worker import run_due
@@ -66,7 +67,7 @@ def test_ranking_rules():
 async def test_only_mutual_yes_is_revealed(pair):
     a, b, _ = pair
     cfg = await a.get("/eat/config")
-    assert cfg["available"] and cfg["demo"] and cfg["sizes"] == [10] and cfg["left"] == 3
+    assert cfg["available"] and cfg["demo"] and cfg["sizes"] == [10] and cfg["left"] == 1 and cfg["period"] == "week"
     s = await new_session(a)
     sid = s["id"]
     assert s["status"] == "invited" and s["total"] == 10
@@ -116,8 +117,7 @@ async def test_free_limits_and_premium_gates(pair):
     s1 = await a.post("/eat/sessions", {"center": WAW, "size": 10, "idem": k})
     s1b = await a.post("/eat/sessions", {"center": WAW, "size": 10, "idem": k})  # podwójne kliknięcie
     assert s1["id"] == s1b["id"]
-    await new_session(b)
-    await new_session(a)
+    assert (await a.get("/eat/config"))["left"] == 0  # darmowo: 1 sesja tygodniowo (wspólna dla pary)
     r = await b.http.post("/eat/sessions", json={"center": WAW, "size": 10, "idem": idem()}, headers=b.h())
     assert r.status_code == 402 and r.json()["detail"]["code"] == "eat_session_limit"
     await a.post("/premium/verify", {"platform": "ios", "receipt": "sandbox:premium_month:txE"})
@@ -128,6 +128,12 @@ async def test_free_limits_and_premium_gates(pair):
     assert st["total"] > 10
     adv = await a.post("/eat/sessions", {"center": WAW, "filters": {"radius_m": 10000, "outdoor": True}, "size": 20, "idem": idem()})
     assert adv["filters"]["outdoor"]
+    cfg = await a.get("/eat/config")
+    assert cfg["period"] == "month" and cfg["left"] == E.PREMIUM_PER_MONTH - 2
+    for _ in range(cfg["left"]):
+        await new_session(a)
+    r = await a.http.post("/eat/sessions", json={"center": WAW, "size": 10, "idem": idem()}, headers=a.h())
+    assert r.status_code == 429 and r.json()["detail"]["code"] == "eat_session_limit"  # Premium: bezpiecznik miesięczny
 
 
 async def test_location_consent(pair):
@@ -156,7 +162,7 @@ async def test_no_places_and_provider_outage_do_not_burn_quota(pair):
     r = await a.http.post("/eat/sessions", json={"center": WAW, "size": 10, "idem": idem()}, headers=a.h())
     assert r.status_code == 503 and r.json()["detail"]["code"] == "provider_unavailable"
     P.set_provider(P.FixtureProvider())
-    assert (await a.get("/eat/config"))["left"] == 3
+    assert (await a.get("/eat/config"))["left"] == 1
 
 
 async def test_more_pool_expand_and_random_cuisine(pair):
@@ -170,7 +176,7 @@ async def test_more_pool_expand_and_random_cuisine(pair):
     assert r["added"] > 0 and r["filters"]["radius_m"] == 3000
     r = await b.post(f"/eat/sessions/{sid}/more", {"random_cuisine": True})
     assert r["cuisine"] in P.CUISINES
-    assert (await a.get("/eat/config"))["left"] == 2  # jedna sesja mimo kolejnych pul
+    assert (await a.get("/eat/config"))["left"] == 0  # jedna sesja mimo kolejnych pul
 
 
 async def test_final_go_review_history_map(pair):
@@ -232,8 +238,9 @@ async def test_duel_premium(pair):
     assert st["duel"]["winner"] == d["a"] and st["duel"]["agreed"] is False
 
 
-async def test_disconnect_cancels_and_expiry_strips_content(pair):
+async def test_disconnect_cancels_and_expiry_strips_content(pair, monkeypatch):
     a, b, _ = pair
+    monkeypatch.setattr(E, "FREE_PER_WEEK", 2)
     sid = (await new_session(a))["id"]
     async with dbmod.sessionmaker()() as db:
         await db.execute(update(Job).where(Job.kind == "eat_expire").values(run_at=now() - timedelta(minutes=1)))

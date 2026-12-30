@@ -162,13 +162,13 @@ Pełne wyliczenie, założenia i zalecenia są w `docs/GDZIE_JEMY_KOSZTY.md`. Ce
 
 ## 6. Problemy, które zostały
 
-1. **Koszt zdjęć** w „Gdzie jemy?”. Przed włączeniem klucza warto ograniczyć ładowanie zdjęć (zalecenia w dokumencie kosztów).
+1. **Koszt Google Places:** ograniczony limitami i jednym zdjęciem na karcie, ale plan roczny przy typowym użyciu wychodzi mniej więcej na zero na tej funkcji.
 2. **Monety po roku tracą wartość:** ok. 14 tys. przy codziennej grze.
 3. **Punkt na mapie** to schematyczny wybór przesunięcia od środka (w aplikacji nie ma biblioteki map z kafelkami). Dokładne miejsce można wskazać adresem.
 4. **Warunki Google:** okres przechowywania treści kart (24 h) i wygląd atrybucji trzeba potwierdzić przed publikacją.
 5. **Widżety:** podlewanie i gest bez otwierania aplikacji nie są zrobione.
 6. **Brak testów na urządzeniach:** fizycznych, symulatorach i w kompilacji widżetów iOS.
-7. Premium ma limit 4 sesji „Gdzie jemy?” dziennie przeciw nadużyciom. To decyzja biznesowa do potwierdzenia.
+7. Limity „Gdzie jemy?” zaostrzone ze względu na koszty: darmowo 1 sesja tygodniowo, w Premium 10 miesięcznie, 1 zdjęcie na karcie (dalsze w szczegółach). Do weryfikacji po pierwszym miesiącu na prawdziwych danych.
 
 ## 7. Jak uruchomić i przetestować
 

@@ -1,7 +1,7 @@
 import * as Haptics from 'expo-haptics';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Animated, Image, PanResponder, Platform, Pressable, View, useWindowDimensions } from 'react-native';
+import { Animated, Image, PanResponder, Platform, Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
 
 import { ApiError, get, post } from '@/api/client';
 import { useLive } from '@/api/live';
@@ -257,13 +257,13 @@ function Round({ icon, label, onPress, small, tint, disabled, testID }: { icon: 
 }
 
 function PlaceCard({ sid, c, W, onDetails }: { sid: string; c: Place; W: number; onDetails?: () => void }) {
-  const [i, setI] = useState(0);
-  const ph = c.photos[i];
+  // na karcie tylko pierwsze zdjęcie — każde zdjęcie to płatne zapytanie; reszta w szczegółach lokalu
+  const ph = c.photos[0];
   const url = usePhoto(sid, ph?.ref);
   const H = W * 0.78;
   return (
     <View style={{ backgroundColor: C.white, borderRadius: R.card, overflow: 'hidden', borderWidth: 2, borderColor: C.ink }}>
-      <Pressable accessibilityRole="button" accessibilityLabel={t('eat.next_photo')} onPress={() => c.photos.length > 1 && setI((i + 1) % c.photos.length)} style={{ height: H, backgroundColor: C.butter }}>
+      <Pressable accessibilityRole="button" accessibilityLabel={t('eat.details')} onPress={onDetails} disabled={!onDetails} style={{ height: H, backgroundColor: C.butter }}>
         {url ? (
           <Image source={{ uri: url }} style={{ width: '100%', height: '100%' }} resizeMode="cover" accessibilityIgnoresInvertColors />
         ) : (
@@ -272,13 +272,6 @@ function PlaceCard({ sid, c, W, onDetails }: { sid: string; c: Place; W: number;
             <Txt v="small">{c.photos.length ? t('common.loading') : t('eat.no_photo')}</Txt>
           </View>
         )}
-        {c.photos.length > 1 ? (
-          <View style={{ position: 'absolute', top: 8, left: 8, right: 8, flexDirection: 'row', gap: 4 }}>
-            {c.photos.map((_, k) => (
-              <View key={k} style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: k === i ? C.white : 'rgba(255,255,255,0.45)' }} />
-            ))}
-          </View>
-        ) : null}
         {ph?.authors?.length ? (
           <View style={{ position: 'absolute', bottom: 6, right: 8, backgroundColor: 'rgba(0,0,0,0.5)', borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2 }}>
             <Txt v="small" color={C.white}>
@@ -308,6 +301,23 @@ function PlaceCard({ sid, c, W, onDetails }: { sid: string; c: Place; W: number;
   );
 }
 
+// kolejne zdjęcia dopiero w szczegółach (płatne zapytania tylko, gdy ktoś chce je zobaczyć)
+function DetailPhoto({ sid, p }: { sid: string; p: Place['photos'][number] }) {
+  const url = usePhoto(sid, p.ref, 400);
+  return (
+    <View style={{ width: 160, height: 120, borderRadius: R.input, overflow: 'hidden', backgroundColor: C.butter }}>
+      {url ? <Image source={{ uri: url }} style={{ width: '100%', height: '100%' }} resizeMode="cover" accessibilityIgnoresInvertColors /> : null}
+      {p.authors?.length ? (
+        <View style={{ position: 'absolute', bottom: 4, left: 4, right: 4, backgroundColor: 'rgba(0,0,0,0.5)', borderRadius: 6, paddingHorizontal: 4 }}>
+          <Txt v="small" color={C.white} numberOfLines={1}>
+            {t('eat.photo_by', { name: p.authors.map((a) => a.name).join(', ') })}
+          </Txt>
+        </View>
+      ) : null}
+    </View>
+  );
+}
+
 function Details({ sid, c, onClose }: { sid: string; c: Place; onClose: () => void }) {
   const q = useQuery<Place>(`/eat/sessions/${sid}/places/${encodeURIComponent(c.id)}`);
   const d = q.data ?? c;
@@ -320,6 +330,13 @@ function Details({ sid, c, onClose }: { sid: string; c: Place; onClose: () => vo
         </Txt>
         <Btn small kind="ghost" label={t('common.close')} onPress={onClose} />
       </View>
+      {d.photos.length > 1 ? (
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: S.s }} accessibilityLabel={t('eat.photos')}>
+          {d.photos.slice(1, 5).map((p) => (
+            <DetailPhoto key={p.ref} sid={sid} p={p} />
+          ))}
+        </ScrollView>
+      ) : null}
       {d.address ? <Txt>{d.address}</Txt> : null}
       <Txt v="small">{ratingLabel(d)}</Txt>
       {feats.length ? <Txt v="small">{feats.map((k) => t(`eat.f.${k}` as Key)).join(' · ')}</Txt> : null}
