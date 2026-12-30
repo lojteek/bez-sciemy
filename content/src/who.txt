@@ -56,7 +56,7 @@ pt: Quem ocupa mais espaço na cama? || O que acabaria com a guerra noturna pelo
 fr: Qui prend le plus de place dans le lit ? || Qu'est-ce qui mettrait fin à la guerre de la couette ?
 
 @who-0008 jealousy 2
-pl: Kto szybciej robi się zazdrosny? || Co wtedy najbardziej pomaga?
+pl: Kogo szybciej dopada zazdrość? || Co wtedy najbardziej pomaga?
 en: Who gets jealous faster? || What helps most in that moment?
 de: Wer wird schneller eifersüchtig? || Was hilft in dem Moment am meisten?
 es: ¿A quién le entran los celos antes? || ¿Qué ayuda más en ese momento?
@@ -208,7 +208,7 @@ pt: Quem pede ajuda mais cedo quando as coisas ficam difíceis? || Como pode ped
 fr: Qui demande de l'aide le plus vite quand c'est dur ? || Comment rendre la demande plus facile ?
 
 @who-0027 humor 1
-pl: Kto przegrałby z dzieckiem w grze planszowej i by się obraził? || Zagrajcie dziś w coś.
+pl: Kto gorzej znosi przegraną w planszówkach, nawet z dzieckiem? || Zagrajcie dziś w coś.
 en: Who would lose a board game to a kid and sulk? || Play something today.
 de: Wer würde gegen ein Kind im Brettspiel verlieren und schmollen? || Spielt heute etwas.
 es: ¿Quién perdería contra un niño a un juego de mesa y se enfadaría? || Jugad a algo hoy.
@@ -248,7 +248,7 @@ pt: Quem entra em pânico mais depressa ao ver uma aranha? || Quem salva a situa
 fr: Qui paniquerait le plus vite devant une araignée ? || Qui sauve la situation ensuite ?
 
 @who-0032 future 1
-pl: Kto będzie lepszym emerytem? || Jak wygląda wasz idealny wtorek za 40 lat?
+pl: Kto lepiej odnajdzie się na emeryturze? || Jak wygląda wasz idealny wtorek za 40 lat?
 en: Who will be better at retirement? || What does your ideal Tuesday in 40 years look like?
 de: Wer wird der bessere Rentner? || Wie sieht euer perfekter Dienstag in 40 Jahren aus?
 es: ¿Quién sería mejor jubilado? || ¿Cómo sería vuestro martes ideal dentro de 40 años?
@@ -296,7 +296,7 @@ pt: Quem dança melhor quando ninguém está a ver? || Demonstração em 3, 2, 1
 fr: Qui danse le mieux quand personne ne regarde ? || Démo dans 3, 2, 1…
 
 @who-0038 family 2
-pl: Kto będzie bardziej wyluzowanym rodzicem albo opiekunem? || Co chcielibyście przekazać dalej?
+pl: Kto będzie bardziej na luzie w roli rodzica? || Co chcielibyście przekazać dalej?
 en: Who would be the more laid-back parent or carer? || What would you want to pass on?
 de: Wer wäre das entspanntere Elternteil oder die entspanntere Bezugsperson? || Was würdet ihr gern weitergeben?
 es: ¿Quién sería el padre, madre o tutor más relajado? || ¿Qué os gustaría transmitir?
@@ -328,7 +328,7 @@ pt: Quem sobrevivia mais tempo numa ilha deserta? || Que coisa levavam?
 fr: Qui tiendrait le plus longtemps sur une île déserte ? || Quel objet emporteriez-vous ?
 
 @who-0042 trust 1
-pl: Kto lepiej doradza w trudnych sprawach? || Jaka rada od partnera była najlepsza?
+pl: Kto lepiej doradza w trudnych sprawach? || Jaka rada od drugiej połówki była najlepsza?
 en: Who gives better advice on tough stuff? || What was the best advice from your partner?
 de: Wer gibt bei schwierigen Dingen bessere Ratschläge? || Was war der beste Rat vom anderen?
 es: ¿Quién da mejores consejos en temas difíciles? || ¿Cuál fue el mejor consejo de tu pareja?
@@ -344,7 +344,7 @@ pt: Quem tira mais fotografias à comida? || Qual foi a mais bonita?
 fr: Qui prend le plus de photos de plats ? || Laquelle était la plus jolie ?
 
 @who-0044 start 1
-pl: Kto był bardziej zdenerwowany na pierwszej randce? || Co zdradzało nerwy?
+pl: U kogo na pierwszej randce było więcej nerwów? || Co zdradzało nerwy?
 en: Who was more nervous on the first date? || What gave the nerves away?
 de: Wer war beim ersten Date nervöser? || Woran hat man es gemerkt?
 es: ¿Quién tenía más nervios en la primera cita? || ¿Qué delataba los nervios?
@@ -478,3 +478,483 @@ de: Wer will zuerst umziehen? || Wo würdet ihr wohnen?
 es: ¿Quién querrá mudarse primero? || ¿Dónde viviríais?
 pt: Quem vai querer mudar de casa primeiro? || Onde iam viver?
 fr: Qui voudra déménager en premier ? || Vous habiteriez où ?
+
+@who-0061 daily 1
+pl: Kto częściej śpiewa pod prysznicem? || Jaki jest hit sezonu?
+en: Who sings in the shower more often? || What's this season's hit?
+de: Wer singt öfter unter der Dusche? || Was ist der Hit der Saison?
+es: ¿Quién canta más en la ducha? || ¿Cuál es el éxito de la temporada?
+pt: Quem canta mais no duche? || Qual é o êxito da época?
+fr: Qui chante le plus sous la douche ? || C'est quoi, le tube de la saison ?
+
+@who-0062 daily 1
+pl: Kto pierwszy sięga po pilota? || Kto potem wybiera?
+en: Who grabs the remote first? || And who ends up choosing?
+de: Wer greift zuerst zur Fernbedienung? || Und wer entscheidet am Ende?
+es: ¿Quién coge antes el mando? || ¿Y quién acaba eligiendo?
+pt: Quem pega primeiro no comando? || E quem acaba por escolher?
+fr: Qui attrape la télécommande en premier ? || Et qui choisit au final ?
+
+@who-0063 daily 1
+pl: Kto robi lepszą kawę? || Jaki jest sekret?
+en: Who makes better coffee? || What's the secret?
+de: Wer macht den besseren Kaffee? || Was ist das Geheimnis?
+es: ¿Quién hace mejor café? || ¿Cuál es el secreto?
+pt: Quem faz melhor café? || Qual é o segredo?
+fr: Qui fait le meilleur café ? || C'est quoi, le secret ?
+
+@who-0064 daily 1
+pl: Kto częściej szuka własnego telefonu? || Gdzie zwykle się znajduje?
+en: Who forgets where their phone is more often? || Where does it usually turn up?
+de: Wer vergisst öfter, wo das Handy liegt? || Wo taucht es meistens auf?
+es: ¿Quién olvida más dónde dejó el móvil? || ¿Dónde suele aparecer?
+pt: Quem se esquece mais de onde deixou o telemóvel? || Onde costuma aparecer?
+fr: Qui oublie le plus souvent où est son téléphone ? || Où réapparaît-il en général ?
+
+@who-0065 daily 1
+pl: Kto lepiej składa pranie? || Czy jest na to metoda?
+en: Who folds laundry better? || Is there a method?
+de: Wer faltet die Wäsche besser? || Gibt es eine Methode?
+es: ¿Quién dobla mejor la ropa? || ¿Hay un método?
+pt: Quem dobra melhor a roupa? || Há um método?
+fr: Qui plie mieux le linge ? || Il y a une méthode ?
+
+@who-0066 daily 1
+pl: Kto częściej otwiera lodówkę „tylko popatrzeć”? || Co zwykle tam szuka?
+en: Who opens the fridge "just to look" more often? || What are they usually hoping to find?
+de: Wer öffnet öfter den Kühlschrank „nur zum Gucken“? || Was wird dort meistens gesucht?
+es: ¿Quién abre más la nevera «solo para mirar»? || ¿Qué suele buscar?
+pt: Quem abre mais o frigorífico «só para ver»? || O que costuma procurar?
+fr: Qui ouvre le plus le frigo « juste pour regarder » ? || Qu'est-ce qui y est cherché d'habitude ?
+
+@who-0067 daily 1
+pl: Kto ma więcej nieprzeczytanych wiadomości? || Ile dokładnie?
+en: Who has more unread messages? || How many exactly?
+de: Wer hat mehr ungelesene Nachrichten? || Wie viele genau?
+es: ¿Quién tiene más mensajes sin leer? || ¿Cuántos exactamente?
+pt: Quem tem mais mensagens por ler? || Quantas exatamente?
+fr: Qui a le plus de messages non lus ? || Combien exactement ?
+
+@who-0068 daily 1
+pl: Kto szybciej zasypia po przyłożeniu głowy do poduszki? || Jak to wygląda?
+en: Who falls asleep faster once their head hits the pillow? || What does it look like?
+de: Wer schläft schneller ein, sobald der Kopf das Kissen berührt? || Wie sieht das aus?
+es: ¿Quién se duerme antes al tocar la almohada? || ¿Cómo es?
+pt: Quem adormece mais depressa ao encostar a cabeça? || Como é?
+fr: Qui s'endort le plus vite une fois la tête sur l'oreiller ? || Ça ressemble à quoi ?
+
+@who-0069 daily 1
+pl: Kto częściej mówi „jeszcze pięć minut”? || Ile to naprawdę trwa?
+en: Who says "five more minutes" more often? || How long does it really last?
+de: Wer sagt öfter „nur noch fünf Minuten“? || Wie lange dauert es wirklich?
+es: ¿Quién dice más «cinco minutitos más»? || ¿Cuánto duran de verdad?
+pt: Quem diz mais «só mais cinco minutos»? || Quanto duram na realidade?
+fr: Qui dit le plus « encore cinq minutes » ? || Ça dure combien en vrai ?
+
+@who-0070 daily 1
+pl: Kto ma więcej kubków w szafce? || Który jest ulubiony?
+en: Whose mugs fill the cupboard? || Which one is the favourite?
+de: Wem gehören die meisten Tassen im Schrank? || Welche ist die liebste?
+es: ¿De quién son más tazas del armario? || ¿Cuál es la favorita?
+pt: De quem são mais canecas no armário? || Qual é a preferida?
+fr: À qui appartiennent le plus de tasses du placard ? || Laquelle est la préférée ?
+
+@who-0071 daily 1
+pl: Kto lepiej pakuje walizkę? || Co zawsze zostaje w domu?
+en: Who packs a suitcase better? || What always gets left behind?
+de: Wer packt den Koffer besser? || Was bleibt immer zu Hause?
+es: ¿Quién hace mejor la maleta? || ¿Qué se queda siempre en casa?
+pt: Quem faz melhor a mala? || O que fica sempre em casa?
+fr: Qui fait mieux la valise ? || Qu'est-ce qui reste toujours à la maison ?
+
+@who-0072 daily 1
+pl: Kto częściej zamawia to samo danie? || Jakie?
+en: Who orders the same dish more often? || Which one?
+de: Wer bestellt öfter dasselbe Gericht? || Welches?
+es: ¿Quién pide más veces el mismo plato? || ¿Cuál?
+pt: Quem pede mais vezes o mesmo prato? || Qual?
+fr: Qui commande le plus souvent le même plat ? || Lequel ?
+
+@who-0073 daily 1
+pl: Kto pierwszy marznie? || Kto oddaje bluzę?
+en: Who gets cold first? || Who hands over the hoodie?
+de: Wem wird zuerst kalt? || Wer gibt den Pulli her?
+es: ¿Quién tiene frío antes? || ¿Quién presta la sudadera?
+pt: Quem tem frio primeiro? || Quem empresta a camisola?
+fr: Qui a froid en premier ? || Qui prête le sweat ?
+
+@who-0074 daily 1
+pl: Kto dłużej wybiera film na wieczór? || Jak przyspieszyć wybór?
+en: Who takes longer to pick a film? || How could you speed it up?
+de: Wer braucht länger, um einen Film auszusuchen? || Wie ginge es schneller?
+es: ¿Quién tarda más en elegir peli? || ¿Cómo acelerarlo?
+pt: Quem demora mais a escolher o filme? || Como acelerar?
+fr: Qui met le plus de temps à choisir un film ? || Comment aller plus vite ?
+
+@who-0075 daily 1
+pl: Kto lepiej ogarnia rachunki i terminy? || Jak dzielicie te sprawy?
+en: Who's better at bills and deadlines? || How do you split those tasks?
+de: Wer hat Rechnungen und Fristen besser im Griff? || Wie teilt ihr das auf?
+es: ¿Quién lleva mejor facturas y plazos? || ¿Cómo os repartís eso?
+pt: Quem trata melhor das contas e prazos? || Como dividem isso?
+fr: Qui gère le mieux factures et échéances ? || Comment vous partagez-vous ça ?
+
+@who-0076 daily 1
+pl: Kto częściej robi drugie śniadanie do pracy? || Co jest hitem?
+en: Who packs lunch for work more often? || What's the bestseller?
+de: Wer macht öfter Pausenbrot für die Arbeit? || Was ist der Renner?
+es: ¿Quién se prepara más el táper para el trabajo? || ¿Cuál es el éxito?
+pt: Quem leva mais vezes marmita para o trabalho? || Qual é o sucesso?
+fr: Qui prépare le plus souvent sa gamelle ? || C'est quoi, le best-seller ?
+
+@who-0077 daily 1
+pl: Kto częściej podjada w nocy? || Co znika najszybciej?
+en: Who snacks at night more often? || What disappears fastest?
+de: Wer nascht öfter nachts? || Was verschwindet am schnellsten?
+es: ¿Quién picotea más por la noche? || ¿Qué desaparece antes?
+pt: Quem petisca mais à noite? || O que desaparece mais depressa?
+fr: Qui grignote le plus la nuit ? || Qu'est-ce qui disparaît le plus vite ?
+
+@who-0078 daily 1
+pl: Kto ma więcej roślin pod opieką? || Która ma imię?
+en: Who looks after more plants? || Which one has a name?
+de: Wer kümmert sich um mehr Pflanzen? || Welche hat einen Namen?
+es: ¿Quién cuida más plantas? || ¿Cuál tiene nombre?
+pt: Quem cuida de mais plantas? || Qual tem nome?
+fr: Qui s'occupe de plus de plantes ? || Laquelle a un nom ?
+
+@who-0079 humor 1
+pl: Kto przegrałby konkurs na najgorszy żart? || Opowiedzcie po jednym.
+en: Who would win a worst-joke contest? || Tell one each.
+de: Wer würde einen Wettbewerb um den schlechtesten Witz gewinnen? || Erzählt jeweils einen.
+es: ¿Quién ganaría un concurso de peores chistes? || Contad uno cada persona.
+pt: Quem ganharia um concurso de piores anedotas? || Contem uma cada.
+fr: Qui gagnerait un concours de la pire blague ? || Une blague par personne.
+
+@who-0080 humor 1
+pl: Kto pierwszy uciekłby z nawiedzonego domu? || A kto zostałby z ciekawości?
+en: Who would run out of a haunted house first? || And who'd stay out of curiosity?
+de: Wer würde zuerst aus einem Spukhaus rennen? || Und wer bliebe aus Neugier?
+es: ¿Quién saldría antes corriendo de una casa encantada? || ¿Y quién se quedaría por curiosidad?
+pt: Quem fugiria primeiro de uma casa assombrada? || E quem ficava por curiosidade?
+fr: Qui fuirait en premier une maison hantée ? || Et qui resterait par curiosité ?
+
+@who-0081 humor 1
+pl: Kto częściej mówi do siebie na głos? || O czym najczęściej?
+en: Who talks to themselves out loud more? || About what, mostly?
+de: Wer führt öfter Selbstgespräche? || Worüber meistens?
+es: ¿Quién habla más en voz alta consigo? || ¿Sobre qué, sobre todo?
+pt: Quem fala mais consigo em voz alta? || Sobre o quê, sobretudo?
+fr: Qui parle le plus tout seul à voix haute ? || De quoi, surtout ?
+
+@who-0082 humor 1
+pl: Kto lepiej naśladuje głosy? || Pokaż jeden.
+en: Who does better impressions? || Show one.
+de: Wer kann besser Stimmen nachmachen? || Zeig eine.
+es: ¿Quién imita mejor voces? || Haz una.
+pt: Quem imita melhor vozes? || Mostra uma.
+fr: Qui imite le mieux les voix ? || Montre-en une.
+
+@who-0083 humor 1
+pl: Kto prędzej założyłby profil z kotami dla tysięcy obserwujących? || Jak nazywałby się profil?
+en: Who would sooner become a cat influencer? || What would the account be called?
+de: Wer würde eher einen Katzen-Account mit tausenden Followern starten? || Wie hieße der Account?
+es: ¿Quién acabaría antes siendo influencer de gatos? || ¿Cómo se llamaría la cuenta?
+pt: Quem viraria primeiro influencer de gatos? || Como se chamaria a conta?
+fr: Qui lancerait plus vite un compte de chats à des milliers d'abonnés ? || Comment s'appellerait le compte ?
+
+@who-0084 humor 1
+pl: Kto dłużej udaje, że zna drogę? || Gdzie to było?
+en: Who keeps pretending to know the way for longer? || Where did it happen?
+de: Wer tut länger so, als wäre der Weg klar? || Wo war das?
+es: ¿Quién finge más tiempo que conoce el camino? || ¿Dónde fue?
+pt: Quem finge durante mais tempo que sabe o caminho? || Onde foi?
+fr: Qui fait le plus longtemps semblant de connaître le chemin ? || C'était où ?
+
+@who-0085 humor 1
+pl: Kto częściej tańczy w kuchni? || Do jakiej piosenki?
+en: Who dances in the kitchen more often? || To which song?
+de: Wer tanzt öfter in der Küche? || Zu welchem Song?
+es: ¿Quién baila más en la cocina? || ¿Con qué canción?
+pt: Quem dança mais na cozinha? || Ao som de que música?
+fr: Qui danse le plus dans la cuisine ? || Sur quelle chanson ?
+
+@who-0086 humor 1
+pl: Kto wygrałby w konkursie na najdziwniejszą minę? || Pokażcie naraz.
+en: Who would win a funniest-face contest? || Show at the same time.
+de: Wer würde den Grimassen-Wettbewerb gewinnen? || Zeigt sie gleichzeitig.
+es: ¿Quién ganaría un concurso de muecas? || Hacedlas a la vez.
+pt: Quem ganharia um concurso de caretas? || Façam ao mesmo tempo.
+fr: Qui gagnerait un concours de grimaces ? || Faites-les en même temps.
+
+@who-0087 humor 1
+pl: Kto ma bardziej absurdalne hasło do Wi-Fi? || Bez zdradzania całego.
+en: Who has the more absurd Wi-Fi name? || No full reveals.
+de: Wer hat den absurderen WLAN-Namen? || Nicht alles verraten.
+es: ¿Quién tiene el nombre de wifi más absurdo? || Sin revelarlo entero.
+pt: Quem tem o nome de wi-fi mais absurdo? || Sem revelar tudo.
+fr: Qui a le nom de wifi le plus absurde ? || Sans tout dévoiler.
+
+@who-0088 humor 1
+pl: Kto prędzej zjadłby coś, co spadło na podłogę? || Ile sekund to „jeszcze można”?
+en: Who would sooner eat something that fell on the floor? || How many seconds is still okay?
+de: Wer würde eher etwas essen, das auf den Boden gefallen ist? || Wie viele Sekunden gelten noch?
+es: ¿Quién se comería antes algo caído al suelo? || ¿Cuántos segundos valen?
+pt: Quem comeria primeiro algo que caiu ao chão? || Quantos segundos ainda valem?
+fr: Qui mangerait plus volontiers un truc tombé par terre ? || Combien de secondes, ça compte encore ?
+
+@who-0089 humor 1
+pl: Kto częściej nadaje rzeczom imiona? || Jak nazywa się wasze auto albo odkurzacz?
+en: Who names objects more often? || What's your car or vacuum called?
+de: Wer gibt Gegenständen öfter Namen? || Wie heißt euer Auto oder Staubsauger?
+es: ¿Quién pone más nombres a las cosas? || ¿Cómo se llama vuestro coche o aspiradora?
+pt: Quem dá mais nomes às coisas? || Como se chama o vosso carro ou aspirador?
+fr: Qui donne le plus souvent des noms aux objets ? || Comment s'appelle votre voiture ou aspirateur ?
+
+@who-0090 humor 1
+pl: Kto bardziej przeżywa finał ulubionego serialu? || Który finał był najgorszy?
+en: Who takes a favourite show's finale harder? || Which finale was the worst?
+de: Wen nimmt das Finale der Lieblingsserie mehr mit? || Welches Finale war das schlimmste?
+es: ¿A quién le afecta más el final de su serie favorita? || ¿Qué final fue el peor?
+pt: Quem sofre mais com o final da série preferida? || Qual foi o pior final?
+fr: Qui vit le plus mal la fin de sa série préférée ? || Quelle fin était la pire ?
+
+@who-0091 memories 1
+pl: Kto lepiej pamięta, co mieliście na sobie na pierwszej randce? || Sprawdźcie zdjęcia.
+en: Who better remembers what you both wore on your first date? || Check the photos.
+de: Wer erinnert sich besser, was ihr beim ersten Date anhattet? || Schaut die Fotos an.
+es: ¿Quién recuerda mejor qué llevabais en la primera cita? || Mirad las fotos.
+pt: Quem se lembra melhor do que vestiam no primeiro encontro? || Vejam as fotos.
+fr: Qui se rappelle le mieux vos tenues du premier rendez-vous ? || Regardez les photos.
+
+@who-0092 memories 1
+pl: Kto pierwszy zaproponował wspólne mieszkanie albo nocowanie? || Jak to było?
+en: Who first suggested moving in or staying over? || How did it go?
+de: Wer hat zuerst Zusammenziehen oder Übernachten vorgeschlagen? || Wie war das?
+es: ¿Quién propuso antes vivir juntos o quedarse a dormir? || ¿Cómo fue?
+pt: Quem propôs primeiro morar juntos ou ficar a dormir? || Como foi?
+fr: Qui a proposé en premier d'emménager ou de rester dormir ? || Ça s'est passé comment ?
+
+@who-0093 memories 1
+pl: Kto zrobił pierwsze wspólne selfie? || Gdzie ono jest?
+en: Who took your first selfie together? || Where is it now?
+de: Wer hat euer erstes gemeinsames Selfie gemacht? || Wo ist es jetzt?
+es: ¿Quién hizo vuestro primer selfi? || ¿Dónde está ahora?
+pt: Quem tirou a vossa primeira selfie? || Onde está agora?
+fr: Qui a pris votre premier selfie ? || Il est où maintenant ?
+
+@who-0094 memories 1
+pl: Kto lepiej pamięta wasz pierwszy wspólny posiłek? || Co jedliście?
+en: Who better remembers your first meal together? || What did you eat?
+de: Wer erinnert sich besser an euer erstes gemeinsames Essen? || Was gab es?
+es: ¿Quién recuerda mejor vuestra primera comida? || ¿Qué comisteis?
+pt: Quem se lembra melhor da primeira refeição a dois? || O que comeram?
+fr: Qui se souvient le mieux de votre premier repas ? || Vous avez mangé quoi ?
+
+@who-0095 memories 1
+pl: Kto częściej wspomina wasz pierwszy wspólny wyjazd? || Co z niego najbardziej zostało?
+en: Who brings up your first trip together more often? || What stuck with you most?
+de: Wer erwähnt öfter eure erste gemeinsame Reise? || Was ist am meisten hängen geblieben?
+es: ¿Quién recuerda más vuestro primer viaje? || ¿Qué se os quedó más?
+pt: Quem fala mais da vossa primeira viagem? || O que ficou mais?
+fr: Qui évoque le plus votre premier voyage ? || Qu'est-ce qui vous en reste le plus ?
+
+@who-0096 memories 1
+pl: Kto pierwszy wysłał zdjęcie zwierzaka zamiast „dzień dobry”? || Jakiego?
+en: Who first sent a pet photo instead of "good morning"? || Which pet?
+de: Wer hat zuerst ein Tierfoto statt „Guten Morgen“ geschickt? || Welches Tier?
+es: ¿Quién mandó antes una foto de animal en vez de «buenos días»? || ¿De cuál?
+pt: Quem mandou primeiro uma foto de animal em vez de «bom dia»? || De qual?
+fr: Qui a envoyé en premier une photo d'animal au lieu de « bonjour » ? || Lequel ?
+
+@who-0097 future 1
+pl: Kto prędzej nauczy się nowego języka? || Którego?
+en: Who would sooner learn a new language? || Which one?
+de: Wer lernt eher eine neue Sprache? || Welche?
+es: ¿Quién aprendería antes un idioma nuevo? || ¿Cuál?
+pt: Quem aprenderia primeiro uma língua nova? || Qual?
+fr: Qui apprendrait plus vite une nouvelle langue ? || Laquelle ?
+
+@who-0098 future 1
+pl: Kto pierwszy zaproponuje wspólny kredyt albo duży zakup? || Jak o tym rozmawiać?
+en: Who will first suggest a joint loan or big purchase? || How do you want to talk about it?
+de: Wer schlägt zuerst einen gemeinsamen Kredit oder großen Kauf vor? || Wie wollt ihr darüber reden?
+es: ¿Quién propondrá antes una hipoteca o compra grande? || ¿Cómo queréis hablarlo?
+pt: Quem vai propor primeiro um crédito ou uma grande compra? || Como querem falar disso?
+fr: Qui proposera en premier un crédit ou un gros achat ? || Comment voulez-vous en parler ?
+
+@who-0099 future 1
+pl: Kogo bardziej wzruszą ważne uroczystości? || Na jakich?
+en: Who will get more emotional at big ceremonies? || Which ones?
+de: Wer wird bei großen Feiern emotionaler? || Bei welchen?
+es: ¿A quién le emocionarán más las grandes celebraciones? || ¿Cuáles?
+pt: Quem se vai emocionar mais nas grandes celebrações? || Quais?
+fr: Qui aura le plus d'émotion lors des grandes cérémonies ? || Lesquelles ?
+
+@who-0100 future 1
+pl: Kto pierwszy zacznie planować starość razem? || Gdzie chcecie ją spędzić?
+en: Who will start planning old age together first? || Where would you spend it?
+de: Wer plant zuerst das gemeinsame Alter? || Wo würdet ihr es verbringen?
+es: ¿Quién empezará antes a planear la vejez? || ¿Dónde la pasaríais?
+pt: Quem vai começar primeiro a planear a velhice? || Onde a passariam?
+fr: Qui commencera en premier à planifier la vieillesse ? || Où la passeriez-vous ?
+
+@who-0101 future 1
+pl: Kto prędzej zmieni branżę? || Na jaką?
+en: Who would sooner switch careers? || To what?
+de: Wer wechselt eher die Branche? || In welche?
+es: ¿Quién cambiaría antes de sector? || ¿A cuál?
+pt: Quem mudaria primeiro de área? || Para qual?
+fr: Qui changerait plus vite de secteur ? || Pour lequel ?
+
+@who-0102 future 1
+pl: Kto pierwszy będzie chciał wyjechać na dłużej? || Dokąd?
+en: Who will want to go away for longer first? || Where to?
+de: Wer will zuerst für länger weg? || Wohin?
+es: ¿Quién querrá antes irse una temporada? || ¿Adónde?
+pt: Quem vai querer primeiro ir por uma temporada? || Para onde?
+fr: Qui voudra partir longtemps en premier ? || Où ?
+
+@who-0103 deep 2
+pl: Kto częściej potrzebuje zapewnienia, że wszystko gra? || Jak to dawać?
+en: Who more often needs reassurance that all is well? || How best to give it?
+de: Wer braucht öfter die Bestätigung, dass alles gut ist? || Wie gibt man sie am besten?
+es: ¿Quién necesita más que le digan que todo va bien? || ¿Cómo darlo?
+pt: Quem precisa mais de ouvir que está tudo bem? || Como dar isso?
+fr: Qui a plus souvent besoin d'entendre que tout va bien ? || Comment le faire au mieux ?
+
+@who-0104 deep 2
+pl: Komu łatwiej mówić o tym, co boli? || Co pomaga drugiej osobie się otworzyć?
+en: Who finds it easier to talk about what hurts? || What helps the other open up?
+de: Wem fällt es leichter, über Schmerzhaftes zu reden? || Was hilft der anderen Person, sich zu öffnen?
+es: ¿A quién le cuesta menos hablar de lo que duele? || ¿Qué ayuda a la otra persona a abrirse?
+pt: A quem custa menos falar do que dói? || O que ajuda a outra pessoa a abrir-se?
+fr: Qui parle plus facilement de ce qui fait mal ? || Qu'est-ce qui aide l'autre à s'ouvrir ?
+
+@who-0105 deep 2
+pl: Kto częściej bierze na siebie więcej, niż powinien? || Jak to zauważać?
+en: Who more often takes on too much? || How can you spot it?
+de: Wer nimmt öfter zu viel auf sich? || Wie merkt man es?
+es: ¿Quién carga más veces con demasiado? || ¿Cómo notarlo?
+pt: Quem assume mais vezes demasiado? || Como reparar nisso?
+fr: Qui en prend plus souvent trop sur soi ? || Comment le repérer ?
+
+@who-0106 deep 2
+pl: Kto bardziej boi się zmian? || Jakiej zmiany najbardziej?
+en: Who is more afraid of change? || Which change most?
+de: Wer hat mehr Angst vor Veränderungen? || Vor welcher am meisten?
+es: ¿A quién le dan más miedo los cambios? || ¿Qué cambio sobre todo?
+pt: Quem tem mais medo de mudanças? || De qual sobretudo?
+fr: Qui a le plus peur du changement ? || Lequel surtout ?
+
+@who-0107 deep 2
+pl: Kto szybciej wybacza? || Co ułatwia wybaczenie?
+en: Who forgives faster? || What makes forgiving easier?
+de: Wer verzeiht schneller? || Was macht Verzeihen leichter?
+es: ¿Quién perdona antes? || ¿Qué facilita el perdón?
+pt: Quem perdoa mais depressa? || O que facilita o perdão?
+fr: Qui pardonne le plus vite ? || Qu'est-ce qui rend le pardon plus facile ?
+
+@who-0108 deep 2
+pl: Kto częściej myśli o przyszłości, a kto o teraz? || Jak się uzupełniacie?
+en: Who thinks about the future more, and who about now? || How do you balance each other?
+de: Wer denkt mehr an die Zukunft, wer ans Jetzt? || Wie ergänzt ihr euch?
+es: ¿Quién piensa más en el futuro y quién en el ahora? || ¿Cómo os complementáis?
+pt: Quem pensa mais no futuro e quem no agora? || Como se complementam?
+fr: Qui pense plus à l'avenir, et qui au présent ? || Comment vous complétez-vous ?
+
+@who-0109 trust 1
+pl: Kto lepiej wie, kiedy drugiej osobie potrzeba ciszy? || Po czym to poznać?
+en: Who better knows when the other needs quiet? || How can you tell?
+de: Wer merkt besser, wann die andere Person Ruhe braucht? || Woran erkennt man es?
+es: ¿Quién sabe mejor cuándo la otra persona necesita silencio? || ¿Cómo se nota?
+pt: Quem percebe melhor quando a outra pessoa precisa de silêncio? || Como se nota?
+fr: Qui sait mieux quand l'autre a besoin de calme ? || À quoi le voit-on ?
+
+@who-0110 trust 1
+pl: Kto częściej dotrzymuje drobnych obietnic? || Którą ostatnio?
+en: Who keeps small promises more often? || Which one lately?
+de: Wer hält öfter kleine Versprechen? || Welches zuletzt?
+es: ¿Quién cumple más las pequeñas promesas? || ¿Cuál últimamente?
+pt: Quem cumpre mais as pequenas promessas? || Qual ultimamente?
+fr: Qui tient plus souvent les petites promesses ? || Laquelle récemment ?
+
+@who-0111 trust 1
+pl: Kto pierwszy mówi, gdy coś jest nie tak? || Co pomaga mówić wcześniej?
+en: Who speaks up first when something's off? || What helps you speak up sooner?
+de: Wer sagt zuerst, wenn etwas nicht stimmt? || Was hilft, früher zu reden?
+es: ¿Quién avisa antes cuando algo va mal? || ¿Qué ayuda a hablar antes?
+pt: Quem diz primeiro quando algo está mal? || O que ajuda a falar mais cedo?
+fr: Qui le dit en premier quand ça ne va pas ? || Qu'est-ce qui aide à en parler plus tôt ?
+
+@who-0112 money 1
+pl: Kto częściej mówi „to była okazja”? || Jaka była ostatnia?
+en: Who says "it was a bargain" more often? || What was the last one?
+de: Wer sagt öfter „Das war ein Schnäppchen“? || Was war das letzte?
+es: ¿Quién dice más «era una ganga»? || ¿Cuál fue la última?
+pt: Quem diz mais «foi uma pechincha»? || Qual foi a última?
+fr: Qui dit le plus souvent « c'était une affaire » ? || C'était quoi, la dernière ?
+
+@who-0113 money 1
+pl: Kto lepiej pilnuje wspólnego budżetu? || Co działa najlepiej?
+en: Who keeps a better eye on the shared budget? || What works best?
+de: Wer behält das gemeinsame Budget besser im Blick? || Was funktioniert am besten?
+es: ¿Quién vigila mejor el presupuesto común? || ¿Qué funciona mejor?
+pt: Quem controla melhor o orçamento comum? || O que resulta melhor?
+fr: Qui surveille le mieux le budget commun ? || Qu'est-ce qui marche le mieux ?
+
+@who-0114 money 1
+pl: Kto prędzej wyda premię na podróż? || Dokąd?
+en: Who would sooner spend a bonus on travel? || Where to?
+de: Wer würde einen Bonus eher für eine Reise ausgeben? || Wohin?
+es: ¿Quién gastaría antes una paga extra en un viaje? || ¿Adónde?
+pt: Quem gastaria primeiro um bónus numa viagem? || Para onde?
+fr: Qui dépenserait plus vite une prime en voyage ? || Où ?
+
+@who-0115 family 1
+pl: Kto częściej dzwoni do rodziny? || Do kogo najczęściej?
+en: Who calls family more often? || Who gets the most calls?
+de: Wer ruft öfter die Familie an? || Wen am häufigsten?
+es: ¿Quién llama más a la familia? || ¿A quién sobre todo?
+pt: Quem liga mais à família? || A quem sobretudo?
+fr: Qui appelle le plus souvent la famille ? || Qui surtout ?
+
+@who-0116 family 1
+pl: Kto lepiej pamięta urodziny w rodzinie? || Czyje są najbliżej?
+en: Who's better at remembering family birthdays? || Whose is next?
+de: Wer merkt sich die Geburtstage in der Familie besser? || Wessen ist als Nächstes?
+es: ¿Quién recuerda mejor los cumpleaños familiares? || ¿Cuál es el próximo?
+pt: Quem se lembra melhor dos aniversários da família? || Qual é o próximo?
+fr: Qui se souvient le mieux des anniversaires en famille ? || C'est lequel, le prochain ?
+
+@who-0117 family 1
+pl: Kto ma więcej rodzinnych tradycji do przeniesienia? || Którą chcecie zachować?
+en: Who brings more family traditions? || Which one do you want to keep?
+de: Wer bringt mehr Familientraditionen mit? || Welche wollt ihr behalten?
+es: ¿Quién trae más tradiciones familiares? || ¿Cuál queréis mantener?
+pt: Quem traz mais tradições familiares? || Qual querem manter?
+fr: Qui apporte le plus de traditions familiales ? || Laquelle voulez-vous garder ?
+
+@who-0118 intimacy 2
+pl: Kto częściej zaczyna czułe gesty w ciągu dnia? || Który lubicie najbardziej?
+en: Who starts affectionate gestures during the day more often? || Which one do you love most?
+de: Wer beginnt tagsüber öfter mit zärtlichen Gesten? || Welche mögt ihr am meisten?
+es: ¿Quién empieza más los gestos de cariño durante el día? || ¿Cuál os gusta más?
+pt: Quem começa mais os gestos de carinho durante o dia? || Qual preferem?
+fr: Qui initie le plus souvent les gestes tendres dans la journée ? || Lequel préférez-vous ?
+
+@who-0119 intimacy 2
+pl: Kto lepiej wyczuwa nastrój na bliskość? || Po czym?
+en: Who reads the mood for closeness better? || From what?
+de: Wer spürt die Stimmung für Nähe besser? || Woran?
+es: ¿Quién capta mejor cuándo hay ganas de cercanía? || ¿Por qué señales?
+pt: Quem sente melhor o clima para intimidade? || Por que sinais?
+fr: Qui perçoit le mieux l'envie de tendresse ? || À quoi ?
+
+@who-0120 intimacy 2
+pl: Kto częściej mówi komplementy? || Jaki był ostatni?
+en: Who gives compliments more often? || What was the last one?
+de: Wer macht öfter Komplimente? || Was war das letzte?
+es: ¿Quién hace más cumplidos? || ¿Cuál fue el último?
+pt: Quem faz mais elogios? || Qual foi o último?
+fr: Qui fait le plus de compliments ? || C'était quoi, le dernier ?

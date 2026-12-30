@@ -119,7 +119,7 @@ async def test_simulated_sessions(http):
         history.setdefault((ci, mode), []).extend(cards)
         stats["sessions"] += 1
     # między sesjami pary: brak powtórek, dopóki talia się nie wyczerpie
-    for (ci, mode), cards in history.items():
+    for (_ci, mode), cards in history.items():
         deck_size = len(decks.get(mode, []))
         first = cards[:deck_size]
         assert len(first) == len(set(first)), f"cross-session repeat before deck exhausted: {mode}"

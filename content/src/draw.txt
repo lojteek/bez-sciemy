@@ -54,3 +54,483 @@ de: Zelt
 es: Tienda de campaña
 pt: Tenda
 fr: Tente
+
+@draw-0009 humor 1
+pl: Słoń na deskorolce
+en: An elephant on a skateboard
+de: Ein Elefant auf einem Skateboard
+es: Un elefante en monopatín
+pt: Um elefante num skate
+fr: Un éléphant sur un skateboard
+
+@draw-0010 humor 1
+pl: Kot w kartonie
+en: A cat in a box
+de: Eine Katze im Karton
+es: Un gato en una caja
+pt: Um gato numa caixa
+fr: Un chat dans un carton
+
+@draw-0011 humor 1
+pl: Wulkan
+en: Volcano
+de: Vulkan
+es: Volcán
+pt: Vulcão
+fr: Volcan
+
+@draw-0012 humor 1
+pl: Bałwan
+en: Snowman
+de: Schneemann
+es: Muñeco de nieve
+pt: Boneco de neve
+fr: Bonhomme de neige
+
+@draw-0013 humor 1
+pl: Rakieta
+en: Rocket
+de: Rakete
+es: Cohete
+pt: Foguetão
+fr: Fusée
+
+@draw-0014 humor 1
+pl: Żółw
+en: Turtle
+de: Schildkröte
+es: Tortuga
+pt: Tartaruga
+fr: Tortue
+
+@draw-0015 humor 1
+pl: Gitara elektryczna
+en: Electric guitar
+de: E-Gitarre
+es: Guitarra eléctrica
+pt: Guitarra elétrica
+fr: Guitare électrique
+
+@draw-0016 humor 1
+pl: Hamak
+en: Hammock
+de: Hängematte
+es: Hamaca
+pt: Rede
+fr: Hamac
+
+@draw-0017 humor 1
+pl: Kaktus
+en: Cactus
+de: Kaktus
+es: Cactus
+pt: Cato
+fr: Cactus
+
+@draw-0018 humor 1
+pl: Pociąg
+en: Train
+de: Zug
+es: Tren
+pt: Comboio
+fr: Train
+
+@draw-0019 humor 1
+pl: Żaglówka
+en: Sailboat
+de: Segelboot
+es: Velero
+pt: Veleiro
+fr: Voilier
+
+@draw-0020 humor 1
+pl: Ośmiornica
+en: Octopus
+de: Krake
+es: Pulpo
+pt: Polvo
+fr: Pieuvre
+
+@draw-0021 humor 1
+pl: Lody w rożku
+en: Ice-cream cone
+de: Eistüte
+es: Cucurucho de helado
+pt: Cone de gelado
+fr: Cornet de glace
+
+@draw-0022 humor 1
+pl: Zamek z piasku
+en: Sandcastle
+de: Sandburg
+es: Castillo de arena
+pt: Castelo de areia
+fr: Château de sable
+
+@draw-0023 humor 1
+pl: Robot kuchenny
+en: A kitchen robot
+de: Ein Küchenroboter
+es: Un robot de cocina
+pt: Um robô de cozinha
+fr: Un robot de cuisine
+
+@draw-0024 humor 1
+pl: Smok
+en: Dragon
+de: Drache
+es: Dragón
+pt: Dragão
+fr: Dragon
+
+@draw-0025 humor 1
+pl: Latawiec
+en: Kite
+de: Drachen (Spielzeug)
+es: Cometa
+pt: Papagaio de papel
+fr: Cerf-volant
+
+@draw-0026 humor 1
+pl: Grzyb
+en: Mushroom
+de: Pilz
+es: Seta
+pt: Cogumelo
+fr: Champignon
+
+@draw-0027 humor 1
+pl: Kosmonauta
+en: Astronaut
+de: Astronaut
+es: Astronauta
+pt: Astronauta
+fr: Astronaute
+
+@draw-0028 humor 1
+pl: Wieloryb
+en: Whale
+de: Wal
+es: Ballena
+pt: Baleia
+fr: Baleine
+
+@draw-0029 humor 1
+pl: Okulary przeciwsłoneczne
+en: Sunglasses
+de: Sonnenbrille
+es: Gafas de sol
+pt: Óculos de sol
+fr: Lunettes de soleil
+
+@draw-0030 humor 1
+pl: Hot dog
+en: Hot dog
+de: Hotdog
+es: Perrito caliente
+pt: Cachorro-quente
+fr: Hot-dog
+
+@draw-0031 humor 1
+pl: Tęcza
+en: Rainbow
+de: Regenbogen
+es: Arcoíris
+pt: Arco-íris
+fr: Arc-en-ciel
+
+@draw-0032 humor 1
+pl: Pająk
+en: Spider
+de: Spinne
+es: Araña
+pt: Aranha
+fr: Araignée
+
+@draw-0033 humor 1
+pl: Helikopter
+en: Helicopter
+de: Hubschrauber
+es: Helicóptero
+pt: Helicóptero
+fr: Hélicoptère
+
+@draw-0034 humor 1
+pl: Choinka
+en: Christmas tree
+de: Weihnachtsbaum
+es: Árbol de Navidad
+pt: Árvore de Natal
+fr: Sapin de Noël
+
+@draw-0035 humor 1
+pl: Ząb
+en: Tooth
+de: Zahn
+es: Diente
+pt: Dente
+fr: Dent
+
+@draw-0036 humor 1
+pl: Korona
+en: Crown
+de: Krone
+es: Corona
+pt: Coroa
+fr: Couronne
+
+@draw-0037 humor 1
+pl: Flaming
+en: Flamingo
+de: Flamingo
+es: Flamenco
+pt: Flamingo
+fr: Flamant rose
+
+@draw-0038 humor 1
+pl: Sowa
+en: Owl
+de: Eule
+es: Búho
+pt: Coruja
+fr: Hibou
+
+@draw-0039 humor 1
+pl: Mikrofon
+en: Microphone
+de: Mikrofon
+es: Micrófono
+pt: Microfone
+fr: Micro
+
+@draw-0040 humor 1
+pl: Namiot cyrkowy
+en: Circus tent
+de: Zirkuszelt
+es: Carpa de circo
+pt: Tenda de circo
+fr: Chapiteau
+
+@draw-0041 humor 1
+pl: Wiatrak
+en: Windmill
+de: Windmühle
+es: Molino de viento
+pt: Moinho de vento
+fr: Moulin à vent
+
+@draw-0042 humor 1
+pl: Śrubokręt
+en: Screwdriver
+de: Schraubenzieher
+es: Destornillador
+pt: Chave de fendas
+fr: Tournevis
+
+@draw-0043 humor 1
+pl: Pszczoła
+en: Bee
+de: Biene
+es: Abeja
+pt: Abelha
+fr: Abeille
+
+@draw-0044 humor 1
+pl: Kangur
+en: Kangaroo
+de: Känguru
+es: Canguro
+pt: Canguru
+fr: Kangourou
+
+@draw-0045 humor 1
+pl: Rogalik
+en: Croissant
+de: Croissant
+es: Cruasán
+pt: Croissant
+fr: Croissant
+
+@draw-0046 humor 1
+pl: Statek piracki
+en: Pirate ship
+de: Piratenschiff
+es: Barco pirata
+pt: Navio pirata
+fr: Bateau pirate
+
+@draw-0047 humor 1
+pl: Lampa
+en: Lamp
+de: Lampe
+es: Lámpara
+pt: Candeeiro
+fr: Lampe
+
+@draw-0048 humor 1
+pl: Krokodyl
+en: Crocodile
+de: Krokodil
+es: Cocodrilo
+pt: Crocodilo
+fr: Crocodile
+
+@draw-0049 humor 1
+pl: Most
+en: Bridge
+de: Brücke
+es: Puente
+pt: Ponte
+fr: Pont
+
+@draw-0050 humor 1
+pl: Pralka
+en: Washing machine
+de: Waschmaschine
+es: Lavadora
+pt: Máquina de lavar
+fr: Machine à laver
+
+@draw-0051 humor 1
+pl: Motyl
+en: Butterfly
+de: Schmetterling
+es: Mariposa
+pt: Borboleta
+fr: Papillon
+
+@draw-0052 humor 1
+pl: Arbuz
+en: Watermelon
+de: Wassermelone
+es: Sandía
+pt: Melancia
+fr: Pastèque
+
+@draw-0053 humor 1
+pl: Syrena
+en: Mermaid
+de: Meerjungfrau
+es: Sirena
+pt: Sereia
+fr: Sirène
+
+@draw-0054 humor 1
+pl: Kanapka
+en: Sandwich
+de: Sandwich
+es: Bocadillo
+pt: Sande
+fr: Sandwich
+
+@draw-0055 humor 1
+pl: Kubek kawy
+en: Coffee mug
+de: Kaffeebecher
+es: Taza de café
+pt: Caneca de café
+fr: Tasse de café
+
+@draw-0056 humor 1
+pl: Wieża Eiffla
+en: Eiffel Tower
+de: Eiffelturm
+es: Torre Eiffel
+pt: Torre Eiffel
+fr: Tour Eiffel
+
+@draw-0057 humor 1
+pl: Gęś
+en: Goose
+de: Gans
+es: Ganso
+pt: Ganso
+fr: Oie
+
+@draw-0058 humor 1
+pl: Balon na ogrzane powietrze
+en: Hot-air balloon
+de: Heißluftballon
+es: Globo aerostático
+pt: Balão de ar quente
+fr: Montgolfière
+
+@draw-0059 humor 1
+pl: Klucz
+en: Key
+de: Schlüssel
+es: Llave
+pt: Chave
+fr: Clé
+
+@draw-0060 humor 1
+pl: Drabina
+en: Ladder
+de: Leiter
+es: Escalera de mano
+pt: Escada de mão
+fr: Échelle
+
+@draw-0061 humor 1
+pl: Jeż
+en: Hedgehog
+de: Igel
+es: Erizo
+pt: Ouriço
+fr: Hérisson
+
+@draw-0062 humor 1
+pl: Fotel bujany
+en: Rocking chair
+de: Schaukelstuhl
+es: Mecedora
+pt: Cadeira de baloiço
+fr: Fauteuil à bascule
+
+@draw-0063 humor 1
+pl: Ślimak z plecakiem
+en: A snail with a backpack
+de: Eine Schnecke mit Rucksack
+es: Un caracol con mochila
+pt: Um caracol de mochila
+fr: Un escargot avec un sac à dos
+
+@draw-0064 humor 1
+pl: Kapibara w wannie
+en: A capybara in a bath
+de: Ein Wasserschwein in der Wanne
+es: Un capibara en la bañera
+pt: Uma capivara na banheira
+fr: Un capybara dans la baignoire
+
+@draw-0065 humor 1
+pl: Pies w okularach
+en: A dog wearing glasses
+de: Ein Hund mit Brille
+es: Un perro con gafas
+pt: Um cão de óculos
+fr: Un chien à lunettes
+
+@draw-0066 humor 1
+pl: Tort urodzinowy
+en: Birthday cake
+de: Geburtstagstorte
+es: Tarta de cumpleaños
+pt: Bolo de aniversário
+fr: Gâteau d'anniversaire
+
+@draw-0067 humor 1
+pl: Śpiący kot na laptopie
+en: A cat asleep on a laptop
+de: Eine Katze, die auf dem Laptop schläft
+es: Un gato dormido sobre el portátil
+pt: Um gato a dormir no portátil
+fr: Un chat endormi sur l'ordinateur
+
+@draw-0068 humor 1
+pl: Para na tandemie
+en: A couple on a tandem bike
+de: Ein Paar auf einem Tandem
+es: Una pareja en tándem
+pt: Um casal num tandem
+fr: Un couple en tandem

@@ -68,3 +68,643 @@ de: Obst
 es: Fruta
 pt: Fruta
 fr: Fruit
+
+@telepathy-0011 daily 1
+pl: Kawa
+en: Coffee
+de: Kaffee
+es: Café
+pt: Café
+fr: Café
+
+@telepathy-0012 daily 1
+pl: Deszcz
+en: Rain
+de: Regen
+es: Lluvia
+pt: Chuva
+fr: Pluie
+
+@telepathy-0013 daily 1
+pl: Pociąg
+en: Train
+de: Zug
+es: Tren
+pt: Comboio
+fr: Train
+
+@telepathy-0014 daily 1
+pl: Lody
+en: Ice cream
+de: Eis
+es: Helado
+pt: Gelado
+fr: Glace
+
+@telepathy-0015 daily 1
+pl: Plaża
+en: Beach
+de: Strand
+es: Playa
+pt: Praia
+fr: Plage
+
+@telepathy-0016 daily 1
+pl: Księżyc
+en: Moon
+de: Mond
+es: Luna
+pt: Lua
+fr: Lune
+
+@telepathy-0017 daily 1
+pl: Pies
+en: Dog
+de: Hund
+es: Perro
+pt: Cão
+fr: Chien
+
+@telepathy-0018 daily 1
+pl: Piątek
+en: Friday
+de: Freitag
+es: Viernes
+pt: Sexta-feira
+fr: Vendredi
+
+@telepathy-0019 daily 1
+pl: Kino
+en: Cinema
+de: Kino
+es: Cine
+pt: Cinema
+fr: Cinéma
+
+@telepathy-0020 daily 1
+pl: Ogień
+en: Fire
+de: Feuer
+es: Fuego
+pt: Fogo
+fr: Feu
+
+@telepathy-0021 daily 1
+pl: Góry
+en: Mountains
+de: Berge
+es: Montañas
+pt: Montanhas
+fr: Montagnes
+
+@telepathy-0022 daily 1
+pl: Czekolada
+en: Chocolate
+de: Schokolade
+es: Chocolate
+pt: Chocolate
+fr: Chocolat
+
+@telepathy-0023 daily 1
+pl: Samolot
+en: Plane
+de: Flugzeug
+es: Avión
+pt: Avião
+fr: Avion
+
+@telepathy-0024 daily 1
+pl: Koc
+en: Blanket
+de: Decke
+es: Manta
+pt: Manta
+fr: Plaid
+
+@telepathy-0025 daily 1
+pl: Gitara
+en: Guitar
+de: Gitarre
+es: Guitarra
+pt: Guitarra
+fr: Guitare
+
+@telepathy-0026 daily 1
+pl: Wiosna
+en: Spring
+de: Frühling
+es: Primavera
+pt: Primavera
+fr: Printemps
+
+@telepathy-0027 daily 1
+pl: Pizza
+en: Pizza
+de: Pizza
+es: Pizza
+pt: Piza
+fr: Pizza
+
+@telepathy-0028 daily 1
+pl: Las
+en: Forest
+de: Wald
+es: Bosque
+pt: Floresta
+fr: Forêt
+
+@telepathy-0029 daily 1
+pl: Urodziny
+en: Birthday
+de: Geburtstag
+es: Cumpleaños
+pt: Aniversário
+fr: Anniversaire
+
+@telepathy-0030 daily 1
+pl: Rower
+en: Bike
+de: Fahrrad
+es: Bici
+pt: Bicicleta
+fr: Vélo
+
+@telepathy-0031 daily 1
+pl: Śnieg
+en: Snow
+de: Schnee
+es: Nieve
+pt: Neve
+fr: Neige
+
+@telepathy-0032 daily 1
+pl: Taniec
+en: Dance
+de: Tanz
+es: Baile
+pt: Dança
+fr: Danse
+
+@telepathy-0033 daily 1
+pl: Książka
+en: Book
+de: Buch
+es: Libro
+pt: Livro
+fr: Livre
+
+@telepathy-0034 daily 1
+pl: Ocean
+en: Ocean
+de: Ozean
+es: Océano
+pt: Oceano
+fr: Océan
+
+@telepathy-0035 daily 1
+pl: Kwiaty
+en: Flowers
+de: Blumen
+es: Flores
+pt: Flores
+fr: Fleurs
+
+@telepathy-0036 daily 1
+pl: Muzyka
+en: Music
+de: Musik
+es: Música
+pt: Música
+fr: Musique
+
+@telepathy-0037 daily 1
+pl: Słońce
+en: Sun
+de: Sonne
+es: Sol
+pt: Sol
+fr: Soleil
+
+@telepathy-0038 daily 1
+pl: Herbata
+en: Tea
+de: Tee
+es: Té
+pt: Chá
+fr: Thé
+
+@telepathy-0039 daily 1
+pl: Poduszka
+en: Pillow
+de: Kissen
+es: Almohada
+pt: Almofada
+fr: Oreiller
+
+@telepathy-0040 daily 1
+pl: Wakacje nad jeziorem
+en: A lake holiday
+de: Urlaub am See
+es: Vacaciones en un lago
+pt: Férias num lago
+fr: Vacances au bord d'un lac
+
+@telepathy-0041 daily 1
+pl: Ślub
+en: Wedding
+de: Hochzeit
+es: Boda
+pt: Casamento
+fr: Mariage
+
+@telepathy-0042 daily 1
+pl: Prezent
+en: Gift
+de: Geschenk
+es: Regalo
+pt: Prenda
+fr: Cadeau
+
+@telepathy-0043 daily 1
+pl: Burza
+en: Storm
+de: Gewitter
+es: Tormenta
+pt: Tempestade
+fr: Orage
+
+@telepathy-0044 daily 1
+pl: Pierścionek
+en: Ring
+de: Ring
+es: Anillo
+pt: Anel
+fr: Bague
+
+@telepathy-0045 daily 1
+pl: Ser
+en: Cheese
+de: Käse
+es: Queso
+pt: Queijo
+fr: Fromage
+
+@telepathy-0046 daily 1
+pl: Ptak
+en: Bird
+de: Vogel
+es: Pájaro
+pt: Pássaro
+fr: Oiseau
+
+@telepathy-0047 daily 1
+pl: Ogród
+en: Garden
+de: Garten
+es: Jardín
+pt: Jardim
+fr: Jardin
+
+@telepathy-0048 daily 1
+pl: Taksówka
+en: Taxi
+de: Taxi
+es: Taxi
+pt: Táxi
+fr: Taxi
+
+@telepathy-0049 daily 1
+pl: Zegar
+en: Clock
+de: Uhr
+es: Reloj
+pt: Relógio
+fr: Horloge
+
+@telepathy-0050 daily 1
+pl: Lustro
+en: Mirror
+de: Spiegel
+es: Espejo
+pt: Espelho
+fr: Miroir
+
+@telepathy-0051 daily 1
+pl: Wino
+en: Wine
+de: Wein
+es: Vino
+pt: Vinho
+fr: Vin
+
+@telepathy-0052 daily 1
+pl: Pomarańcza
+en: Orange
+de: Orange
+es: Naranja
+pt: Laranja
+fr: Orange
+
+@telepathy-0053 daily 1
+pl: Wyspa
+en: Island
+de: Insel
+es: Isla
+pt: Ilha
+fr: Île
+
+@telepathy-0054 daily 1
+pl: Kanapa
+en: Couch
+de: Couch
+es: Sofá
+pt: Sofá
+fr: Canapé
+
+@telepathy-0055 daily 1
+pl: Mapa
+en: Map
+de: Karte
+es: Mapa
+pt: Mapa
+fr: Carte
+
+@telepathy-0056 daily 1
+pl: Gwiazdy
+en: Stars
+de: Sterne
+es: Estrellas
+pt: Estrelas
+fr: Étoiles
+
+@telepathy-0057 daily 1
+pl: Jesień
+en: Autumn
+de: Herbst
+es: Otoño
+pt: Outono
+fr: Automne
+
+@telepathy-0058 daily 1
+pl: Kuchnia
+en: Kitchen
+de: Küche
+es: Cocina
+pt: Cozinha
+fr: Cuisine
+
+@telepathy-0059 daily 1
+pl: Telefon
+en: Phone
+de: Handy
+es: Móvil
+pt: Telemóvel
+fr: Téléphone
+
+@telepathy-0060 daily 1
+pl: Sen
+en: Dream
+de: Traum
+es: Sueño
+pt: Sonho
+fr: Rêve
+
+@telepathy-0061 daily 1
+pl: Paryż
+en: Paris
+de: Paris
+es: París
+pt: Paris
+fr: Paris
+
+@telepathy-0062 daily 1
+pl: Rakieta
+en: Rocket
+de: Rakete
+es: Cohete
+pt: Foguetão
+fr: Fusée
+
+@telepathy-0063 daily 1
+pl: Tęcza
+en: Rainbow
+de: Regenbogen
+es: Arcoíris
+pt: Arco-íris
+fr: Arc-en-ciel
+
+@telepathy-0064 daily 1
+pl: Ciasto
+en: Cake
+de: Kuchen
+es: Tarta
+pt: Bolo
+fr: Gâteau
+
+@telepathy-0065 daily 1
+pl: Koncert
+en: Concert
+de: Konzert
+es: Concierto
+pt: Concerto
+fr: Concert
+
+@telepathy-0066 daily 1
+pl: Mydło
+en: Soap
+de: Seife
+es: Jabón
+pt: Sabonete
+fr: Savon
+
+@telepathy-0067 daily 1
+pl: Zamek
+en: Castle
+de: Burg
+es: Castillo
+pt: Castelo
+fr: Château
+
+@telepathy-0068 daily 1
+pl: Kapelusz
+en: Hat
+de: Hut
+es: Sombrero
+pt: Chapéu
+fr: Chapeau
+
+@telepathy-0069 daily 1
+pl: Morze Śródziemne
+en: The Mediterranean
+de: Mittelmeer
+es: Mediterráneo
+pt: Mediterrâneo
+fr: Méditerranée
+
+@telepathy-0070 daily 1
+pl: Pierwszy pocałunek
+en: First kiss
+de: Erster Kuss
+es: Primer beso
+pt: Primeiro beijo
+fr: Premier baiser
+
+@telepathy-0071 humor 1
+pl: Pingwin
+en: Penguin
+de: Pinguin
+es: Pingüino
+pt: Pinguim
+fr: Manchot
+
+@telepathy-0072 humor 1
+pl: Dinozaur
+en: Dinosaur
+de: Dinosaurier
+es: Dinosaurio
+pt: Dinossauro
+fr: Dinosaure
+
+@telepathy-0073 humor 1
+pl: Skarpetki
+en: Socks
+de: Socken
+es: Calcetines
+pt: Meias
+fr: Chaussettes
+
+@telepathy-0074 humor 1
+pl: Banan
+en: Banana
+de: Banane
+es: Plátano
+pt: Banana
+fr: Banane
+
+@telepathy-0075 humor 1
+pl: Pirat
+en: Pirate
+de: Pirat
+es: Pirata
+pt: Pirata
+fr: Pirate
+
+@telepathy-0076 humor 1
+pl: Jednorożec
+en: Unicorn
+de: Einhorn
+es: Unicornio
+pt: Unicórnio
+fr: Licorne
+
+@telepathy-0077 humor 1
+pl: Kosmita
+en: Alien
+de: Außerirdischer
+es: Extraterrestre
+pt: Extraterrestre
+fr: Extraterrestre
+
+@telepathy-0078 humor 1
+pl: Kaczka
+en: Duck
+de: Ente
+es: Pato
+pt: Pato
+fr: Canard
+
+@telepathy-0079 humor 1
+pl: Robot
+en: Robot
+de: Roboter
+es: Robot
+pt: Robô
+fr: Robot
+
+@telepathy-0080 humor 1
+pl: Duch
+en: Ghost
+de: Gespenst
+es: Fantasma
+pt: Fantasma
+fr: Fantôme
+
+@telepathy-0081 humor 1
+pl: Smok
+en: Dragon
+de: Drache
+es: Dragón
+pt: Dragão
+fr: Dragon
+
+@telepathy-0082 humor 1
+pl: Kapcie
+en: Slippers
+de: Hausschuhe
+es: Zapatillas de casa
+pt: Chinelos
+fr: Chaussons
+
+@telepathy-0083 humor 1
+pl: Popcorn
+en: Popcorn
+de: Popcorn
+es: Palomitas
+pt: Pipocas
+fr: Pop-corn
+
+@telepathy-0084 humor 1
+pl: Żyrafa
+en: Giraffe
+de: Giraffe
+es: Jirafa
+pt: Girafa
+fr: Girafe
+
+@telepathy-0085 humor 1
+pl: Balon
+en: Balloon
+de: Luftballon
+es: Globo
+pt: Balão
+fr: Ballon
+
+@telepathy-0086 humor 1
+pl: Czarodziej
+en: Wizard
+de: Zauberer
+es: Mago
+pt: Feiticeiro
+fr: Magicien
+
+@telepathy-0087 humor 1
+pl: Leniwiec
+en: Sloth
+de: Faultier
+es: Perezoso
+pt: Preguiça
+fr: Paresseux
+
+@telepathy-0088 humor 1
+pl: Ośmiornica
+en: Octopus
+de: Krake
+es: Pulpo
+pt: Polvo
+fr: Pieuvre
+
+@telepathy-0089 humor 1
+pl: Karaoke
+en: Karaoke
+de: Karaoke
+es: Karaoke
+pt: Karaoke
+fr: Karaoké
+
+@telepathy-0090 humor 1
+pl: Tost
+en: Toast
+de: Toast
+es: Tostada
+pt: Torrada
+fr: Toast

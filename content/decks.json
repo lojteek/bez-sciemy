@@ -9,7 +9,7 @@
   "wouldrather":{"type": "choice", "opts": 2, "name": "Co wolisz?"},
   "rapid":      {"type": "choice", "opts": 2, "name": "Szybkie strzały"},
   "compat":     {"type": "choice", "opts": "2-4", "name": "Test zgodności"},
-  "whatwould":  {"type": "choice", "opts": "2-4", "name": "Co byś zrobił?"},
+  "whatwould":  {"type": "choice", "opts": "2-4", "name": "Co wtedy robisz?"},
   "finish":     {"type": "text", "opts": 0, "name": "Dokończ zdanie"},
   "ranking":    {"type": "rank", "opts": "4-5", "name": "Ranking"},
   "afterdark":  {"type": "text", "opts": 0, "adult": true, "name": "Po zmroku 18+"},

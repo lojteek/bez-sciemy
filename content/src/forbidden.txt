@@ -34,9 +34,249 @@ es: café
 pt: café
 fr: café
 @forbidden-0006 daily 1
-pl: zmęczony
+pl: zmęczenie
 en: tired
 de: müde
 es: sueño
 pt: sono
 fr: fatigue
+
+@forbidden-0007 humor 1
+pl: naprawdę
+en: really
+de: wirklich
+es: de verdad
+pt: mesmo
+fr: vraiment
+
+@forbidden-0008 humor 1
+pl: właściwie
+en: actually
+de: eigentlich schon
+es: en realidad
+pt: na verdade
+fr: en fait
+
+@forbidden-0009 humor 1
+pl: nie wiem
+en: I don't know
+de: keine Ahnung
+es: no sé
+pt: não sei
+fr: je sais pas
+
+@forbidden-0010 humor 1
+pl: w sumie
+en: kind of
+de: irgendwie
+es: en plan
+pt: tipo
+fr: genre
+
+@forbidden-0011 humor 1
+pl: jutro
+en: tomorrow
+de: morgen
+es: mañana
+pt: amanhã
+fr: demain
+
+@forbidden-0012 humor 1
+pl: jedzenie
+en: food
+de: Essen
+es: comida
+pt: comida
+fr: bouffe
+
+@forbidden-0013 humor 1
+pl: telefon
+en: phone
+de: Handy
+es: móvil
+pt: telemóvel
+fr: téléphone
+
+@forbidden-0014 humor 1
+pl: praca
+en: work
+de: Arbeit
+es: trabajo
+pt: trabalho
+fr: boulot
+
+@forbidden-0015 humor 1
+pl: super
+en: great
+de: super
+es: genial
+pt: fixe
+fr: super
+
+@forbidden-0016 humor 1
+pl: no
+en: well
+de: also
+es: bueno
+pt: pronto
+fr: bon
+
+@forbidden-0017 humor 1
+pl: kochanie
+en: babe
+de: Schatz
+es: cariño
+pt: amor
+fr: mon cœur
+
+@forbidden-0018 humor 1
+pl: tak
+en: yes
+de: ja
+es: sí
+pt: sim
+fr: oui
+
+@forbidden-0019 humor 1
+pl: nie
+en: no
+de: nein
+es: no
+pt: não
+fr: non
+
+@forbidden-0020 humor 1
+pl: dzisiaj
+en: today
+de: heute
+es: hoy
+pt: hoje
+fr: aujourd'hui
+
+@forbidden-0021 humor 1
+pl: film
+en: movie
+de: Film
+es: peli
+pt: filme
+fr: film
+
+@forbidden-0022 humor 1
+pl: dlaczego
+en: why
+de: warum
+es: por qué
+pt: porquê
+fr: pourquoi
+
+@forbidden-0023 humor 1
+pl: zaraz
+en: in a sec
+de: gleich
+es: ahora voy
+pt: já vou
+fr: j'arrive
+
+@forbidden-0024 humor 1
+pl: wiesz
+en: you know
+de: weißt du
+es: sabes
+pt: sabes
+fr: tu sais
+
+@forbidden-0025 humor 1
+pl: szczerze
+en: honestly
+de: ehrlich gesagt
+es: sinceramente
+pt: sinceramente
+fr: franchement
+
+@forbidden-0026 humor 1
+pl: mama
+en: mum
+de: Mama
+es: mamá
+pt: mãe
+fr: maman
+
+@forbidden-0027 humor 1
+pl: pogoda
+en: weather
+de: Wetter
+es: tiempo
+pt: tempo
+fr: météo
+
+@forbidden-0028 humor 1
+pl: kot
+en: cat
+de: Katze
+es: gato
+pt: gato
+fr: chat
+
+@forbidden-0029 humor 1
+pl: pies
+en: dog
+de: Hund
+es: perro
+pt: cão
+fr: chien
+
+@forbidden-0030 humor 1
+pl: dom
+en: home
+de: Zuhause
+es: casa
+pt: casa
+fr: maison
+
+@forbidden-0031 humor 1
+pl: spać
+en: sleep
+de: schlafen
+es: dormir
+pt: dormir
+fr: dormir
+
+@forbidden-0032 humor 1
+pl: głód
+en: hunger
+de: Hunger
+es: hambre
+pt: fome
+fr: faim
+
+@forbidden-0033 humor 1
+pl: weekend
+en: weekend
+de: Wochenende
+es: finde
+pt: fim de semana
+fr: week-end
+
+@forbidden-0034 humor 1
+pl: jakby
+en: like
+de: quasi
+es: como que
+pt: tipo assim
+fr: en mode
+
+@forbidden-0035 humor 1
+pl: spoko
+en: cool
+de: cool
+es: guay
+pt: porreiro
+fr: cool
+
+@forbidden-0036 humor 1
+pl: herbata
+en: tea
+de: Tee
+es: té
+pt: chá
+fr: thé

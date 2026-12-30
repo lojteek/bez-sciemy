@@ -1,12 +1,12 @@
 @dare-0001 humor 1
-pl: Zaśpiewaj refren ulubionej piosenki partnera.
+pl: Zaśpiewaj refren ulubionej piosenki drugiej połówki.
 en: Sing the chorus of your partner's favourite song.
 de: Sing den Refrain vom Lieblingslied deines Schatzes.
 es: Canta el estribillo de la canción favorita de tu pareja.
 pt: Canta o refrão da música preferida da tua cara-metade.
 fr: Chante le refrain de la chanson préférée de ta moitié.
 @dare-0002 intimacy 1
-pl: Daj partnerowi masaż dłoni przez minutę.
+pl: Zrób drugiej połówce minutowy masaż dłoni.
 en: Give your partner a one-minute hand massage.
 de: Gib deinem Schatz eine einminütige Handmassage.
 es: Dale a tu pareja un masaje de manos de un minuto.
@@ -27,7 +27,7 @@ es: Enseña la foto en pareja más antigua que tengas en el móvil.
 pt: Mostra a foto a dois mais antiga que tens no telemóvel.
 fr: Montre la plus vieille photo de vous deux sur ton téléphone.
 @dare-0005 daily 1
-pl: Napisz partnerowi trzy komplementy w ciągu minuty.
+pl: Napisz drugiej połówce trzy komplementy w ciągu minuty.
 en: Write your partner three compliments in one minute.
 de: Schreib deinem Schatz in einer Minute drei Komplimente.
 es: Escribe a tu pareja tres cumplidos en un minuto.

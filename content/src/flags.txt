@@ -1,5 +1,5 @@
 @flags-0001 trust 1
-pl: Partner czyta twoje wiadomości bez pytania.
+pl: Druga połówka czyta twoje wiadomości bez pytania.
 en: Your partner reads your messages without asking.
 de: Dein Schatz liest deine Nachrichten, ohne zu fragen.
 es: Tu pareja lee tus mensajes sin preguntar.

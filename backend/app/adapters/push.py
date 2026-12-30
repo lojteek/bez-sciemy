@@ -10,7 +10,7 @@ log = logging.getLogger("push")
 
 # Klucze tłumaczeń ogólnych komunikatów (klient tłumaczy; push używa wersji językowej odbiorcy)
 SAFE_TEXT = {
-    "pl": {"default": "Masz coś nowego od partnera", "game": "Partner czeka na Ciebie w grze", "reaction": "Ktoś o Tobie myśli",
+    "pl": {"default": "Masz coś nowego w Bez Ściemy", "game": "Gra czeka na Twój ruch", "reaction": "Ktoś o Tobie myśli",
            "daily": "Pytanie dnia czeka", "capsule": "Coś się otworzyło", "reminder": "Przypomnienie z kalendarza"},
     "en": {"default": "Something new from your partner", "game": "Your partner is waiting in a game", "reaction": "Someone is thinking of you",
            "daily": "Today's question is waiting", "capsule": "Something just unlocked", "reminder": "Calendar reminder"},

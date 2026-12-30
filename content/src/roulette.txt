@@ -13,7 +13,7 @@ es: Premio: 5 minutos de rascar la espalda.
 pt: Prémio: 5 minutos de coçar as costas.
 fr: Récompense : 5 minutes de grattouilles dans le dos.
 @roulette-0003 daily 1 task
-pl: Zadanie: zrób herbatę dla partnera w ciągu 3 minut.
+pl: Zadanie: zrób herbatę drugiej połówce w ciągu 3 minut.
 en: Task: make your partner tea within 3 minutes.
 de: Aufgabe: Mach deinem Schatz innerhalb von 3 Minuten einen Tee.
 es: Reto: prepara un té a tu pareja en menos de 3 minutos.
@@ -27,7 +27,7 @@ es: Premio: eliges la peli de esta noche.
 pt: Prémio: escolhes o filme desta noite.
 fr: Récompense : tu choisis le film de ce soir.
 @roulette-0005 humor 1 task
-pl: Zadanie: naśladuj partnera przez 20 sekund.
+pl: Zadanie: naśladuj drugą połówkę przez 20 sekund.
 en: Task: impersonate your partner for 20 seconds.
 de: Aufgabe: Imitiere deinen Schatz 20 Sekunden lang.
 es: Reto: imita a tu pareja durante 20 segundos.
