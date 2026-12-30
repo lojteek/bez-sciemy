@@ -192,3 +192,43 @@ de: Gib deinem Schatz eine einminütige Handmassage.
 es: Da a tu pareja un masaje de manos de un minuto.
 pt: Dá à tua cara-metade uma massagem de mãos de um minuto.
 fr: Offre à ta moitié un massage des mains d'une minute.
+
+@dare-0027 daily 1
+pl: Opowiedz najzabawniejszą historię z dzieciństwa w minutę.
+en: Tell your funniest childhood story in a minute.
+de: Erzähl deine lustigste Kindheitsgeschichte in einer Minute.
+es: Cuenta tu anécdota de infancia más graciosa en un minuto.
+pt: Conta a tua história de infância mais engraçada num minuto.
+fr: Raconte ton histoire d'enfance la plus drôle en une minute.
+
+@dare-0028 daily 1
+pl: Przez minutę udawaj drugą połówkę, która rano szuka kluczy.
+en: For a minute, imitate your other half looking for keys in the morning.
+de: Spiel eine Minute lang nach, wie dein Schatz morgens die Schlüssel sucht.
+es: Imita durante un minuto a tu pareja buscando las llaves por la mañana.
+pt: Imita durante um minuto a tua cara-metade à procura das chaves de manhã.
+fr: Imite pendant une minute ta moitié qui cherche ses clés le matin.
+
+@dare-0029 daily 1
+pl: Zrób drugiej połówce szybki portret długopisem.
+en: Do a quick pen portrait of your other half.
+de: Zeichne deinen Schatz schnell mit Kuli.
+es: Haz un retrato rápido de tu pareja con boli.
+pt: Faz um retrato rápido da tua cara-metade a caneta.
+fr: Fais un portrait express de ta moitié au stylo.
+
+@dare-0030 daily 1
+pl: Pokaż ostatnie zdjęcie z twojej galerii.
+en: Show the last photo you took.
+de: Zeig das letzte Foto, das du gemacht hast.
+es: Enseña la última foto que hiciste.
+pt: Mostra a última foto que tiraste.
+fr: Montre la dernière photo que tu as prise.
+
+@dare-0031 daily 1
+pl: Powiedz trzy rzeczy, które dziś cię rozbawiły.
+en: Name three things that made you laugh today.
+de: Nenne drei Dinge, die dich heute zum Lachen gebracht haben.
+es: Di tres cosas que te hicieron reír hoy.
+pt: Diz três coisas que te fizeram rir hoje.
+fr: Cite trois choses qui t'ont fait rire aujourd'hui.

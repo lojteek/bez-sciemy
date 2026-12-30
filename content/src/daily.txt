@@ -1014,3 +1014,171 @@ de: Was haben wir letztes Jahr um diese Zeit gemacht?
 es: ¿Qué hacíamos hace un año por estas fechas?
 pt: O que fazíamos há um ano por esta altura?
 fr: Que faisait-on l'an dernier à la même époque ?
+
+@daily-0130 daily 1
+pl: Co dziś zabrało ci najwięcej energii?
+en: What drained you most today?
+de: Was hat dich heute am meisten Kraft gekostet?
+es: ¿Qué te quitó hoy más energía?
+pt: O que te tirou hoje mais energia?
+fr: Qu'est-ce qui t'a pris le plus d'énergie aujourd'hui ?
+
+@daily-0131 daily 1
+pl: Jakie jedzenie poprawi ci dziś humor?
+en: Which food would lift your mood today?
+de: Welches Essen würde heute deine Laune heben?
+es: ¿Qué comida te alegraría hoy?
+pt: Que comida te animaria hoje?
+fr: Quel plat te remonterait le moral aujourd'hui ?
+
+@daily-0132 daily 1
+pl: Jaki był dziś twój mały sukces?
+en: What was your small win today?
+de: Was war heute dein kleiner Erfolg?
+es: ¿Cuál fue hoy tu pequeño logro?
+pt: Qual foi hoje a tua pequena vitória?
+fr: Quelle a été ta petite victoire du jour ?
+
+@daily-0133 daily 1
+pl: Jaka piosenka pasuje do dzisiejszego wieczoru?
+en: Which song fits tonight?
+de: Welches Lied passt zu heute Abend?
+es: ¿Qué canción va con esta noche?
+pt: Que música combina com esta noite?
+fr: Quelle chanson va avec ce soir ?
+
+@daily-0134 daily 1
+pl: Co chcesz jutro zjeść na śniadanie?
+en: What do you want for breakfast tomorrow?
+de: Was willst du morgen frühstücken?
+es: ¿Qué quieres desayunar mañana?
+pt: O que queres comer amanhã ao pequeno-almoço?
+fr: Que veux-tu au petit-déj demain ?
+
+@daily-0135 daily 1
+pl: Jaka rzecz w domu potrzebuje dziś twojej uwagi?
+en: What at home needs your attention today?
+de: Was zu Hause braucht heute deine Aufmerksamkeit?
+es: ¿Qué en casa necesita hoy tu atención?
+pt: O que em casa precisa hoje da tua atenção?
+fr: Qu'est-ce qui, à la maison, a besoin de ton attention aujourd'hui ?
+
+@daily-0136 daily 1
+pl: Komu dziś chcesz wysłać miłą wiadomość?
+en: Who do you want to send a kind message to today?
+de: Wem willst du heute eine nette Nachricht schicken?
+es: ¿A quién quieres enviar hoy un mensaje bonito?
+pt: A quem queres enviar hoje uma mensagem simpática?
+fr: À qui veux-tu envoyer un gentil message aujourd'hui ?
+
+@daily-0137 daily 1
+pl: Czego nowego dziś się uczysz?
+en: What new thing did you learn today?
+de: Was Neues hast du heute gelernt?
+es: ¿Qué has aprendido hoy de nuevo?
+pt: O que aprendeste hoje de novo?
+fr: Qu'as-tu appris de nouveau aujourd'hui ?
+
+@daily-0138 daily 1
+pl: Ile szklanek wody już dziś za tobą?
+en: How much water have you drunk today?
+de: Wie viel Wasser hast du heute getrunken?
+es: ¿Cuánta agua has bebido hoy?
+pt: Quanta água bebeste hoje?
+fr: Combien d'eau as-tu bu aujourd'hui ?
+
+@daily-0139 daily 1
+pl: Co dziś sprawiło, że się uśmiechasz?
+en: What made you smile today?
+de: Was hat dich heute zum Lächeln gebracht?
+es: ¿Qué te hizo sonreír hoy?
+pt: O que te fez sorrir hoje?
+fr: Qu'est-ce qui t'a fait sourire aujourd'hui ?
+
+@daily-0140 daily 1
+pl: Jak chcesz spędzić dzisiejszy wieczór?
+en: How do you want to spend this evening?
+de: Wie willst du den Abend verbringen?
+es: ¿Cómo quieres pasar esta noche?
+pt: Como queres passar esta noite?
+fr: Comment veux-tu passer la soirée ?
+
+@daily-0141 daily 1
+pl: Jaki film obejrzysz, jeśli wybór należy do ciebie?
+en: Which film would you pick if it were your call?
+de: Welchen Film würdest du wählen, wenn du entscheidest?
+es: ¿Qué peli elegirías si decidieras tú?
+pt: Que filme escolherias se a decisão fosse tua?
+fr: Quel film choisirais-tu si c'était ton tour ?
+
+@daily-0142 deep 2
+pl: Za co dziś dziękujesz sobie?
+en: What are you grateful to yourself for today?
+de: Wofür bist du dir heute dankbar?
+es: ¿Qué te agradeces hoy?
+pt: Pelo que te agradeces hoje?
+fr: De quoi te remercies-tu aujourd'hui ?
+
+@daily-0143 deep 2
+pl: Jakie uczucie dziś dominuje?
+en: Which feeling is strongest today?
+de: Welches Gefühl überwiegt heute?
+es: ¿Qué sentimiento domina hoy?
+pt: Que sentimento domina hoje?
+fr: Quel sentiment domine aujourd'hui ?
+
+@daily-0144 deep 2
+pl: Co dziś zostało niewypowiedziane?
+en: What didn't you get to say today?
+de: Was konntest du heute nicht sagen?
+es: ¿Qué no te dio tiempo a decir hoy?
+pt: O que não chegaste a dizer hoje?
+fr: Qu'est-ce que tu n'as pas eu le temps de dire aujourd'hui ?
+
+@daily-0145 deep 2
+pl: Co cię dziś poruszyło?
+en: What moved you today?
+de: Was hat dich heute berührt?
+es: ¿Qué te conmovió hoy?
+pt: O que te comoveu hoje?
+fr: Qu'est-ce qui a touché ton cœur aujourd'hui ?
+
+@daily-0146 intimacy 2
+pl: Za czym we mnie dziś tęsknisz?
+en: What about me did you miss today?
+de: Was an mir hast du heute vermisst?
+es: ¿Qué echaste hoy de menos de mí?
+pt: De que é que sentiste falta em mim hoje?
+fr: Qu'est-ce qui t'a manqué chez moi aujourd'hui ?
+
+@daily-0147 intimacy 2
+pl: Jakiego przytulenia dziś potrzebujesz?
+en: How do you want me to hug you today?
+de: Wie soll ich dich heute umarmen?
+es: ¿Cómo quieres que te abrace hoy?
+pt: Como queres que te abrace hoje?
+fr: Comment veux-tu que je te serre dans mes bras aujourd'hui ?
+
+@daily-0148 humor 1
+pl: Jaki emotikon opisuje twój dzień?
+en: Which emoji sums up your day?
+de: Welches Emoji beschreibt deinen Tag?
+es: ¿Qué emoji resume tu día?
+pt: Que emoji resume o teu dia?
+fr: Quel émoji résume ta journée ?
+
+@daily-0149 humor 1
+pl: Gdyby twój dzień był daniem, co by to było?
+en: If your day were a dish, what would it be?
+de: Wenn dein Tag ein Gericht wäre, welches?
+es: Si tu día fuera un plato, ¿cuál sería?
+pt: Se o teu dia fosse um prato, qual seria?
+fr: Si ta journée était un plat, ce serait quoi ?
+
+@daily-0150 humor 1
+pl: Jaka zwierzęca mina pasuje do twojego nastroju?
+en: Which animal face matches your mood?
+de: Welches Tiergesicht passt zu deiner Stimmung?
+es: ¿Qué cara de animal va con tu humor?
+pt: Que cara de animal combina com o teu humor?
+fr: Quelle tête d'animal correspond à ton humeur ?

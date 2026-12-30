@@ -183,3 +183,43 @@ de: Erfinde heute einen neuen Spitznamen für euch beide und benutze ihn dreimal
 es: Inventa hoy un nuevo apodo para los dos y úsalo tres veces.
 pt: Inventa hoje uma nova alcunha para os dois e usa-a três vezes.
 fr: Invente aujourd'hui un nouveau surnom pour vous deux et utilise-le trois fois.
+
+@mission-0025 daily 1
+pl: Zrób dziś coś miłego dla drugiej połówki tak, żeby pozostało tajemnicą, od kogo to.
+en: Do something kind for your other half today without them knowing it was you.
+de: Tu heute heimlich etwas Nettes für deinen Schatz.
+es: Haz hoy algo bonito por tu pareja sin que sepa que has sido tú.
+pt: Faz hoje algo simpático pela tua cara-metade sem se saber que foste tu.
+fr: Fais aujourd'hui un geste gentil pour ta moitié sans que ta moitié sache que c'est toi.
+
+@mission-0026 daily 1
+pl: Przemyć dziś w rozmowie słowo „kosmos” trzy razy.
+en: Sneak the word "cosmos" into conversation three times today.
+de: Bring heute dreimal das Wort „Kosmos“ ins Gespräch.
+es: Cuela hoy la palabra «cosmos» tres veces.
+pt: Mete hoje a palavra «cosmos» três vezes na conversa.
+fr: Glisse aujourd'hui trois fois le mot « cosmos » dans la conversation.
+
+@mission-0027 daily 1
+pl: Spraw, żeby druga połówka zaśpiewała choć fragment piosenki.
+en: Get your other half to sing at least a line of a song.
+de: Bring deinen Schatz dazu, wenigstens eine Liedzeile zu singen.
+es: Consigue que tu pareja cante al menos un trozo de canción.
+pt: Faz a tua cara-metade cantar pelo menos um bocado de uma música.
+fr: Fais chanter à ta moitié au moins un bout de chanson.
+
+@mission-0028 daily 1
+pl: Zrób dziś zdjęcie drugiej połówki w zabawnym momencie.
+en: Snap your other half in a funny moment today.
+de: Fotografiere deinen Schatz heute in einem lustigen Moment.
+es: Haz hoy una foto a tu pareja en un momento divertido.
+pt: Tira hoje uma foto à tua cara-metade num momento engraçado.
+fr: Prends aujourd'hui ta moitié en photo dans un moment drôle.
+
+@mission-0030 daily 1
+pl: Przez cały dzień zakończ każdą wiadomość komplementem.
+en: End every message today with a compliment.
+de: Beende heute jede Nachricht mit einem Kompliment.
+es: Termina hoy cada mensaje con un cumplido.
+pt: Termina hoje cada mensagem com um elogio.
+fr: Termine aujourd'hui chaque message par un compliment.

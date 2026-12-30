@@ -470,3 +470,211 @@ de: Eine Probestunde Tanz
 es: Una clase de baile de prueba
 pt: Uma aula de dança experimental
 fr: Un cours de danse d'essai
+
+@dates-0062 daily 1 home,free
+pl: Wieczór czytania sobie nawzajem na głos
+en: An evening of reading aloud to each other
+de: Ein Abend, an dem ihr euch vorlest
+es: Una noche leyéndoos en voz alta
+pt: Uma noite a lerem em voz alta um ao outro
+fr: Une soirée lecture à voix haute
+
+@dates-0063 daily 1 home,free
+pl: Domowe karaoke z YouTube
+en: Home karaoke with online videos
+de: Karaoke zu Hause mit Online-Videos
+es: Karaoke en casa con vídeos online
+pt: Karaoke em casa com vídeos online
+fr: Karaoké maison avec des vidéos en ligne
+
+@dates-0064 daily 1 home,free
+pl: Wspólne planowanie wymarzonej podróży z mapą
+en: Planning a dream trip with a map
+de: Mit einer Karte eine Traumreise planen
+es: Planear un viaje soñado con un mapa
+pt: Planear uma viagem de sonho com um mapa
+fr: Planifier un voyage de rêve avec une carte
+
+@dates-0065 daily 1 home,free
+pl: Wieczór origami albo rysowania
+en: An origami or drawing evening
+de: Ein Origami- oder Zeichenabend
+es: Noche de origami o dibujo
+pt: Noite de origami ou desenho
+fr: Une soirée origami ou dessin
+
+@dates-0066 daily 1 home,free
+pl: Turniej gier karcianych do trzech wygranych
+en: A card-game tournament, best of five
+de: Ein Kartenspielturnier bis drei Siege
+es: Torneo de cartas al mejor de cinco
+pt: Torneio de cartas à melhor de cinco
+fr: Un tournoi de cartes en trois manches gagnantes
+
+@dates-0067 daily 1 home,free
+pl: Ślepa degustacja tego, co jest w kuchni
+en: A blind tasting of whatever's in the kitchen
+de: Blindverkostung von allem, was in der Küche ist
+es: Cata a ciegas de lo que haya en la cocina
+pt: Prova às cegas do que houver na cozinha
+fr: Une dégustation à l'aveugle de ce qu'il y a dans la cuisine
+
+@dates-0068 daily 1 home,free
+pl: Wieczór pytań bez telefonu przy świecy
+en: A candlelit question night, phones away
+de: Ein Frageabend bei Kerzenlicht ohne Handy
+es: Noche de preguntas a la luz de una vela, sin móviles
+pt: Noite de perguntas à luz de uma vela, sem telemóveis
+fr: Une soirée questions à la bougie, sans téléphone
+
+@dates-0069 daily 1 home,free
+pl: Wspólne sadzenie ziół na parapecie
+en: Planting herbs on the windowsill
+de: Kräuter auf der Fensterbank pflanzen
+es: Plantar hierbas en la ventana
+pt: Plantar ervas no parapeito
+fr: Planter des herbes sur le rebord de la fenêtre
+
+@dates-0070 daily 1 home,cheap
+pl: Domowa pizzeria: każde robi swoją pizzę
+en: Home pizzeria: each makes their own pizza
+de: Pizzeria zu Hause: jede Person macht ihre eigene Pizza
+es: Pizzería en casa: cada cual hace su pizza
+pt: Pizzaria em casa: cada um faz a sua piza
+fr: Pizzeria maison : chacun fait sa pizza
+
+@dates-0071 daily 1 home,cheap
+pl: Wieczór sushi robionego razem
+en: A make-your-own sushi night
+de: Ein Abend mit selbst gerolltem Sushi
+es: Noche de sushi casero
+pt: Noite de sushi feito em casa
+fr: Une soirée sushis faits maison
+
+@dates-0072 daily 1 home,cheap
+pl: Fondue albo raclette w domu
+en: Fondue or raclette at home
+de: Fondue oder Raclette zu Hause
+es: Fondue o raclette en casa
+pt: Fondue ou raclette em casa
+fr: Fondue ou raclette à la maison
+
+@dates-0073 daily 1 home,cheap
+pl: Wieczór koktajli bez przepisu
+en: A make-it-up cocktail night
+de: Ein Cocktailabend ohne Rezept
+es: Noche de cócteles improvisados
+pt: Noite de cocktails improvisados
+fr: Une soirée cocktails improvisés
+
+@dates-0074 daily 1 out,free
+pl: Spacer po nieznanej dzielnicy
+en: A walk through an unfamiliar neighbourhood
+de: Ein Spaziergang durch ein unbekanntes Viertel
+es: Un paseo por un barrio desconocido
+pt: Um passeio por um bairro desconhecido
+fr: Une balade dans un quartier inconnu
+
+@dates-0075 daily 1 out,free
+pl: Karmienie kaczek i lody na ławce
+en: Ducks, a bench and ice cream
+de: Enten, eine Bank und ein Eis
+es: Patos, un banco y un helado
+pt: Patos, um banco e um gelado
+fr: Des canards, un banc et une glace
+
+@dates-0076 daily 1 out,free
+pl: Darmowy koncert w parku
+en: A free concert in the park
+de: Ein kostenloses Konzert im Park
+es: Un concierto gratis en el parque
+pt: Um concerto grátis no parque
+fr: Un concert gratuit au parc
+
+@dates-0077 daily 1 out,free
+pl: Wspólne bieganie albo nordic walking
+en: A run or Nordic walk together
+de: Gemeinsam joggen oder Nordic Walking
+es: Correr juntos o marcha nórdica
+pt: Correr juntos ou marcha nórdica
+fr: Courir ensemble ou faire de la marche nordique
+
+@dates-0078 daily 1 out,free
+pl: Szukanie najlepszego widoku na mieście
+en: Hunting for the best view in town
+de: Den besten Ausblick der Stadt suchen
+es: Buscar la mejor vista de la ciudad
+pt: Procurar a melhor vista da cidade
+fr: Chercher la plus belle vue de la ville
+
+@dates-0079 daily 1 out,cheap
+pl: Mini golf
+en: Mini golf
+de: Minigolf
+es: Minigolf
+pt: Minigolfe
+fr: Minigolf
+
+@dates-0080 daily 1 out,cheap
+pl: Kino plenerowe
+en: An open-air cinema
+de: Ein Freiluftkino
+es: Un cine al aire libre
+pt: Um cinema ao ar livre
+fr: Un cinéma en plein air
+
+@dates-0081 daily 1 out,cheap
+pl: Gofry nad wodą
+en: Waffles by the water
+de: Waffeln am Wasser
+es: Gofres junto al agua
+pt: Waffles junto à água
+fr: Des gaufres au bord de l'eau
+
+@dates-0082 daily 1 out,cheap
+pl: Salon gier z automatami
+en: An arcade
+de: Eine Spielhalle
+es: Un salón recreativo
+pt: Uma sala de jogos
+fr: Une salle d'arcade
+
+@dates-0083 daily 1 out
+pl: Rejs statkiem po rzece
+en: A river boat trip
+de: Eine Bootsfahrt auf dem Fluss
+es: Un paseo en barco por el río
+pt: Um passeio de barco no rio
+fr: Une balade en bateau sur la rivière
+
+@dates-0084 daily 1 out
+pl: Lekcja gotowania dla par
+en: A couples' cooking class
+de: Ein Kochkurs für Paare
+es: Una clase de cocina en pareja
+pt: Uma aula de cozinha para casais
+fr: Un cours de cuisine en couple
+
+@dates-0085 daily 1 out
+pl: Jazda konna
+en: Horse riding
+de: Reiten
+es: Montar a caballo
+pt: Andar a cavalo
+fr: De l'équitation
+
+@dates-0086 daily 1 out
+pl: Spa dla dwojga
+en: A spa for two
+de: Ein Spa für zwei
+es: Un spa para dos
+pt: Um spa a dois
+fr: Un spa à deux
+
+@dates-0087 daily 1 out
+pl: Stand-up comedy
+en: A stand-up comedy show
+de: Eine Stand-up-Comedy-Show
+es: Un monólogo de humor
+pt: Um espetáculo de stand-up
+fr: Un spectacle de stand-up

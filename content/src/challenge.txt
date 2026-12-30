@@ -216,3 +216,107 @@ de: Erzählt gemeinsam ein Märchen, jeder einen Satz.
 es: Contad un cuento a dos, una frase cada cual.
 pt: Contem uma história a dois, uma frase de cada vez.
 fr: Racontez un conte à deux, une phrase chacun.
+
+@challenge-0030 daily 1
+pl: Wymieńcie się telefonami na 5 minut i wybierzcie sobie nawzajem tapetę.
+en: Swap phones for 5 minutes and pick each other's wallpaper.
+de: Tauscht 5 Minuten die Handys und wählt einander ein Hintergrundbild.
+es: Intercambiad los móviles 5 minutos y elegid el fondo de pantalla del otro.
+pt: Troquem de telemóvel 5 minutos e escolham o fundo de ecrã um do outro.
+fr: Échangez vos téléphones 5 minutes et choisissez le fond d'écran de l'autre.
+
+@challenge-0031 daily 1
+pl: Napiszcie wspólnie listę 10 rzeczy, które chcecie zrobić w tym roku.
+en: Write a list of 10 things to do together this year.
+de: Schreibt zusammen eine Liste mit 10 Dingen für dieses Jahr.
+es: Escribid juntos una lista de 10 cosas para este año.
+pt: Escrevam juntos uma lista de 10 coisas para este ano.
+fr: Écrivez ensemble une liste de 10 choses à faire cette année.
+
+@challenge-0032 daily 1
+pl: Ugotujcie coś tylko z tego, co jest w szafce.
+en: Cook something only from what's in the cupboard.
+de: Kocht etwas nur aus dem, was im Schrank ist.
+es: Cocinad algo solo con lo que haya en el armario.
+pt: Cozinhem algo só com o que houver no armário.
+fr: Cuisinez quelque chose avec seulement ce qu'il y a dans le placard.
+
+@challenge-0033 daily 1
+pl: Zróbcie razem 5 minut rozciągania.
+en: Do 5 minutes of stretching together.
+de: Dehnt euch 5 Minuten zusammen.
+es: Haced 5 minutos de estiramientos juntos.
+pt: Façam 5 minutos de alongamentos juntos.
+fr: Faites 5 minutes d'étirements ensemble.
+
+@challenge-0034 daily 1
+pl: Każde z was poleca drugiemu jeden odcinek podcastu.
+en: Each of you recommends one podcast episode.
+de: Jede Person empfiehlt der anderen eine Podcastfolge.
+es: Cada cual recomienda un episodio de pódcast.
+pt: Cada um recomenda ao outro um episódio de podcast.
+fr: Chacun recommande à l'autre un épisode de podcast.
+
+@challenge-0035 daily 1
+pl: Wyjdźcie na 10 minut na zewnątrz i opiszcie trzy rzeczy, które widzicie.
+en: Go outside for 10 minutes and name three things you see.
+de: Geht 10 Minuten raus und beschreibt drei Dinge, die ihr seht.
+es: Salid 10 minutos y describid tres cosas que veáis.
+pt: Saiam 10 minutos e descrevam três coisas que vejam.
+fr: Sortez 10 minutes et décrivez trois choses que vous voyez.
+
+@challenge-0036 daily 1
+pl: Zróbcie razem selfie w miejscu, gdzie nigdy go nie robicie.
+en: Take a selfie together somewhere you never do.
+de: Macht ein Selfie an einem Ort, wo ihr nie welche macht.
+es: Haceos un selfi en un sitio donde nunca os hacéis.
+pt: Tirem uma selfie num sítio onde nunca tiram.
+fr: Prenez un selfie à un endroit où vous n'en faites jamais.
+
+@challenge-0037 deep 2
+pl: Powiedzcie sobie po jednej rzeczy, którą w sobie nawzajem podziwiacie.
+en: Each say one thing you admire in the other.
+de: Sagt einander je eine Sache, die ihr aneinander bewundert.
+es: Decid cada cual una cosa que admiráis de la otra persona.
+pt: Digam cada um uma coisa que admiram na outra pessoa.
+fr: Dites chacun une chose que vous admirez chez l'autre.
+
+@challenge-0038 deep 2
+pl: Opowiedzcie sobie o jednym marzeniu z dzieciństwa.
+en: Tell each other one childhood dream.
+de: Erzählt euch je einen Kindheitstraum.
+es: Contaos un sueño de la infancia.
+pt: Contem um sonho de infância um ao outro.
+fr: Racontez-vous un rêve d'enfance.
+
+@challenge-0039 deep 2
+pl: Napiszcie po jednym zdaniu, jak chcecie się dziś czuć.
+en: Each write one sentence about how you want to feel today.
+de: Schreibt je einen Satz, wie ihr euch heute fühlen wollt.
+es: Escribid una frase sobre cómo queréis sentiros hoy.
+pt: Escrevam uma frase sobre como querem sentir-se hoje.
+fr: Écrivez une phrase sur ce que vous voulez ressentir aujourd'hui.
+
+@challenge-0040 humor 1
+pl: Mówcie do siebie przez 5 minut w stylu prognozy pogody.
+en: Talk to each other like weather presenters for 5 minutes.
+de: Redet 5 Minuten wie im Wetterbericht.
+es: Hablad 5 minutos como en el parte del tiempo.
+pt: Falem 5 minutos como no boletim meteorológico.
+fr: Parlez-vous 5 minutes façon bulletin météo.
+
+@challenge-0041 humor 1
+pl: Zagrajcie w kalambury z tytułami piosenek.
+en: Play charades with song titles.
+de: Spielt Scharade mit Songtiteln.
+es: Jugad a mímica con títulos de canciones.
+pt: Joguem mímica com títulos de músicas.
+fr: Jouez aux mimes avec des titres de chansons.
+
+@challenge-0042 humor 1
+pl: Stwórzcie razem okrzyk bojowy waszej pary.
+en: Create your couple's battle cry.
+de: Erfindet euren Paar-Schlachtruf.
+es: Cread el grito de guerra de vuestra pareja.
+pt: Criem o grito de guerra do vosso casal.
+fr: Inventez le cri de guerre de votre couple.
