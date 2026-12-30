@@ -955,6 +955,8 @@ const es: Dict = {
   'premium.buy': 'Comprar',
   'premium.store_price': 'Precio de la tienda',
   'premium.sandbox': 'Modo de prueba (sandbox): sin pagos reales',
+  'premium.soon': 'Compras muy pronto',
+  'premium.soon_body': 'Los pagos en la tienda se activarán antes del lanzamiento. Hasta entonces, los límites gratis funcionan como siempre.',
   'premium.active': 'Premium activo',
   'premium.via_partner': 'Premium de tu pareja',
   'premium.legal': 'La suscripción se renueva automáticamente. Puedes cancelarla en los ajustes de la tienda.',

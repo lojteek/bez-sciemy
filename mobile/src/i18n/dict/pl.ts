@@ -954,6 +954,8 @@ const pl = {
   'premium.buy': 'Kup',
   'premium.store_price': 'Cena ze sklepu',
   'premium.sandbox': 'Tryb testowy (sandbox) — bez prawdziwych płatności',
+  'premium.soon': 'Zakupy wkrótce',
+  'premium.soon_body': 'Płatności w sklepie uruchomimy przed premierą. Do tego czasu darmowe limity działają jak zwykle.',
   'premium.active': 'Premium aktywne',
   'premium.via_partner': 'Premium od drugiej osoby',
   'premium.legal': 'Subskrypcja odnawia się automatycznie. Możesz ją anulować w ustawieniach sklepu.',

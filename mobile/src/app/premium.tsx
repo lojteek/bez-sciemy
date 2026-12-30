@@ -1,10 +1,10 @@
 // Paywall. Cena pokazywana ze sklepu (StoreKit / Play Billing) — tu: adapter deweloperski (sandbox) bez płatności.
-import Constants from 'expo-constants';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Platform, View } from 'react-native';
 
 import { post } from '@/api/client';
+import { useFlags } from '@/api/flags';
 import { invalidate, useQuery } from '@/api/query';
 import { t, type Key } from '@/i18n';
 import { Eyes } from '@/ui/Eyes';
@@ -15,11 +15,12 @@ import { C, R, S } from '@/ui/theme';
 
 type St = { premium: boolean; owner: boolean; via_partner: boolean; product: string | null; expires_at: string | null; status: string | null; products: { id: string; suggested_price: string }[] };
 const PNAME: Record<string, Key> = { premium_month: 'premium.month', premium_year: 'premium.year', premium_life: 'premium.life' };
-// W buildzie z kluczami sklepu cena przychodzi z react-native-iap / expo-in-app-purchases; bez nich — sandbox.
-const SANDBOX = (Constants.expoConfig?.extra as { purchases?: string } | undefined)?.purchases !== 'store';
+// W buildzie z kluczami sklepu cena przychodzi z react-native-iap; bez nich — sandbox (tylko poza produkcją).
+// O tym, czy zakup jest w ogóle możliwy, decyduje serwer (flaga `purchases`).
 
 export default function Premium() {
   const q = useQuery<St>('/premium/status');
+  const flags = useFlags();
   const [pick, setPick] = useState('premium_year');
   const [busy, setBusy] = useState(false);
   const platform = Platform.OS === 'android' ? 'android' : 'ios';
@@ -76,8 +77,15 @@ export default function Premium() {
               <Txt v="small" color={C.muted}>
                 {t('premium.store_price')}
               </Txt>
-              {SANDBOX ? <Txt v="small">{t('premium.sandbox')}</Txt> : null}
-              <Btn label={t('premium.buy')} busy={busy} onPress={buy} testID="premium-buy" />
+              {flags.purchases_sandbox ? <Txt v="small">{t('premium.sandbox')}</Txt> : null}
+              {flags.purchases ? (
+                <Btn label={t('premium.buy')} busy={busy} onPress={buy} testID="premium-buy" />
+              ) : (
+                <Card tint="lavender" style={{ gap: S.x }}>
+                  <Txt v="h3">{t('premium.soon')}</Txt>
+                  <Txt v="small">{t('premium.soon_body')}</Txt>
+                </Card>
+              )}
               <Txt v="small" color={C.muted}>
                 {t('premium.free_limits')}
               </Txt>
@@ -85,7 +93,7 @@ export default function Premium() {
           )
         }
       </QueryView>
-      <Btn kind="ghost" label={t('settings.restore')} busy={busy} onPress={restore} />
+      {flags.purchases ? <Btn kind="ghost" label={t('settings.restore')} busy={busy} onPress={restore} /> : null}
       <Txt v="small" color={C.muted}>
         {t('premium.legal')}
       </Txt>

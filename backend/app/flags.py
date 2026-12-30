@@ -20,4 +20,6 @@ def compute(s: Settings) -> dict[str, bool]:
         "push_remote": s.push_backend == "expo",
         "demo": s.demo_enabled and not s.is_prod,
     }
-    return {k: v and k not in off for k, v in f.items()}
+    out = {k: v and k not in off for k, v in f.items()}
+    out["purchases_sandbox"] = out["purchases_sandbox"] and out["purchases"]  # podflaga nie przeżyje wyłączenia rodzica
+    return out

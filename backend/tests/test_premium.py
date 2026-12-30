@@ -75,6 +75,7 @@ async def test_flags_hide_unfinished_modules_and_block_verify(pair, http, monkey
     assert compute(s.model_copy(update={"google_client_ids": "x.apps.googleusercontent.com"}))["sign_in_google"]
     # ręczne wyłączenie działa także po stronie serwera: zakup nie przechodzi
     monkeypatch.setattr(get_settings(), "flags_off", "purchases")
-    assert (await http.get("/flags")).json()["flags"]["purchases"] is False
+    off = (await http.get("/flags")).json()["flags"]
+    assert off["purchases"] is False and off["purchases_sandbox"] is False
     await a.post("/premium/verify", {"platform": "ios", "receipt": "sandbox:premium_month:txf"}, expect=503)
     assert (await a.get("/premium/status"))["premium"] is False

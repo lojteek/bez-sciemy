@@ -2,7 +2,7 @@
 
 ## Stan na 2026-12-30 (noc)
 
-**Backend:** 72 testy zielone (`cd backend && uv run pytest -q`), ruff czysto, migracje Alembic `55923420cb17` → `063383879b27` (sprawdzone up/down/up na czystej bazie).
+**Backend:** 73 testy zielone (`cd backend && uv run pytest -q`), ruff czysto, migracje Alembic `55923420cb17` → `063383879b27` (sprawdzone up/down/up na czystej bazie).
 Routery: auth, me, couple, games (30+ trybów), media, today, closeness, pet, widgets, space (My), dates (+plan), premium, privacy, stats, seasons, ws; worker kolejki (`python -m app.worker`: kapsuły, przypomnienia, czyszczenie).
 
 **Symulacja 1000 sesji** (`BZ_SIM=1000 uv run pytest -q tests/test_simulation.py -s`): 1000 sesji, 6250 rund, 50 par, 1850 powtórzonych żądań (idempotencja), 3077 kontroli tajności przed odkryciem (ostatni przebieg po rozbudowie treści do 2007 kart, 9 min 24 s) — 0 wycieków, 0 powtórek kart w sesji i między sesjami do wyczerpania talii. Znaleziony i naprawiony błąd: równoczesne „dalej” na ostatniej rundzie dawało 409 (`engine.next_round`, test regresyjny w `test_games.py`).
@@ -16,6 +16,8 @@ Routery: auth, me, couple, games (30+ trybów), media, today, closeness, pet, wi
 **Treść:** **2007 unikalnych kart bazowych** w 33 taliach, wszystkie w PL/EN/DE/ES/PT/FR (100%, 0 braków, 0 błędów walidatora). Pierwszy próg 2000 — **osiągnięty**; pełny zakres 5000–10 000 — otwarty. Walidator (`content/tools/build.py --check`): kopie, parafrazy (Jaccard ≥ 0,75), formy rodzajowe PL (skośniki, „partner”, przymiotniki, męskoosobowe -liśmy/-liście/-libyśmy, „oboje/obojga”) oraz ES/PT/FR. Partie dopisywane `content/tools/add_batch.py --skip-existing` (pomija pomysły już obecne w talii). Każda talia ma ≥ 2× najdłuższą sesję swojego trybu (ourstory, guessphoto, reflex, guessdate, quick są generowane bez talii). Talie 18+: afterdark 34, truth18 18, dare18 14, desire 44 — używane tylko po zgodzie obu osób (naprawione: prawda/wyzwanie 18+ po zmianie karty brało talię bez 18+; `pick` odrzucał karty 18+; test regresyjny).
 
 **Formy neutralne:** usunięto męskoosobowe „partner”, formy „-liśmy/-liście”, „oboje” i formy rodzajowe 2. os. z kart PL, tekstów aplikacji i pushy (zastąpione „druga osoba” / „druga połówka” / konstrukcje bezosobowe). Pilnują tego walidator treści i test i18n.
+
+**Flagi funkcji:** `GET /flags` (serwer liczy z konfiguracji) + `mobile/src/api/flags.ts`. W produkcji bez kluczy: prawdziwe zakupy ukryte („Zakupy wkrótce”, adapter sklepów otwarty), Apple/Google ukryte, demo wyłączone; `BZ_FLAGS_OFF` wyłącza moduł ręcznie, a serwer odrzuca wtedy weryfikację zakupu (503 `feature_off`). Sprawdzone zrzutami web w obu stanach; naprawiony błąd: podflaga sandbox przeżywała wyłączenie zakupów.
 
 **Dokumentacja:** README (dokładne komendy), `docs/STORE.md` (podpisywanie, push, produkty, weryfikacja zakupów, lista przed publikacją), `docs/WIDGETS.md`, `mobile/eas.json`.
 
