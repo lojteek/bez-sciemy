@@ -40,3 +40,67 @@ de: Belohnung: heute jederzeit eine Umarmung auf Wunsch.
 es: Premio: un abrazo a demanda en cualquier momento de hoy.
 pt: Prémio: um abraço a pedido a qualquer hora de hoje.
 fr: Récompense : un câlin à la demande à tout moment aujourd'hui.
+
+@roulette-0007 humor 1
+pl: Zadanie: opowiedz o swoim dniu w trzech słowach.
+en: Task: describe your day in three words.
+de: Aufgabe: beschreibe deinen Tag in drei Wörtern.
+es: Reto: describe tu día en tres palabras.
+pt: Tarefa: descreve o teu dia em três palavras.
+fr: Défi : décris ta journée en trois mots.
+
+@roulette-0008 humor 1
+pl: Nagroda: druga osoba robi ci kolację.
+en: Reward: the other makes you dinner.
+de: Belohnung: die andere Person kocht dir Abendessen.
+es: Premio: la otra persona te hace la cena.
+pt: Prémio: a outra pessoa faz-te o jantar.
+fr: Récompense : l'autre te prépare le dîner.
+
+@roulette-0009 humor 1
+pl: Zadanie: pokaż swoje najśmieszniejsze zdjęcie w telefonie.
+en: Task: show the funniest photo on your phone.
+de: Aufgabe: zeig das lustigste Foto auf deinem Handy.
+es: Reto: enseña la foto más graciosa de tu móvil.
+pt: Tarefa: mostra a foto mais engraçada do teu telemóvel.
+fr: Défi : montre la photo la plus drôle de ton téléphone.
+
+@roulette-0010 humor 1
+pl: Nagroda: jutro to ty wybierasz muzykę w aucie.
+en: Reward: you pick the car music tomorrow.
+de: Belohnung: morgen wählst du die Musik im Auto.
+es: Premio: mañana eliges la música del coche.
+pt: Prémio: amanhã escolhes a música no carro.
+fr: Récompense : demain, tu choisis la musique en voiture.
+
+@roulette-0011 humor 1
+pl: Zadanie: zrób 10 przysiadów, licząc na głos w obcym języku.
+en: Task: do 10 squats counting aloud in a foreign language.
+de: Aufgabe: mach 10 Kniebeugen und zähl laut in einer Fremdsprache.
+es: Reto: haz 10 sentadillas contando en voz alta en otro idioma.
+pt: Tarefa: faz 10 agachamentos a contar alto noutra língua.
+fr: Défi : fais 10 squats en comptant à voix haute dans une autre langue.
+
+@roulette-0012 humor 1
+pl: Nagroda: 10 minut przytulania bez telefonu.
+en: Reward: 10 phone-free minutes of cuddles.
+de: Belohnung: 10 Minuten Kuscheln ohne Handy.
+es: Premio: 10 minutos de mimos sin móvil.
+pt: Prémio: 10 minutos de mimos sem telemóvel.
+fr: Récompense : 10 minutes de câlins sans téléphone.
+
+@roulette-0013 humor 1
+pl: Zadanie: wymyśl toast na cześć waszej pary.
+en: Task: make up a toast to your couple.
+de: Aufgabe: denk dir einen Toast auf euch als Paar aus.
+es: Reto: inventa un brindis por vuestra pareja.
+pt: Tarefa: inventa um brinde ao vosso casal.
+fr: Défi : invente un toast en l'honneur de votre couple.
+
+@roulette-0014 humor 1
+pl: Nagroda: jedno „tak” na dowolną drobną prośbę.
+en: Reward: one "yes" to any small request.
+de: Belohnung: ein „Ja“ zu einer beliebigen kleinen Bitte.
+es: Premio: un «sí» a cualquier petición pequeña.
+pt: Prémio: um «sim» a qualquer pequeno pedido.
+fr: Récompense : un « oui » à n'importe quelle petite demande.

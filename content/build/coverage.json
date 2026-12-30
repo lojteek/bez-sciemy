@@ -1,12 +1,12 @@
 {
  "total": {
-  "base": 893,
-  "pl": 893,
-  "en": 893,
-  "de": 893,
-  "es": 893,
-  "pt": 893,
-  "fr": 893
+  "base": 1017,
+  "pl": 1017,
+  "en": 1017,
+  "de": 1017,
+  "es": 1017,
+  "pt": 1017,
+  "fr": 1017
  },
  "decks": {
   "afterdark": {
@@ -23,17 +23,17 @@
    }
   },
   "auction": {
-   "base": 4,
-   "pl": 4,
-   "en": 4,
-   "de": 4,
-   "es": 4,
-   "pt": 4,
-   "fr": 4,
+   "base": 10,
+   "pl": 10,
+   "en": 10,
+   "de": 10,
+   "es": 10,
+   "pt": 10,
+   "fr": 10,
    "cats": {
     "intimacy": 1,
     "daily": 2,
-    "humor": 1
+    "humor": 7
    }
   },
   "challenge": {
@@ -53,15 +53,15 @@
    }
   },
   "challenge30": {
-   "base": 5,
-   "pl": 5,
-   "en": 5,
-   "de": 5,
-   "es": 5,
-   "pt": 5,
-   "fr": 5,
+   "base": 30,
+   "pl": 30,
+   "en": 30,
+   "de": 30,
+   "es": 30,
+   "pt": 30,
+   "fr": 30,
    "cats": {
-    "daily": 2,
+    "daily": 27,
     "humor": 1,
     "intimacy": 1,
     "deep": 1
@@ -87,22 +87,24 @@
    }
   },
   "daily": {
-   "base": 54,
-   "pl": 54,
-   "en": 54,
-   "de": 54,
-   "es": 54,
-   "pt": 54,
-   "fr": 54,
+   "base": 93,
+   "pl": 93,
+   "en": 93,
+   "de": 93,
+   "es": 93,
+   "pt": 93,
+   "fr": 93,
    "cats": {
-    "humor": 1,
-    "deep": 1,
-    "memories": 1,
-    "future": 1,
+    "humor": 8,
+    "deep": 8,
+    "memories": 9,
+    "future": 8,
     "daily": 47,
     "dreams": 1,
-    "intimacy": 1,
-    "trust": 1
+    "intimacy": 6,
+    "trust": 1,
+    "family": 3,
+    "money": 2
    }
   },
   "dare": {
@@ -162,17 +164,17 @@
    }
   },
   "finish": {
-   "base": 8,
-   "pl": 8,
-   "en": 8,
-   "de": 8,
-   "es": 8,
-   "pt": 8,
-   "fr": 8,
+   "base": 22,
+   "pl": 22,
+   "en": 22,
+   "de": 22,
+   "es": 22,
+   "pt": 22,
+   "fr": 22,
    "cats": {
-    "deep": 1,
-    "humor": 1,
-    "future": 1,
+    "deep": 7,
+    "humor": 6,
+    "future": 4,
     "memories": 1,
     "daily": 1,
     "trust": 1,
@@ -181,18 +183,18 @@
    }
   },
   "flags": {
-   "base": 12,
-   "pl": 12,
-   "en": 12,
-   "de": 12,
-   "es": 12,
-   "pt": 12,
-   "fr": 12,
+   "base": 32,
+   "pl": 32,
+   "en": 32,
+   "de": 32,
+   "es": 32,
+   "pt": 32,
+   "fr": 32,
    "cats": {
-    "trust": 2,
-    "daily": 2,
-    "conflict": 1,
-    "humor": 2,
+    "trust": 7,
+    "daily": 7,
+    "conflict": 6,
+    "humor": 7,
     "family": 1,
     "money": 1,
     "jealousy": 1,
@@ -396,15 +398,15 @@
    }
   },
   "roulette": {
-   "base": 6,
-   "pl": 6,
-   "en": 6,
-   "de": 6,
-   "es": 6,
-   "pt": 6,
-   "fr": 6,
+   "base": 14,
+   "pl": 14,
+   "en": 14,
+   "de": 14,
+   "es": 14,
+   "pt": 14,
+   "fr": 14,
    "cats": {
-    "humor": 2,
+    "humor": 10,
     "intimacy": 2,
     "daily": 2
    }
@@ -443,16 +445,16 @@
    }
   },
   "twotruths": {
-   "base": 4,
-   "pl": 4,
-   "en": 4,
-   "de": 4,
-   "es": 4,
-   "pt": 4,
-   "fr": 4,
+   "base": 16,
+   "pl": 16,
+   "en": 16,
+   "de": 16,
+   "es": 16,
+   "pt": 16,
+   "fr": 16,
    "cats": {
     "memories": 1,
-    "humor": 1,
+    "humor": 13,
     "dreams": 1,
     "daily": 1
    }
@@ -543,18 +545,18 @@
   }
  },
  "cats": {
-  "intimacy": 49,
+  "intimacy": 54,
   "boundaries": 11,
-  "daily": 387,
-  "humor": 200,
-  "deep": 43,
-  "memories": 39,
-  "money": 23,
-  "future": 33,
-  "family": 19,
+  "daily": 417,
+  "humor": 243,
+  "deep": 56,
+  "memories": 47,
+  "money": 25,
+  "future": 43,
+  "family": 22,
   "dreams": 36,
-  "conflict": 16,
-  "trust": 19,
+  "conflict": 21,
+  "trust": 24,
   "jealousy": 11,
   "start": 7
  },

@@ -422,3 +422,315 @@ de: Wie können wir diesen Tag schön ausklingen lassen?
 es: ¿Cómo podemos terminar bien el día?
 pt: Como podemos acabar bem o dia?
 fr: Comment finir cette journée en douceur ?
+
+@daily-0055 memories 1
+pl: Jakie wspólne zdjęcie lubisz najbardziej i dlaczego?
+en: Which photo of us do you like best, and why?
+de: Welches gemeinsame Foto magst du am liebsten und warum?
+es: ¿Qué foto en pareja te gusta más y por qué?
+pt: Que foto a dois preferes e porquê?
+fr: Quelle photo de nous préfères-tu et pourquoi ?
+
+@daily-0056 memories 1
+pl: Jakie miejsce kojarzy ci się z naszym początkiem?
+en: Which place reminds you of our beginning?
+de: Welcher Ort erinnert dich an unseren Anfang?
+es: ¿Qué lugar te recuerda a nuestros comienzos?
+pt: Que lugar te lembra o nosso início?
+fr: Quel lieu te rappelle nos débuts ?
+
+@daily-0057 memories 1
+pl: Jaki zapach przypomina ci nasze wakacje?
+en: Which smell reminds you of our holidays?
+de: Welcher Duft erinnert dich an unseren Urlaub?
+es: ¿Qué olor te recuerda a nuestras vacaciones?
+pt: Que cheiro te lembra as nossas férias?
+fr: Quelle odeur te rappelle nos vacances ?
+
+@daily-0058 memories 1
+pl: Jaka piosenka zawsze przypomina ci o mnie?
+en: Which song always reminds you of me?
+de: Welcher Song erinnert dich immer an mich?
+es: ¿Qué canción siempre te recuerda a mí?
+pt: Que música te lembra sempre de mim?
+fr: Quelle chanson te fait toujours penser à moi ?
+
+@daily-0059 memories 1
+pl: Który nasz wspólny wieczór był najlepszy w tym roku?
+en: Which of our evenings was the best this year?
+de: Welcher gemeinsame Abend war dieses Jahr der beste?
+es: ¿Cuál ha sido nuestra mejor noche este año?
+pt: Qual foi a nossa melhor noite este ano?
+fr: Quelle a été notre meilleure soirée cette année ?
+
+@daily-0060 memories 1
+pl: Jaki nasz żart rozumiemy tylko my?
+en: Which joke do only we get?
+de: Welchen Witz verstehen nur wir?
+es: ¿Qué broma solo entendemos en pareja?
+pt: Que piada só o nosso casal percebe?
+fr: Quelle blague n'est comprise que par nous deux ?
+
+@daily-0061 memories 1
+pl: Jakie danie przypomina ci nasze pierwsze miesiące?
+en: Which dish reminds you of our first months?
+de: Welches Gericht erinnert dich an unsere ersten Monate?
+es: ¿Qué plato te recuerda a nuestros primeros meses?
+pt: Que prato te lembra os nossos primeiros meses?
+fr: Quel plat te rappelle nos premiers mois ?
+
+@daily-0062 memories 1
+pl: Co pamiętasz z naszej pierwszej rozmowy?
+en: What do you remember from our first conversation?
+de: Was weißt du noch von unserem ersten Gespräch?
+es: ¿Qué recuerdas de nuestra primera conversación?
+pt: O que te lembras da nossa primeira conversa?
+fr: De quoi te souviens-tu de notre première conversation ?
+
+@daily-0063 future 1
+pl: Co chcesz razem spróbować pierwszy raz w tym roku?
+en: What do you want us to try for the first time this year?
+de: Was wollen wir dieses Jahr zum ersten Mal zusammen ausprobieren?
+es: ¿Qué quieres que probemos por primera vez este año?
+pt: O que queres que experimentemos pela primeira vez este ano?
+fr: Qu'aimerais-tu qu'on essaie pour la première fois cette année ?
+
+@daily-0064 future 1
+pl: Gdzie chcesz spędzić najbliższe wakacje?
+en: Where do you want to spend the next holiday?
+de: Wo möchtest du den nächsten Urlaub verbringen?
+es: ¿Dónde quieres pasar las próximas vacaciones?
+pt: Onde queres passar as próximas férias?
+fr: Où veux-tu passer les prochaines vacances ?
+
+@daily-0065 future 1
+pl: Jaką nową tradycję możemy zacząć?
+en: What new tradition could we start?
+de: Welche neue Tradition könnten wir beginnen?
+es: ¿Qué nueva tradición podríamos empezar?
+pt: Que nova tradição podíamos começar?
+fr: Quelle nouvelle tradition pourrait-on lancer ?
+
+@daily-0066 future 1
+pl: Czego chcesz się nauczyć w najbliższych miesiącach?
+en: What do you want to learn in the coming months?
+de: Was möchtest du in den nächsten Monaten lernen?
+es: ¿Qué quieres aprender en los próximos meses?
+pt: O que queres aprender nos próximos meses?
+fr: Que veux-tu apprendre dans les prochains mois ?
+
+@daily-0067 future 1
+pl: Jak chcesz, żeby wyglądał nasz idealny weekend za rok?
+en: What should our ideal weekend look like a year from now?
+de: Wie soll unser ideales Wochenende in einem Jahr aussehen?
+es: ¿Cómo sería nuestro finde ideal dentro de un año?
+pt: Como seria o nosso fim de semana ideal daqui a um ano?
+fr: À quoi ressemblerait notre week-end idéal dans un an ?
+
+@daily-0068 future 1
+pl: Na jaki wspólny cel chcesz zacząć odkładać?
+en: What shared goal do you want to start saving for?
+de: Für welches gemeinsame Ziel willst du anfangen zu sparen?
+es: ¿Para qué meta común quieres empezar a ahorrar?
+pt: Para que objetivo comum queres começar a poupar?
+fr: Pour quel objectif commun veux-tu commencer à épargner ?
+
+@daily-0069 future 1
+pl: Jaką małą zmianę wprowadzimy od jutra?
+en: What small change shall we start tomorrow?
+de: Welche kleine Änderung führen wir ab morgen ein?
+es: ¿Qué pequeño cambio empezamos mañana?
+pt: Que pequena mudança começamos amanhã?
+fr: Quel petit changement commence-t-on demain ?
+
+@daily-0070 deep 2
+pl: Za co możesz dziś sobie podziękować?
+en: What are you grateful to yourself for today?
+de: Wofür bist du dir heute dankbar?
+es: ¿Qué te agradeces hoy a ti?
+pt: Pelo que te agradeces hoje?
+fr: De quoi te remercies-tu aujourd'hui ?
+
+@daily-0071 deep 2
+pl: Kiedy ostatnio było ci dane poczucie, że ktoś cię rozumie?
+en: What lately made you feel understood?
+de: Was hat dir zuletzt das Gefühl gegeben, verstanden zu werden?
+es: ¿Qué te ha hecho sentir comprensión últimamente?
+pt: O que te fez sentir compreensão ultimamente?
+fr: Quand as-tu récemment senti qu'on te comprenait vraiment ?
+
+@daily-0072 deep 2
+pl: O jakiej swojej potrzebie mówisz za rzadko?
+en: Which of your needs do you mention too rarely?
+de: Über welches Bedürfnis sprichst du zu selten?
+es: ¿De qué necesidad tuya hablas demasiado poco?
+pt: De que necessidade tua falas demasiado pouco?
+fr: De quel besoin parles-tu trop rarement ?
+
+@daily-0073 deep 2
+pl: Co dziś wymagało od ciebie odwagi?
+en: What took courage today?
+de: Was hat heute Mut gekostet?
+es: ¿Qué te ha pedido valor hoy?
+pt: O que te exigiu coragem hoje?
+fr: Qu'est-ce qui t'a demandé du courage aujourd'hui ?
+
+@daily-0074 deep 2
+pl: Jaka myśl dodaje ci ostatnio otuchy?
+en: Which thought has been giving you comfort lately?
+de: Welcher Gedanke gibt dir zuletzt Halt?
+es: ¿Qué idea te reconforta últimamente?
+pt: Que pensamento te dá conforto ultimamente?
+fr: Quelle pensée te réconforte ces temps-ci ?
+
+@daily-0075 deep 2
+pl: W czym czujesz się teraz silniejszą osobą niż rok temu?
+en: In what way are you stronger now than a year ago?
+de: Worin bist du heute stärker als vor einem Jahr?
+es: ¿En qué tienes más fuerza ahora que hace un año?
+pt: Em que tens mais força agora do que há um ano?
+fr: En quoi es-tu plus solide qu'il y a un an ?
+
+@daily-0076 deep 2
+pl: Co sprawia, że czujesz się w domu?
+en: What makes you feel at home?
+de: Was gibt dir das Gefühl, zu Hause zu sein?
+es: ¿Qué te hace sentir en casa?
+pt: O que te faz sentir em casa?
+fr: Qu'est-ce qui te fait te sentir chez toi ?
+
+@daily-0077 humor 1
+pl: Jaki byłby tytuł filmu o twoim dniu?
+en: What would a film about your day be called?
+de: Wie hieße ein Film über deinen Tag?
+es: ¿Cómo se llamaría una peli sobre tu día?
+pt: Como se chamaria um filme sobre o teu dia?
+fr: Comment s'appellerait un film sur ta journée ?
+
+@daily-0078 humor 1
+pl: Gdyby dzisiejszy dzień był pogodą, jaki by był?
+en: If today were weather, what would it be?
+de: Wenn der heutige Tag ein Wetter wäre, welches?
+es: Si hoy fuera un tiempo atmosférico, ¿cuál sería?
+pt: Se hoje fosse um tempo meteorológico, qual seria?
+fr: Si aujourd'hui était une météo, ce serait laquelle ?
+
+@daily-0079 humor 1
+pl: Jakie danie opisuje twój humor?
+en: Which dish describes your mood?
+de: Welches Gericht beschreibt deine Laune?
+es: ¿Qué plato describe tu ánimo?
+pt: Que prato descreve o teu humor?
+fr: Quel plat décrit ton humeur ?
+
+@daily-0080 humor 1
+pl: Kto dziś byłby twoim pomocnikiem z kreskówki?
+en: Which cartoon sidekick would you take today?
+de: Welchen Zeichentrick-Sidekick hättest du heute gern?
+es: ¿Qué compañero de dibujos animados querrías hoy?
+pt: Que ajudante de desenhos animados querias hoje?
+fr: Quel acolyte de dessin animé voudrais-tu aujourd'hui ?
+
+@daily-0081 humor 1
+pl: Opisz swój dzień jednym dźwiękiem.
+en: Describe your day with one sound.
+de: Beschreib deinen Tag mit einem Geräusch.
+es: Describe tu día con un sonido.
+pt: Descreve o teu dia com um som.
+fr: Décris ta journée avec un seul bruit.
+
+@daily-0082 humor 1
+pl: Gdyby twój dzień miał ścieżkę dźwiękową, jaki utwór by grał?
+en: If your day had a soundtrack, which track would play?
+de: Wenn dein Tag einen Soundtrack hätte, welcher Song liefe?
+es: Si tu día tuviera banda sonora, ¿qué tema sonaría?
+pt: Se o teu dia tivesse banda sonora, que faixa tocaria?
+fr: Si ta journée avait une bande-son, quel morceau passerait ?
+
+@daily-0083 humor 1
+pl: Jaka supermoc przydałaby ci się dzisiaj?
+en: Which superpower would have helped you today?
+de: Welche Superkraft hättest du heute gebraucht?
+es: ¿Qué superpoder te habría venido bien hoy?
+pt: Que superpoder te teria dado jeito hoje?
+fr: Quel super-pouvoir t'aurait servi aujourd'hui ?
+
+@daily-0084 intimacy 1
+pl: Jaki gest ode mnie najbardziej cię dziś ucieszy?
+en: Which gesture from me would make you happiest today?
+de: Welche Geste von mir würde dich heute am meisten freuen?
+es: ¿Qué gesto mío te alegraría más hoy?
+pt: Que gesto meu te alegraria mais hoje?
+fr: Quel geste de ma part te ferait le plus plaisir aujourd'hui ?
+
+@daily-0085 intimacy 1
+pl: Przytulenie, rozmowa czy wspólna cisza — co dziś wybierasz?
+en: A hug, a talk or quiet together — what do you pick today?
+de: Umarmung, Gespräch oder gemeinsame Stille — was wählst du heute?
+es: Abrazo, charla o silencio compartido: ¿qué eliges hoy?
+pt: Abraço, conversa ou silêncio a dois — o que escolhes hoje?
+fr: Câlin, discussion ou silence à deux — que choisis-tu aujourd'hui ?
+
+@daily-0086 intimacy 1
+pl: W którym momencie dnia myśli uciekły do mnie?
+en: When did you think of me today?
+de: Wann hast du heute an mich gedacht?
+es: ¿Cuándo has pensado en mí hoy?
+pt: Quando pensaste em mim hoje?
+fr: Quand as-tu pensé à moi aujourd'hui ?
+
+@daily-0087 intimacy 1
+pl: Jaki komplement chcesz dziś usłyszeć?
+en: Which compliment do you want to hear today?
+de: Welches Kompliment möchtest du heute hören?
+es: ¿Qué cumplido quieres oír hoy?
+pt: Que elogio queres ouvir hoje?
+fr: Quel compliment as-tu envie d'entendre aujourd'hui ?
+
+@daily-0088 intimacy 1
+pl: Co we mnie dzisiaj cię ujęło?
+en: What about me touched you today?
+de: Was an mir hat dich heute berührt?
+es: ¿Qué de mí te ha llegado hoy?
+pt: O que em mim te tocou hoje?
+fr: Qu'est-ce qui chez moi t'a fait chaud au cœur aujourd'hui ?
+
+@daily-0089 family 1
+pl: Kogo z rodziny chcesz niedługo odwiedzić?
+en: Which relative do you want to visit soon?
+de: Wen aus der Familie willst du bald besuchen?
+es: ¿A quién de la familia quieres visitar pronto?
+pt: Quem da família queres visitar em breve?
+fr: Quel membre de la famille veux-tu voir bientôt ?
+
+@daily-0090 family 1
+pl: Jaka rodzinna historia zawsze cię bawi?
+en: Which family story always makes you laugh?
+de: Welche Familiengeschichte bringt dich immer zum Lachen?
+es: ¿Qué historia familiar siempre te hace reír?
+pt: Que história de família te faz sempre rir?
+fr: Quelle histoire de famille te fait toujours rire ?
+
+@daily-0091 family 1
+pl: Jaki przepis z domu rodzinnego chcesz przejąć?
+en: Which family recipe do you want to inherit?
+de: Welches Familienrezept willst du übernehmen?
+es: ¿Qué receta familiar quieres heredar?
+pt: Que receita de família queres herdar?
+fr: Quelle recette de famille veux-tu reprendre ?
+
+@daily-0092 money 1
+pl: Na co ostatnio warto było wydać pieniądze?
+en: What was recently worth the money?
+de: Wofür hat sich Geld zuletzt gelohnt?
+es: ¿En qué ha merecido la pena gastar últimamente?
+pt: Em que valeu a pena gastar ultimamente?
+fr: Qu'est-ce qui valait la dépense récemment ?
+
+@daily-0093 money 1
+pl: Jaka darmowa przyjemność cieszy cię najbardziej?
+en: Which free pleasure makes you happiest?
+de: Welches kostenlose Vergnügen freut dich am meisten?
+es: ¿Qué placer gratis te alegra más?
+pt: Que prazer gratuito te alegra mais?
+fr: Quel plaisir gratuit te réjouit le plus ?

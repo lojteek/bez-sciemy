@@ -26,3 +26,99 @@ de: Thema: Essen
 es: Tema: comida
 pt: Tema: comida
 fr: Thème : la nourriture
+
+@twotruths-0005 humor 1
+pl: Temat: szkoła
+en: Theme: school
+de: Thema: Schule
+es: Tema: el colegio
+pt: Tema: a escola
+fr: Thème : l'école
+
+@twotruths-0006 humor 1
+pl: Temat: pierwsza praca
+en: Theme: first job
+de: Thema: erster Job
+es: Tema: primer trabajo
+pt: Tema: primeiro emprego
+fr: Thème : le premier job
+
+@twotruths-0007 humor 1
+pl: Temat: zwierzęta
+en: Theme: animals
+de: Thema: Tiere
+es: Tema: animales
+pt: Tema: animais
+fr: Thème : les animaux
+
+@twotruths-0008 humor 1
+pl: Temat: talenty
+en: Theme: talents
+de: Thema: Talente
+es: Tema: talentos
+pt: Tema: talentos
+fr: Thème : les talents
+
+@twotruths-0009 humor 1
+pl: Temat: rodzina
+en: Theme: family
+de: Thema: Familie
+es: Tema: familia
+pt: Tema: família
+fr: Thème : la famille
+
+@twotruths-0010 humor 1
+pl: Temat: wpadki w miejscach publicznych
+en: Theme: public mishaps
+de: Thema: Pannen in der Öffentlichkeit
+es: Tema: meteduras de pata en público
+pt: Tema: gafes em público
+fr: Thème : les gaffes en public
+
+@twotruths-0011 humor 1
+pl: Temat: sport
+en: Theme: sport
+de: Thema: Sport
+es: Tema: deporte
+pt: Tema: desporto
+fr: Thème : le sport
+
+@twotruths-0012 humor 1
+pl: Temat: muzyka i koncerty
+en: Theme: music and gigs
+de: Thema: Musik und Konzerte
+es: Tema: música y conciertos
+pt: Tema: música e concertos
+fr: Thème : musique et concerts
+
+@twotruths-0013 humor 1
+pl: Temat: sny
+en: Theme: dreams
+de: Thema: Träume
+es: Tema: sueños
+pt: Tema: sonhos
+fr: Thème : les rêves
+
+@twotruths-0014 humor 1
+pl: Temat: nasza znajomość
+en: Theme: our relationship
+de: Thema: unsere Beziehung
+es: Tema: nuestra relación
+pt: Tema: a nossa relação
+fr: Thème : notre couple
+
+@twotruths-0015 humor 1
+pl: Temat: kuchnia i gotowanie
+en: Theme: cooking
+de: Thema: Kochen
+es: Tema: la cocina
+pt: Tema: cozinhar
+fr: Thème : la cuisine
+
+@twotruths-0016 humor 1
+pl: Temat: święta
+en: Theme: holidays
+de: Thema: Feiertage
+es: Tema: fiestas
+pt: Tema: festas
+fr: Thème : les fêtes

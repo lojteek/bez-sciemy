@@ -33,3 +33,203 @@ de: Tag 5: Fragt einander nach eurem größten Traum.
 es: Día 5: preguntaos por vuestro mayor sueño.
 pt: Dia 5: perguntem um ao outro pelo maior sonho.
 fr: Jour 5 : demandez-vous quel est votre plus grand rêve.
+
+@challenge30-0006 daily 1
+pl: Dzień 6: zjedzcie razem śniadanie bez pośpiechu.
+en: Day 6: have an unhurried breakfast together.
+de: Tag 6: frühstückt gemeinsam ohne Eile.
+es: Día 6: desayunad sin prisa.
+pt: Dia 6: tomem o pequeno-almoço sem pressa.
+fr: Jour 6 : prenez un petit-déjeuner sans vous presser.
+
+@challenge30-0007 daily 1
+pl: Dzień 7: wymieńcie trzy rzeczy, które ułatwiają wam tydzień.
+en: Day 7: name three things that make your week easier.
+de: Tag 7: nennt drei Dinge, die euch die Woche erleichtern.
+es: Día 7: nombrad tres cosas que os facilitan la semana.
+pt: Dia 7: digam três coisas que vos facilitam a semana.
+fr: Jour 7 : citez trois choses qui vous facilitent la semaine.
+
+@challenge30-0008 daily 1
+pl: Dzień 8: zróbcie playlistę na wspólną podróż.
+en: Day 8: make a road-trip playlist.
+de: Tag 8: erstellt eine Playlist für eine gemeinsame Reise.
+es: Día 8: haced una playlist para un viaje.
+pt: Dia 8: façam uma playlist para uma viagem.
+fr: Jour 8 : créez une playlist pour un voyage.
+
+@challenge30-0009 daily 1
+pl: Dzień 9: zapytajcie się nawzajem, czego się teraz uczycie.
+en: Day 9: ask each other what you're learning now.
+de: Tag 9: fragt einander, was ihr gerade lernt.
+es: Día 9: preguntaos qué estáis aprendiendo.
+pt: Dia 9: perguntem um ao outro o que estão a aprender.
+fr: Jour 9 : demandez-vous ce que vous apprenez en ce moment.
+
+@challenge30-0010 daily 1
+pl: Dzień 10: przytulcie się przed wyjściem z domu.
+en: Day 10: hug before leaving home.
+de: Tag 10: umarmt euch, bevor ihr das Haus verlasst.
+es: Día 10: abrazaos antes de salir de casa.
+pt: Dia 10: abracem-se antes de sair de casa.
+fr: Jour 10 : faites-vous un câlin avant de partir.
+
+@challenge30-0011 daily 1
+pl: Dzień 11: ugotujcie danie z kraju, którego nie znacie.
+en: Day 11: cook a dish from a country you don't know.
+de: Tag 11: kocht ein Gericht aus einem Land, das ihr nicht kennt.
+es: Día 11: cocinad un plato de un país que no conocéis.
+pt: Dia 11: cozinhem um prato de um país que não conhecem.
+fr: Jour 11 : cuisinez un plat d'un pays que vous ne connaissez pas.
+
+@challenge30-0012 daily 1
+pl: Dzień 12: napiszcie sobie po komplemencie na kartce.
+en: Day 12: write each other a compliment on paper.
+de: Tag 12: schreibt euch ein Kompliment auf Papier.
+es: Día 12: escribíos un cumplido en papel.
+pt: Dia 12: escrevam um elogio em papel.
+fr: Jour 12 : écrivez-vous un compliment sur papier.
+
+@challenge30-0013 daily 1
+pl: Dzień 13: wieczór bez ekranów przez godzinę.
+en: Day 13: an hour-long screen-free evening.
+de: Tag 13: eine Stunde ohne Bildschirme am Abend.
+es: Día 13: una hora sin pantallas por la noche.
+pt: Dia 13: uma hora sem ecrãs à noite.
+fr: Jour 13 : une heure sans écrans le soir.
+
+@challenge30-0014 daily 1
+pl: Dzień 14: wspomnijcie najlepszy dzień tego roku.
+en: Day 14: recall the best day of this year.
+de: Tag 14: erinnert euch an den besten Tag dieses Jahres.
+es: Día 14: recordad el mejor día de este año.
+pt: Dia 14: recordem o melhor dia deste ano.
+fr: Jour 14 : rappelez-vous le meilleur jour de l'année.
+
+@challenge30-0015 daily 1
+pl: Dzień 15: zróbcie coś miłego dla kogoś trzeciego.
+en: Day 15: do something kind for someone else.
+de: Tag 15: tut etwas Nettes für jemand anderen.
+es: Día 15: haced algo bonito por otra persona.
+pt: Dia 15: façam algo simpático por outra pessoa.
+fr: Jour 15 : faites quelque chose de gentil pour quelqu'un d'autre.
+
+@challenge30-0016 daily 1
+pl: Dzień 16: tańczcie do jednej piosenki w kuchni.
+en: Day 16: dance to one song in the kitchen.
+de: Tag 16: tanzt zu einem Song in der Küche.
+es: Día 16: bailad una canción en la cocina.
+pt: Dia 16: dancem uma música na cozinha.
+fr: Jour 16 : dansez sur une chanson dans la cuisine.
+
+@challenge30-0017 daily 1
+pl: Dzień 17: zaplanujcie mini wyjazd, nawet na jedną noc.
+en: Day 17: plan a mini trip, even for one night.
+de: Tag 17: plant einen Kurztrip, auch nur für eine Nacht.
+es: Día 17: planead una mini escapada, aunque sea de una noche.
+pt: Dia 17: planeiem uma mini escapadinha, nem que seja de uma noite.
+fr: Jour 17 : prévoyez une mini escapade, même d'une nuit.
+
+@challenge30-0018 daily 1
+pl: Dzień 18: powiedzcie, czego potrzebujecie w tym tygodniu.
+en: Day 18: say what you each need this week.
+de: Tag 18: sagt, was ihr diese Woche braucht.
+es: Día 18: decid qué necesitáis esta semana.
+pt: Dia 18: digam do que precisam esta semana.
+fr: Jour 18 : dites de quoi vous avez besoin cette semaine.
+
+@challenge30-0019 daily 1
+pl: Dzień 19: obejrzyjcie zdjęcia z początków związku.
+en: Day 19: look at photos from your early days.
+de: Tag 19: schaut Fotos aus euren Anfängen an.
+es: Día 19: mirad fotos de vuestros comienzos.
+pt: Dia 19: vejam fotos do início da relação.
+fr: Jour 19 : regardez des photos de vos débuts.
+
+@challenge30-0020 daily 1
+pl: Dzień 20: wspólny spacer o zachodzie słońca.
+en: Day 20: a sunset walk together.
+de: Tag 20: ein gemeinsamer Spaziergang bei Sonnenuntergang.
+es: Día 20: un paseo al atardecer.
+pt: Dia 20: um passeio ao pôr do sol.
+fr: Jour 20 : une balade au coucher du soleil.
+
+@challenge30-0021 daily 1
+pl: Dzień 21: zróbcie listę wspólnych marzeń.
+en: Day 21: make a list of shared dreams.
+de: Tag 21: macht eine Liste gemeinsamer Träume.
+es: Día 21: haced una lista de sueños compartidos.
+pt: Dia 21: façam uma lista de sonhos em comum.
+fr: Jour 21 : faites une liste de rêves communs.
+
+@challenge30-0022 daily 1
+pl: Dzień 22: niech każde przygotuje drugiemu niespodziankę za mniej niż 20 zł.
+en: Day 22: each prepare a small, cheap surprise.
+de: Tag 22: bereitet einander eine kleine, günstige Überraschung vor.
+es: Día 22: preparaos una pequeña sorpresa barata.
+pt: Dia 22: preparem uma pequena surpresa barata um para o outro.
+fr: Jour 22 : préparez-vous une petite surprise pas chère.
+
+@challenge30-0023 daily 1
+pl: Dzień 23: opowiedzcie, kto was ostatnio zainspirował.
+en: Day 23: share who inspired you lately.
+de: Tag 23: erzählt, wer euch zuletzt inspiriert hat.
+es: Día 23: contad quién os ha inspirado últimamente.
+pt: Dia 23: contem quem vos inspirou ultimamente.
+fr: Jour 23 : racontez qui vous a donné de l'inspiration récemment.
+
+@challenge30-0024 daily 1
+pl: Dzień 24: zróbcie razem porządek w jednym kącie domu.
+en: Day 24: tidy one corner of home together.
+de: Tag 24: räumt gemeinsam eine Ecke der Wohnung auf.
+es: Día 24: ordenad un rincón de casa a dos.
+pt: Dia 24: arrumem um canto da casa a dois.
+fr: Jour 24 : rangez un coin de la maison à deux.
+
+@challenge30-0025 daily 1
+pl: Dzień 25: posłuchajcie albumu od początku do końca.
+en: Day 25: listen to an album from start to finish.
+de: Tag 25: hört ein Album von Anfang bis Ende.
+es: Día 25: escuchad un disco de principio a fin.
+pt: Dia 25: ouçam um álbum do início ao fim.
+fr: Jour 25 : écoutez un album du début à la fin.
+
+@challenge30-0026 daily 1
+pl: Dzień 26: zapytajcie o najlepszą radę, jaką dostaliście.
+en: Day 26: ask about the best advice you ever got.
+de: Tag 26: fragt nach dem besten Rat, den ihr je bekommen habt.
+es: Día 26: preguntaos por el mejor consejo que os han dado.
+pt: Dia 26: perguntem pelo melhor conselho que receberam.
+fr: Jour 26 : demandez-vous le meilleur conseil reçu.
+
+@challenge30-0027 daily 1
+pl: Dzień 27: wspólne gotowanie deseru.
+en: Day 27: make a dessert together.
+de: Tag 27: macht gemeinsam ein Dessert.
+es: Día 27: preparad un postre a dos.
+pt: Dia 27: façam uma sobremesa a dois.
+fr: Jour 27 : préparez un dessert à deux.
+
+@challenge30-0028 daily 1
+pl: Dzień 28: napiszcie list do siebie za rok.
+en: Day 28: write a letter to yourselves a year from now.
+de: Tag 28: schreibt einen Brief an euch in einem Jahr.
+es: Día 28: escribid una carta para dentro de un año.
+pt: Dia 28: escrevam uma carta para daqui a um ano.
+fr: Jour 28 : écrivez une lettre à vous dans un an.
+
+@challenge30-0029 daily 1
+pl: Dzień 29: powiedzcie, co najbardziej doceniacie po tym miesiącu.
+en: Day 29: say what you appreciate most after this month.
+de: Tag 29: sagt, was ihr nach diesem Monat am meisten schätzt.
+es: Día 29: decid qué valoráis más tras este mes.
+pt: Dia 29: digam o que mais valorizam depois deste mês.
+fr: Jour 29 : dites ce que vous appréciez le plus après ce mois.
+
+@challenge30-0030 daily 1
+pl: Dzień 30: świętujcie — wybierzcie ulubione zadanie i powtórzcie je.
+en: Day 30: celebrate — pick your favourite task and do it again.
+de: Tag 30: feiert — wählt eure Lieblingsaufgabe und macht sie noch einmal.
+es: Día 30: celebrad: elegid el reto favorito y repetidlo.
+pt: Dia 30: celebrem — escolham o desafio preferido e repitam.
+fr: Jour 30 : fêtez ça — choisissez votre défi préféré et refaites-le.

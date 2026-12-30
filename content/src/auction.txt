@@ -26,3 +26,51 @@ de: Wie viele Frühstücke im Bett versprichst du diesen Monat?
 es: ¿Cuántos desayunos en la cama prometes este mes?
 pt: Quantos pequenos-almoços na cama prometes este mês?
 fr: Combien de petits-déjeuners au lit promets-tu ce mois-ci ?
+
+@auction-0005 humor 1
+pl: Ile wieczorów wybierania filmu oddajesz?
+en: How many film-choosing nights do you give up?
+de: Wie viele Filmauswahl-Abende gibst du ab?
+es: ¿Cuántas noches de elegir peli cedes?
+pt: Quantas noites de escolher filme cedes?
+fr: Combien de soirées de choix du film cèdes-tu ?
+
+@auction-0006 humor 1
+pl: Ile dni wynoszenia śmieci bierzesz na siebie?
+en: How many days of taking out the bins do you take on?
+de: Wie viele Tage Müll rausbringen übernimmst du?
+es: ¿Cuántos días de sacar la basura asumes?
+pt: Quantos dias de levar o lixo assumes?
+fr: Combien de jours de poubelles prends-tu ?
+
+@auction-0007 humor 1
+pl: Ile minut drapania po plecach oferujesz?
+en: How many minutes of back scratches do you offer?
+de: Wie viele Minuten Rückenkraulen bietest du?
+es: ¿Cuántos minutos de rascar la espalda ofreces?
+pt: Quantos minutos de coçar as costas ofereces?
+fr: Combien de minutes de grattouilles dans le dos offres-tu ?
+
+@auction-0008 humor 1
+pl: Ile kaw do łóżka obiecujesz w tym tygodniu?
+en: How many coffees in bed do you promise this week?
+de: Wie viele Kaffees ans Bett versprichst du diese Woche?
+es: ¿Cuántos cafés en la cama prometes esta semana?
+pt: Quantos cafés na cama prometes esta semana?
+fr: Combien de cafés au lit promets-tu cette semaine ?
+
+@auction-0009 humor 1
+pl: Ile poranków bez budzika dla drugiej osoby załatwiasz?
+en: How many alarm-free mornings do you arrange for the other?
+de: Wie viele weckerfreie Morgen organisierst du für die andere Person?
+es: ¿Cuántas mañanas sin despertador consigues para la otra persona?
+pt: Quantas manhãs sem despertador garantes à outra pessoa?
+fr: Combien de matins sans réveil offres-tu à l'autre ?
+
+@auction-0010 humor 1
+pl: Ile piosenek zaśpiewasz na życzenie?
+en: How many songs will you sing on request?
+de: Wie viele Lieder singst du auf Wunsch?
+es: ¿Cuántas canciones cantarás a petición?
+pt: Quantas músicas cantas a pedido?
+fr: Combien de chansons chantes-tu sur demande ?

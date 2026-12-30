@@ -82,3 +82,163 @@ de: Jemand steht ohne Ausreden zu den eigenen Fehlern.
 es: Alguien reconoce sus errores sin excusas.
 pt: Alguém assume os próprios erros sem desculpas.
 fr: Quelqu'un reconnaît ses erreurs sans se chercher d'excuses.
+
+@flags-0013 trust 1
+pl: Ktoś pyta o zdanie przed podjęciem decyzji, która dotyczy was obojga.
+en: Someone asks your opinion before a decision that affects you both.
+de: Jemand fragt nach deiner Meinung vor einer Entscheidung, die euch beide betrifft.
+es: Alguien te pide opinión antes de decidir algo que os afecta en pareja.
+pt: Alguém pede a tua opinião antes de uma decisão que afeta o casal.
+fr: Quelqu'un te demande ton avis avant une décision qui concerne votre couple.
+
+@flags-0014 trust 1
+pl: Ktoś obiecuje oddzwonić i zawsze to robi.
+en: Someone promises to call back and always does.
+de: Jemand verspricht zurückzurufen und tut es immer.
+es: Alguien promete devolver la llamada y siempre lo hace.
+pt: Alguém promete ligar de volta e liga sempre.
+fr: Quelqu'un promet de rappeler et le fait toujours.
+
+@flags-0015 trust 1
+pl: Ktoś sprawdza twoją lokalizację bez twojej wiedzy.
+en: Someone checks your location without you knowing.
+de: Jemand prüft deinen Standort, ohne dass du es weißt.
+es: Alguien mira tu ubicación sin que lo sepas.
+pt: Alguém vê a tua localização sem saberes.
+fr: Quelqu'un vérifie ta position à ton insu.
+
+@flags-0016 trust 1
+pl: Ktoś mówi przy znajomych o waszych prywatnych sprawach.
+en: Someone shares your private matters in front of friends.
+de: Jemand erzählt vor Freunden eure privaten Dinge.
+es: Alguien cuenta vuestras cosas privadas delante de amistades.
+pt: Alguém conta as vossas coisas privadas à frente de amigos.
+fr: Quelqu'un raconte vos affaires privées devant des amis.
+
+@flags-0017 trust 1
+pl: Ktoś przyznaje, że nie wie, i pyta.
+en: Someone admits not knowing and asks.
+de: Jemand gibt zu, etwas nicht zu wissen, und fragt nach.
+es: Alguien admite no saber algo y pregunta.
+pt: Alguém admite não saber e pergunta.
+fr: Quelqu'un admet ne pas savoir et pose la question.
+
+@flags-0018 conflict 2
+pl: Ktoś w kłótni wypomina sprawy sprzed lat.
+en: Someone brings up things from years ago in a fight.
+de: Jemand holt im Streit Dinge von vor Jahren hervor.
+es: Alguien saca en una discusión cosas de hace años.
+pt: Alguém traz à discussão coisas de há anos.
+fr: Quelqu'un ressort de vieilles histoires pendant une dispute.
+
+@flags-0019 conflict 2
+pl: Ktoś proponuje przerwę i naprawdę wraca do rozmowy.
+en: Someone suggests a break and really comes back to talk.
+de: Jemand schlägt eine Pause vor und kommt wirklich zum Gespräch zurück.
+es: Alguien propone una pausa y de verdad vuelve a hablar.
+pt: Alguém propõe uma pausa e volta mesmo à conversa.
+fr: Quelqu'un propose une pause et revient vraiment en parler.
+
+@flags-0020 conflict 2
+pl: Ktoś obraża się, gdy usłyszy „nie”.
+en: Someone sulks when they hear "no".
+de: Jemand ist beleidigt, sobald ein „Nein“ kommt.
+es: Alguien se ofende cuando oye un «no».
+pt: Alguém amua quando ouve um «não».
+fr: Quelqu'un boude quand on lui dit « non ».
+
+@flags-0021 conflict 2
+pl: Ktoś przeprasza i mówi, co zrobi inaczej.
+en: Someone apologises and says what they'll do differently.
+de: Jemand entschuldigt sich und sagt, was sich ändern wird.
+es: Alguien pide perdón y dice qué hará distinto.
+pt: Alguém pede desculpa e diz o que fará diferente.
+fr: Quelqu'un s'excuse et dit ce qui changera.
+
+@flags-0022 conflict 2
+pl: Ktoś milczy przez dwa dni zamiast powiedzieć, co jest nie tak.
+en: Someone goes silent for two days instead of saying what's wrong.
+de: Jemand schweigt zwei Tage, statt zu sagen, was los ist.
+es: Alguien se calla dos días en vez de decir qué pasa.
+pt: Alguém fica em silêncio dois dias em vez de dizer o que se passa.
+fr: Quelqu'un se tait deux jours au lieu de dire ce qui ne va pas.
+
+@flags-0023 humor 1
+pl: Ktoś zjada ostatni kawałek pizzy bez pytania.
+en: Someone eats the last slice of pizza without asking.
+de: Jemand isst das letzte Stück Pizza, ohne zu fragen.
+es: Alguien se come el último trozo de pizza sin preguntar.
+pt: Alguém come a última fatia de piza sem perguntar.
+fr: Quelqu'un mange la dernière part de pizza sans demander.
+
+@flags-0024 humor 1
+pl: Ktoś ogląda dalej wasz wspólny serial bez ciebie.
+en: Someone keeps watching your shared series without you.
+de: Jemand schaut eure gemeinsame Serie ohne dich weiter.
+es: Alguien sigue viendo vuestra serie sin ti.
+pt: Alguém continua a ver a vossa série sem ti.
+fr: Quelqu'un continue votre série sans toi.
+
+@flags-0025 humor 1
+pl: Ktoś zostawia jeden łyk w kartonie soku i odkłada do lodówki.
+en: Someone leaves one sip of juice and puts the carton back.
+de: Jemand lässt einen Schluck Saft übrig und stellt den Karton zurück.
+es: Alguien deja un sorbo de zumo y devuelve el envase a la nevera.
+pt: Alguém deixa um gole de sumo e volta a pôr o pacote no frigorífico.
+fr: Quelqu'un laisse une gorgée de jus et remet la brique au frigo.
+
+@flags-0026 humor 1
+pl: Ktoś śpiewa każdą piosenkę w radiu, nie znając słów.
+en: Someone sings every song on the radio without knowing the words.
+de: Jemand singt jeden Song im Radio mit, ohne den Text zu kennen.
+es: Alguien canta todas las canciones de la radio sin saberse la letra.
+pt: Alguém canta todas as músicas da rádio sem saber a letra.
+fr: Quelqu'un chante toutes les chansons à la radio sans connaître les paroles.
+
+@flags-0027 humor 1
+pl: Ktoś ma 2000 nieprzeczytanych maili i jest spokojny.
+en: Someone has 2,000 unread emails and stays calm.
+de: Jemand hat 2000 ungelesene Mails und bleibt ruhig.
+es: Alguien tiene 2000 correos sin leer y está tan tranquilo.
+pt: Alguém tem 2000 e-mails por ler e está tranquilo.
+fr: Quelqu'un a 2 000 mails non lus et reste zen.
+
+@flags-0028 daily 1
+pl: Ktoś zawsze pamięta, jaką kawę pijesz.
+en: Someone always remembers how you take your coffee.
+de: Jemand weiß immer, wie du deinen Kaffee trinkst.
+es: Alguien siempre recuerda cómo tomas el café.
+pt: Alguém lembra-se sempre de como bebes o café.
+fr: Quelqu'un se souvient toujours de comment tu prends ton café.
+
+@flags-0029 daily 1
+pl: Ktoś sprząta po sobie bez przypominania.
+en: Someone cleans up after themselves without reminders.
+de: Jemand räumt ohne Erinnerung hinter sich auf.
+es: Alguien recoge lo suyo sin que se lo recuerden.
+pt: Alguém arruma o que é seu sem lembretes.
+fr: Quelqu'un range derrière soi sans qu'on le lui rappelle.
+
+@flags-0030 daily 1
+pl: Ktoś każdego wieczoru pyta, jak minął ci dzień.
+en: Someone asks every evening how your day went.
+de: Jemand fragt jeden Abend, wie dein Tag war.
+es: Alguien te pregunta cada noche qué tal el día.
+pt: Alguém pergunta todas as noites como correu o teu dia.
+fr: Quelqu'un te demande chaque soir comment s'est passée ta journée.
+
+@flags-0031 daily 1
+pl: Ktoś zawsze spóźnia się na wspólne plany o godzinę.
+en: Someone is always an hour late for shared plans.
+de: Jemand kommt zu gemeinsamen Plänen immer eine Stunde zu spät.
+es: Alguien llega siempre una hora tarde a los planes comunes.
+pt: Alguém chega sempre com uma hora de atraso aos planos comuns.
+fr: Quelqu'un a toujours une heure de retard aux projets communs.
+
+@flags-0032 daily 1
+pl: Ktoś planuje cały urlop bez pytania o twoje zdanie.
+en: Someone plans the whole holiday without asking you.
+de: Jemand plant den ganzen Urlaub, ohne dich zu fragen.
+es: Alguien planea todas las vacaciones sin preguntarte.
+pt: Alguém planeia as férias todas sem te perguntar.
+fr: Quelqu'un organise toutes les vacances sans te demander.
