@@ -69,7 +69,7 @@ async def test_link_token_and_expiry(http):
 
 async def test_third_person_cannot_join_full_couple(pair, http):
     a, b, c = pair
-    inv = await a.post("/couple/invite", expect=409)  # już w parze
+    await a.post("/couple/invite", expect=409)  # już w parze
     d = await signup(http)
     await d.get("/couple", expect=409)
 

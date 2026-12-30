@@ -5,9 +5,9 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
+from . import ws
 from .config import get_settings
 from .routers import auth, couple, games, media
-from . import ws
 
 # Minimalne logi: bez treści żądań, odpowiedzi graczy, tokenów i treści intymnych
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s %(message)s")

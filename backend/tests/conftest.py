@@ -91,5 +91,5 @@ async def pair(http):
     c = await signup(http, name="Obcy")
     inv = await a.post("/couple/invite")
     await b.post("/couple/join", {"code": inv["code"]})
-    inv2 = await c.post("/couple/invite")
+    await c.post("/couple/invite")
     return a, b, c

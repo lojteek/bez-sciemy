@@ -56,8 +56,9 @@ async def _apply(db, u: User, platform: str, receipt: str) -> Entitlement:
     if v.product.startswith("cosmetic:"):
         r = await active_couple(db, u.id)
         if r:
-            from sqlalchemy.dialects.postgresql import insert
             import uuid
+
+            from sqlalchemy.dialects.postgresql import insert
 
             await db.execute(insert(InventoryItem).values(id=uuid.uuid4(), couple_id=r[0].id, item_id=v.product.split(":", 1)[1],
                                                           source="purchase").on_conflict_do_nothing())
