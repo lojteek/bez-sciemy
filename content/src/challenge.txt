@@ -1,18 +1,42 @@
 @challenge-0001 daily 1
 pl: Wyślijcie sobie zdjęcie tego, co teraz widzicie.
 en: Send each other a photo of what you see right now.
+de: Schickt euch ein Foto von dem, was ihr gerade seht.
+es: Enviaos una foto de lo que veis ahora mismo.
+pt: Enviem um ao outro uma foto do que estão a ver agora.
+fr: Envoyez-vous une photo de ce que vous voyez en ce moment.
 @challenge-0002 intimacy 1
 pl: Przytulcie się przez pełne 20 sekund.
 en: Hug for a full 20 seconds.
+de: Umarmt euch volle 20 Sekunden lang.
+es: Abrazaos durante 20 segundos enteros.
+pt: Abracem-se durante 20 segundos completos.
+fr: Faites-vous un câlin de 20 secondes entières.
 @challenge-0003 deep 1
 pl: Powiedzcie sobie jedną rzecz, którą w sobie podziwiacie.
 en: Tell each other one thing you admire.
+de: Sagt einander eine Sache, die ihr bewundert.
+es: Decíos una cosa que admiráis del otro.
+pt: Digam um ao outro uma coisa que admiram.
+fr: Dites-vous une chose que vous admirez chez l'autre.
 @challenge-0004 humor 1
 pl: Wymyślcie sobie nowe, głupie przezwisko na dziś.
 en: Come up with a new silly nickname for today.
+de: Denkt euch für heute einen neuen albernen Spitznamen aus.
+es: Inventad un nuevo apodo tonto para hoy.
+pt: Inventem uma nova alcunha parva para hoje.
+fr: Inventez un nouveau surnom idiot pour aujourd'hui.
 @challenge-0005 daily 1
 pl: Zjedzcie dziś posiłek bez telefonów.
 en: Have a meal today without phones.
+de: Esst heute eine Mahlzeit ohne Handys.
+es: Haced hoy una comida sin móviles.
+pt: Façam hoje uma refeição sem telemóveis.
+fr: Prenez aujourd'hui un repas sans téléphones.
 @challenge-0006 memories 1
 pl: Znajdźcie najstarsze wspólne zdjęcie i opowiedzcie jego historię.
 en: Find your oldest photo together and tell its story.
+de: Sucht euer ältestes gemeinsames Foto und erzählt seine Geschichte.
+es: Buscad vuestra foto en pareja más antigua y contad su historia.
+pt: Procurem a vossa foto mais antiga a dois e contem a história dela.
+fr: Retrouvez votre plus vieille photo ensemble et racontez son histoire.

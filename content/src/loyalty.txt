@@ -2,15 +2,35 @@
 @loyalty-0001 trust 2
 pl: Twój ex pisze po latach „tęsknię”. Co robisz? :: Mówię partnerowi i nie odpisuję / Odpisuję grzecznie i mówię partnerowi / Ignoruję i nikomu nie mówię || Co byłoby dla was w porządku?
 en: Your ex texts after years: "I miss you". What do you do? :: Tell my partner and don't reply / Reply politely and tell my partner / Ignore it and tell no one || What would feel okay to you both?
+de: Eine Person, mit der du früher zusammen warst, schreibt nach Jahren: „Ich vermisse dich“. Was tust du? :: Es meinem Schatz sagen und nicht antworten / Höflich antworten und es meinem Schatz sagen / Ignorieren und niemandem davon erzählen || Was wäre für euch beide okay?
+es: Tu ex te escribe tras años: «Te echo de menos». ¿Qué haces? :: Se lo cuento a mi pareja y no respondo / Respondo con educación y se lo cuento / Lo ignoro y no se lo cuento a nadie || ¿Qué os parecería bien a ambas partes?
+pt: Alguém do teu passado escreve ao fim de anos: «Tenho saudades». O que fazes? :: Conto à minha cara-metade e não respondo / Respondo com educação e conto / Ignoro e não conto a ninguém || O que seria aceitável para ambas as partes?
+fr: Une personne avec qui tu as eu une histoire t'écrit après des années : « Tu me manques ». Que fais-tu ? :: Je le dis à ma moitié et je ne réponds pas / Je réponds poliment et je le dis / J'ignore et je n'en parle à personne || Qu'est-ce qui vous irait à vous deux ?
 @loyalty-0002 trust 2
 pl: Znajomy zwierza ci się z sekretu, który dotyczy też twojego partnera. :: Mówię partnerowi / Zachowuję dla siebie / Proszę znajomego, żeby sam powiedział || Gdzie jest granica tajemnicy?
 en: A friend confides a secret that also concerns your partner. :: Tell my partner / Keep it to myself / Ask the friend to tell them || Where's the line for secrets?
+de: Jemand aus dem Freundeskreis vertraut dir ein Geheimnis an, das auch deinen Schatz betrifft. :: Es meinem Schatz sagen / Für mich behalten / Bitten, es selbst zu erzählen || Wo ist die Grenze bei Geheimnissen?
+es: Una amistad te cuenta un secreto que también afecta a tu pareja. :: Se lo cuento a mi pareja / Me lo guardo / Le pido que se lo cuente || ¿Dónde está el límite de los secretos?
+pt: Alguém amigo conta-te um segredo que também diz respeito à tua cara-metade. :: Conto à minha cara-metade / Guardo para mim / Peço que seja essa pessoa a contar || Onde fica o limite dos segredos?
+fr: Une personne amie te confie un secret qui concerne aussi ta moitié. :: Je le dis à ma moitié / Je le garde pour moi / Je demande à la personne de le dire || Où est la limite pour les secrets ?
 @loyalty-0003 jealousy 2
 pl: Ktoś atrakcyjny zaprasza cię na kawę „jako znajomy”. :: Idę i mówię partnerowi / Proponuję wspólne wyjście we troje / Odmawiam || Co dla każdego z was znaczy flirt?
 en: Someone attractive invites you for coffee "as friends". :: Go and tell my partner / Suggest the three of us go / Decline || What counts as flirting for each of you?
+de: Eine attraktive Person lädt dich „rein freundschaftlich“ auf einen Kaffee ein. :: Hingehen und es meinem Schatz sagen / Vorschlagen, zu dritt zu gehen / Ablehnen || Was zählt für euch jeweils als Flirten?
+es: Una persona atractiva te invita a un café «en plan amistad». :: Voy y se lo cuento a mi pareja / Propongo ir en grupo / Lo rechazo || ¿Qué cuenta como coqueteo para cada persona?
+pt: Uma pessoa atraente convida-te para um café «só por amizade». :: Vou e conto à minha cara-metade / Proponho irmos em grupo / Recuso || O que conta como namoriscar para cada pessoa?
+fr: Une personne séduisante t'invite à prendre un café « en toute amitié ». :: J'y vais et je le dis à ma moitié / Je propose d'y aller à trois / Je refuse || Qu'est-ce qui compte comme du flirt pour chaque personne ?
 @loyalty-0004 boundaries 2
 pl: Partner prosi o hasło do twojego telefonu. :: Daję bez problemu / Pytam, dlaczego / Wolę zachować prywatność || Jaką prywatność chcecie mieć?
 en: Your partner asks for your phone passcode. :: Give it, no problem / Ask why / I'd rather keep my privacy || What privacy do you want to keep?
+de: Dein Schatz fragt nach deinem Handy-Code. :: Ich gebe ihn, kein Problem / Ich frage, warum / Ich behalte lieber meine Privatsphäre || Welche Privatsphäre möchtet ihr behalten?
+es: Tu pareja te pide el código del móvil. :: Se lo doy sin problema / Pregunto por qué / Prefiero mantener mi privacidad || ¿Qué privacidad queréis mantener?
+pt: A tua cara-metade pede o código do teu telemóvel. :: Dou, sem problema / Pergunto porquê / Prefiro manter a minha privacidade || Que privacidade querem manter?
+fr: Ta moitié te demande le code de ton téléphone. :: Je le donne, pas de souci / Je demande pourquoi / Je préfère garder mon intimité || Quelle intimité voulez-vous garder ?
 @loyalty-0005 family 2
 pl: Rodzina prosi o zachowanie pewnej sprawy w tajemnicy przed partnerem. :: Mówię mimo to / Szanuję prośbę rodziny / Najpierw przekonuję rodzinę || Komu pierwszemu jesteście lojalni?
 en: Your family asks you not to tell your partner about something. :: Tell them anyway / Respect my family's wish / Persuade my family first || Who comes first for your loyalty?
+de: Deine Familie bittet dich, deinem Schatz etwas nicht zu erzählen. :: Ich erzähle es trotzdem / Ich respektiere den Wunsch der Familie / Ich überzeuge zuerst die Familie || Wem gilt deine Loyalität zuerst?
+es: Tu familia te pide que no le cuentes algo a tu pareja. :: Se lo cuento igualmente / Respeto el deseo de mi familia / Primero convenzo a mi familia || ¿A quién va primero tu lealtad?
+pt: A tua família pede-te para não contares uma coisa à tua cara-metade. :: Conto na mesma / Respeito o pedido da família / Primeiro convenço a família || A quem vai primeiro a tua lealdade?
+fr: Ta famille te demande de ne pas parler de quelque chose à ta moitié. :: Je le dis quand même / Je respecte le souhait de ma famille / Je convaincs d'abord ma famille || À qui va d'abord ta loyauté ?

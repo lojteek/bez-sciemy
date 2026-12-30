@@ -1,24 +1,56 @@
 @draw-0001 daily 1
 pl: Rower
 en: Bicycle
+de: Fahrrad
+es: Bicicleta
+pt: Bicicleta
+fr: Vélo
 @draw-0002 daily 1
 pl: Parasol
 en: Umbrella
+de: Regenschirm
+es: Paraguas
+pt: Guarda-chuva
+fr: Parapluie
 @draw-0003 humor 1
 pl: Pingwin
 en: Penguin
+de: Pinguin
+es: Pingüino
+pt: Pinguim
+fr: Pingouin
 @draw-0004 daily 1
 pl: Pizza
 en: Pizza
+de: Pizza
+es: Pizza
+pt: Piza
+fr: Pizza
 @draw-0005 dreams 1
 pl: Latarnia morska
 en: Lighthouse
+de: Leuchtturm
+es: Faro
+pt: Farol
+fr: Phare
 @draw-0006 humor 1
 pl: Ślimak
 en: Snail
+de: Schnecke
+es: Caracol
+pt: Caracol
+fr: Escargot
 @draw-0007 daily 1
 pl: Kanapa
 en: Sofa
+de: Sofa
+es: Sofá
+pt: Sofá
+fr: Canapé
 @draw-0008 dreams 1
 pl: Namiot
 en: Tent
+de: Zelt
+es: Tienda de campaña
+pt: Tenda
+fr: Tente

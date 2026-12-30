@@ -1,15 +1,35 @@
 @challenge30-0001 daily 1
 pl: Dzień 1: powiedzcie sobie, za co jesteście wdzięczni.
 en: Day 1: tell each other what you're grateful for.
+de: Tag 1: Sagt einander, wofür ihr dankbar seid.
+es: Día 1: contaos qué agradecéis.
+pt: Dia 1: digam um ao outro pelo que sentem gratidão.
+fr: Jour 1 : dites-vous ce pour quoi vous éprouvez de la gratitude.
 @challenge30-0002 daily 1
 pl: Dzień 2: 10 minut spaceru razem.
 en: Day 2: a 10-minute walk together.
+de: Tag 2: ein 10-minütiger Spaziergang zu zweit.
+es: Día 2: un paseo a dos de 10 minutos.
+pt: Dia 2: um passeio a dois de 10 minutos.
+fr: Jour 2 : une balade à deux de 10 minutes.
 @challenge30-0003 humor 1
 pl: Dzień 3: wyślijcie sobie najgłupsze zdjęcie z galerii.
 en: Day 3: send each other the silliest photo in your gallery.
+de: Tag 3: Schickt euch das albernste Foto aus eurer Galerie.
+es: Día 3: enviaos la foto más tonta de vuestra galería.
+pt: Dia 3: enviem um ao outro a foto mais parva da galeria.
+fr: Jour 3 : envoyez-vous la photo la plus idiote de votre galerie.
 @challenge30-0004 intimacy 1
 pl: Dzień 4: liścik z jednym zdaniem.
 en: Day 4: a note with one sentence.
+de: Tag 4: ein Zettel mit einem einzigen Satz.
+es: Día 4: una nota con una sola frase.
+pt: Dia 4: um bilhete com uma só frase.
+fr: Jour 4 : un mot avec une seule phrase.
 @challenge30-0005 deep 1
 pl: Dzień 5: zapytajcie się o największe marzenie.
 en: Day 5: ask each other about your biggest dream.
+de: Tag 5: Fragt einander nach eurem größten Traum.
+es: Día 5: preguntaos por vuestro mayor sueño.
+pt: Dia 5: perguntem um ao outro pelo maior sonho.
+fr: Jour 5 : demandez-vous quel est votre plus grand rêve.

@@ -1,18 +1,42 @@
 @memorytest-0001 memories 1
 pl: Jakie jest ulubione danie partnera?
 en: What is your partner's favourite dish?
+de: Was ist das Lieblingsgericht deines Schatzes?
+es: ¿Cuál es el plato favorito de tu pareja?
+pt: Qual é o prato preferido da tua cara-metade?
+fr: Quel est le plat préféré de ta moitié ?
 @memorytest-0002 memories 1
 pl: Jak miał na imię pierwszy zwierzak partnera (albo wymarzony)?
 en: What was your partner's first pet called (or the dream one)?
+de: Wie hieß das erste Haustier deines Schatzes (oder das Traumhaustier)?
+es: ¿Cómo se llamaba la primera mascota de tu pareja (o la soñada)?
+pt: Como se chamava o primeiro animal da tua cara-metade (ou o de sonho)?
+fr: Comment s'appelait le premier animal de ta moitié (ou celui rêvé) ?
 @memorytest-0003 memories 1
 pl: W jakim mieście urodził się partner?
 en: Which city was your partner born in?
+de: In welcher Stadt ist dein Schatz geboren?
+es: ¿En qué ciudad nació tu pareja?
+pt: Em que cidade nasceu a tua cara-metade?
+fr: Dans quelle ville ta moitié est-elle née ?
 @memorytest-0004 memories 1
 pl: Jaki jest ulubiony kolor partnera?
 en: What's your partner's favourite colour?
+de: Was ist die Lieblingsfarbe deines Schatzes?
+es: ¿Cuál es el color favorito de tu pareja?
+pt: Qual é a cor preferida da tua cara-metade?
+fr: Quelle est la couleur préférée de ta moitié ?
 @memorytest-0005 memories 1
 pl: Jaki film partner może oglądać w kółko?
 en: Which film can your partner watch over and over?
+de: Welchen Film kann dein Schatz immer wieder sehen?
+es: ¿Qué película puede ver tu pareja una y otra vez?
+pt: Que filme a tua cara-metade consegue ver vezes sem conta?
+fr: Quel film ta moitié peut-elle regarder encore et encore ?
 @memorytest-0006 memories 1
 pl: Co partner zamawia w kawiarni?
 en: What does your partner order at a café?
+de: Was bestellt dein Schatz im Café?
+es: ¿Qué pide tu pareja en una cafetería?
+pt: O que pede a tua cara-metade num café?
+fr: Que commande ta moitié au café ?

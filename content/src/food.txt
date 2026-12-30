@@ -1,36 +1,84 @@
 @food-0001 daily 1 italian
 pl: Pizza
 en: Pizza
+de: Pizza
+es: Pizza
+pt: Piza
+fr: Pizza
 @food-0002 daily 1 japanese
 pl: Sushi
 en: Sushi
+de: Sushi
+es: Sushi
+pt: Sushi
+fr: Sushis
 @food-0003 daily 1 american
 pl: Burgery
 en: Burgers
+de: Burger
+es: Hamburguesas
+pt: Hambúrgueres
+fr: Burgers
 @food-0004 daily 1 asian,spicy
 pl: Pad thai
 en: Pad thai
+de: Pad Thai
+es: Pad thai
+pt: Pad thai
+fr: Pad thaï
 @food-0005 daily 1 polish
 pl: Pierogi
 en: Pierogi
+de: Piroggen
+es: Pierogi
+pt: Pierogi
+fr: Pierogis
 @food-0006 daily 1 mexican,spicy
 pl: Tacos
 en: Tacos
+de: Tacos
+es: Tacos
+pt: Tacos
+fr: Tacos
 @food-0007 daily 1 indian,spicy
 pl: Curry
 en: Curry
+de: Curry
+es: Curry
+pt: Caril
+fr: Curry
 @food-0008 daily 1 vegetarian
 pl: Wielka sałatka z grillowanym halloumi
 en: A big salad with grilled halloumi
+de: Ein großer Salat mit gegrilltem Halloumi
+es: Una ensalada grande con halloumi a la plancha
+pt: Uma salada grande com halloumi grelhado
+fr: Une grande salade au halloumi grillé
 @food-0009 daily 1 japanese
 pl: Ramen
 en: Ramen
+de: Ramen
+es: Ramen
+pt: Ramen
+fr: Ramen
 @food-0010 daily 1 italian
 pl: Makaron carbonara
 en: Pasta carbonara
+de: Pasta Carbonara
+es: Pasta carbonara
+pt: Massa carbonara
+fr: Pâtes carbonara
 @food-0011 daily 1 breakfast
 pl: Naleśniki
 en: Pancakes
+de: Pfannkuchen
+es: Tortitas
+pt: Panquecas
+fr: Pancakes
 @food-0012 daily 1 middle-east,vegetarian
 pl: Falafel z hummusem
 en: Falafel with hummus
+de: Falafel mit Hummus
+es: Falafel con hummus
+pt: Falafel com húmus
+fr: Falafels et houmous

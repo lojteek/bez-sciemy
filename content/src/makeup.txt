@@ -1,9 +1,21 @@
 @makeup-0001 conflict 2
 pl: Co mnie zabolało?
 en: What hurt me?
+de: Was hat mich verletzt?
+es: ¿Qué me dolió?
+pt: O que me magoou?
+fr: Qu'est-ce qui m'a fait mal ?
 @makeup-0002 conflict 2
 pl: Czego teraz potrzebuję?
 en: What do I need now?
+de: Was brauche ich jetzt?
+es: ¿Qué necesito ahora?
+pt: De que preciso agora?
+fr: De quoi ai-je besoin maintenant ?
 @makeup-0003 conflict 2
 pl: Co mogę zrobić lepiej?
 en: What can I do better?
+de: Was kann ich besser machen?
+es: ¿Qué puedo hacer mejor?
+pt: O que posso fazer melhor?
+fr: Que puis-je faire mieux ?

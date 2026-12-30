@@ -2,24 +2,56 @@
 @restaurants-0001 daily 1 italian
 pl: Włoska trattoria
 en: An Italian trattoria
+de: Eine italienische Trattoria
+es: Una trattoria italiana
+pt: Uma trattoria italiana
+fr: Une trattoria italienne
 @restaurants-0002 daily 1 asian
 pl: Bar z ramenem
 en: A ramen bar
+de: Eine Ramen-Bar
+es: Un bar de ramen
+pt: Um bar de ramen
+fr: Un bar à ramen
 @restaurants-0003 daily 1 cheap
 pl: Food trucki
 en: Food trucks
+de: Foodtrucks
+es: Food trucks
+pt: Food trucks
+fr: Des food trucks
 @restaurants-0004 daily 1 fancy
 pl: Kolacja degustacyjna
 en: A tasting-menu dinner
+de: Ein Abendessen mit Degustationsmenü
+es: Una cena con menú degustación
+pt: Um jantar com menu de degustação
+fr: Un dîner menu dégustation
 @restaurants-0005 daily 1 breakfast
 pl: Kawiarnia ze śniadaniami
 en: A brunch café
+de: Ein Brunch-Café
+es: Una cafetería de brunch
+pt: Um café de brunch
+fr: Un café brunch
 @restaurants-0006 daily 1 polish
 pl: Bar mleczny
 en: A traditional milk bar
+de: Eine traditionelle Milchbar
+es: Un comedor tradicional de comida casera
+pt: Uma tasca tradicional
+fr: Une cantine traditionnelle
 @restaurants-0007 daily 1 vegan
 pl: Wegańska knajpka
 en: A vegan spot
+de: Ein veganes Lokal
+es: Un sitio vegano
+pt: Um sítio vegano
+fr: Une adresse vegan
 @restaurants-0008 daily 1 bar
 pl: Bar z przekąskami i planszówkami
 en: A board-game bar with snacks
+de: Eine Spielebar mit Snacks
+es: Un bar de juegos de mesa con picoteo
+pt: Um bar de jogos de tabuleiro com petiscos
+fr: Un bar à jeux avec grignotage

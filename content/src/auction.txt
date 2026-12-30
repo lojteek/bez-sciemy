@@ -1,12 +1,28 @@
 @auction-0001 intimacy 1
 pl: Ile minut masażu stóp oferujesz?
 en: How many minutes of foot massage do you offer?
+de: Wie viele Minuten Fußmassage bietest du?
+es: ¿Cuántos minutos de masaje de pies ofreces?
+pt: Quantos minutos de massagem nos pés ofereces?
+fr: Combien de minutes de massage des pieds proposes-tu ?
 @auction-0002 daily 1
 pl: Przez ile dni przejmujesz zmywanie?
 en: For how many days will you take over the dishes?
+de: Wie viele Tage übernimmst du den Abwasch?
+es: ¿Durante cuántos días te encargas de los platos?
+pt: Durante quantos dias ficas com a loiça?
+fr: Pendant combien de jours prends-tu la vaisselle ?
 @auction-0003 humor 1
 pl: Ile komplementów powiesz dziś bez powtórzeń?
 en: How many compliments can you give today without repeating?
+de: Wie viele Komplimente schaffst du heute ohne Wiederholung?
+es: ¿Cuántos cumplidos puedes hacer hoy sin repetir?
+pt: Quantos elogios consegues fazer hoje sem repetir?
+fr: Combien de compliments peux-tu faire aujourd'hui sans te répéter ?
 @auction-0004 daily 1
 pl: Ile śniadań do łóżka obiecujesz w tym miesiącu?
 en: How many breakfasts in bed do you promise this month?
+de: Wie viele Frühstücke im Bett versprichst du diesen Monat?
+es: ¿Cuántos desayunos en la cama prometes este mes?
+pt: Quantos pequenos-almoços na cama prometes este mês?
+fr: Combien de petits-déjeuners au lit promets-tu ce mois-ci ?

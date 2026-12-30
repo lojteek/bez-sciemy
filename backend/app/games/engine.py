@@ -404,6 +404,8 @@ async def skip(db: AsyncSession, s: GameSession, uid: uuid.UUID, members: list[u
 
 async def next_round(db: AsyncSession, s: GameSession, idx: int, premium: bool) -> None:
     """Przejście dalej. idx = numer rundy, z której przechodzimy (idempotentnie: podwójne kliknięcie nic nie psuje)."""
+    if s.status == "finished" and idx == s.current:
+        return  # druga osoba kliknęła „dalej” na ostatniej rundzie równocześnie — sesja już zakończona
     if s.status != "active":
         raise GameError("session_not_active")
     if idx != s.current:

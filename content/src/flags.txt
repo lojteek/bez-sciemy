@@ -1,36 +1,84 @@
 @flags-0001 trust 1
 pl: Partner czyta twoje wiadomości bez pytania.
 en: Your partner reads your messages without asking.
+de: Dein Schatz liest deine Nachrichten, ohne zu fragen.
+es: Tu pareja lee tus mensajes sin preguntar.
+pt: A tua cara-metade lê as tuas mensagens sem perguntar.
+fr: Ta moitié lit tes messages sans demander.
 @flags-0002 daily 1
 pl: Ktoś zawsze robi ci herbatę, gdy wracasz bez sił.
 en: Someone always makes you tea when you get home tired.
+de: Jemand macht dir immer Tee, wenn du erschöpft heimkommst.
+es: Alguien siempre te prepara un té cuando llegas sin fuerzas.
+pt: Alguém te faz sempre um chá quando chegas a casa sem forças.
+fr: Quelqu'un te prépare toujours un thé quand tu rentres sans énergie.
 @flags-0003 conflict 2
 pl: Po kłótni ktoś znika na cały dzień bez słowa.
 en: After a fight someone disappears for a whole day without a word.
+de: Nach einem Streit verschwindet jemand einen ganzen Tag ohne ein Wort.
+es: Después de una discusión alguien desaparece un día entero sin decir nada.
+pt: Depois de uma discussão alguém desaparece um dia inteiro sem dizer nada.
+fr: Après une dispute, quelqu'un disparaît une journée entière sans un mot.
 @flags-0004 humor 1
 pl: Ktoś ma 47 otwartych kart w przeglądarce i każda jest „potrzebna”.
 en: Someone has 47 browser tabs open and every one is "needed".
+de: Jemand hat 47 Browser-Tabs offen und jeder ist „nötig“.
+es: Alguien tiene 47 pestañas abiertas y todas son «necesarias».
+pt: Alguém tem 47 separadores abertos e todos são «precisos».
+fr: Quelqu'un a 47 onglets ouverts et chacun est « indispensable ».
 @flags-0005 family 1
 pl: Ktoś dzwoni do mamy codziennie.
 en: Someone calls their mum every day.
+de: Jemand ruft jeden Tag die Mutter an.
+es: Alguien llama a su madre todos los días.
+pt: Alguém liga à mãe todos os dias.
+fr: Quelqu'un appelle sa mère tous les jours.
 @flags-0006 money 1
 pl: Ktoś dzieli rachunek co do grosza na pierwszej randce.
 en: Someone splits the bill to the cent on a first date.
+de: Jemand teilt beim ersten Date die Rechnung auf den Cent genau.
+es: Alguien divide la cuenta al céntimo en la primera cita.
+pt: Alguém divide a conta ao cêntimo no primeiro encontro.
+fr: Quelqu'un partage l'addition au centime près au premier rendez-vous.
 @flags-0007 jealousy 2
 pl: Ktoś pyta, z kim piszesz, za każdym razem, gdy bierzesz telefon.
 en: Someone asks who you're texting every time you pick up your phone.
+de: Jemand fragt jedes Mal, wem du schreibst, wenn du zum Handy greifst.
+es: Alguien te pregunta con quién hablas cada vez que coges el móvil.
+pt: Alguém pergunta com quem estás a falar sempre que pegas no telemóvel.
+fr: Quelqu'un demande à qui tu écris chaque fois que tu prends ton téléphone.
 @flags-0008 deep 1
 pl: Ktoś pamięta drobiazgi z waszej rozmowy sprzed miesiąca.
 en: Someone remembers small things you mentioned a month ago.
+de: Jemand erinnert sich an Kleinigkeiten, die du vor einem Monat erwähnt hast.
+es: Alguien recuerda detalles que mencionaste hace un mes.
+pt: Alguém se lembra de pequenas coisas que disseste há um mês.
+fr: Quelqu'un se souvient de petites choses que tu as dites il y a un mois.
 @flags-0009 daily 1
 pl: Ktoś nigdy nie odkłada telefonu przy wspólnym obiedzie.
 en: Someone never puts their phone down at dinner together.
+de: Jemand legt beim gemeinsamen Essen nie das Handy weg.
+es: Alguien nunca suelta el móvil durante la cena en pareja.
+pt: Alguém nunca larga o telemóvel ao jantar a dois.
+fr: Quelqu'un ne lâche jamais son téléphone pendant le dîner à deux.
 @flags-0010 boundaries 2
 pl: Ktoś mówi „nie” bez tłumaczenia się i bez wyrzutów.
 en: Someone says no without over-explaining or guilt-tripping.
+de: Jemand sagt Nein, ohne sich lange zu rechtfertigen oder Schuldgefühle zu machen.
+es: Alguien dice que no sin justificarse de más ni hacerte sentir culpa.
+pt: Alguém diz que não sem se justificar demasiado nem fazer chantagem emocional.
+fr: Quelqu'un dit non sans trop se justifier ni culpabiliser l'autre.
 @flags-0011 humor 1
 pl: Ktoś wkłada ketchup do lodówki, a ktoś do szafki.
 en: One person keeps ketchup in the fridge, the other in the cupboard.
+de: Einer bewahrt Ketchup im Kühlschrank auf, der andere im Schrank.
+es: Una persona guarda el kétchup en la nevera y la otra en el armario.
+pt: Uma pessoa guarda o ketchup no frigorífico e a outra no armário.
+fr: L'un garde le ketchup au frigo, l'autre dans le placard.
 @flags-0012 trust 1
 pl: Ktoś przyznaje się do błędu bez wymówek.
 en: Someone owns their mistake without excuses.
+de: Jemand steht ohne Ausreden zu den eigenen Fehlern.
+es: Alguien reconoce sus errores sin excusas.
+pt: Alguém assume os próprios erros sem desculpas.
+fr: Quelqu'un reconnaît ses erreurs sans se chercher d'excuses.

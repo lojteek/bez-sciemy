@@ -43,9 +43,9 @@ fr: Si je pouvais partir demain, je choisirais… :: La montagne / La mer / Une 
 pl: Przy zmęczeniu najlepiej działa na mnie… :: Drzemka / Jedzenie / Cisza / Rozmowa || Jak możecie to sobie ułatwiać?
 en: When I'm tired, what works best is… :: A nap / Food / Quiet / A chat || How can you make that easier for each other?
 de: Wenn ich müde bin, hilft am besten … :: Ein Nickerchen / Essen / Ruhe / Ein Gespräch || Wie könnt ihr das einander leichter machen?
-es: Cuando estoy cansado, lo que mejor funciona es… :: Una siesta / Comer / Silencio / Charlar || ¿Cómo podéis facilitároslo?
-pt: Quando estou cansado, o que resulta melhor é… :: Uma sesta / Comer / Silêncio / Conversar || Como podem facilitar isso um ao outro?
-fr: Quand je suis fatigué, ce qui marche le mieux, c'est… :: Une sieste / Manger / Le calme / Discuter || Comment vous faciliter ça mutuellement ?
+es: Cuando me falta energía, lo que mejor funciona es… :: Una siesta / Comer / Silencio / Charlar || ¿Cómo podéis facilitároslo?
+pt: Quando me falta energia, o que resulta melhor é… :: Uma sesta / Comer / Silêncio / Conversar || Como podem facilitar isso um ao outro?
+fr: Quand je manque d'énergie, ce qui marche le mieux, c'est… :: Une sieste / Manger / Le calme / Discuter || Comment vous faciliter ça mutuellement ?
 
 @knowme-0007 money 2
 pl: Nagle 1000 zł ekstra na koncie? Wtedy… :: Odkładam / Wydaję na podróż / Kupuję coś wymarzonego / Dzielę po trochu na wszystko || Na co odłożylibyście razem?
@@ -59,8 +59,8 @@ fr: Si je touchais soudain 1 000 €, je… :: Les mettrais de côté / Partirai
 pl: Najlepsza część naszej pierwszej randki to… :: Rozmowa / Miejsce / Pożegnanie / Moment, gdy stres odpuścił || Opowiedzcie ją sobie z dwóch stron.
 en: The best part of our first date was… :: The conversation / The place / Saying goodbye / The moment I stopped being nervous || Tell it from both sides.
 de: Das Beste an unserem ersten Date war … :: Das Gespräch / Der Ort / Der Abschied / Der Moment, als die Nervosität wegging || Erzählt es aus beiden Perspektiven.
-es: Lo mejor de nuestra primera cita fue… :: La conversación / El sitio / La despedida / Cuando dejé de estar nervioso || Contadla desde los dos lados.
-pt: A melhor parte do nosso primeiro encontro foi… :: A conversa / O sítio / A despedida / O momento em que deixei de estar nervoso || Contem-no dos dois lados.
+es: Lo mejor de nuestra primera cita fue… :: La conversación / El sitio / La despedida / Cuando se me pasaron los nervios || Contadla desde los dos lados.
+pt: A melhor parte do nosso primeiro encontro foi… :: A conversa / O sítio / A despedida / O momento em que os nervos passaram || Contem-no dos dois lados.
 fr: Le meilleur moment de notre premier rendez-vous, c'était… :: La conversation / L'endroit / L'au revoir / Le moment où j'ai arrêté de stresser || Racontez-le chacun de votre côté.
 
 @knowme-0009 daily 1
@@ -139,9 +139,9 @@ fr: Mon plaisir coupable, c'est… :: Les sucreries à minuit / La télé-réali
 pl: Najbardziej potrzebuję przestrzeni, gdy… :: Mam stres / Brakuje mi energii / Wracam z pracy / Czuję złość || Jak dać sobie tę przestrzeń bez urazy?
 en: I need space most when… :: I'm stressed / I'm tired / I've just got back from work / I'm angry || How can you give that space without hurt?
 de: Raum brauche ich am meisten, wenn … :: Ich gestresst bin / Ich müde bin / Ich gerade von der Arbeit komme / Ich wütend bin || Wie könnt ihr euch den Raum geben, ohne dass es kränkt?
-es: Necesito espacio sobre todo cuando… :: Estoy estresado / Estoy cansado / Acabo de volver del trabajo / Estoy enfadado || ¿Cómo daros ese espacio sin que duela?
-pt: Preciso mais de espaço quando… :: Estou stressado / Estou cansado / Acabei de chegar do trabalho / Estou zangado || Como dar esse espaço sem magoar?
-fr: J'ai le plus besoin d'espace quand… :: Je suis stressé / Je suis fatigué / Je rentre du travail / Je suis en colère || Comment se donner cet espace sans se blesser ?
+es: Necesito espacio sobre todo cuando… :: Tengo estrés / Me falta energía / Acabo de volver del trabajo / Algo me ha molestado || ¿Cómo daros ese espacio sin que duela?
+pt: Preciso mais de espaço quando… :: Estou com stress / Estou sem energia / Acabei de chegar do trabalho / Algo me irritou || Como dar esse espaço sem magoar?
+fr: J'ai le plus besoin d'espace quand… :: J'ai du stress / Je manque d'énergie / Je rentre du travail / La colère monte || Comment se donner cet espace sans se blesser ?
 
 @knowme-0019 start 1
 pl: Pierwsze, co zwróciło twoją uwagę we mnie, to… :: Uśmiech / Oczy / Głos / Poczucie humoru || Przyznajcie się, co było naprawdę.

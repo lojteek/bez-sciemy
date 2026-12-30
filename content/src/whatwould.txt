@@ -1,24 +1,56 @@
 @whatwould-0001 trust 2
 pl: Partner zapomina o ważnej dla ciebie dacie. Co robisz? :: Mówię wprost, że mi przykro / Udaję, że nic się nie stało / Żartuję i odpuszczam / Przypominam z wyprzedzeniem następnym razem || Co by wam najbardziej pomogło?
 en: Your partner forgets a date that matters to you. What do you do? :: Say directly that it hurt / Pretend nothing happened / Joke and let it go / Remind them ahead next time || What would help you most?
+de: Dein Schatz vergisst ein Datum, das dir wichtig ist. Was tust du? :: Direkt sagen, dass es wehgetan hat / So tun, als wäre nichts / Einen Witz machen und es loslassen / Nächstes Mal vorher erinnern || Was würde dir am meisten helfen?
+es: Tu pareja olvida una fecha importante para ti. ¿Qué haces? :: Digo claramente que me dolió / Hago como si nada / Bromeo y lo dejo pasar / La próxima vez lo recuerdo antes || ¿Qué te ayudaría más?
+pt: A tua cara-metade esquece uma data importante para ti. O que fazes? :: Digo diretamente que me magoou / Finjo que não foi nada / Faço uma piada e deixo passar / Para a próxima lembro antes || O que te ajudaria mais?
+fr: Ta moitié oublie une date qui compte pour toi. Que fais-tu ? :: Je dis franchement que ça m'a fait de la peine / Je fais comme si de rien n'était / Je plaisante et je laisse couler / Je préviens à l'avance la prochaine fois || Qu'est-ce qui t'aiderait le plus ?
 @whatwould-0002 humor 1
 pl: Na imprezie ktoś myli cię z celebrytą. Co robisz? :: Wchodzę w rolę / Prostuję od razu / Rozdaję autografy / Uciekam || Która wersja jest najbardziej w twoim stylu?
 en: At a party someone mistakes you for a celebrity. What do you do? :: Play along / Correct them right away / Sign autographs / Run || Which is most your style?
+de: Auf einer Party hält dich jemand für einen Promi. Was tust du? :: Mitspielen / Sofort richtigstellen / Autogramme geben / Weglaufen || Was passt am meisten zu dir?
+es: En una fiesta alguien te confunde con una celebridad. ¿Qué haces? :: Le sigo el juego / Lo aclaro enseguida / Firmo autógrafos / Salgo corriendo || ¿Qué va más contigo?
+pt: Numa festa alguém te confunde com uma celebridade. O que fazes? :: Entro no jogo / Corrijo logo / Dou autógrafos / Fujo || O que tem mais a ver contigo?
+fr: À une fête, quelqu'un te prend pour une célébrité. Que fais-tu ? :: Je joue le jeu / Je corrige tout de suite / Je signe des autographes / Je file || Qu'est-ce qui te ressemble le plus ?
 @whatwould-0003 money 2
 pl: Znajdujesz 200 zł na chodniku. Co robisz? :: Szukam właściciela / Oddaję na cel charytatywny / Zostawiam / Kolacja we dwoje || Co byście naprawdę zrobili?
 en: You find 50 on the pavement. What do you do? :: Look for the owner / Give it to charity / Leave it / Dinner for two || What would you really do?
+de: Du findest 50 auf dem Gehweg. Was tust du? :: Den Besitzer suchen / Spenden / Liegen lassen / Abendessen zu zweit || Was würdest du wirklich tun?
+es: Encuentras 50 en la acera. ¿Qué haces? :: Busco a quien lo perdió / Lo dono / Lo dejo ahí / Cena para dos || ¿Qué harías de verdad?
+pt: Encontras 50 no passeio. O que fazes? :: Procuro quem perdeu / Dou a uma instituição / Deixo ficar / Jantar a dois || O que farias mesmo?
+fr: Tu trouves 50 sur le trottoir. Que fais-tu ? :: Je cherche à qui c'est / Je les donne à une association / Je les laisse / Dîner à deux || Que ferais-tu vraiment ?
 @whatwould-0004 family 2
 pl: Rodzina krytykuje twojego partnera przy stole. Co robisz? :: Staję w jego obronie od razu / Rozmawiam z rodziną później / Zmieniam temat / Pytam partnera, czego potrzebuje || Jak chcielibyście się wspierać?
 en: Family criticises your partner at the table. What do you do? :: Defend them right away / Talk to the family later / Change the subject / Ask my partner what they need || How would you like to back each other up?
+de: Die Familie kritisiert deinen Schatz am Tisch. Was tust du? :: Sofort verteidigen / Später mit der Familie reden / Das Thema wechseln / Fragen, was mein Schatz braucht || Wie wollt ihr einander den Rücken stärken?
+es: La familia critica a tu pareja en la mesa. ¿Qué haces? :: Defiendo a mi pareja enseguida / Hablo con la familia después / Cambio de tema / Pregunto a mi pareja qué necesita || ¿Cómo queréis apoyaros?
+pt: A família critica a tua cara-metade à mesa. O que fazes? :: Defendo logo / Falo com a família depois / Mudo de assunto / Pergunto à minha cara-metade do que precisa || Como querem apoiar-se?
+fr: La famille critique ta moitié à table. Que fais-tu ? :: Je prends sa défense tout de suite / J'en parle à la famille plus tard / Je change de sujet / Je demande à ma moitié ce dont elle a besoin || Comment voulez-vous vous soutenir ?
 @whatwould-0005 daily 1
 pl: Jest piątek, oboje padnięci, a obiecaliście znajomym wyjście. Co robisz? :: Idziemy na godzinę / Odwołujemy / Zapraszamy ich do nas / Idzie jedno z nas
 en: It's Friday, you're both exhausted and you promised friends a night out. What do you do? :: Go for an hour / Cancel / Invite them over / One of us goes
+de: Es ist Freitag, ihr seid beide erschöpft und habt Freunden einen Abend versprochen. Was tut ihr? :: Für eine Stunde hingehen / Absagen / Sie zu uns einladen / Einer von uns geht
+es: Es viernes, no os quedan fuerzas y habéis prometido salir con amistades. ¿Qué hacéis? :: Vamos una hora / Cancelamos / Les invitamos a casa / Va solo una persona
+pt: É sexta-feira, estão sem forças e prometeram sair com amigos. O que fazem? :: Vamos uma hora / Cancelamos / Convidamo-los cá para casa / Vai só uma pessoa
+fr: C'est vendredi, vous n'avez plus d'énergie et vous avez promis une soirée à des amis. Que faites-vous ? :: On y va une heure / On annule / On les invite chez nous / Une seule personne y va
 @whatwould-0006 jealousy 2
 pl: Ktoś bardzo flirtuje z twoim partnerem na imprezie. Co robisz? :: Podchodzę i dołączam do rozmowy / Mówię o tym później / Ufam i nie reaguję / Robię żart || Co jest dla was w porządku?
 en: Someone is flirting hard with your partner at a party. What do you do? :: Walk over and join in / Bring it up later / Trust them and do nothing / Make a joke of it || What feels okay for you both?
+de: Auf einer Party flirtet jemand heftig mit deinem Schatz. Was tust du? :: Hingehen und mitmachen / Es später ansprechen / Vertrauen und nichts tun / Einen Witz daraus machen || Was fühlt sich für euch beide okay an?
+es: En una fiesta alguien coquetea mucho con tu pareja. ¿Qué haces? :: Me acerco y me uno / Lo hablo después / Confío y no hago nada / Lo tomo a broma || ¿Qué os parece bien a ambas partes?
+pt: Numa festa alguém está a namoriscar muito com a tua cara-metade. O que fazes? :: Aproximo-me e junto-me / Falo disso depois / Confio e não faço nada / Levo na brincadeira || O que parece bem a ambas as partes?
+fr: À une fête, quelqu'un drague ouvertement ta moitié. Que fais-tu ? :: Je m'approche et je me joins à la conversation / J'en parle plus tard / Je fais confiance et je ne fais rien / J'en plaisante || Qu'est-ce qui vous va à vous deux ?
 @whatwould-0007 dreams 1
 pl: Dostajesz propozycję pracy marzeń w innym kraju. Co robisz? :: Od razu pytam partnera / Najpierw sprawdzam szczegóły / Odmawiam / Proponuję wyjazd razem || Jak podjęlibyście taką decyzję?
 en: You get a dream job offer abroad. What do you do? :: Ask my partner right away / Check the details first / Turn it down / Suggest we go together || How would you make that call together?
+de: Du bekommst ein Traumjobangebot im Ausland. Was tust du? :: Sofort meinen Schatz fragen / Erst die Details prüfen / Absagen / Vorschlagen, gemeinsam zu gehen || Wie würdet ihr das zusammen entscheiden?
+es: Te ofrecen el trabajo de tus sueños en el extranjero. ¿Qué haces? :: Lo hablo enseguida con mi pareja / Primero miro los detalles / Lo rechazo / Propongo irnos en pareja || ¿Cómo tomaríais esa decisión?
+pt: Recebes uma proposta de emprego de sonho no estrangeiro. O que fazes? :: Falo logo com a minha cara-metade / Vejo primeiro os detalhes / Recuso / Proponho irmos a dois || Como tomariam essa decisão em conjunto?
+fr: On te propose le job de tes rêves à l'étranger. Que fais-tu ? :: J'en parle tout de suite à ma moitié / Je regarde d'abord les détails / Je refuse / Je propose qu'on parte à deux || Comment prendriez-vous cette décision ensemble ?
 @whatwould-0008 humor 1
 pl: Gotujesz dla partnera i wszystko się przypala. Co robisz? :: Podaję z dumą / Zamawiam pizzę / Robię kanapki / Ogłaszam piknik na podłodze
 en: You're cooking for your partner and everything burns. What do you do? :: Serve it proudly / Order pizza / Make sandwiches / Announce a floor picnic
+de: Du kochst für deinen Schatz und alles brennt an. Was tust du? :: Stolz servieren / Pizza bestellen / Sandwiches machen / Ein Bodenpicknick ausrufen
+es: Cocinas para tu pareja y se quema todo. ¿Qué haces? :: Lo sirvo con orgullo / Pido pizza / Hago bocadillos / Anuncio un pícnic en el suelo
+pt: Estás a cozinhar para a tua cara-metade e queima-se tudo. O que fazes? :: Sirvo com orgulho / Peço piza / Faço sandes / Anuncio um piquenique no chão
+fr: Tu cuisines pour ta moitié et tout brûle. Que fais-tu ? :: Je sers fièrement / Je commande une pizza / Je fais des sandwichs / J'annonce un pique-nique par terre

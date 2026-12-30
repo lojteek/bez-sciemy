@@ -1,18 +1,42 @@
 @ranking-0001 daily 1
 pl: Ułóż od najważniejszego: co sprawia, że dzień jest dobry? :: Sen / Jedzenie / Czas razem / Ruch / Spokój w pracy
 en: Rank from most important: what makes a day good? :: Sleep / Food / Time together / Exercise / A calm day at work
+de: Ordne nach Wichtigkeit: Was macht einen guten Tag aus? :: Schlaf / Essen / Zeit zu zweit / Bewegung / Ein ruhiger Arbeitstag
+es: Ordena de más a menos importante: ¿qué hace bueno un día? :: Dormir / Comer / Tiempo en pareja / Ejercicio / Un día tranquilo en el trabajo
+pt: Ordena do mais importante: o que faz um bom dia? :: Sono / Comida / Tempo a dois / Exercício / Um dia calmo no trabalho
+fr: Classe par importance : qu'est-ce qui fait une bonne journée ? :: Le sommeil / La nourriture / Du temps à deux / Le sport / Une journée calme au travail
 @ranking-0002 future 1
 pl: Ułóż od najważniejszego plany na najbliższe lata :: Podróże / Mieszkanie / Kariera / Zdrowie / Rodzina
 en: Rank your plans for the next few years :: Travel / A home / Career / Health / Family
+de: Ordne eure Pläne für die nächsten Jahre :: Reisen / Ein Zuhause / Karriere / Gesundheit / Familie
+es: Ordena vuestros planes para los próximos años :: Viajar / Una casa / Carrera / Salud / Familia
+pt: Ordena os vossos planos para os próximos anos :: Viajar / Uma casa / Carreira / Saúde / Família
+fr: Classez vos projets pour les prochaines années :: Voyager / Un logement / La carrière / La santé / La famille
 @ranking-0003 humor 1
 pl: Ułóż od najgorszego zachowania w kinie :: Rozmowy / Telefon / Szeleszczenie / Kopanie w fotel
 en: Rank the worst cinema behaviour :: Talking / Phones / Rustling / Kicking the seat
+de: Ordne das schlimmste Verhalten im Kino :: Reden / Handys / Rascheln / Gegen den Sitz treten
+es: Ordena el peor comportamiento en el cine :: Hablar / Móviles / Hacer ruido con envoltorios / Dar patadas al asiento
+pt: Ordena o pior comportamento no cinema :: Falar / Telemóveis / Barulho de embalagens / Dar pontapés na cadeira
+fr: Classe les pires comportements au cinéma :: Parler / Les téléphones / Froisser des emballages / Taper dans le siège
 @ranking-0004 intimacy 2
 pl: Ułóż od najmilszego sposoby okazywania miłości :: Słowa / Dotyk / Prezenty / Pomoc / Wspólny czas
 en: Rank the sweetest ways to show love :: Words / Touch / Gifts / Help / Time together
+de: Ordne die süßesten Arten, Liebe zu zeigen :: Worte / Berührung / Geschenke / Hilfe / Gemeinsame Zeit
+es: Ordena las formas más bonitas de mostrar amor :: Palabras / Contacto / Regalos / Ayuda / Tiempo en pareja
+pt: Ordena as formas mais doces de mostrar amor :: Palavras / Toque / Prendas / Ajuda / Tempo a dois
+fr: Classe les plus jolies façons de montrer son amour :: Les mots / Le toucher / Les cadeaux / L'aide / Le temps ensemble
 @ranking-0005 dreams 1
 pl: Ułóż od najbardziej kuszącego :: Safari / Zorza polarna / Rejs po Morzu Śródziemnym / Road trip po USA
 en: Rank from most tempting :: Safari / Northern lights / A Mediterranean cruise / A US road trip
+de: Ordne nach Verlockung :: Safari / Polarlichter / Mittelmeer-Kreuzfahrt / Roadtrip durch die USA
+es: Ordena de más a menos tentador :: Safari / Auroras boreales / Crucero por el Mediterráneo / Viaje por carretera en EE. UU.
+pt: Ordena do mais tentador :: Safari / Auroras boreais / Cruzeiro no Mediterrâneo / Road trip nos EUA
+fr: Classe du plus tentant :: Safari / Aurores boréales / Croisière en Méditerranée / Road trip aux États-Unis
 @ranking-0006 money 1
 pl: Ułóż od tego, na co najchętniej wydajecie :: Jedzenie na mieście / Podróże / Ubrania / Technologia / Hobby
 en: Rank what you most like spending on :: Eating out / Travel / Clothes / Tech / Hobbies
+de: Ordne, wofür du am liebsten Geld ausgibst :: Essen gehen / Reisen / Kleidung / Technik / Hobbys
+es: Ordena en qué te gusta más gastar :: Comer fuera / Viajar / Ropa / Tecnología / Aficiones
+pt: Ordena em que mais gostas de gastar :: Comer fora / Viagens / Roupa / Tecnologia / Passatempos
+fr: Classe ce pour quoi tu aimes le plus dépenser :: Les restos / Les voyages / Les vêtements / La tech / Les loisirs

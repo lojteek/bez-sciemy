@@ -2,24 +2,56 @@
 @desire-0001 intimacy 2
 pl: Wspólna kąpiel przy świecach
 en: A candlelit bath together
+de: Ein gemeinsames Bad bei Kerzenlicht
+es: Un baño a dos a la luz de las velas
+pt: Um banho a dois à luz das velas
+fr: Un bain à deux aux chandelles
 @desire-0002 intimacy 2
 pl: Masaż całego ciała z olejkiem
 en: A full-body massage with oil
+de: Eine Ganzkörpermassage mit Öl
+es: Un masaje de cuerpo entero con aceite
+pt: Uma massagem de corpo inteiro com óleo
+fr: Un massage du corps entier à l'huile
 @desire-0003 intimacy 2
 pl: Wieczór bez telefonów, tylko my
 en: An evening with no phones, just us
+de: Ein Abend ohne Handys, nur wir
+es: Una noche sin móviles, solo para la pareja
+pt: Uma noite sem telemóveis, só a dois
+fr: Une soirée sans téléphones, juste nous
 @desire-0004 intimacy 3
 pl: Weekend w hotelu bez planu
 en: A hotel weekend with no plans
+de: Ein Hotelwochenende ohne Pläne
+es: Un fin de semana de hotel sin planes
+pt: Um fim de semana num hotel sem planos
+fr: Un week-end à l'hôtel sans programme
 @desire-0005 intimacy 3
 pl: Nowa bielizna jako niespodzianka
 en: New lingerie or underwear as a surprise
+de: Neue Unterwäsche als Überraschung
+es: Ropa interior nueva como sorpresa
+pt: Roupa interior nova como surpresa
+fr: De nouveaux sous-vêtements en surprise
 @desire-0006 intimacy 2
 pl: Taniec przytulany w kuchni
 en: A slow dance in the kitchen
+de: Ein langsamer Tanz in der Küche
+es: Un baile lento en la cocina
+pt: Uma dança lenta na cozinha
+fr: Un slow dans la cuisine
 @desire-0007 intimacy 3
 pl: Opaska na oczy
 en: A blindfold
+de: Eine Augenbinde
+es: Una venda en los ojos
+pt: Uma venda nos olhos
+fr: Un bandeau sur les yeux
 @desire-0008 intimacy 2
 pl: Długie całowanie bez pośpiechu
 en: Long, unhurried kissing
+de: Langes, ruhiges Küssen
+es: Besos largos y sin prisa
+pt: Beijos longos e sem pressa
+fr: De longs baisers, sans se presser

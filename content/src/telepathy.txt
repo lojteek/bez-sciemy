@@ -1,30 +1,70 @@
 @telepathy-0001 daily 1
 pl: Morze
 en: Sea
+de: Meer
+es: Mar
+pt: Mar
+fr: Mer
 @telepathy-0002 daily 1
 pl: Niedziela
 en: Sunday
+de: Sonntag
+es: Domingo
+pt: Domingo
+fr: Dimanche
 @telepathy-0003 memories 1
 pl: Pierwsza randka
 en: First date
+de: Erstes Date
+es: Primera cita
+pt: Primeiro encontro
+fr: Premier rendez-vous
 @telepathy-0004 daily 1
 pl: Śniadanie
 en: Breakfast
+de: Frühstück
+es: Desayuno
+pt: Pequeno-almoço
+fr: Petit-déjeuner
 @telepathy-0005 dreams 1
 pl: Wakacje
 en: Holiday
+de: Urlaub
+es: Vacaciones
+pt: Férias
+fr: Vacances
 @telepathy-0006 daily 1
 pl: Zima
 en: Winter
+de: Winter
+es: Invierno
+pt: Inverno
+fr: Hiver
 @telepathy-0007 humor 1
 pl: Kot
 en: Cat
+de: Katze
+es: Gato
+pt: Gato
+fr: Chat
 @telepathy-0008 intimacy 1
 pl: Pocałunek
 en: Kiss
+de: Kuss
+es: Beso
+pt: Beijo
+fr: Bisou
 @telepathy-0009 daily 1
 pl: Kolor
 en: Colour
+de: Farbe
+es: Color
+pt: Cor
+fr: Couleur
 @telepathy-0010 daily 1
 pl: Owoc
 en: Fruit
+de: Obst
+es: Fruta
+pt: Fruta
+fr: Fruit

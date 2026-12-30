@@ -1,36 +1,84 @@
 @compat-0001 daily 1
 pl: Idealna niedziela :: W łóżku / Na wycieczce / Na mieście / Z rodziną
 en: The ideal Sunday :: In bed / On a day trip / Out in town / With family
+de: Der ideale Sonntag :: Im Bett / Auf einem Ausflug / In der Stadt / Mit der Familie
+es: El domingo ideal :: En la cama / De excursión / Por la ciudad / Con la familia
+pt: O domingo ideal :: Na cama / Num passeio / Pela cidade / Com a família
+fr: Le dimanche idéal :: Au lit / En excursion / En ville / En famille
 @compat-0002 money 1
 pl: Wspólne pieniądze to przede wszystkim… :: Bezpieczeństwo / Wolność / Przyjemności / Plany na przyszłość
 en: Shared money is mostly about… :: Security / Freedom / Treats / Future plans
+de: Gemeinsames Geld bedeutet vor allem… :: Sicherheit / Freiheit / Genuss / Zukunftspläne
+es: El dinero compartido es sobre todo… :: Seguridad / Libertad / Caprichos / Planes de futuro
+pt: O dinheiro em comum é sobretudo… :: Segurança / Liberdade / Mimos / Planos para o futuro
+fr: L'argent commun, c'est surtout… :: La sécurité / La liberté / Les plaisirs / Les projets d'avenir
 @compat-0003 future 1
 pl: Liczba zwierząt w przyszłym domu :: Zero / Jedno / Dwa / Mini zoo
 en: Number of pets in our future home :: Zero / One / Two / A mini zoo
+de: Anzahl der Haustiere im künftigen Zuhause :: Keins / Eins / Zwei / Ein Mini-Zoo
+es: Número de mascotas en nuestra futura casa :: Ninguna / Una / Dos / Un mini zoo
+pt: Número de animais na nossa futura casa :: Nenhum / Um / Dois / Um mini zoo
+fr: Nombre d'animaux dans notre futur foyer :: Zéro / Un / Deux / Un mini-zoo
 @compat-0004 daily 1
 pl: Temperatura w sypialni :: Chłodno / Średnio / Ciepło
 en: Bedroom temperature :: Cool / Medium / Warm
+de: Temperatur im Schlafzimmer :: Kühl / Mittel / Warm
+es: Temperatura del dormitorio :: Fresca / Media / Cálida
+pt: Temperatura do quarto :: Fresca / Média / Quente
+fr: Température de la chambre :: Fraîche / Moyenne / Chaude
 @compat-0005 humor 1
 pl: Najlepszy gatunek filmu na wspólny wieczór :: Komedia / Horror / Romans / Dokument
 en: Best film genre for a night in :: Comedy / Horror / Romance / Documentary
+de: Bestes Filmgenre für einen Abend zu Hause :: Komödie / Horror / Romanze / Doku
+es: Mejor género para una noche en casa :: Comedia / Terror / Romántica / Documental
+pt: Melhor género para uma noite em casa :: Comédia / Terror / Romance / Documentário
+fr: Meilleur genre pour une soirée à la maison :: Comédie / Horreur / Romance / Documentaire
 @compat-0006 family 1
 pl: Jak często odwiedzamy rodzinę? :: Co tydzień / Co miesiąc / Na święta / Kiedy wyjdzie
 en: How often should we visit family? :: Weekly / Monthly / For holidays / Whenever it happens
+de: Wie oft sollten wir die Familie besuchen? :: Wöchentlich / Monatlich / An Feiertagen / Wenn es sich ergibt
+es: ¿Cada cuánto deberíamos visitar a la familia? :: Cada semana / Cada mes / En fiestas / Cuando surja
+pt: Com que frequência devíamos visitar a família? :: Todas as semanas / Todos os meses / Nas festas / Quando calhar
+fr: À quelle fréquence rendre visite à la famille ? :: Chaque semaine / Chaque mois / Pour les fêtes / Quand ça se présente
 @compat-0007 dreams 1
 pl: Wymarzony styl domu :: Minimalizm / Przytulny chaos / Industrialny / Boho z roślinami
 en: Dream home style :: Minimalist / Cosy chaos / Industrial / Boho with plants
+de: Stil des Traumhauses :: Minimalistisch / Gemütliches Chaos / Industrial / Boho mit Pflanzen
+es: Estilo de la casa soñada :: Minimalista / Caos acogedor / Industrial / Boho con plantas
+pt: Estilo da casa de sonho :: Minimalista / Caos acolhedor / Industrial / Boho com plantas
+fr: Style de la maison de rêve :: Minimaliste / Joyeux bazar / Industriel / Bohème avec des plantes
 @compat-0008 conflict 2
 pl: Najlepszy sposób na rozwiązanie sporu :: Rozmowa / List / Spacer razem / Przerwa i powrót
 en: Best way to settle a disagreement :: Talking / Writing a letter / A walk together / A break, then back to it
+de: Der beste Weg, einen Streit zu lösen :: Reden / Einen Brief schreiben / Ein gemeinsamer Spaziergang / Pause, dann zurück zum Thema
+es: La mejor forma de resolver un desacuerdo :: Hablar / Escribir una carta / Un paseo a dos / Una pausa y luego retomarlo
+pt: A melhor forma de resolver um desacordo :: Conversar / Escrever uma carta / Um passeio a dois / Uma pausa e depois voltar ao assunto
+fr: La meilleure façon de régler un désaccord :: En parler / Écrire une lettre / Une balade ensemble / Une pause, puis on y revient
 @compat-0009 daily 1
 pl: Prezenty urodzinowe :: Niespodzianka / Lista życzeń / Przeżycie zamiast rzeczy
 en: Birthday presents :: A surprise / A wish list / An experience instead of a thing
+de: Geburtstagsgeschenke :: Eine Überraschung / Eine Wunschliste / Ein Erlebnis statt eines Dings
+es: Regalos de cumpleaños :: Una sorpresa / Una lista de deseos / Una experiencia en vez de un objeto
+pt: Prendas de aniversário :: Uma surpresa / Uma lista de desejos / Uma experiência em vez de um objeto
+fr: Cadeaux d'anniversaire :: Une surprise / Une liste d'envies / Une expérience plutôt qu'un objet
 @compat-0010 intimacy 2
 pl: Najlepszy moment na czułości :: Rano / W ciągu dnia / Wieczorem / Spontanicznie
 en: Best moment for affection :: Morning / During the day / Evening / Spontaneously
+de: Bester Moment für Zärtlichkeit :: Morgens / Tagsüber / Abends / Spontan
+es: El mejor momento para el cariño :: Por la mañana / Durante el día / Por la noche / Cuando surja
+pt: O melhor momento para carinho :: De manhã / Durante o dia / À noite / Espontaneamente
+fr: Le meilleur moment pour la tendresse :: Le matin / En journée / Le soir / Spontanément
 @compat-0011 daily 1
 pl: Porządek w domu :: Wszystko na swoim miejscu / Kontrolowany bałagan / Sprzątamy raz w tygodniu
 en: Tidiness at home :: Everything in its place / Controlled mess / Big clean once a week
+de: Ordnung zu Hause :: Alles an seinem Platz / Kontrolliertes Chaos / Einmal pro Woche groß aufräumen
+es: Orden en casa :: Cada cosa en su sitio / Desorden controlado / Limpieza a fondo una vez por semana
+pt: Arrumação em casa :: Tudo no lugar / Caos controlado / Grande limpeza uma vez por semana
+fr: Le rangement à la maison :: Chaque chose à sa place / Désordre maîtrisé / Grand ménage une fois par semaine
 @compat-0012 future 2
 pl: Gdzie za 10 lat? :: Tu, gdzie jesteśmy / Inne miasto / Inny kraj / Gdzie nas poniesie
 en: Where in 10 years? :: Right here / Another city / Another country / Wherever life takes us
+de: Wo in 10 Jahren? :: Genau hier / In einer anderen Stadt / In einem anderen Land / Wohin das Leben uns führt
+es: ¿Dónde dentro de 10 años? :: Aquí mismo / En otra ciudad / En otro país / Donde nos lleve la vida
+pt: Onde daqui a 10 anos? :: Aqui mesmo / Noutra cidade / Noutro país / Onde a vida nos levar
+fr: Où dans 10 ans ? :: Ici même / Dans une autre ville / Dans un autre pays / Là où la vie nous mène

@@ -1,12 +1,28 @@
 @twotruths-0001 memories 1
 pl: Temat: dzieciństwo
 en: Theme: childhood
+de: Thema: Kindheit
+es: Tema: infancia
+pt: Tema: infância
+fr: Thème : l'enfance
 @twotruths-0002 humor 1
 pl: Temat: najdziwniejsze wpadki
 en: Theme: strangest mishaps
+de: Thema: seltsamste Missgeschicke
+es: Tema: los percances más raros
+pt: Tema: os percalços mais estranhos
+fr: Thème : les mésaventures les plus bizarres
 @twotruths-0003 dreams 1
 pl: Temat: podróże
 en: Theme: travel
+de: Thema: Reisen
+es: Tema: viajes
+pt: Tema: viagens
+fr: Thème : les voyages
 @twotruths-0004 daily 1
 pl: Temat: jedzenie
 en: Theme: food
+de: Thema: Essen
+es: Tema: comida
+pt: Tema: comida
+fr: Thème : la nourriture

@@ -2,15 +2,35 @@
 @whoright-0001 daily 1
 pl: Ala chce zostawiać naczynia do rana, Bartek chce zmywać od razu. :: Ala — zmęczenie wieczorem jest ważniejsze / Bartek — rano lepiej mieć czystą kuchnię || A jak to wygląda u was?
 en: Alex wants to leave the dishes until morning, Sam wants them done now. :: Alex — evening tiredness matters more / Sam — a clean kitchen in the morning is better || And how is it for you?
+de: Alex will den Abwasch bis morgen stehen lassen, Sam will ihn sofort erledigen. :: Alex — die Müdigkeit am Abend zählt mehr / Sam — eine saubere Küche am Morgen ist besser || Und wie ist es bei euch?
+es: Alex quiere dejar los platos para mañana; Sam, fregarlos ya. :: Alex — el cansancio de la noche pesa más / Sam — una cocina limpia por la mañana es mejor || ¿Y cómo es en vuestro caso?
+pt: Alex quer deixar a loiça para amanhã; Sam quer lavá-la já. :: Alex — o cansaço da noite pesa mais / Sam — uma cozinha limpa de manhã é melhor || E convosco, como é?
+fr: Alex veut laisser la vaisselle jusqu'au matin, Sam veut la faire tout de suite. :: Alex — la fatigue du soir compte davantage / Sam — une cuisine propre le matin, c'est mieux || Et chez vous ?
 @whoright-0002 money 2
 pl: Kuba wydał wspólne oszczędności na drogi rower bez pytania. Ola jest zła. :: Kuba — to on najwięcej odłożył / Ola — wspólne pieniądze wymagają rozmowy || Jakie zasady chcecie mieć?
 en: Kai spent joint savings on a pricey bike without asking. Robin is upset. :: Kai — he saved the most / Robin — shared money needs a conversation || What rules do you want?
+de: Kai hat ohne zu fragen gemeinsame Ersparnisse für ein teures Fahrrad ausgegeben. Robin ist verärgert. :: Kai — hat am meisten gespart / Robin — gemeinsames Geld braucht ein Gespräch || Welche Regeln wollt ihr?
+es: Kai gastó los ahorros comunes en una bici cara sin preguntar. Robin lo lleva mal. :: Kai — es quien más ahorró / Robin — el dinero común necesita una conversación || ¿Qué reglas queréis?
+pt: Kai gastou as poupanças comuns numa bicicleta cara sem perguntar. Robin ficou com raiva. :: Kai — foi quem mais poupou / Robin — o dinheiro comum precisa de conversa || Que regras querem ter?
+fr: Kai a dépensé l'épargne commune dans un vélo cher sans demander. Robin le prend mal. :: Kai — c'est la personne qui a le plus épargné / Robin — l'argent commun mérite une discussion || Quelles règles voulez-vous ?
 @whoright-0003 family 2
 pl: Marta chce święta u swoich rodziców, Tomek chce u swoich. Trzeci rok z rzędu. :: Marta — jej rodzina jest dalej / Tomek — w zeszłym roku było u Marty || Jak dzielicie święta?
 en: Jordan wants the holidays with their parents, Casey with theirs. Third year in a row. :: Jordan — their family lives further away / Casey — last year was at Jordan's || How do you split holidays?
+de: Jordan möchte die Feiertage bei den eigenen Eltern verbringen, Casey bei den eigenen. Zum dritten Mal in Folge. :: Jordan — die Familie wohnt weiter weg / Casey — letztes Jahr war es bei Jordans Familie || Wie teilt ihr die Feiertage auf?
+es: Jordan quiere pasar las fiestas con su familia y Casey con la suya. Tercer año seguido. :: Jordan — su familia vive más lejos / Casey — el año pasado fue con la familia de Jordan || ¿Cómo repartís las fiestas?
+pt: Jordan quer passar as festas com a própria família e Casey com a sua. Terceiro ano seguido. :: Jordan — a família vive mais longe / Casey — no ano passado foi com a família de Jordan || Como dividem as festas?
+fr: Jordan veut passer les fêtes chez sa famille, Casey chez la sienne. Troisième année de suite. :: Jordan — sa famille habite plus loin / Casey — l'an dernier, c'était chez la famille de Jordan || Comment partagez-vous les fêtes ?
 @whoright-0004 jealousy 2
 pl: Igor lajkuje zdjęcia byłej. Zosia uważa, że to brak szacunku. :: Igor — to tylko lajk / Zosia — liczy się to, jak to odbiera partner || Gdzie jest wasza granica?
 en: Rowan likes their ex's photos. Taylor thinks it's disrespectful. :: Rowan — it's just a like / Taylor — what matters is how the partner feels || Where's your line?
+de: Rowan liked Fotos der Ex-Beziehung. Taylor findet das respektlos. :: Rowan — es ist nur ein Like / Taylor — wichtig ist, wie es sich für die andere Person anfühlt || Wo liegt eure Grenze?
+es: Rowan da «me gusta» a fotos de su ex. Taylor lo ve como una falta de respeto. :: Rowan — es solo un «me gusta» / Taylor — lo que importa es cómo se siente la otra persona || ¿Dónde está vuestro límite?
+pt: Rowan põe «gosto» em fotos de uma relação antiga. Taylor acha falta de respeito. :: Rowan — é só um «gosto» / Taylor — o que importa é como a outra pessoa se sente || Onde está o vosso limite?
+fr: Rowan like les photos d'une ancienne relation. Taylor trouve ça irrespectueux. :: Rowan — ce n'est qu'un like / Taylor — ce qui compte, c'est ce que ressent l'autre || Où est votre limite ?
 @whoright-0005 conflict 2
 pl: W trakcie kłótni Ewa wychodzi z pokoju. Paweł czuje się zostawiony. :: Ewa — potrzebuje przerwy, żeby się nie unieść / Paweł — wyjście bez słowa boli || Jak zrobić przerwę, która nie rani?
 en: Mid-argument, Eva leaves the room. Pat feels abandoned. :: Eva — needs a break to stay calm / Pat — walking out without a word hurts || How can a break not hurt?
+de: Mitten im Streit verlässt Eva den Raum. Pat fühlt sich im Stich gelassen. :: Eva — braucht eine Pause, um ruhig zu bleiben / Pat — wortlos zu gehen tut weh || Wie kann eine Pause nicht wehtun?
+es: En plena discusión, Eva sale de la habitación. Pat siente abandono. :: Eva — necesita una pausa para mantener la calma / Pat — irse sin decir nada duele || ¿Cómo puede una pausa no doler?
+pt: A meio de uma discussão, Eva sai da sala. Pat sente abandono. :: Eva — precisa de uma pausa para manter a calma / Pat — sair sem dizer nada magoa || Como pode uma pausa não magoar?
+fr: En pleine dispute, Eva quitte la pièce. Pat vit ça comme un abandon. :: Eva — a besoin d'une pause pour rester calme / Pat — partir sans un mot fait mal || Comment une pause peut-elle ne pas blesser ?

@@ -1,24 +1,56 @@
 @movies-0001 humor 1 comedy
 pl: Komedia romantyczna
 en: Romantic comedy
+de: Romantische Komödie
+es: Comedia romántica
+pt: Comédia romântica
+fr: Comédie romantique
 @movies-0002 daily 1 horror
 pl: Horror na noc
 en: A late-night horror
+de: Ein Horrorfilm spät in der Nacht
+es: Una de terror a medianoche
+pt: Um filme de terror à meia-noite
+fr: Un film d'horreur tard le soir
 @movies-0003 deep 1 documentary
 pl: Dokument przyrodniczy
 en: A nature documentary
+de: Eine Naturdoku
+es: Un documental de naturaleza
+pt: Um documentário sobre a natureza
+fr: Un documentaire animalier
 @movies-0004 daily 1 animation
 pl: Animacja dla dorosłych dzieci
 en: An animation for grown-up kids
+de: Ein Animationsfilm für große Kinder
+es: Una de animación para niños grandes
+pt: Uma animação para crianças crescidas
+fr: Un film d'animation pour grands enfants
 @movies-0005 daily 1 thriller
 pl: Thriller kryminalny
 en: A crime thriller
+de: Ein Krimi-Thriller
+es: Un thriller policíaco
+pt: Um thriller policial
+fr: Un thriller policier
 @movies-0006 dreams 1 scifi
 pl: Science fiction
 en: Science fiction
+de: Science-Fiction
+es: Ciencia ficción
+pt: Ficção científica
+fr: Science-fiction
 @movies-0007 memories 1 classic
 pl: Klasyk sprzed 1990
 en: A classic from before 1990
+de: Ein Klassiker von vor 1990
+es: Un clásico anterior a 1990
+pt: Um clássico de antes de 1990
+fr: Un classique d'avant 1990
 @movies-0008 humor 1 series
 pl: Sitcom na kilka odcinków
 en: A few episodes of a sitcom
+de: Ein paar Folgen einer Sitcom
+es: Unos capítulos de una comedia
+pt: Uns episódios de uma sitcom
+fr: Quelques épisodes d'une sitcom

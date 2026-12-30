@@ -25,6 +25,12 @@ CATS = ["start", "future", "trust", "jealousy", "money", "family", "memories", "
 DECKS = json.loads((ROOT / "decks.json").read_text("utf-8"))
 HEAD = re.compile(r"^@([a-z0-9]+-\d{4})\s+(\w+)\s+([123])(?:\s+(\S+))?\s*$")
 GENDERED = re.compile(r"\w+(?:łeś|eś|ny|ty|ły|y|a)/\w+(?:łaś|aś|na|ta|ła|a)\b|\w\(a\)|\w+ / \w+łam\b")
+# typowe przymiotniki/imiesłowy o osobie z rodzajem w es/pt/fr — wymagamy form neutralnych (np. „tener nervios”)
+GENDERED_ROMANCE = {
+    "es": re.compile(r"\b(cansad[oa]|enfadad[oa]|celos[oa]|nervios[oa]|estresad[oa]|preocupad[oa]|enamorad[oa]|aburrid[oa]|emocionad[oa])\b", re.I),
+    "pt": re.compile(r"\b(cansad[oa]|zangad[oa]|ciument[oa]|nervos[oa]|stressad[oa]|preocupad[oa]|apaixonad[oa]|aborrecid[oa])\b", re.I),
+    "fr": re.compile(r"\b(fatiguée?|fâchée?|jaloux|jalouse|stressée?|inquiet|inquiète|amoureux|amoureuse|excusée?)\b", re.I),
+}
 LINE = re.compile(r"^(pl|en|de|es|pt|fr):\s*(.+)$")
 
 
@@ -111,6 +117,9 @@ def validate(cards: list[dict]) -> tuple[list[str], list[str]]:
                 errs.append(f"{c['id']}/{lang}: liczba opcji różna od pl")
             if len(e["q"]) > 260:
                 errs.append(f"{c['id']}/{lang}: za długi tekst")
+            rx = GENDERED_ROMANCE.get(lang)
+            if rx and rx.search(e["q"] + " " + " ".join(e.get("o", [])) + " " + e.get("talk", "")):
+                errs.append(f"{c['id']}/{lang}: forma rodzajowa o osobie — użyj formy neutralnej")
             if lang != "pl" and norm(e["q"]) == norm(pl["q"]) and len(e["q"]) > 12:
                 warns.append(f"{c['id']}/{lang}: tłumaczenie identyczne jak pl")
         key = c["deck"] + ":" + norm(pl["q"] + " " + " ".join(pl.get("o", [])))

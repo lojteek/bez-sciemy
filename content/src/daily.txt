@@ -1,24 +1,56 @@
 @daily-0001 humor 1
 pl: Co ostatnio cię we mnie rozbawiło?
 en: What made you laugh about me recently?
+de: Was hat dich in letzter Zeit an mir zum Lachen gebracht?
+es: ¿Qué te ha hecho reír de mí últimamente?
+pt: O que te fez rir em mim ultimamente?
+fr: Qu'est-ce qui t'a fait rire chez moi récemment ?
 @daily-0002 deep 1
 pl: Za co chcesz mi dziś podziękować?
 en: What do you want to thank me for today?
+de: Wofür möchtest du mir heute danken?
+es: ¿Por qué quieres darme las gracias hoy?
+pt: Pelo que me queres agradecer hoje?
+fr: Pour quoi veux-tu me remercier aujourd'hui ?
 @daily-0003 memories 1
 pl: Jaki nasz wspólny moment z tego miesiąca zapamiętasz?
 en: Which moment of ours this month will you remember?
+de: Welchen gemeinsamen Moment aus diesem Monat wirst du in Erinnerung behalten?
+es: ¿Qué momento nuestro de este mes vas a recordar?
+pt: Que momento nosso deste mês vais guardar?
+fr: Quel moment à nous de ce mois-ci vas-tu retenir ?
 @daily-0004 future 1
 pl: Co chcesz, żebyśmy zrobili razem w ten weekend?
 en: What do you want us to do together this weekend?
+de: Was möchtest du am Wochenende mit mir zusammen machen?
+es: ¿Qué te apetece que hagamos este fin de semana?
+pt: O que te apetece fazermos este fim de semana?
+fr: Qu'aimerais-tu qu'on fasse ensemble ce week-end ?
 @daily-0005 daily 1
 pl: Jaka mała rzecz poprawiłaby ci jutro dzień?
 en: What small thing would make your tomorrow better?
+de: Welche kleine Sache würde deinen morgigen Tag besser machen?
+es: ¿Qué pequeña cosa haría mejor tu día de mañana?
+pt: Que pequena coisa tornaria o teu dia de amanhã melhor?
+fr: Quelle petite chose rendrait ta journée de demain meilleure ?
 @daily-0006 dreams 1
 pl: Gdzie chcesz pojechać ze mną następnym razem?
 en: Where do you want to go with me next?
+de: Wohin möchtest du als Nächstes mit mir?
+es: ¿Adónde quieres ir conmigo la próxima vez?
+pt: Onde queres ir comigo a seguir?
+fr: Où veux-tu aller avec moi la prochaine fois ?
 @daily-0007 intimacy 1
 pl: Kiedy ostatnio czuliśmy się naprawdę blisko?
 en: When did you last feel really close to me?
+de: Wann hast du dich mir zuletzt richtig nah gefühlt?
+es: ¿Cuándo sentiste por última vez una gran cercanía entre nosotros?
+pt: Quando sentiste da última vez uma grande proximidade entre nós?
+fr: Quand as-tu ressenti pour la dernière fois une vraie proximité entre nous ?
 @daily-0008 trust 1
 pl: Co dziś chodzi ci po głowie?
 en: What's on your mind today?
+de: Was beschäftigt dich heute?
+es: ¿Qué tienes en la cabeza hoy?
+pt: O que te anda na cabeça hoje?
+fr: Qu'est-ce qui t'occupe l'esprit aujourd'hui ?

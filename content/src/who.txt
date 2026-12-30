@@ -3,9 +3,9 @@
 pl: Kto pierwszy przeprasza po kłótni? || To kto przeprosił ostatnio?
 en: Who apologises first after a fight? || So who apologised last time?
 de: Wer entschuldigt sich nach einem Streit zuerst? || Und wer hat sich zuletzt entschuldigt?
-es: ¿Quién pide perdón primero después de discutir? || ¿Y quién fue el último en disculparse?
-pt: Quem pede desculpa primeiro depois de uma discussão? || E quem foi o último a pedir desculpa?
-fr: Qui s'excuse en premier après une dispute ? || Et qui s'est excusé la dernière fois ?
+es: ¿Quién pide perdón primero después de discutir? || ¿Y quién se disculpó la última vez?
+pt: Quem pede desculpa primeiro depois de uma discussão? || E quem pediu desculpa da última vez?
+fr: Qui s'excuse en premier après une dispute ? || Et la dernière fois, qui a présenté ses excuses ?
 
 @who-0002 daily 1
 pl: Kto zasypia pierwszy podczas filmu? || Jaki film ostatnio przespaliście?
@@ -59,9 +59,9 @@ fr: Qui prend le plus de place dans le lit ? || Qu'est-ce qui mettrait fin à la
 pl: Kto szybciej robi się zazdrosny? || Co wtedy najbardziej pomaga?
 en: Who gets jealous faster? || What helps most in that moment?
 de: Wer wird schneller eifersüchtig? || Was hilft in dem Moment am meisten?
-es: ¿Quién se pone celoso antes? || ¿Qué ayuda más en ese momento?
+es: ¿A quién le entran los celos antes? || ¿Qué ayuda más en ese momento?
 pt: Quem fica com ciúmes mais depressa? || O que ajuda mais nesse momento?
-fr: Qui devient jaloux le plus vite ? || Qu'est-ce qui aide le plus à ce moment-là ?
+fr: Qui ressent de la jalousie le plus vite ? || Qu'est-ce qui aide le plus à ce moment-là ?
 
 @who-0009 family 1
 pl: Kto lepiej dogaduje się z rodziną drugiej osoby? || Jaka chwila z rodziną zapadła wam w pamięć?
@@ -139,7 +139,7 @@ fr: Qui cuisine le mieux ? || Quel plat voulez-vous préparer ensemble ?
 pl: Kto dłużej się obraża? || Co skraca ten czas?
 en: Who stays offended longer? || What makes it shorter?
 de: Wer ist länger beleidigt? || Was verkürzt das?
-es: ¿Quién se queda enfadado más tiempo? || ¿Qué lo acorta?
+es: ¿A quién le dura más el enfado? || ¿Qué lo acorta?
 pt: Quem fica amuado durante mais tempo? || O que encurta isso?
 fr: Qui boude le plus longtemps ? || Qu'est-ce qui raccourcit la bouderie ?
 
@@ -347,9 +347,9 @@ fr: Qui prend le plus de photos de plats ? || Laquelle était la plus jolie ?
 pl: Kto był bardziej zdenerwowany na pierwszej randce? || Co zdradzało nerwy?
 en: Who was more nervous on the first date? || What gave the nerves away?
 de: Wer war beim ersten Date nervöser? || Woran hat man es gemerkt?
-es: ¿Quién estaba más nervioso en la primera cita? || ¿Qué delataba los nervios?
-pt: Quem estava mais nervoso no primeiro encontro? || O que denunciava os nervos?
-fr: Qui était le plus stressé au premier rendez-vous ? || Qu'est-ce qui trahissait le stress ?
+es: ¿Quién tenía más nervios en la primera cita? || ¿Qué delataba los nervios?
+pt: Quem tinha mais nervos no primeiro encontro? || O que denunciava os nervos?
+fr: Qui avait le plus le trac au premier rendez-vous ? || Qu'est-ce qui trahissait le stress ?
 
 @who-0045 dreams 1
 pl: Kto prędzej założy własny biznes? || Co by to było?
@@ -357,7 +357,7 @@ en: Who's more likely to start their own business? || What would it be?
 de: Wer gründet eher ein eigenes Unternehmen? || Was wäre es?
 es: ¿Quién montaría antes su propio negocio? || ¿Qué sería?
 pt: Quem é mais provável que abra o próprio negócio? || O que seria?
-fr: Qui lancerait le premier sa propre boîte ? || Ce serait quoi ?
+fr: Qui lancerait sa propre boîte en premier ? || Ce serait quoi ?
 
 @who-0046 daily 1
 pl: Kto dłużej scrolluje telefon przed snem? || Wprowadzicie dziś przerwę od ekranu?
@@ -445,7 +445,7 @@ en: Who'd get lost in their own city first? || What was your silliest wrong turn
 de: Wer würde sich zuerst in der eigenen Stadt verlaufen? || Was war euer dümmster Umweg?
 es: ¿Quién se perdería antes en su propia ciudad? || ¿Cuál fue vuestro despiste de ruta más tonto?
 pt: Quem se perdia primeiro na própria cidade? || Qual foi o engano de caminho mais parvo?
-fr: Qui se perdrait le premier dans sa propre ville ? || Quel a été votre détour le plus absurde ?
+fr: Qui se perdrait en premier dans sa propre ville ? || Quel a été votre détour le plus absurde ?
 
 @who-0057 intimacy 2
 pl: Kto bardziej lubi długie pocałunki? || Kiedy był ostatni taki?

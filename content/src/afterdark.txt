@@ -2,18 +2,42 @@
 @afterdark-0001 intimacy 2
 pl: Kiedy najmocniej czujesz, że cię pragnę?
 en: What makes you feel most desired by me?
+de: Wann fühlst du dich von mir am meisten begehrt?
+es: ¿Qué hace que sientas más que te deseo?
+pt: O que te faz sentir mais desejo da minha parte?
+fr: Qu'est-ce qui te fait sentir le plus désirable à mes yeux ?
 @afterdark-0002 intimacy 2
 pl: Jaki nasz wspólny moment wspominasz najczęściej, gdy myślisz o bliskości?
 en: Which moment of ours do you think back to most when you think about closeness?
+de: An welchen Moment von uns denkst du am häufigsten, wenn es um Nähe geht?
+es: ¿En qué momento nuestro piensas más cuando piensas en intimidad?
+pt: Em que momento nosso pensas mais quando pensas em intimidade?
+fr: À quel moment entre nous penses-tu le plus quand tu penses à la tendresse ?
 @afterdark-0003 boundaries 2
 pl: Jak mam pytać, zanim spróbujemy czegoś nowego?
 en: How do you want me to ask before we try something new?
+de: Wie soll ich dich fragen, bevor wir etwas Neues ausprobieren?
+es: ¿Cómo quieres que te pregunte antes de probar algo nuevo?
+pt: Como queres que te pergunte antes de experimentarmos algo novo?
+fr: Comment veux-tu que je te demande avant d'essayer quelque chose de nouveau ?
 @afterdark-0004 intimacy 3
 pl: Jaki komplement na temat twojego ciała chcesz słyszeć częściej?
 en: What compliment about your body would you like to hear more often?
+de: Welches Kompliment über deinen Körper möchtest du öfter hören?
+es: ¿Qué cumplido sobre tu cuerpo te gustaría oír más a menudo?
+pt: Que elogio ao teu corpo gostavas de ouvir mais vezes?
+fr: Quel compliment sur ton corps aimerais-tu entendre plus souvent ?
 @afterdark-0005 intimacy 3
 pl: Jaka atmosfera najbardziej cię nastraja: muzyka, światło, zapach — co dokładnie?
 en: What sets the mood most for you: music, light, scent — what exactly?
+de: Was bringt dich am meisten in Stimmung: Musik, Licht, Duft — was genau?
+es: ¿Qué te pone más en ambiente: música, luz, aroma? ¿Qué exactamente?
+pt: O que mais te põe no clima: música, luz, cheiro — o quê exatamente?
+fr: Qu'est-ce qui crée le plus l'ambiance pour toi : musique, lumière, parfum — quoi exactement ?
 @afterdark-0006 boundaries 3
 pl: Jaki sygnał oznacza dla ciebie „zwolnijmy” albo „stop”? || Ustalcie słowo, które zawsze działa.
 en: What signal means "slow down" or "stop" for you? || Agree on a word that always works.
+de: Welches Signal bedeutet für dich „langsamer“ oder „stopp“? || Vereinbart ein Wort, das immer gilt.
+es: ¿Qué señal significa para ti «más despacio» o «para»? || Acordad una palabra que siempre funcione.
+pt: Que sinal significa para ti «mais devagar» ou «pára»? || Combinem uma palavra que funcione sempre.
+fr: Quel signal veut dire « doucement » ou « stop » pour toi ? || Mettez-vous d'accord sur un mot qui marche toujours.

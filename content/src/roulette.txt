@@ -1,18 +1,42 @@
 @roulette-0001 humor 1 task
 pl: Zadanie: opowiedz suchar, ale z pełną powagą.
 en: Task: tell a terrible joke with a completely straight face.
+de: Aufgabe: Erzähl einen furchtbaren Witz mit völlig ernstem Gesicht.
+es: Reto: cuenta un chiste malísimo con cara totalmente seria.
+pt: Tarefa: conta uma anedota péssima com uma cara totalmente séria.
+fr: Défi : raconte une blague nulle avec un visage parfaitement sérieux.
 @roulette-0002 intimacy 1 reward
 pl: Nagroda: 5 minut drapania po plecach.
 en: Reward: 5 minutes of back scratches.
+de: Belohnung: 5 Minuten Rückenkraulen.
+es: Premio: 5 minutos de rascar la espalda.
+pt: Prémio: 5 minutos de coçar as costas.
+fr: Récompense : 5 minutes de grattouilles dans le dos.
 @roulette-0003 daily 1 task
 pl: Zadanie: zrób herbatę dla partnera w ciągu 3 minut.
 en: Task: make your partner tea within 3 minutes.
+de: Aufgabe: Mach deinem Schatz innerhalb von 3 Minuten einen Tee.
+es: Reto: prepara un té a tu pareja en menos de 3 minutos.
+pt: Tarefa: faz um chá à tua cara-metade em 3 minutos.
+fr: Défi : prépare un thé à ta moitié en moins de 3 minutes.
 @roulette-0004 daily 1 reward
 pl: Nagroda: wybierasz dzisiejszy film.
 en: Reward: you pick tonight's film.
+de: Belohnung: Du wählst den Film für heute Abend.
+es: Premio: eliges la peli de esta noche.
+pt: Prémio: escolhes o filme desta noite.
+fr: Récompense : tu choisis le film de ce soir.
 @roulette-0005 humor 1 task
 pl: Zadanie: naśladuj partnera przez 20 sekund.
 en: Task: impersonate your partner for 20 seconds.
+de: Aufgabe: Imitiere deinen Schatz 20 Sekunden lang.
+es: Reto: imita a tu pareja durante 20 segundos.
+pt: Tarefa: imita a tua cara-metade durante 20 segundos.
+fr: Défi : imite ta moitié pendant 20 secondes.
 @roulette-0006 intimacy 1 reward
 pl: Nagroda: przytulenie na życzenie w dowolnym momencie dnia.
 en: Reward: a hug on demand any time today.
+de: Belohnung: heute jederzeit eine Umarmung auf Wunsch.
+es: Premio: un abrazo a demanda en cualquier momento de hoy.
+pt: Prémio: um abraço a pedido a qualquer hora de hoje.
+fr: Récompense : un câlin à la demande à tout moment aujourd'hui.

@@ -1,18 +1,42 @@
 @truth-0001 memories 1
 pl: Jaka była twoja pierwsza myśl o mnie po naszym spotkaniu?
 en: What did you think of me right after we first met?
+de: Was hast du direkt nach unserem ersten Treffen über mich gedacht?
+es: ¿Qué pensaste de mí justo después de conocernos?
+pt: O que pensaste de mim logo depois de nos conhecermos?
+fr: Qu'as-tu pensé de moi juste après notre rencontre ?
 @truth-0002 humor 1
 pl: Jaka randkowa wpadka z twojej przeszłości jest najbardziej żenująca?
 en: What's the most embarrassing thing you've done on a date?
+de: Was ist das Peinlichste, das du je bei einem Date getan hast?
+es: ¿Qué es lo más vergonzoso que has hecho en una cita?
+pt: Qual foi a coisa mais embaraçosa que fizeste num encontro?
+fr: Quelle est la chose la plus gênante que tu aies faite en rendez-vous ?
 @truth-0003 deep 2
 pl: Co od dawna chcesz mi powiedzieć, ale jeszcze nie padło?
 en: What have you never told me but want to?
+de: Was hast du mir nie erzählt, möchtest es aber?
+es: ¿Qué nunca me has contado pero quieres contarme?
+pt: O que nunca me contaste mas queres contar?
+fr: Qu'est-ce que tu ne m'as jamais dit mais voudrais me dire ?
 @truth-0004 daily 1
 pl: Jaki mój nawyk po cichu kopiujesz?
 en: Which of my habits do you secretly copy?
+de: Welche meiner Gewohnheiten übernimmst du heimlich?
+es: ¿Qué costumbre mía copias en secreto?
+pt: Que hábito meu copias em segredo?
+fr: Quelle habitude chez moi copies-tu en secret ?
 @truth-0005 jealousy 2
 pl: Kiedy ostatnio pojawiła się u ciebie zazdrość?
 en: When did you last feel jealous?
+de: Wann warst du zuletzt eifersüchtig?
+es: ¿Cuándo sentiste celos por última vez?
+pt: Quando sentiste ciúmes pela última vez?
+fr: Quand as-tu ressenti de la jalousie pour la dernière fois ?
 @truth-0006 dreams 1
 pl: Jakie marzenie z dzieciństwa wciąż chcesz spełnić?
 en: Which childhood dream do you still want to fulfil?
+de: Welchen Kindheitstraum möchtest du dir noch erfüllen?
+es: ¿Qué sueño de la infancia aún quieres cumplir?
+pt: Que sonho de infância ainda queres realizar?
+fr: Quel rêve d'enfance veux-tu encore réaliser ?

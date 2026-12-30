@@ -328,3 +328,16 @@ async def test_share_card_png_1080x1920_after_finish(pair):
     im = Image.open(io.BytesIO(r.content))
     assert im.size == (1080, 1920)
     await c.get(f"/games/{sid}/share.png", expect=404)
+
+
+async def test_double_next_on_last_round_is_idempotent(pair):
+    """Regresja z symulacji: obie osoby klikają „dalej” na ostatniej rundzie jednocześnie."""
+    a, b, _ = pair
+    s = await start(a, b, "who", 5)
+    sid = s["id"]
+    for i in range(5):
+        await a.post(f"/games/{sid}/answer", {"idx": i, "answer": {"pick": a.id}, "idem": idem()})
+        await b.post(f"/games/{sid}/answer", {"idx": i, "answer": {"pick": b.id}, "idem": idem()})
+        await asyncio.gather(a.post(f"/games/{sid}/next", {"idx": i}), b.post(f"/games/{sid}/next", {"idx": i}))
+    assert (await a.get(f"/games/{sid}"))["status"] == "finished"
+    await b.post(f"/games/{sid}/next", {"idx": 4})  # spóźnione kliknięcie też OK

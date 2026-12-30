@@ -1,36 +1,84 @@
 @rapid-0001 daily 1
 pl: Szybko! :: Kawa / Herbata
 en: Quick! :: Coffee / Tea
+de: Schnell! :: Kaffee / Tee
+es: ¡Rápido! :: Café / Té
+pt: Rápido! :: Café / Chá
+fr: Vite ! :: Café / Thé
 @rapid-0002 daily 1
 pl: Szybko! :: Pies / Kot
 en: Quick! :: Dog / Cat
+de: Schnell! :: Hund / Katze
+es: ¡Rápido! :: Perro / Gato
+pt: Rápido! :: Cão / Gato
+fr: Vite ! :: Chien / Chat
 @rapid-0003 daily 1
 pl: Szybko! :: Pizza / Sushi
 en: Quick! :: Pizza / Sushi
+de: Schnell! :: Pizza / Sushi
+es: ¡Rápido! :: Pizza / Sushi
+pt: Rápido! :: Piza / Sushi
+fr: Vite ! :: Pizza / Sushis
 @rapid-0004 dreams 1
 pl: Szybko! :: Morze / Góry
 en: Quick! :: Sea / Mountains
+de: Schnell! :: Meer / Berge
+es: ¡Rápido! :: Mar / Montaña
+pt: Rápido! :: Mar / Montanha
+fr: Vite ! :: Mer / Montagne
 @rapid-0005 daily 1
 pl: Szybko! :: Rano / Wieczorem
 en: Quick! :: Morning / Evening
+de: Schnell! :: Morgen / Abend
+es: ¡Rápido! :: Mañana / Noche
+pt: Rápido! :: Manhã / Noite
+fr: Vite ! :: Matin / Soir
 @rapid-0006 humor 1
 pl: Szybko! :: Skarpetki do sandałów / Ananas na pizzy
 en: Quick! :: Socks with sandals / Pineapple on pizza
+de: Schnell! :: Socken in Sandalen / Ananas auf Pizza
+es: ¡Rápido! :: Calcetines con sandalias / Piña en la pizza
+pt: Rápido! :: Meias com sandálias / Ananás na piza
+fr: Vite ! :: Chaussettes et sandales / Ananas sur la pizza
 @rapid-0007 daily 1
 pl: Szybko! :: Film / Serial
 en: Quick! :: Film / Series
+de: Schnell! :: Film / Serie
+es: ¡Rápido! :: Película / Serie
+pt: Rápido! :: Filme / Série
+fr: Vite ! :: Film / Série
 @rapid-0008 daily 1
 pl: Szybko! :: Słodkie / Słone
 en: Quick! :: Sweet / Salty
+de: Schnell! :: Süß / Salzig
+es: ¡Rápido! :: Dulce / Salado
+pt: Rápido! :: Doce / Salgado
+fr: Vite ! :: Sucré / Salé
 @rapid-0009 daily 1
 pl: Szybko! :: Lato / Zima
 en: Quick! :: Summer / Winter
+de: Schnell! :: Sommer / Winter
+es: ¡Rápido! :: Verano / Invierno
+pt: Rápido! :: Verão / Inverno
+fr: Vite ! :: Été / Hiver
 @rapid-0010 daily 1
 pl: Szybko! :: Prysznic / Kąpiel
 en: Quick! :: Shower / Bath
+de: Schnell! :: Dusche / Badewanne
+es: ¡Rápido! :: Ducha / Bañera
+pt: Rápido! :: Duche / Banheira
+fr: Vite ! :: Douche / Bain
 @rapid-0011 daily 1
 pl: Szybko! :: Książka / Podcast
 en: Quick! :: Book / Podcast
+de: Schnell! :: Buch / Podcast
+es: ¡Rápido! :: Libro / Pódcast
+pt: Rápido! :: Livro / Podcast
+fr: Vite ! :: Livre / Podcast
 @rapid-0012 humor 1
 pl: Szybko! :: Karaoke / Taniec
 en: Quick! :: Karaoke / Dancing
+de: Schnell! :: Karaoke / Tanzen
+es: ¡Rápido! :: Karaoke / Bailar
+pt: Rápido! :: Karaoke / Dançar
+fr: Vite ! :: Karaoké / Danser

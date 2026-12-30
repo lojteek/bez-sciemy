@@ -2,24 +2,56 @@
 @mission-0001 humor 1
 pl: Użyj w rozmowie słowa „flaming” trzy razy.
 en: Use the word "flamingo" three times in conversation.
+de: Verwende das Wort „Flamingo“ dreimal im Gespräch.
+es: Usa la palabra «flamenco» tres veces en una conversación.
+pt: Usa a palavra «flamingo» três vezes numa conversa.
+fr: Place le mot « flamant » trois fois dans la conversation.
 @mission-0002 intimacy 1
 pl: Dotknij ramienia partnera pięć razy w ciągu dnia.
 en: Touch your partner's shoulder five times during the day.
+de: Berühre im Laufe des Tages fünfmal die Schulter deines Schatzes.
+es: Toca el hombro de tu pareja cinco veces durante el día.
+pt: Toca no ombro da tua cara-metade cinco vezes ao longo do dia.
+fr: Touche l'épaule de ta moitié cinq fois dans la journée.
 @mission-0003 daily 1
 pl: Zrób partnerowi napój, o który nie prosił.
 en: Make your partner a drink they didn't ask for.
+de: Mach deinem Schatz ein Getränk, um das niemand gebeten hat.
+es: Prepárale a tu pareja una bebida que no ha pedido.
+pt: Prepara à tua cara-metade uma bebida que não pediu.
+fr: Prépare à ta moitié une boisson qu'elle n'a pas demandée.
 @mission-0004 humor 1
 pl: Zanuć tę samą melodię co najmniej trzy razy.
 en: Hum the same tune at least three times.
+de: Summe mindestens dreimal dieselbe Melodie.
+es: Tararea la misma melodía al menos tres veces.
+pt: Trauteia a mesma melodia pelo menos três vezes.
+fr: Fredonne le même air au moins trois fois.
 @mission-0005 deep 1
 pl: Zapytaj partnera o coś z jego dzieciństwa.
 en: Ask your partner something about their childhood.
+de: Frag deinen Schatz etwas über die Kindheit.
+es: Pregúntale a tu pareja algo sobre su infancia.
+pt: Pergunta à tua cara-metade algo sobre a infância.
+fr: Pose à ta moitié une question sur son enfance.
 @mission-0006 daily 1
 pl: Zostaw partnerowi karteczkę w nieoczywistym miejscu.
 en: Leave your partner a note somewhere unexpected.
+de: Hinterlass deinem Schatz an einem unerwarteten Ort einen Zettel.
+es: Déjale a tu pareja una nota en un sitio inesperado.
+pt: Deixa à tua cara-metade um bilhete num sítio inesperado.
+fr: Laisse un mot à ta moitié dans un endroit inattendu.
 @mission-0007 humor 1
 pl: Przybij partnerowi piątkę bez powodu dwa razy.
 en: High-five your partner for no reason, twice.
+de: Gib deinem Schatz zweimal ohne Grund ein High Five.
+es: Choca los cinco con tu pareja dos veces sin motivo.
+pt: Faz um «bate aqui» com a tua cara-metade duas vezes sem motivo.
+fr: Tape dans la main de ta moitié deux fois sans raison.
 @mission-0008 memories 1
 pl: Wspomnij przy partnerze wasz pierwszy wspólny wyjazd.
 en: Bring up your first trip together.
+de: Bring eure erste gemeinsame Reise zur Sprache.
+es: Saca el tema de vuestro primer viaje en pareja.
+pt: Puxa o assunto da vossa primeira viagem a dois.
+fr: Évoque votre premier voyage à deux.

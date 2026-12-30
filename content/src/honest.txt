@@ -1,30 +1,70 @@
 @honest-0001 deep 2
 pl: Co jest dla ciebie trudne w naszym związku, ale o tym nie mówisz? || Podziękujcie sobie za szczerość, zanim zaczniecie odpowiadać.
 en: What's hard for you in our relationship that you don't talk about? || Thank each other for the honesty before you respond.
+de: Was fällt dir in unserer Beziehung schwer, worüber du nicht sprichst? || Dankt euch für die Ehrlichkeit, bevor ihr antwortet.
+es: ¿Qué te cuesta de nuestra relación y no lo hablas? || Agradeced la sinceridad antes de responder.
+pt: O que te custa na nossa relação e de que não falas? || Agradeçam a honestidade antes de responder.
+fr: Qu'est-ce qui est difficile pour toi dans notre couple et dont tu ne parles pas ? || Remerciez-vous pour l'honnêteté avant de répondre.
 @honest-0002 trust 2
 pl: Kiedy ostatnio było ci przykro, że cię nie słucham? || Słuchajcie bez przerywania.
 en: When did you last feel I wasn't listening? || Listen without interrupting.
+de: Wann hattest du zuletzt das Gefühl, dass ich nicht zuhöre? || Hör zu, ohne zu unterbrechen.
+es: ¿Cuándo sentiste por última vez que no te escuchaba? || Escucha sin interrumpir.
+pt: Quando sentiste da última vez que eu não estava a ouvir? || Ouve sem interromper.
+fr: Quand as-tu senti pour la dernière fois que je n'écoutais pas ? || Écoute sans interrompre.
 @honest-0003 daily 1
 pl: Jaki mój nawyk najbardziej cię bawi, a jaki najbardziej męczy? || Jeden mały krok na ten tydzień?
 en: Which of my habits amuses you most, and which tires you most? || One small step for this week?
+de: Welche meiner Gewohnheiten amüsiert dich am meisten und welche ermüdet dich am meisten? || Ein kleiner Schritt für diese Woche?
+es: ¿Qué costumbre mía te hace más gracia y cuál te cansa más? || ¿Un pequeño paso para esta semana?
+pt: Que hábito meu te diverte mais e qual te cansa mais? || Um pequeno passo para esta semana?
+fr: Quelle habitude chez moi t'amuse le plus, et laquelle te fatigue le plus ? || Un petit pas pour cette semaine ?
 @honest-0004 future 2
 pl: Czego się obawiasz, myśląc o naszej przyszłości? || Co może was uspokoić?
 en: What worries you when you think about our future? || What could reassure you?
+de: Was macht dir Sorgen, wenn du an unsere Zukunft denkst? || Was könnte dich beruhigen?
+es: ¿Qué te preocupa cuando piensas en nuestro futuro? || ¿Qué podría tranquilizarte?
+pt: O que te preocupa quando pensas no nosso futuro? || O que te poderia tranquilizar?
+fr: Qu'est-ce qui te soucie quand tu penses à notre avenir ? || Qu'est-ce qui pourrait te rassurer ?
 @honest-0005 intimacy 2
 pl: Czego chcesz więcej w codziennej czułości? || Wybierzcie po jednej rzeczy na ten tydzień.
 en: What do you want more of in everyday affection? || Pick one thing each for this week.
+de: Wovon möchtest du im Alltag mehr Zärtlichkeit? || Wählt jeweils eine Sache für diese Woche.
+es: ¿De qué cariño cotidiano quieres más? || Elegid una cosa por persona para esta semana.
+pt: Que carinho do dia a dia queres mais? || Escolham uma coisa por pessoa para esta semana.
+fr: De quelle tendresse au quotidien veux-tu davantage ? || Choisissez une chose par personne pour cette semaine.
 @honest-0006 money 2
 pl: Co myślisz o tym, jak wydajemy pieniądze? || Co jedno zdanie mogłoby zmienić?
 en: What do you think about how we spend money? || What one change could help?
+de: Was denkst du darüber, wie wir Geld ausgeben? || Welche eine Änderung könnte helfen?
+es: ¿Qué piensas de cómo gastamos el dinero? || ¿Qué cambio podría ayudar?
+pt: O que pensas da forma como gastamos dinheiro? || Que mudança podia ajudar?
+fr: Que penses-tu de notre façon de dépenser l'argent ? || Quel changement pourrait aider ?
 @honest-0007 memories 1
 pl: Jaki moment z nami chcesz przeżyć jeszcze raz i dlaczego?
 en: Which moment with us would you relive, and why?
+de: Welchen Moment mit uns würdest du noch einmal erleben, und warum?
+es: ¿Qué momento nuestro volverías a vivir y por qué?
+pt: Que momento nosso voltarias a viver, e porquê?
+fr: Quel moment avec nous revivrais-tu, et pourquoi ?
 @honest-0008 boundaries 2
 pl: Jaka granica jest dla ciebie ważna, a może jej nie widzę? || Jak dawać znać, gdy ją przekraczam?
 en: Which boundary matters to you that I might not see? || How can you tell me when I cross it?
+de: Welche Grenze ist dir wichtig, die ich vielleicht nicht sehe? || Wie kannst du mir sagen, wenn ich sie überschreite?
+es: ¿Qué límite es importante para ti y quizá yo no veo? || ¿Cómo puedes decírmelo cuando lo cruzo?
+pt: Que limite é importante para ti e talvez eu não veja? || Como me podes dizer quando o ultrapasso?
+fr: Quelle limite compte pour toi et que je ne vois peut-être pas ? || Comment me le dire quand je la franchis ?
 @honest-0009 jealousy 2
 pl: W jakiej sytuacji czujesz się niepewnie w naszej relacji? || Czego wtedy potrzebujesz?
 en: In what situation do you feel unsure in our relationship? || What do you need then?
+de: In welcher Situation fühlst du dich in unserer Beziehung unsicher? || Was brauchst du dann?
+es: ¿En qué situación sientes inseguridad en nuestra relación? || ¿Qué necesitas entonces?
+pt: Em que situação sentes insegurança na nossa relação? || O que precisas nessa altura?
+fr: Dans quelle situation ressens-tu de l'insécurité dans notre couple ? || De quoi as-tu besoin alors ?
 @honest-0010 family 2
 pl: Co z twojego domu rodzinnego chcesz przenieść do naszego, a czego nie?
 en: What from your family home do you want in ours, and what not?
+de: Was aus deinem Elternhaus möchtest du in unserem haben und was nicht?
+es: ¿Qué de tu casa familiar quieres en la nuestra y qué no?
+pt: O que da tua casa de família queres na nossa, e o que não?
+fr: Que veux-tu garder de ta famille dans notre foyer, et que ne veux-tu pas ?

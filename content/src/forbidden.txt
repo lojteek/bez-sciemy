@@ -1,18 +1,42 @@
 @forbidden-0001 daily 1
 pl: serio
 en: seriously
+de: ernsthaft
+es: en serio
+pt: a sério
+fr: sérieusement
 @forbidden-0002 daily 1
 pl: dokładnie
 en: exactly
+de: genau
+es: exacto
+pt: exatamente
+fr: exactement
 @forbidden-0003 daily 1
 pl: generalnie
 en: basically
+de: eigentlich
+es: básicamente
+pt: basicamente
+fr: en gros
 @forbidden-0004 daily 1
 pl: okej
 en: okay
+de: okay
+es: vale
+pt: ok
+fr: d'accord
 @forbidden-0005 daily 1
 pl: kawa
 en: coffee
+de: Kaffee
+es: café
+pt: café
+fr: café
 @forbidden-0006 daily 1
 pl: zmęczony
 en: tired
+de: müde
+es: sueño
+pt: sono
+fr: fatigue
