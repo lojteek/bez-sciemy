@@ -124,3 +124,59 @@ de: Welche Worte im Streit verletzen dich am meisten? || Wie vermeiden wir sie?
 es: ¿Qué palabras en una discusión te duelen más? || ¿Cómo evitarlas?
 pt: Que palavras numa discussão te magoam mais? || Como evitá-las?
 fr: Quels mots dans une dispute te blessent le plus ? || Comment les éviter ?
+
+@honest-0018 deep 2
+pl: Co mogę zmienić, żeby twój głos był lepiej słyszany? || Słuchaj do końca, zanim odpowiesz.
+en: What can I change so you feel more heard? || Listen to the end before replying.
+de: Was kann ich ändern, damit du dich mehr gehört fühlst? || Hör bis zum Ende zu, bevor du antwortest.
+es: ¿Qué puedo cambiar para escucharte mejor? || Escucha hasta el final antes de responder.
+pt: O que posso mudar para te ouvir melhor? || Ouve até ao fim antes de responder.
+fr: Que puis-je changer pour mieux t'écouter ? || Écoute jusqu'au bout avant de répondre.
+
+@honest-0019 deep 2
+pl: Czego się boisz, kiedy myślisz o naszej przyszłości? || Nie oceniajcie — tylko słuchajcie.
+en: What scares you when you think about our future? || No judging — just listen.
+de: Was macht dir Angst, wenn du an unsere Zukunft denkst? || Nicht bewerten — nur zuhören.
+es: ¿Qué te da miedo al pensar en nuestro futuro? || Sin juzgar, solo escuchar.
+pt: O que te assusta quando pensas no nosso futuro? || Sem julgar — só ouvir.
+fr: Qu'est-ce qui te fait peur quand tu penses à notre avenir ? || Sans juger, juste écouter.
+
+@honest-0020 deep 2
+pl: Jaka rzecz, którą robię, czasem cię rani, choć tego nie zauważam? || Podziękujcie sobie za odwagę.
+en: What do I do that sometimes hurts you without me noticing? || Thank each other for the courage.
+de: Was tue ich, das dich manchmal verletzt, ohne dass ich es merke? || Dankt euch für den Mut.
+es: ¿Qué hago que a veces te duele sin que me dé cuenta? || Agradeceos la valentía.
+pt: O que faço que às vezes te magoa sem eu notar? || Agradeçam a coragem um ao outro.
+fr: Qu'est-ce que je fais qui te blesse parfois sans que je m'en rende compte ? || Remerciez-vous pour le courage.
+
+@honest-0021 deep 2
+pl: O jaką rzecz chcesz mnie poprosić, ale się wstydzisz? || Możecie odpowiedzieć „przemyślę to”.
+en: What do you want to ask me for but feel shy about? || "I'll think about it" is a valid answer.
+de: Worum möchtest du mich bitten, traust dich aber nicht? || „Ich denk drüber nach“ ist eine gültige Antwort.
+es: ¿Qué quieres pedirme pero te da vergüenza? || «Lo pensaré» es una respuesta válida.
+pt: O que me queres pedir mas tens vergonha? || «Vou pensar» é uma resposta válida.
+fr: Que veux-tu me demander sans oser ? || « J'y réfléchis » est une réponse valable.
+
+@honest-0022 deep 2
+pl: Kiedy ostatnio pojawiło się w tobie poczucie pominięcia przeze mnie? || Bez tłumaczenia się — najpierw zrozumienie.
+en: When did you last feel left out by me? || No excuses — understanding first.
+de: Wann hast du dich zuletzt von mir übergangen gefühlt? || Keine Rechtfertigung — erst verstehen.
+es: ¿Cuándo sentiste por última vez que te dejaba de lado? || Sin excusas: primero comprender.
+pt: Quando sentiste pela última vez que te deixei de parte? || Sem desculpas — primeiro compreender.
+fr: Quand as-tu eu l'impression que je te mettais de côté ? || Pas d'excuses : d'abord comprendre.
+
+@honest-0023 deep 2
+pl: Co jest dla ciebie najtrudniejsze w mówieniu „nie” mnie? || Ustalcie jedno zdanie, które to ułatwi.
+en: What's hardest about saying "no" to me? || Agree on one sentence that makes it easier.
+de: Was fällt dir am schwersten daran, mir „nein“ zu sagen? || Einigt euch auf einen Satz, der es leichter macht.
+es: ¿Qué es lo más difícil de decirme «no»? || Acordad una frase que lo facilite.
+pt: O que é mais difícil em dizer-me «não»? || Combinem uma frase que facilite.
+fr: Qu'est-ce qui est le plus dur quand tu me dis « non » ? || Mettez-vous d'accord sur une phrase qui aide.
+
+@honest-0024 deep 2
+pl: Czy jest coś z przeszłości, co nadal między nami wisi? || Możecie umówić się na dalszą rozmowę później.
+en: Is there something from the past still hanging between us? || You can agree to continue later.
+de: Gibt es etwas aus der Vergangenheit, das noch zwischen uns steht? || Ihr könnt vereinbaren, später weiterzureden.
+es: ¿Hay algo del pasado que siga pendiente entre nosotros? || Podéis quedar en seguir más tarde.
+pt: Há algo do passado que ainda paira entre nós? || Podem combinar continuar mais tarde.
+fr: Y a-t-il quelque chose du passé qui pèse encore entre nous ? || Vous pouvez convenir d'en reparler plus tard.

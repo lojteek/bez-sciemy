@@ -136,3 +136,91 @@ de: Was war das erste Konzert deines Schatzes?
 es: ¿Cuál fue el primer concierto de tu pareja?
 pt: Qual foi o primeiro concerto da tua cara-metade?
 fr: Quel a été le premier concert de ta moitié ?
+
+@memorytest-0019 memories 1
+pl: Gdzie byliśmy na pierwszym wspólnym wyjeździe?
+en: Where did we go on our first trip together?
+de: Wohin ging unsere erste gemeinsame Reise?
+es: ¿Adónde fue nuestro primer viaje juntos?
+pt: Para onde foi a nossa primeira viagem a dois?
+fr: Où était notre premier voyage ensemble ?
+
+@memorytest-0020 memories 1
+pl: Co jedliśmy na pierwszej randce?
+en: What did we eat on our first date?
+de: Was haben wir beim ersten Date gegessen?
+es: ¿Qué comimos en nuestra primera cita?
+pt: O que comemos no primeiro encontro?
+fr: Qu'a-t-on mangé au premier rendez-vous ?
+
+@memorytest-0021 memories 1
+pl: Jaki film obejrzeliśmy razem jako pierwszy?
+en: Which film did we watch together first?
+de: Welchen Film haben wir zuerst zusammen gesehen?
+es: ¿Qué peli vimos juntos primero?
+pt: Que filme vimos juntos primeiro?
+fr: Quel film a-t-on vu ensemble en premier ?
+
+@memorytest-0022 memories 1
+pl: Jakiego koloru była rzecz, którą druga połówka miała na sobie przy pierwszym spotkaniu?
+en: What colour was what your other half wore when you first met?
+de: Welche Farbe trug dein Schatz beim ersten Treffen?
+es: ¿De qué color era la ropa de tu pareja el primer día?
+pt: De que cor era a roupa da tua cara-metade no primeiro encontro?
+fr: De quelle couleur était la tenue de ta moitié à la première rencontre ?
+
+@memorytest-0023 memories 1
+pl: Jak nazywało się pierwsze zwierzę drugiej połówki?
+en: What was your other half's first pet called?
+de: Wie hieß das erste Haustier deines Schatzes?
+es: ¿Cómo se llamaba la primera mascota de tu pareja?
+pt: Como se chamava o primeiro animal da tua cara-metade?
+fr: Comment s'appelait le premier animal de ta moitié ?
+
+@memorytest-0025 memories 1
+pl: Z kim druga połówka przyjaźni się najdłużej?
+en: Who is your other half's oldest friend?
+de: Wer ist die älteste Freundschaft deines Schatzes?
+es: ¿Quién es la amistad más antigua de tu pareja?
+pt: Quem é a amizade mais antiga da tua cara-metade?
+fr: Qui est le plus vieil ami ou la plus vieille amie de ta moitié ?
+
+@memorytest-0026 memories 1
+pl: Jaki rozmiar butów nosi druga połówka?
+en: What's your other half's shoe size?
+de: Welche Schuhgröße hat dein Schatz?
+es: ¿Qué número calza tu pareja?
+pt: Que número calça a tua cara-metade?
+fr: Quelle est la pointure de ta moitié ?
+
+@memorytest-0027 memories 1
+pl: Jakiej pizzy druga połówka zawsze zamawia?
+en: Which pizza does your other half always order?
+de: Welche Pizza bestellt dein Schatz immer?
+es: ¿Qué pizza pide siempre tu pareja?
+pt: Que piza pede sempre a tua cara-metade?
+fr: Quelle pizza ta moitié commande-t-elle toujours ?
+
+@memorytest-0028 memories 1
+pl: Jakie było pierwsze zdjęcie, które sobie zrobiliśmy?
+en: What was the first photo we took together?
+de: Was war unser erstes gemeinsames Foto?
+es: ¿Cuál fue la primera foto que nos hicimos?
+pt: Qual foi a primeira foto que tirámos juntos?
+fr: Quelle a été notre première photo ensemble ?
+
+@memorytest-0029 memories 1
+pl: Jaki prezent dała ci druga połówka jako pierwszy?
+en: What was the first gift your other half gave you?
+de: Was war das erste Geschenk deines Schatzes an dich?
+es: ¿Cuál fue el primer regalo que te hizo tu pareja?
+pt: Qual foi a primeira prenda que a tua cara-metade te deu?
+fr: Quel a été le premier cadeau de ta moitié ?
+
+@memorytest-0030 memories 1
+pl: Jakiego przedmiotu w szkole druga połówka nie znosi do dziś?
+en: Which school subject did your other half like least?
+de: Welches Schulfach mochte dein Schatz am wenigsten?
+es: ¿Qué asignatura le gustaba menos a tu pareja?
+pt: De que disciplina a tua cara-metade gosta menos até hoje?
+fr: Quelle matière ta moitié aimait-elle le moins ?

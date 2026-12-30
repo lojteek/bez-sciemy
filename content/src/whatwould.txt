@@ -118,3 +118,83 @@ de: Dein Schatz wird befördert und muss mehr arbeiten. Was tust du? :: Freuen u
 es: Tu pareja consigue un ascenso y tendrá que trabajar más. ¿Qué haces? :: Me alegro y replanificamos / Cuento mis dudas / Asumo más tareas / Propongo una noche fija en pareja || ¿Cómo cuidar el tiempo a dos?
 pt: A tua cara-metade é promovida e vai trabalhar mais. O que fazes? :: Fico feliz e replaneamos / Falo das dúvidas / Assumo mais tarefas / Proponho uma noite fixa a dois || Como proteger o tempo a dois?
 fr: Ta moitié est promue et va travailler plus. Que fais-tu ? :: Je m'en réjouis et on réorganise / Je parle de mes craintes / Je prends plus de tâches / Je propose une soirée fixe à deux || Comment protéger votre temps à deux ?
+
+@whatwould-0017 humor 1
+pl: Budzisz się w ciele drugiej połówki na jeden dzień. Co robisz najpierw? :: Patrzę w lustro / Dzwonię do szefostwa / Jem ulubione śniadanie drugiej połówki / Wracam spać || Co by was zdradziło?
+en: You wake up in your other half's body for a day. What's first? :: Look in the mirror / Call their work / Eat their favourite breakfast / Go back to sleep || What would give you away?
+de: Du wachst für einen Tag im Körper deines Schatzes auf. Was zuerst? :: In den Spiegel schauen / Bei der Arbeit anrufen / Das Lieblingsfrühstück essen / Weiterschlafen || Was würde euch verraten?
+es: Te despiertas en el cuerpo de tu pareja un día. ¿Qué haces primero? :: Mirarme al espejo / Llamar a su trabajo / Comer su desayuno favorito / Volver a dormir || ¿Qué os delataría?
+pt: Acordas no corpo da tua cara-metade por um dia. O que fazes primeiro? :: Olho ao espelho / Ligo para o trabalho / Como o pequeno-almoço preferido / Volto a dormir || O que vos denunciaria?
+fr: Tu te réveilles dans le corps de ta moitié pour une journée. D'abord ? :: Je me regarde dans le miroir / J'appelle son boulot / Je mange son petit-déj préféré / Je me rendors || Qu'est-ce qui vous trahirait ?
+
+@whatwould-0018 humor 1
+pl: Wygrywacie dożywotni zapas jednego produktu. Co wybierasz? :: Kawę / Czekoladę / Papier toaletowy / Pizzę || Czemu właśnie to?
+en: You win a lifetime supply of one product. Which? :: Coffee / Chocolate / Toilet paper / Pizza || Why that one?
+de: Ihr gewinnt einen lebenslangen Vorrat eines Produkts. Welches? :: Kaffee / Schokolade / Klopapier / Pizza || Warum genau das?
+es: Ganáis un suministro de por vida de un producto. ¿Cuál? :: Café / Chocolate / Papel higiénico / Pizza || ¿Por qué ese?
+pt: Ganham um fornecimento vitalício de um produto. Qual? :: Café / Chocolate / Papel higiénico / Piza || Porquê esse?
+fr: Vous gagnez une réserve à vie d'un produit. Lequel ? :: Café / Chocolat / Papier toilette / Pizza || Pourquoi celui-là ?
+
+@whatwould-0019 humor 1
+pl: W waszym mieszkaniu pojawia się gadająca papuga, która powtarza wasze sekrety. Co robisz? :: Uczę ją komplementów / Szukam właściciela / Robię z niej gwiazdę internetu / Uciekam || Jaki sekret by zdradziła?
+en: A talking parrot that repeats your secrets appears in your flat. What do you do? :: Teach it compliments / Look for its owner / Make it internet-famous / Run || Which secret would it spill?
+de: In eurer Wohnung taucht ein sprechender Papagei auf, der eure Geheimnisse wiederholt. Was tust du? :: Komplimente beibringen / Besitzer suchen / Zum Internetstar machen / Weglaufen || Welches Geheimnis würde er ausplaudern?
+es: Aparece en casa un loro que repite vuestros secretos. ¿Qué haces? :: Le enseño cumplidos / Busco a su dueño / Lo hago famoso en internet / Huyo || ¿Qué secreto soltaría?
+pt: Aparece em casa um papagaio que repete os vossos segredos. O que fazes? :: Ensino-lhe elogios / Procuro o dono / Faço dele estrela da internet / Fujo || Que segredo contaria?
+fr: Un perroquet qui répète vos secrets apparaît chez vous. Que fais-tu ? :: Je lui apprends des compliments / Je cherche son propriétaire / J'en fais une star du web / Je fuis || Quel secret balancerait-il ?
+
+@whatwould-0020 humor 1
+pl: Macie jeden dzień bez żadnych obowiązków i budżetu. Co robisz? :: Śpię do południa / Jedziemy nad wodę / Gotujemy coś wielkiego / Nic nie planujemy || Kiedy to zrobić?
+en: You have one day with no duties and no budget limits. What do you do? :: Sleep till noon / Head to the water / Cook something big / Plan nothing || When could you do it?
+de: Ihr habt einen Tag ohne Pflichten und Budgetgrenzen. Was tust du? :: Bis Mittag schlafen / Ans Wasser fahren / Etwas Großes kochen / Nichts planen || Wann könntet ihr das machen?
+es: Tenéis un día sin obligaciones ni límite de dinero. ¿Qué haces? :: Duermo hasta mediodía / Vamos al agua / Cocinamos algo grande / No planeamos nada || ¿Cuándo hacerlo?
+pt: Têm um dia sem obrigações nem limite de dinheiro. O que fazes? :: Durmo até ao meio-dia / Vamos para a água / Cozinhamos algo grande / Não planeamos nada || Quando fazê-lo?
+fr: Vous avez une journée sans obligations ni limite de budget. Que fais-tu ? :: Je dors jusqu'à midi / On va au bord de l'eau / On cuisine un grand repas / On ne prévoit rien || Quand le faire ?
+
+@whatwould-0021 conflict 2
+pl: Druga połówka zapomina o ważnej dla ciebie dacie. Co robisz? :: Mówię wprost, że mi przykro / Udaję, że nic się nie stało / Przypominam z humorem / Czekam, aż przypomni sobie bez mnie || Co by wam pomogło?
+en: Your other half forgets a date that matters to you. What do you do? :: Say plainly I'm hurt / Pretend nothing happened / Remind with humour / Wait for them to remember || What would help you?
+de: Dein Schatz vergisst ein Datum, das dir wichtig ist. Was tust du? :: Offen sagen, dass es wehtut / So tun, als wäre nichts / Mit Humor erinnern / Warten, bis es auffällt || Was würde euch helfen?
+es: Tu pareja olvida una fecha importante para ti. ¿Qué haces? :: Digo claramente que me duele / Hago como si nada / Lo recuerdo con humor / Espero a que lo recuerde || ¿Qué os ayudaría?
+pt: A tua cara-metade esquece uma data importante para ti. O que fazes? :: Digo claramente que me magoou / Finjo que nada aconteceu / Lembro com humor / Espero que se recorde || O que vos ajudaria?
+fr: Ta moitié oublie une date importante pour toi. Que fais-tu ? :: Je dis franchement que ça me blesse / Je fais comme si de rien n'était / Je le rappelle avec humour / J'attends que ça lui revienne || Qu'est-ce qui vous aiderait ?
+
+@whatwould-0022 conflict 2
+pl: W środku kłótni dzwoni ktoś z rodziny. Co robisz? :: Odbieram i wracam do rozmowy / Nie odbieram / Proponuję przerwę na spokojnie || Jak przerwy wpływają na wasze kłótnie?
+en: A family member calls mid-argument. What do you do? :: Answer and come back / Don't answer / Suggest a calm break || How do breaks affect your arguments?
+de: Mitten im Streit ruft jemand aus der Familie an. Was tust du? :: Rangehen und zurückkommen / Nicht rangehen / Ruhige Pause vorschlagen || Wie wirken Pausen auf eure Streits?
+es: En plena discusión llama alguien de la familia. ¿Qué haces? :: Contesto y vuelvo / No contesto / Propongo una pausa tranquila || ¿Cómo os afectan las pausas?
+pt: A meio de uma discussão liga alguém da família. O que fazes? :: Atendo e volto / Não atendo / Proponho uma pausa calma || Como as pausas afetam as vossas discussões?
+fr: En pleine dispute, quelqu'un de la famille appelle. Que fais-tu ? :: Je réponds puis je reviens / Je ne réponds pas / Je propose une pause au calme || Quel effet ont les pauses sur vos disputes ?
+
+@whatwould-0023 conflict 2
+pl: Nie zgadzacie się, gdzie spędzić święta. Co robisz? :: Losujemy / Na zmianę co rok / Robimy własne święta / Dzielimy dni || Jak decydujecie w takich sprawach?
+en: You disagree on where to spend the holidays. What do you do? :: Draw lots / Alternate yearly / Make our own holidays / Split the days || How do you decide such things?
+de: Ihr seid uneins, wo ihr die Feiertage verbringt. Was tust du? :: Losen / Jährlich abwechseln / Eigene Feiertage machen / Tage aufteilen || Wie entscheidet ihr so etwas?
+es: No os ponéis de acuerdo sobre dónde pasar las fiestas. ¿Qué haces? :: Lo echamos a suertes / Alternamos cada año / Hacemos nuestras propias fiestas / Repartimos los días || ¿Cómo decidís estas cosas?
+pt: Não se entendem sobre onde passar as festas. O que fazes? :: Tiramos à sorte / Alternamos por ano / Fazemos as nossas festas / Dividimos os dias || Como decidem estas coisas?
+fr: Vous n'êtes pas d'accord sur où passer les fêtes. Que fais-tu ? :: On tire au sort / On alterne chaque année / On fait nos propres fêtes / On partage les jours || Comment décidez-vous ces choses-là ?
+
+@whatwould-0024 future 1
+pl: Dostajesz ofertę pracy marzeń w innym kraju. Co robisz? :: Rozmawiamy przed decyzją / Jadę na próbę / Odmawiam / Proponuję pracę zdalną || Co jest dla was nienegocjowalne?
+en: You get a dream job offer abroad. What do you do? :: We talk before deciding / Go for a trial / Decline / Ask to work remotely || What's non-negotiable for you?
+de: Du bekommst ein Traumjobangebot im Ausland. Was tust du? :: Vor der Entscheidung reden / Auf Probe gehen / Ablehnen / Remote vorschlagen || Was ist für euch nicht verhandelbar?
+es: Te ofrecen el trabajo de tus sueños en otro país. ¿Qué haces? :: Lo hablamos antes / Voy de prueba / Lo rechazo / Propongo teletrabajo || ¿Qué no es negociable?
+pt: Recebes uma oferta de emprego de sonho noutro país. O que fazes? :: Falamos antes de decidir / Vou à experiência / Recuso / Proponho teletrabalho || O que não é negociável?
+fr: On te propose le job de tes rêves à l'étranger. Que fais-tu ? :: On en parle avant / J'y vais à l'essai / Je refuse / Je propose le télétravail || Qu'est-ce qui n'est pas négociable ?
+
+@whatwould-0025 future 1
+pl: Wygrywacie mieszkanie, ale w mieście, którego nie znacie. Co robisz? :: Przeprowadzamy się / Wynajmujemy / Sprzedajemy / Jedziemy zobaczyć || Gdzie chcielibyście żyć?
+en: You win a flat, but in a city you don't know. What do you do? :: Move / Rent it out / Sell it / Go and see || Where would you love to live?
+de: Ihr gewinnt eine Wohnung, aber in einer unbekannten Stadt. Was tust du? :: Umziehen / Vermieten / Verkaufen / Erst anschauen || Wo würdet ihr gern leben?
+es: Ganáis un piso en una ciudad que no conocéis. ¿Qué haces? :: Nos mudamos / Lo alquilamos / Lo vendemos / Vamos a verlo || ¿Dónde os gustaría vivir?
+pt: Ganham uma casa numa cidade que não conhecem. O que fazes? :: Mudamo-nos / Arrendamos / Vendemos / Vamos ver || Onde gostavam de viver?
+fr: Vous gagnez un appart dans une ville inconnue. Que fais-tu ? :: On déménage / On le loue / On le vend / On va voir || Où aimeriez-vous vivre ?
+
+@whatwould-0026 money 1
+pl: Znajdujesz w kurtce zapomnianą gotówkę. Co robisz? :: Randka / Oszczędności / Prezent dla drugiej połówki / Dla siebie || Na co by poszło u was?
+en: You find forgotten cash in a jacket. What do you do? :: A date / Savings / A gift for my other half / Something for me || Where would it go for you?
+de: Du findest vergessenes Geld in einer Jacke. Was tust du? :: Ein Date / Ersparnisse / Ein Geschenk für meinen Schatz / Etwas für mich || Wofür würdet ihr es ausgeben?
+es: Encuentras dinero olvidado en una chaqueta. ¿Qué haces? :: Una cita / Ahorros / Un regalo para mi pareja / Algo para mí || ¿En qué lo gastaríais?
+pt: Encontras dinheiro esquecido num casaco. O que fazes? :: Um encontro / Poupanças / Uma prenda para a minha cara-metade / Algo para mim || Em que gastariam?
+fr: Tu trouves de l'argent oublié dans une veste. Que fais-tu ? :: Un rendez-vous / L'épargne / Un cadeau pour ma moitié / Un truc pour moi || Où irait cet argent chez vous ?

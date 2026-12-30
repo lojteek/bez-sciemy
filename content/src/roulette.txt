@@ -104,3 +104,147 @@ de: Belohnung: ein „Ja“ zu einer beliebigen kleinen Bitte.
 es: Premio: un «sí» a cualquier petición pequeña.
 pt: Prémio: um «sim» a qualquer pequeno pedido.
 fr: Récompense : un « oui » à n'importe quelle petite demande.
+
+@roulette-0015 humor 1 task
+pl: Zadanie: zrób przez minutę reklamę waszej lodówki.
+en: Task: do a one-minute advert for your fridge.
+de: Aufgabe: Mach eine Minute Werbung für euren Kühlschrank.
+es: Tarea: haz un anuncio de un minuto de vuestra nevera.
+pt: Tarefa: faz um anúncio de um minuto ao vosso frigorífico.
+fr: Défi : fais une pub d'une minute pour votre frigo.
+
+@roulette-0016 humor 1 task
+pl: Zadanie: powiedz zdanie od tyłu.
+en: Task: say a sentence backwards.
+de: Aufgabe: Sag einen Satz rückwärts.
+es: Tarea: di una frase al revés.
+pt: Tarefa: diz uma frase ao contrário.
+fr: Défi : dis une phrase à l'envers.
+
+@roulette-0017 humor 1 task
+pl: Zadanie: zrób portret drugiej połówki z przedmiotów na stole.
+en: Task: make a portrait of your other half from things on the table.
+de: Aufgabe: Bau ein Porträt deines Schatzes aus Dingen auf dem Tisch.
+es: Tarea: haz un retrato de tu pareja con cosas de la mesa.
+pt: Tarefa: faz um retrato da tua cara-metade com coisas da mesa.
+fr: Défi : fais un portrait de ta moitié avec des objets sur la table.
+
+@roulette-0018 humor 1 task
+pl: Zadanie: wymyśl rap o waszym kocie, psie albo roślinie.
+en: Task: make up a rap about your cat, dog or plant.
+de: Aufgabe: Denk dir einen Rap über eure Katze, euren Hund oder eure Pflanze aus.
+es: Tarea: inventa un rap sobre vuestro gato, perro o planta.
+pt: Tarefa: inventa um rap sobre o vosso gato, cão ou planta.
+fr: Défi : invente un rap sur votre chat, chien ou plante.
+
+@roulette-0019 humor 1 task
+pl: Zadanie: przez 30 sekund mów jak przewodnik po waszym mieszkaniu.
+en: Task: for 30 seconds be a tour guide of your flat.
+de: Aufgabe: Sei 30 Sekunden lang Reiseführung durch eure Wohnung.
+es: Tarea: durante 30 segundos haz de guía turístico de vuestra casa.
+pt: Tarefa: durante 30 segundos faz de guia turístico da vossa casa.
+fr: Défi : pendant 30 secondes, fais la visite guidée de votre appart.
+
+@roulette-0020 humor 1 task
+pl: Zadanie: zaśpiewaj „sto lat” w stylu metalowym.
+en: Task: sing "happy birthday" metal-style.
+de: Aufgabe: Sing „Happy Birthday“ im Metal-Stil.
+es: Tarea: canta «cumpleaños feliz» en versión metal.
+pt: Tarefa: canta os «parabéns» em versão metal.
+fr: Défi : chante « joyeux anniversaire » version métal.
+
+@roulette-0021 humor 1 task
+pl: Zadanie: zrób zdjęcie, jakby to była okładka albumu.
+en: Task: take a photo as if it were an album cover.
+de: Aufgabe: Mach ein Foto wie ein Albumcover.
+es: Tarea: haz una foto como si fuera la portada de un disco.
+pt: Tarefa: tira uma foto como se fosse capa de um álbum.
+fr: Défi : prends une photo façon pochette d'album.
+
+@roulette-0022 humor 1 task
+pl: Zadanie: wymyśl nazwę dla waszej przyszłej łodzi.
+en: Task: come up with a name for your future boat.
+de: Aufgabe: Denk dir einen Namen für euer künftiges Boot aus.
+es: Tarea: inventa un nombre para vuestro futuro barco.
+pt: Tarefa: inventa um nome para o vosso futuro barco.
+fr: Défi : trouve un nom pour votre futur bateau.
+
+@roulette-0023 daily 1 task
+pl: Zadanie: zrób drugiej połówce 2-minutowy masaż ramion.
+en: Task: give your other half a two-minute shoulder rub.
+de: Aufgabe: Gib deinem Schatz eine zweiminütige Schultermassage.
+es: Tarea: da a tu pareja un masaje de hombros de dos minutos.
+pt: Tarefa: dá à tua cara-metade uma massagem nos ombros de dois minutos.
+fr: Défi : offre à ta moitié un massage des épaules de deux minutes.
+
+@roulette-0024 daily 1 task
+pl: Zadanie: posprzątaj jedną rzecz, której druga połówka nie lubi sprzątać.
+en: Task: do one chore your other half dislikes.
+de: Aufgabe: Erledige eine Aufgabe, die dein Schatz nicht mag.
+es: Tarea: haz una tarea que a tu pareja no le gusta.
+pt: Tarefa: faz uma tarefa de que a tua cara-metade não gosta.
+fr: Défi : fais une corvée que ta moitié n'aime pas.
+
+@roulette-0025 daily 1 task
+pl: Zadanie: przygotuj przekąskę w 5 minut.
+en: Task: make a snack in 5 minutes.
+de: Aufgabe: Mach in 5 Minuten einen Snack.
+es: Tarea: prepara un picoteo en 5 minutos.
+pt: Tarefa: prepara um petisco em 5 minutos.
+fr: Défi : prépare un en-cas en 5 minutes.
+
+@roulette-0026 daily 1 reward
+pl: Nagroda: druga osoba zmywa dziś za ciebie.
+en: Reward: the other person does your washing-up today.
+de: Belohnung: Die andere Person spült heute für dich.
+es: Premio: la otra persona friega hoy por ti.
+pt: Prémio: a outra pessoa lava hoje a loiça por ti.
+fr: Récompense : l'autre fait ta vaisselle aujourd'hui.
+
+@roulette-0027 daily 1 reward
+pl: Nagroda: wybierasz jutrzejsze śniadanie.
+en: Reward: you choose tomorrow's breakfast.
+de: Belohnung: Du wählst das Frühstück für morgen.
+es: Premio: eliges el desayuno de mañana.
+pt: Prémio: escolhes o pequeno-almoço de amanhã.
+fr: Récompense : tu choisis le petit-déj de demain.
+
+@roulette-0028 daily 1 reward
+pl: Nagroda: 15 minut tylko dla siebie bez pytań.
+en: Reward: 15 minutes to yourself, no questions asked.
+de: Belohnung: 15 Minuten nur für dich, ohne Fragen.
+es: Premio: 15 minutos para ti sin preguntas.
+pt: Prémio: 15 minutos só para ti sem perguntas.
+fr: Récompense : 15 minutes rien que pour toi, sans questions.
+
+@roulette-0029 daily 1 reward
+pl: Nagroda: druga osoba przynosi ci napój pod koc.
+en: Reward: the other person brings you a drink under the blanket.
+de: Belohnung: Die andere Person bringt dir ein Getränk unter die Decke.
+es: Premio: la otra persona te trae una bebida bajo la manta.
+pt: Prémio: a outra pessoa traz-te uma bebida para debaixo da manta.
+fr: Récompense : l'autre t'apporte une boisson sous le plaid.
+
+@roulette-0030 daily 1 reward
+pl: Nagroda: jedno „pomiń” na dowolny obowiązek w tym tygodniu.
+en: Reward: one "skip" on any chore this week.
+de: Belohnung: Ein „Aussetzen“ bei einer beliebigen Aufgabe diese Woche.
+es: Premio: un «paso» en cualquier tarea esta semana.
+pt: Prémio: um «passo» em qualquer tarefa esta semana.
+fr: Récompense : un « joker » sur n'importe quelle corvée cette semaine.
+
+@roulette-0031 intimacy 2 reward
+pl: Nagroda: pocałunek w miejscu, które wybierzesz.
+en: Reward: a kiss wherever you choose.
+de: Belohnung: Ein Kuss, wo du willst.
+es: Premio: un beso donde elijas.
+pt: Prémio: um beijo onde escolheres.
+fr: Récompense : un bisou à l'endroit de ton choix.
+
+@roulette-0032 intimacy 2 reward
+pl: Nagroda: wieczór, na którym to ty decydujesz o wszystkim.
+en: Reward: an evening where you decide everything.
+de: Belohnung: Ein Abend, an dem du alles bestimmst.
+es: Premio: una noche en la que tú lo decides todo.
+pt: Prémio: uma noite em que decides tudo.
+fr: Récompense : une soirée où c'est toi qui décides de tout.

@@ -74,3 +74,43 @@ de: Wie viele Lieder singst du auf Wunsch?
 es: ¿Cuántas canciones cantarás a petición?
 pt: Quantas músicas cantas a pedido?
 fr: Combien de chansons chantes-tu sur demande ?
+
+@auction-0011 daily 1
+pl: Ile minut czytania na głos przed snem oferujesz?
+en: How many minutes of bedtime reading aloud do you offer?
+de: Wie viele Minuten Vorlesen vor dem Schlafen bietest du?
+es: ¿Cuántos minutos de lectura en voz alta antes de dormir ofreces?
+pt: Quantos minutos de leitura em voz alta antes de dormir ofereces?
+fr: Combien de minutes de lecture à voix haute avant de dormir proposes-tu ?
+
+@auction-0012 daily 1
+pl: Ile razy w tym miesiącu ugotujesz ulubione danie drugiej połówki?
+en: How many times this month will you cook your other half's favourite dish?
+de: Wie oft kochst du diesen Monat das Lieblingsgericht deines Schatzes?
+es: ¿Cuántas veces este mes cocinarás el plato favorito de tu pareja?
+pt: Quantas vezes este mês vais cozinhar o prato preferido da tua cara-metade?
+fr: Combien de fois ce mois-ci cuisineras-tu le plat préféré de ta moitié ?
+
+@auction-0013 daily 1
+pl: Ile wiadomości z komplementem wyślesz jutro?
+en: How many compliment messages will you send tomorrow?
+de: Wie viele Komplimente schickst du morgen per Nachricht?
+es: ¿Cuántos mensajes con cumplidos enviarás mañana?
+pt: Quantas mensagens com elogios vais enviar amanhã?
+fr: Combien de messages avec un compliment enverras-tu demain ?
+
+@auction-0014 daily 1
+pl: Ile spacerów w tym tygodniu zaproponujesz?
+en: How many walks will you suggest this week?
+de: Wie viele Spaziergänge schlägst du diese Woche vor?
+es: ¿Cuántos paseos propondrás esta semana?
+pt: Quantos passeios vais propor esta semana?
+fr: Combien de balades proposeras-tu cette semaine ?
+
+@auction-0015 daily 1
+pl: Ile dni ścielenia łóżka bierzesz na siebie?
+en: How many days of bed-making do you take on?
+de: Wie viele Tage Bettenmachen übernimmst du?
+es: ¿Cuántos días de hacer la cama asumes?
+pt: Quantos dias de fazer a cama assumes?
+fr: Combien de jours de lit à faire prends-tu ?

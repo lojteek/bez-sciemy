@@ -122,3 +122,35 @@ de: Thema: Feiertage
 es: Tema: fiestas
 pt: Tema: festas
 fr: Thème : les fêtes
+
+@twotruths-0017 humor 1
+pl: Temat: pierwsze randki
+en: Theme: first dates
+de: Thema: erste Dates
+es: Tema: primeras citas
+pt: Tema: primeiros encontros
+fr: Thème : premiers rendez-vous
+
+@twotruths-0018 humor 1
+pl: Temat: rzeczy, których się boję
+en: Theme: things I'm afraid of
+de: Thema: Dinge, vor denen ich Angst habe
+es: Tema: cosas que me dan miedo
+pt: Tema: coisas de que tenho medo
+fr: Thème : les choses qui me font peur
+
+@twotruths-0019 humor 1
+pl: Temat: dziwne prace i zlecenia
+en: Theme: odd jobs
+de: Thema: seltsame Jobs
+es: Tema: trabajos raros
+pt: Tema: trabalhos estranhos
+fr: Thème : petits boulots bizarres
+
+@twotruths-0020 humor 1
+pl: Temat: najgorsze fryzury
+en: Theme: worst haircuts
+de: Thema: schlimmste Frisuren
+es: Tema: peores cortes de pelo
+pt: Tema: piores cortes de cabelo
+fr: Thème : pires coupes de cheveux
