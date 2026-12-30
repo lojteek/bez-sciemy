@@ -41,3 +41,147 @@ de: Welches Signal bedeutet für dich „langsamer“ oder „stopp“? || Verei
 es: ¿Qué señal significa para ti «más despacio» o «para»? || Acordad una palabra que siempre funcione.
 pt: Que sinal significa para ti «mais devagar» ou «pára»? || Combinem uma palavra que funcione sempre.
 fr: Quel signal veut dire « doucement » ou « stop » pour toi ? || Mettez-vous d'accord sur un mot qui marche toujours.
+
+@afterdark-0007 intimacy 2
+pl: Co sprawia, że wieczór we dwoje jest dla ciebie wyjątkowy?
+en: What makes an evening for two special to you?
+de: Was macht einen Abend zu zweit für dich besonders?
+es: ¿Qué hace especial una noche a dos para ti?
+pt: O que torna especial uma noite a dois para ti?
+fr: Qu'est-ce qui rend une soirée à deux spéciale pour toi ?
+
+@afterdark-0008 intimacy 2
+pl: Jakie uwodzenie najbardziej na ciebie działa?
+en: How do you like to be seduced?
+de: Wie wirst du gern verführt?
+es: ¿Cómo te gusta que te seduzcan?
+pt: Que tipo de sedução mais mexe contigo?
+fr: Quel genre de séduction te fait de l'effet ?
+
+@afterdark-0009 intimacy 2
+pl: Jaki jest twój ulubiony rodzaj pocałunku?
+en: What's your favourite kind of kiss?
+de: Was ist deine liebste Art von Kuss?
+es: ¿Cuál es tu tipo de beso favorito?
+pt: Qual é o teu tipo de beijo preferido?
+fr: Quel est ton type de baiser préféré ?
+
+@afterdark-0010 intimacy 2
+pl: Co chcesz, żebyśmy spróbowali razem — bez presji?
+en: What would you like us to try together — no pressure?
+de: Was würdest du gern mit mir ausprobieren — ohne Druck?
+es: ¿Qué te gustaría probar en pareja, sin presión?
+pt: O que gostavas de experimentar a dois, sem pressão?
+fr: Qu'aimerais-tu essayer à deux, sans pression ?
+
+@afterdark-0011 intimacy 2
+pl: Jakie wspomnienie z nami rozgrzewa cię do dziś?
+en: Which memory of us still warms you up?
+de: Welche Erinnerung an uns wärmt dich bis heute?
+es: ¿Qué recuerdo nuestro todavía te enciende?
+pt: Que memória nossa ainda te aquece?
+fr: Quel souvenir de nous te réchauffe encore ?
+
+@afterdark-0012 intimacy 2
+pl: Co jest dla ciebie ważniejsze: spontaniczność czy planowanie bliskości?
+en: What matters more: spontaneity or planning closeness?
+de: Was ist dir wichtiger: Spontaneität oder geplante Nähe?
+es: ¿Qué te importa más: la espontaneidad o planificar la intimidad?
+pt: O que é mais importante: espontaneidade ou planear a intimidade?
+fr: Qu'est-ce qui compte le plus : la spontanéité ou la proximité planifiée ?
+
+@afterdark-0013 intimacy 2
+pl: Jaki gest w ciągu dnia nastraja cię na wieczór?
+en: Which daytime gesture puts you in the mood for the evening?
+de: Welche Geste am Tag stimmt dich auf den Abend ein?
+es: ¿Qué gesto durante el día te pone a tono para la noche?
+pt: Que gesto durante o dia te põe no clima para a noite?
+fr: Quel geste dans la journée te met dans l'ambiance pour le soir ?
+
+@afterdark-0014 intimacy 2
+pl: Jak mogę lepiej czytać twoje sygnały?
+en: How can I read your signals better?
+de: Wie kann ich deine Signale besser lesen?
+es: ¿Cómo puedo leer mejor tus señales?
+pt: Como posso ler melhor os teus sinais?
+fr: Comment puis-je mieux lire tes signaux ?
+
+@afterdark-0015 intimacy 2
+pl: Co pomaga ci się rozluźnić po ciężkim dniu, zanim pojawi się bliskość?
+en: What helps you relax after a hard day before closeness?
+de: Was hilft dir nach einem harten Tag, dich vor der Nähe zu entspannen?
+es: ¿Qué te ayuda a relajarte tras un día duro antes de la intimidad?
+pt: O que te ajuda a relaxar depois de um dia difícil, antes da intimidade?
+fr: Qu'est-ce qui t'aide à te détendre après une dure journée avant la proximité ?
+
+@afterdark-0016 intimacy 2
+pl: Gdzie poza domem marzy ci się nasza romantyczna noc?
+en: Where away from home would you like to spend a romantic night together?
+de: Wo außerhalb von zu Hause würdest du gern eine romantische Nacht mit mir verbringen?
+es: ¿Dónde fuera de casa te gustaría pasar una noche romántica?
+pt: Onde fora de casa gostavas de passar uma noite romântica?
+fr: Où, hors de la maison, aimerais-tu passer une nuit romantique à deux ?
+
+@afterdark-0017 intimacy 2
+pl: Jaka muzyka najlepiej buduje nastrój?
+en: Which music sets the mood best?
+de: Welche Musik schafft am besten Stimmung?
+es: ¿Qué música crea mejor ambiente?
+pt: Que música cria melhor o ambiente?
+fr: Quelle musique crée le mieux l'ambiance ?
+
+@afterdark-0018 intimacy 2
+pl: Co znaczy dla ciebie „czuć się bezpiecznie” w intymności?
+en: What does "feeling safe" in intimacy mean to you?
+de: Was bedeutet „sich sicher fühlen“ in der Intimität für dich?
+es: ¿Qué significa para ti «sentir seguridad» en la intimidad?
+pt: O que significa para ti «sentir segurança» na intimidade?
+fr: Que signifie pour toi « se sentir en sécurité » dans l'intimité ?
+
+@afterdark-0019 intimacy 2
+pl: Jak chcesz, żebyśmy rozmawiali o tym, co nam się podoba?
+en: How would you like us to talk about what we enjoy?
+de: Wie sollen wir darüber reden, was uns gefällt?
+es: ¿Cómo te gustaría que habláramos de lo que nos gusta?
+pt: Como gostavas que falássemos do que nos agrada?
+fr: Comment aimerais-tu qu'on parle de ce qui nous plaît ?
+
+@afterdark-0020 intimacy 2
+pl: Który zmysł jest dla ciebie najważniejszy w bliskości?
+en: Which sense matters most to you in closeness?
+de: Welcher Sinn ist dir bei Nähe am wichtigsten?
+es: ¿Qué sentido es el más importante para ti en la intimidad?
+pt: Que sentido é o mais importante para ti na intimidade?
+fr: Quel sens compte le plus pour toi dans la proximité ?
+
+@afterdark-0021 intimacy 2
+pl: Jaki prezent mógłby rozpocząć nasz wyjątkowy wieczór?
+en: Which gift could start our special evening?
+de: Welches Geschenk könnte unseren besonderen Abend einläuten?
+es: ¿Qué regalo podría empezar nuestra noche especial?
+pt: Que prenda poderia começar a nossa noite especial?
+fr: Quel cadeau pourrait lancer notre soirée spéciale ?
+
+@afterdark-0022 intimacy 2
+pl: Co lubisz robić zaraz po?
+en: What do you like doing right after?
+de: Was machst du danach am liebsten?
+es: ¿Qué te gusta hacer justo después?
+pt: O que gostas de fazer logo a seguir?
+fr: Qu'aimes-tu faire juste après ?
+
+@afterdark-0023 intimacy 2
+pl: Kiedy ostatnio coś cię między nami zaskoczyło pozytywnie?
+en: When did something between us last surprise you in a good way?
+de: Wann hat dich zwischen uns zuletzt etwas positiv überrascht?
+es: ¿Cuándo te sorprendió algo nuestro para bien?
+pt: Quando é que algo entre nós te surpreendeu pela positiva?
+fr: Quand avons-nous vécu une belle surprise entre nous ?
+
+@afterdark-0024 intimacy 2
+pl: Jak wyglądałby nasz leniwy poranek idealny?
+en: What would our perfect lazy morning look like?
+de: Wie sähe unser perfekter fauler Morgen aus?
+es: ¿Cómo sería nuestra mañana perezosa perfecta?
+pt: Como seria a nossa manhã preguiçosa perfeita?
+fr: À quoi ressemblerait notre matinée paresseuse idéale ?

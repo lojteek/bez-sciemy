@@ -955,7 +955,7 @@ const pl = {
   'premium.store_price': 'Cena ze sklepu',
   'premium.sandbox': 'Tryb testowy (sandbox) — bez prawdziwych płatności',
   'premium.active': 'Premium aktywne',
-  'premium.via_partner': 'Premium od partnera',
+  'premium.via_partner': 'Premium od drugiej osoby',
   'premium.legal': 'Subskrypcja odnawia się automatycznie. Możesz ją anulować w ustawieniach sklepu.',
 } as const;
 

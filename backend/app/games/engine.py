@@ -529,14 +529,18 @@ async def action(db: AsyncSession, s: GameSession, uid: uuid.UUID, members: list
         if act == "choose" and pub["state"] == "choose" and data.get("kind") in ("truth", "dare"):
             deck = data["kind"] + ("18" if s.settings.get("adult") else "")
             deck = deck if by_deck().get(deck) else data["kind"]
-            c = pick(deck, 1, await _used(db, s.couple_id), rng, locale=s.locale)
+            c = pick(deck, 1, await _used(db, s.couple_id), rng, adult=bool(s.settings.get("adult")), locale=s.locale)
             if not c:
                 raise GameError("no_content")
             pub.update(state="card", kind=data["kind"], card=c[0]["id"])
             db.add(CardHistory(couple_id=s.couple_id, card_id=c[0]["id"]))
         elif act == "swap" and pub["state"] == "card" and pub.get("swaps", 0) < 1:
             other = "dare" if pub["kind"] == "truth" else "truth"
-            c = pick(other, 1, await _used(db, s.couple_id), rng, locale=s.locale)
+            odeck = other + ("18" if s.settings.get("adult") else "")
+            odeck = odeck if by_deck().get(odeck) else other
+            c = pick(odeck, 1, await _used(db, s.couple_id), rng, adult=bool(s.settings.get("adult")), locale=s.locale)
+            if not c:
+                raise GameError("no_content")
             pub.update(kind=other, card=c[0]["id"], swaps=pub.get("swaps", 0) + 1)
         elif act in ("done", "skip") and pub["state"] == "card":
             pub["state"] = act

@@ -1,7 +1,7 @@
 {
   "who":        {"type": "person", "opts": 0, "name": "Kto z nas?"},
   "knowme":     {"type": "own_guess", "opts": "any", "name": "Znasz mnie?"},
-  "memorytest": {"type": "own_guess", "opts": 0, "name": "Test pamięci o partnerze"},
+  "memorytest": {"type": "own_guess", "opts": 0, "name": "Test pamięci o drugiej połówce"},
   "honest":     {"type": "text", "opts": 0, "name": "Bez ściemy"},
   "flags":      {"type": "flag", "opts": 0, "name": "Red flag / Green flag"},
   "loyalty":    {"type": "choice", "opts": "2-4", "name": "Test lojalności"},

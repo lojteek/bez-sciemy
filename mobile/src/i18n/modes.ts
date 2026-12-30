@@ -47,7 +47,7 @@ const RULES: Record<string, Six> = {
     'Cinq questions au hasard tirées de plusieurs jeux. Réponses secrètes, révélées quand vous avez répondu tous les deux.',
   ],
   who: [
-    'Wskaż, kto z Was pasuje do zdania. Odpowiedź partnera zobaczysz dopiero po swojej.',
+    'Wskaż, kto z Was pasuje do zdania. Odpowiedź drugiej osoby zobaczysz dopiero po swojej.',
     'Pick which of you fits the statement. You see the other answer only after yours.',
     'Wähle, wer von euch besser passt. Die andere Antwort siehst du erst nach deiner.',
     'Elige quién de los dos encaja. Verás la otra respuesta solo después de la tuya.',

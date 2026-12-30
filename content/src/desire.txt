@@ -55,3 +55,179 @@ de: Langes, ruhiges Küssen
 es: Besos largos y sin prisa
 pt: Beijos longos e sem pressa
 fr: De longs baisers, sans se presser
+
+@desire-0010 intimacy 2
+pl: Noc w hotelu tylko dla nas
+en: A hotel night just for us
+de: Eine Hotelnacht nur für uns
+es: Una noche de hotel solo para nosotros
+pt: Uma noite de hotel só para nós
+fr: Une nuit d'hôtel rien que pour nous
+
+@desire-0011 intimacy 2
+pl: Wspólny prysznic
+en: A shower together
+de: Gemeinsam duschen
+es: Una ducha a dos
+pt: Um duche a dois
+fr: Une douche à deux
+
+@desire-0012 intimacy 2
+pl: Bielizna-niespodzianka
+en: Surprise lingerie or underwear
+de: Überraschungs-Dessous
+es: Lencería sorpresa
+pt: Lingerie surpresa
+fr: Lingerie surprise
+
+@desire-0013 intimacy 2
+pl: Taniec przy świecach
+en: Dancing by candlelight
+de: Tanzen bei Kerzenlicht
+es: Bailar a la luz de las velas
+pt: Dançar à luz das velas
+fr: Danser aux chandelles
+
+@desire-0014 intimacy 2
+pl: Pikantne wiadomości w ciągu dnia
+en: Flirty messages during the day
+de: Freche Nachrichten tagsüber
+es: Mensajes picantes durante el día
+pt: Mensagens picantes durante o dia
+fr: Messages coquins dans la journée
+
+@desire-0015 intimacy 2
+pl: Poranek w łóżku bez pośpiechu
+en: An unhurried morning in bed
+de: Ein gemütlicher Morgen im Bett
+es: Una mañana en la cama sin prisas
+pt: Uma manhã na cama sem pressa
+fr: Une matinée au lit sans se presser
+
+@desire-0016 intimacy 2
+pl: Gra w role
+en: Role play
+de: Rollenspiel
+es: Juego de rol
+pt: Jogo de papéis
+fr: Jeu de rôle
+
+@desire-0017 intimacy 2
+pl: Kostki lodu
+en: Ice cubes
+de: Eiswürfel
+es: Cubitos de hielo
+pt: Cubos de gelo
+fr: Glaçons
+
+@desire-0018 intimacy 2
+pl: Czytanie sobie nawzajem na głos czegoś zmysłowego
+en: Reading something sensual aloud to each other
+de: Einander etwas Sinnliches vorlesen
+es: Leernos en voz alta algo sensual
+pt: Ler em voz alta algo sensual um ao outro
+fr: Se lire à voix haute quelque chose de sensuel
+
+@desire-0019 intimacy 2
+pl: Weekend bez ubrań w domu
+en: A clothes-optional weekend at home
+de: Ein Wochenende zu Hause ohne Kleidung
+es: Un finde en casa sin ropa
+pt: Um fim de semana em casa sem roupa
+fr: Un week-end sans vêtements à la maison
+
+@desire-0020 intimacy 2
+pl: Nowe miejsce w domu
+en: A new spot at home
+de: Ein neuer Ort zu Hause
+es: Un sitio nuevo en casa
+pt: Um sítio novo em casa
+fr: Un nouvel endroit à la maison
+
+@desire-0021 intimacy 2
+pl: Wspólne zakupy w sklepie dla dorosłych
+en: Shopping together at an adult store
+de: Gemeinsam in einem Erotikladen einkaufen
+es: Ir juntos a una tienda erótica
+pt: Ir juntos a uma loja erótica
+fr: Faire ensemble les courses dans une boutique coquine
+
+@desire-0022 intimacy 2
+pl: Masaż stóp z kremem
+en: A foot massage with lotion
+de: Eine Fußmassage mit Creme
+es: Un masaje de pies con crema
+pt: Uma massagem nos pés com creme
+fr: Un massage des pieds à la crème
+
+@desire-0023 intimacy 2
+pl: Wolne, długie całowanie bez niczego więcej
+en: Slow, long kissing and nothing more
+de: Langes, langsames Küssen und nichts weiter
+es: Besos largos y lentos, sin nada más
+pt: Beijos longos e lentos, sem mais nada
+fr: De longs baisers lents, sans rien de plus
+
+@desire-0024 intimacy 2
+pl: Zdjęcia tylko dla nas dwojga
+en: Photos just for the two of us
+de: Fotos nur für uns beide
+es: Fotos solo para los dos
+pt: Fotos só para os dois
+fr: Des photos rien que pour nous deux
+
+@desire-0025 intimacy 2
+pl: Kąpiel z pianą i winem albo herbatą
+en: A bubble bath with wine or tea
+de: Ein Schaumbad mit Wein oder Tee
+es: Un baño de espuma con vino o té
+pt: Um banho de espuma com vinho ou chá
+fr: Un bain moussant avec du vin ou du thé
+
+@desire-0026 intimacy 2
+pl: Przebieranki
+en: Dressing up
+de: Verkleiden
+es: Disfraces
+pt: Fantasias
+fr: Se déguiser
+
+@desire-0027 intimacy 2
+pl: Kolacja, na której karmimy się nawzajem
+en: A dinner where we feed each other
+de: Ein Abendessen, bei dem wir uns gegenseitig füttern
+es: Una cena dándonos de comer el uno al otro
+pt: Um jantar em que damos de comer um ao outro
+fr: Un dîner où on se nourrit l'un l'autre
+
+@desire-0028 intimacy 2
+pl: Wieczór tylko przy świecach, bez prądu
+en: An evening with candles only, no electricity
+de: Ein Abend nur mit Kerzen, ohne Strom
+es: Una noche solo con velas, sin luz
+pt: Uma noite só com velas, sem eletricidade
+fr: Une soirée aux bougies, sans électricité
+
+@desire-0029 intimacy 2
+pl: Spontaniczny wypad za miasto na noc
+en: A spontaneous overnight trip out of town
+de: Ein spontaner Übernachtungstrip
+es: Una escapada espontánea de una noche
+pt: Uma escapadinha espontânea de uma noite
+fr: Une escapade spontanée d'une nuit
+
+@desire-0030 intimacy 2
+pl: Wspólne oglądanie romantycznego filmu pod kocem
+en: Watching a romantic film under a blanket
+de: Gemeinsam unter einer Decke einen romantischen Film schauen
+es: Ver una peli romántica bajo la manta
+pt: Ver um filme romântico debaixo da manta
+fr: Regarder un film romantique sous un plaid
+
+@desire-0031 intimacy 2
+pl: Gra w rozbierane karty
+en: A strip card game
+de: Ein Strip-Kartenspiel
+es: Un juego de cartas con prendas
+pt: Um jogo de cartas com peças de roupa
+fr: Un jeu de cartes déshabillé

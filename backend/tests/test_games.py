@@ -341,3 +341,19 @@ async def test_double_next_on_last_round_is_idempotent(pair):
         await asyncio.gather(a.post(f"/games/{sid}/next", {"idx": i}), b.post(f"/games/{sid}/next", {"idx": i}))
     assert (await a.get(f"/games/{sid}"))["status"] == "finished"
     await b.post(f"/games/{sid}/next", {"idx": 4})  # spóźnione kliknięcie też OK
+
+
+async def test_truthdare_adult_uses_adult_decks_also_after_swap(pair):
+    a, b, _ = pair
+    await make_premium(a)
+    for u in (a, b):
+        await u.post("/me/adult-consent", {"confirm": True, "age_confirmed": True})
+    td = await start(a, b, "truthdare", 6, settings={"adult": True})
+    sid = td["id"]
+    active = a if cur(td)["public"]["active"] == a.id else b
+    await active.post(f"/games/{sid}/action", {"idx": 0, "act": "choose", "data": {"kind": "truth"}, "idem": idem()})
+    card = cur(await active.get(f"/games/{sid}"))["public"]["card"]
+    assert card["id"].startswith("truth18-") and card["q"]
+    await active.post(f"/games/{sid}/action", {"idx": 0, "act": "swap", "idem": idem()})
+    card = cur(await active.get(f"/games/{sid}"))["public"]["card"]
+    assert card["id"].startswith("dare18-") and card["q"]

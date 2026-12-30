@@ -1,4 +1,4 @@
-# Znasz mnie? — każda osoba zapisuje własną odpowiedź i typ partnera. Z opcjami: rozstrzygane automatycznie.
+# Znasz mnie? — każda osoba zapisuje własną odpowiedź i typ drugiej osoby. Z opcjami: rozstrzygane automatycznie.
 @knowme-0001 daily 1
 pl: Idealny poranek w weekend to… :: Długi sen / Śniadanie na mieście / Spacer albo sport / Kawa w łóżku || Zróbcie taki poranek w tę sobotę.
 en: The perfect weekend morning is… :: A long lie-in / Breakfast out / A walk or workout / Coffee in bed || Make that morning happen this Saturday.

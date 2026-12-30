@@ -1,24 +1,24 @@
 {
  "total": {
-  "base": 1490,
-  "pl": 1490,
-  "en": 1490,
-  "de": 1490,
-  "es": 1490,
-  "pt": 1490,
-  "fr": 1490
+  "base": 1562,
+  "pl": 1562,
+  "en": 1562,
+  "de": 1562,
+  "es": 1562,
+  "pt": 1562,
+  "fr": 1562
  },
  "decks": {
   "afterdark": {
-   "base": 6,
-   "pl": 6,
-   "en": 6,
-   "de": 6,
-   "es": 6,
-   "pt": 6,
-   "fr": 6,
+   "base": 24,
+   "pl": 24,
+   "en": 24,
+   "de": 24,
+   "es": 24,
+   "pt": 24,
+   "fr": 24,
    "cats": {
-    "intimacy": 4,
+    "intimacy": 22,
     "boundaries": 2
    }
   },
@@ -125,6 +125,18 @@
     "daily": 1
    }
   },
+  "dare18": {
+   "base": 14,
+   "pl": 14,
+   "en": 14,
+   "de": 14,
+   "es": 14,
+   "pt": 14,
+   "fr": 14,
+   "cats": {
+    "intimacy": 14
+   }
+  },
   "dates": {
    "base": 60,
    "pl": 60,
@@ -141,15 +153,15 @@
    }
   },
   "desire": {
-   "base": 8,
-   "pl": 8,
-   "en": 8,
-   "de": 8,
-   "es": 8,
-   "pt": 8,
-   "fr": 8,
+   "base": 30,
+   "pl": 30,
+   "en": 30,
+   "de": 30,
+   "es": 30,
+   "pt": 30,
+   "fr": 30,
    "cats": {
-    "intimacy": 8
+    "intimacy": 30
    }
   },
   "draw": {
@@ -457,6 +469,18 @@
     "start": 2
    }
   },
+  "truth18": {
+   "base": 18,
+   "pl": 18,
+   "en": 18,
+   "de": 18,
+   "es": 18,
+   "pt": 18,
+   "fr": 18,
+   "cats": {
+    "intimacy": 18
+   }
+  },
   "twotruths": {
    "base": 16,
    "pl": 16,
@@ -558,7 +582,7 @@
   }
  },
  "cats": {
-  "intimacy": 75,
+  "intimacy": 147,
   "boundaries": 22,
   "daily": 627,
   "humor": 335,

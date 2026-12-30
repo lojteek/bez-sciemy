@@ -1,0 +1,144 @@
+# Prawda 18+ — tylko po osobnej zgodzie obu dorosłych; zawsze można pominąć bez tłumaczenia.
+@truth18-0001 intimacy 2
+pl: Kiedy ostatnio w ciągu dnia pojawiła się u ciebie taka myśl o mnie?
+en: When did you last think of me that way during the day?
+de: Wann hast du zuletzt tagsüber auf diese Weise an mich gedacht?
+es: ¿Cuándo pensaste en mí de esa manera por última vez durante el día?
+pt: Quando pensaste em mim dessa forma pela última vez durante o dia?
+fr: Quand as-tu pensé à moi de cette façon pour la dernière fois en pleine journée ?
+
+@truth18-0002 intimacy 2
+pl: Jaki mój ubiór najbardziej na ciebie działa?
+en: Which outfit of mine works on you most?
+de: Welches Outfit von mir wirkt am meisten auf dich?
+es: ¿Qué ropa mía te gusta más en ese sentido?
+pt: Que roupa minha mais mexe contigo?
+fr: Quelle tenue à moi te fait le plus d'effet ?
+
+@truth18-0003 intimacy 2
+pl: Jaki komplement o moim ciele chcesz mi powiedzieć?
+en: What compliment about my body would you like to give me?
+de: Welches Kompliment über meinen Körper möchtest du mir machen?
+es: ¿Qué cumplido sobre mi cuerpo quieres hacerme?
+pt: Que elogio sobre o meu corpo me queres fazer?
+fr: Quel compliment sur mon corps aimerais-tu me faire ?
+
+@truth18-0004 intimacy 2
+pl: Co sprawia, że czujesz się przy mnie pewnie w sypialni?
+en: What makes you feel confident with me in the bedroom?
+de: Was gibt dir im Schlafzimmer mit mir Selbstvertrauen?
+es: ¿Qué te da seguridad conmigo en la cama?
+pt: O que te dá confiança comigo na cama?
+fr: Qu'est-ce qui te donne confiance avec moi dans l'intimité ?
+
+@truth18-0005 intimacy 2
+pl: Jakie miejsce w domu jest twoim zdaniem niedocenione?
+en: Which spot at home do you think is underrated for intimacy?
+de: Welcher Ort zu Hause wird für Zweisamkeit unterschätzt?
+es: ¿Qué rincón de casa está infravalorado para la intimidad?
+pt: Que canto da casa é subestimado para a intimidade?
+fr: Quel endroit de la maison est sous-estimé pour l'intimité ?
+
+@truth18-0006 intimacy 2
+pl: Jaka pora dnia jest dla ciebie najlepsza na bliskość?
+en: What time of day is best for closeness for you?
+de: Welche Tageszeit ist für dich die beste für Nähe?
+es: ¿Qué momento del día es mejor para ti para la intimidad?
+pt: Que altura do dia é melhor para ti para a intimidade?
+fr: Quel moment de la journée préfères-tu pour la proximité ?
+
+@truth18-0007 intimacy 2
+pl: Co mam robić częściej?
+en: What would you like me to do more often?
+de: Was sollte ich öfter tun?
+es: ¿Qué te gustaría que hiciera más a menudo?
+pt: O que gostavas que eu fizesse mais vezes?
+fr: Qu'aimerais-tu que je fasse plus souvent ?
+
+@truth18-0008 intimacy 2
+pl: Jaki mój dotyk najbardziej cię uspokaja?
+en: Which touch of mine calms you most?
+de: Welche Berührung von mir beruhigt dich am meisten?
+es: ¿Qué caricia mía te calma más?
+pt: Que toque meu te acalma mais?
+fr: Quel geste tendre de ma part t'apaise le plus ?
+
+@truth18-0009 intimacy 2
+pl: Jakie słowa chcesz częściej słyszeć w intymnych chwilach?
+en: Which words would you like to hear more in intimate moments?
+de: Welche Worte möchtest du in intimen Momenten öfter hören?
+es: ¿Qué palabras te gustaría oír más en los momentos íntimos?
+pt: Que palavras gostavas de ouvir mais nos momentos íntimos?
+fr: Quels mots aimerais-tu entendre plus souvent dans les moments intimes ?
+
+@truth18-0010 intimacy 2
+pl: Jaki zapach kojarzy ci się z naszą bliskością?
+en: Which scent do you associate with our closeness?
+de: Welchen Duft verbindest du mit unserer Nähe?
+es: ¿Qué olor asocias a nuestra intimidad?
+pt: Que cheiro associas à nossa intimidade?
+fr: Quelle odeur associes-tu à notre intimité ?
+
+@truth18-0011 intimacy 2
+pl: Co najbardziej cię kręci w moim charakterze?
+en: What turns you on most about my personality?
+de: Was reizt dich am meisten an meinem Charakter?
+es: ¿Qué te atrae más de mi forma de ser?
+pt: O que mais te atrai na minha maneira de ser?
+fr: Qu'est-ce qui t'attire le plus dans ma personnalité ?
+
+@truth18-0012 intimacy 2
+pl: O czym marzysz, ale to jeszcze nie padło?
+en: What do you fantasise about but haven't said yet?
+de: Wovon träumst du, hast es aber noch nicht gesagt?
+es: ¿Con qué fantaseas que aún no has dicho?
+pt: Com o que fantasias e ainda não disseste?
+fr: À quoi rêves-tu sans l'avoir encore dit ?
+
+@truth18-0013 intimacy 2
+pl: Jak mogę ci pokazać, że chcę bliskości, bez presji?
+en: How can I show I want closeness without pressure?
+de: Wie kann ich ohne Druck zeigen, dass ich Nähe will?
+es: ¿Cómo puedo mostrar que quiero intimidad sin presionar?
+pt: Como posso mostrar que quero intimidade sem pressão?
+fr: Comment puis-je montrer mon envie de proximité sans pression ?
+
+@truth18-0014 intimacy 2
+pl: Jakie jest twoje słowo na „stop” albo „zwolnij”?
+en: What's your word for "stop" or "slow down"?
+de: Was ist dein Wort für „Stopp“ oder „langsamer“?
+es: ¿Cuál es tu palabra para «para» o «más despacio»?
+pt: Qual é a tua palavra para «para» ou «mais devagar»?
+fr: Quel est ton mot pour « stop » ou « doucement » ?
+
+@truth18-0015 intimacy 2
+pl: Kiedy najmocniej czujesz moje pożądanie?
+en: When do you feel most desired?
+de: Wann spürst du mein Verlangen am meisten?
+es: ¿Cuándo notas más mi deseo?
+pt: Quando sentes mais o meu desejo?
+fr: Quand ressens-tu le plus mon désir ?
+
+@truth18-0016 intimacy 2
+pl: Jaka scena z filmu kiedyś cię zarumieniła?
+en: Which film scene once made you blush?
+de: Welche Filmszene hat dich mal erröten lassen?
+es: ¿Qué escena de peli te hizo sonrojar?
+pt: Que cena de filme já te fez corar?
+fr: Quelle scène de film t'a déjà fait rougir ?
+
+@truth18-0017 intimacy 2
+pl: Co jest dla ciebie ważne w rozmowie o granicach?
+en: What matters to you when we talk about boundaries?
+de: Was ist dir wichtig, wenn wir über Grenzen sprechen?
+es: ¿Qué te importa al hablar de límites?
+pt: O que é importante para ti quando falamos de limites?
+fr: Qu'est-ce qui compte pour toi quand on parle de limites ?
+
+@truth18-0018 intimacy 2
+pl: Jaka nasza wspólna noc była najbardziej pamiętna?
+en: Which night together was the most memorable?
+de: Welche gemeinsame Nacht war am unvergesslichsten?
+es: ¿Qué noche juntos fue la más memorable?
+pt: Que noite a dois foi a mais memorável?
+fr: Quelle nuit ensemble a été la plus mémorable ?

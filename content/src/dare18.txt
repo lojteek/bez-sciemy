@@ -1,0 +1,112 @@
+# Wyzwanie 18+ — dobrowolne; każdą kartę można pominąć bez tłumaczenia.
+@dare18-0001 intimacy 2
+pl: Pocałuj mnie w nowym miejscu — w granicach, które znamy.
+en: Kiss me somewhere you never have before — within the limits we know.
+de: Küss mich an einer Stelle, an der du es noch nie getan hast — innerhalb unserer Grenzen.
+es: Bésame donde nunca lo has hecho, dentro de los límites que conocemos.
+pt: Beija-me onde nunca beijaste, dentro dos limites que conhecemos.
+fr: Embrasse-moi à un endroit inédit, dans les limites qu'on connaît.
+
+@dare18-0002 intimacy 2
+pl: Wyszeptaj mi do ucha, co lubisz we mnie najbardziej.
+en: Whisper in my ear what you like most about me.
+de: Flüstere mir ins Ohr, was du an mir am meisten magst.
+es: Susúrrame al oído lo que más te gusta de mí.
+pt: Sussurra-me ao ouvido o que mais gostas em mim.
+fr: Chuchote-moi à l'oreille ce que tu préfères chez moi.
+
+@dare18-0003 intimacy 2
+pl: Daj mi dwuminutowy masaż karku.
+en: Give me a two-minute neck massage.
+de: Gib mir eine zweiminütige Nackenmassage.
+es: Dame un masaje de cuello de dos minutos.
+pt: Dá-me uma massagem no pescoço de dois minutos.
+fr: Offre-moi un massage de la nuque de deux minutes.
+
+@dare18-0004 intimacy 2
+pl: Zatańcz dla mnie przez jedną piosenkę.
+en: Dance for me for one song.
+de: Tanz ein Lied lang für mich.
+es: Baila para mí durante una canción.
+pt: Dança para mim durante uma música.
+fr: Danse pour moi le temps d'une chanson.
+
+@dare18-0005 intimacy 2
+pl: Zgaś światło i opowiedz mi, jak wyglądałby nasz idealny wieczór.
+en: Turn off the light and describe our perfect evening.
+de: Mach das Licht aus und beschreib unseren perfekten Abend.
+es: Apaga la luz y describe nuestra noche perfecta.
+pt: Apaga a luz e descreve a nossa noite perfeita.
+fr: Éteins la lumière et décris notre soirée parfaite.
+
+@dare18-0006 intimacy 2
+pl: Przez minutę dotykaj tylko moich dłoni.
+en: For one minute, touch only my hands.
+de: Berühr eine Minute lang nur meine Hände.
+es: Durante un minuto, toca solo mis manos.
+pt: Durante um minuto, toca só nas minhas mãos.
+fr: Pendant une minute, ne touche que mes mains.
+
+@dare18-0007 intimacy 2
+pl: Napisz mi teraz wiadomość, którą przeczytam jutro rano.
+en: Write me a message now that I'll read tomorrow morning.
+de: Schreib mir jetzt eine Nachricht, die ich morgen früh lese.
+es: Escríbeme ahora un mensaje que leeré mañana por la mañana.
+pt: Escreve-me agora uma mensagem que vou ler amanhã de manhã.
+fr: Écris-moi maintenant un message que je lirai demain matin.
+
+@dare18-0008 intimacy 2
+pl: Wybierz playlistę na nasz wieczór.
+en: Pick a playlist for our evening.
+de: Wähl eine Playlist für unseren Abend.
+es: Elige una lista de reproducción para nuestra noche.
+pt: Escolhe uma playlist para a nossa noite.
+fr: Choisis une playlist pour notre soirée.
+
+@dare18-0009 intimacy 2
+pl: Pocałuj mnie powoli przez dziesięć sekund.
+en: Kiss me slowly for ten seconds.
+de: Küss mich zehn Sekunden lang langsam.
+es: Bésame despacio durante diez segundos.
+pt: Beija-me devagar durante dez segundos.
+fr: Embrasse-moi lentement pendant dix secondes.
+
+@dare18-0010 intimacy 2
+pl: Zawiąż mi oczy szalikiem i nakarm mnie czymś słodkim.
+en: Blindfold me with a scarf and feed me something sweet.
+de: Verbinde mir mit einem Schal die Augen und füttere mich mit etwas Süßem.
+es: Tápame los ojos con un pañuelo y dame algo dulce.
+pt: Venda-me os olhos com um lenço e dá-me algo doce.
+fr: Bande-moi les yeux avec une écharpe et fais-moi goûter quelque chose de sucré.
+
+@dare18-0011 intimacy 2
+pl: Powiedz trzy rzeczy, które chcesz ze mną zrobić w tym miesiącu.
+en: Name three things you want to do with me this month.
+de: Nenne drei Dinge, die du diesen Monat mit mir machen willst.
+es: Di tres cosas que quieres hacer conmigo este mes.
+pt: Diz três coisas que queres fazer comigo este mês.
+fr: Cite trois choses que tu veux faire avec moi ce mois-ci.
+
+@dare18-0012 intimacy 2
+pl: Przytul mnie od tyłu i nic nie mów przez minutę.
+en: Hug me from behind and say nothing for a minute.
+de: Umarm mich von hinten und sag eine Minute lang nichts.
+es: Abrázame por detrás y no digas nada durante un minuto.
+pt: Abraça-me por trás e não digas nada durante um minuto.
+fr: Serre-moi dans tes bras par-derrière sans rien dire pendant une minute.
+
+@dare18-0013 intimacy 2
+pl: Przygotuj nam kąpiel albo prysznic z ulubionym zapachem.
+en: Run us a bath or shower with a favourite scent.
+de: Bereite uns ein Bad oder eine Dusche mit Lieblingsduft vor.
+es: Prepáranos un baño o ducha con un aroma favorito.
+pt: Prepara-nos um banho ou duche com um aroma preferido.
+fr: Prépare-nous un bain ou une douche avec un parfum préféré.
+
+@dare18-0014 intimacy 2
+pl: Opisz mnie trzema zmysłowymi słowami.
+en: Describe me in three sensual words.
+de: Beschreib mich mit drei sinnlichen Worten.
+es: Descríbeme con tres palabras sensuales.
+pt: Descreve-me com três palavras sensuais.
+fr: Décris-moi en trois mots sensuels.
