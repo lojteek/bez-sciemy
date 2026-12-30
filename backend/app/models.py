@@ -628,3 +628,248 @@ class Notification(Base):
     pushed: Mapped[bool] = mapped_column(Boolean, default=False)
     read_at: Mapped[datetime | None] = ts(nullable=True, default=False)
     created_at: Mapped[datetime] = ts()
+
+
+# ---------- Myślę o Tobie ----------
+class ThoughtPing(Base):
+    """Kliknięcie „Myślę o Tobie”. Czas wyznacza serwer. Jedno kliknięcie = najwyżej jedno dopasowanie."""
+
+    __tablename__ = "thought_pings"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    user_id: Mapped[uuid.UUID] = fk("users.id")
+    status: Mapped[str] = mapped_column(String(12), default="pending")  # pending|matched|expired|cancelled
+    idem_key: Mapped[str] = mapped_column(String(64), unique=True)
+    created_at: Mapped[datetime] = ts(default=False)
+    match_id: Mapped[uuid.UUID | None] = mapped_column(UUID(as_uuid=True))
+    notified: Mapped[bool] = mapped_column(Boolean, default=False)  # delikatne powiadomienie po oknie (tylko raz)
+    __table_args__ = (
+        # jedna aktywna próba na osobę
+        Index("uq_thought_pending", "user_id", unique=True, postgresql_where=text("status = 'pending'")),
+        Index("ix_thought_couple_time", "couple_id", "created_at"),
+    )
+
+
+class ThoughtMatch(Base):
+    __tablename__ = "thought_matches"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    first_ping: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), unique=True)
+    second_ping: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), unique=True)
+    delta_ms: Mapped[int] = mapped_column(Integer)
+    tier: Mapped[str] = mapped_column(String(12))
+    local_day: Mapped[date] = mapped_column(Date)
+    local_hour: Mapped[int] = mapped_column(Integer)
+    saved: Mapped[bool] = mapped_column(Boolean, default=False)
+    created_at: Mapped[datetime] = ts(default=False)
+
+
+# ---------- Monety: wydatki (saldo = monety z xp_ledger − wydatki) ----------
+class CoinSpend(Base):
+    __tablename__ = "coin_spends"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    source: Mapped[str] = mapped_column(String(24))  # garden_seed|garden_item
+    source_id: Mapped[str] = mapped_column(String(80))
+    coins: Mapped[int] = mapped_column(Integer)
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (UniqueConstraint("couple_id", "source", "source_id"),)
+
+
+# ---------- Wspólny ogródek ----------
+class Garden(Base):
+    __tablename__ = "gardens"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    water: Mapped[int] = mapped_column(Integer, default=50)
+    water_cap: Mapped[int] = mapped_column(Integer, default=200)
+    seeds: Mapped[dict] = mapped_column(J, default=dict)  # {species_id: liczba}
+    background: Mapped[str] = mapped_column(String(24), default="meadow")
+    version: Mapped[int] = mapped_column(Integer, default=0)
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (UniqueConstraint("couple_id"),)
+
+
+class WaterLedger(Base):
+    """Idempotentne nagrody wody; dzienny limit liczony po local_day pary."""
+
+    __tablename__ = "water_ledger"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    source: Mapped[str] = mapped_column(String(24))
+    source_id: Mapped[str] = mapped_column(String(80))
+    amount: Mapped[int] = mapped_column(Integer)
+    local_day: Mapped[date] = mapped_column(Date)
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (UniqueConstraint("couple_id", "source", "source_id"), Index("ix_water_day", "couple_id", "local_day"))
+
+
+class Plant(Base):
+    __tablename__ = "plants"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    species: Mapped[str] = mapped_column(String(32))
+    name: Mapped[str] = mapped_column(String(24), default="")
+    area: Mapped[int] = mapped_column(Integer, default=1)
+    x: Mapped[int | None] = mapped_column(Integer)
+    y: Mapped[int | None] = mapped_column(Integer)
+    pot: Mapped[str] = mapped_column(String(24), default="pot_clay")
+    planted_by: Mapped[uuid.UUID] = fk("users.id")
+    planted_at: Mapped[datetime] = ts(default=False)
+    water_given: Mapped[int] = mapped_column(Integer, default=0)
+    bloomed_at: Mapped[datetime | None] = ts(nullable=True, default=False)
+    archived: Mapped[bool] = mapped_column(Boolean, default=False)  # przeniesiona do kolekcji (zwalnia miejsce)
+    memory_id: Mapped[uuid.UUID | None] = fk("memories.id", nullable=True, ondelete="SET NULL")
+
+
+class GardenItem(Base):
+    """Dekoracja (każdy egzemplarz osobno). x/y = None → w schowku."""
+
+    __tablename__ = "garden_items"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    item_id: Mapped[str] = mapped_column(String(32))
+    area: Mapped[int] = mapped_column(Integer, default=1)
+    x: Mapped[int | None] = mapped_column(Integer)
+    y: Mapped[int | None] = mapped_column(Integer)
+    source: Mapped[str] = mapped_column(String(16), default="coins")  # coins|starter|reward|premium
+    created_at: Mapped[datetime] = ts()
+
+
+class GardenAction(Base):
+    """Idempotencja i limity akcji ogródka (podlewanie, zakupy, wizyty)."""
+
+    __tablename__ = "garden_actions"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    user_id: Mapped[uuid.UUID] = fk("users.id")
+    action: Mapped[str] = mapped_column(String(16))
+    target: Mapped[str] = mapped_column(String(64), default="")
+    idem_key: Mapped[str] = mapped_column(String(64), unique=True)
+    local_day: Mapped[date] = mapped_column(Date)
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (Index("ix_garden_actions_day", "couple_id", "local_day", "action"),)
+
+
+class TreeOrnament(Base):
+    """Zawieszka na drzewie związku: wspomnienie, ważna data lub krótka wiadomość."""
+
+    __tablename__ = "tree_ornaments"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    author_id: Mapped[uuid.UUID] = fk("users.id")
+    kind: Mapped[str] = mapped_column(String(12))  # memory|date|note
+    memory_id: Mapped[uuid.UUID | None] = fk("memories.id", nullable=True, ondelete="CASCADE")
+    event_id: Mapped[uuid.UUID | None] = fk("calendar_events.id", nullable=True, ondelete="CASCADE")
+    text: Mapped[str] = mapped_column(String(80), default="")
+    slot: Mapped[int] = mapped_column(Integer)
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (UniqueConstraint("couple_id", "slot"),)
+
+
+# ---------- Gdzie jemy? (Restaurant Match) ----------
+class EatSession(Base):
+    """Sesja wyboru restauracji. Pula miejsc wspólna; dane lokali trzymane tylko do wygaśnięcia sesji."""
+
+    __tablename__ = "eat_sessions"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    created_by: Mapped[uuid.UUID] = fk("users.id")
+    status: Mapped[str] = mapped_column(String(12), default="invited")  # invited|active|done|cancelled|expired
+    provider: Mapped[str] = mapped_column(String(16))
+    center: Mapped[dict] = mapped_column(J, default=dict)  # {lat,lng,label,source}
+    filters: Mapped[dict] = mapped_column(J, default=dict)
+    size: Mapped[int] = mapped_column(Integer, default=20)
+    pool: Mapped[list] = mapped_column(J, default=list)  # [{id, ...pola karty}] — wygasa razem z sesją
+    pool_state: Mapped[dict] = mapped_column(J, default=dict)  # kolejne partie / tokeny stron
+    winner: Mapped[str | None] = mapped_column(String(160))
+    created_at: Mapped[datetime] = ts()
+    accepted_at: Mapped[datetime | None] = ts(nullable=True, default=False)
+    expires_at: Mapped[datetime] = ts(default=False)
+    __table_args__ = (Index("ix_eat_couple", "couple_id", "created_at"),)
+
+
+class EatChoice(Base):
+    __tablename__ = "eat_choices"
+    id: Mapped[uuid.UUID] = pk()
+    session_id: Mapped[uuid.UUID] = fk("eat_sessions.id")
+    user_id: Mapped[uuid.UUID] = fk("users.id")
+    place_id: Mapped[str] = mapped_column(String(160))
+    choice: Mapped[str] = mapped_column(String(8))  # yes|no|super
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (UniqueConstraint("session_id", "user_id", "place_id"),)
+
+
+class EatMatch(Base):
+    __tablename__ = "eat_matches"
+    id: Mapped[uuid.UUID] = pk()
+    session_id: Mapped[uuid.UUID] = fk("eat_sessions.id")
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    place_id: Mapped[str] = mapped_column(String(160))
+    super_both: Mapped[bool] = mapped_column(Boolean, default=False)
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (UniqueConstraint("session_id", "place_id"),)
+
+
+class EatPrefs(Base):
+    """Wykluczenia jednej osoby (kuchnie, konkretne lokale) — łączone dla pary przy budowie puli."""
+
+    __tablename__ = "eat_prefs"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    user_id: Mapped[uuid.UUID] = fk("users.id")
+    exclude_cuisines: Mapped[list] = mapped_column(J, default=list)
+    exclude_places: Mapped[list] = mapped_column(J, default=list)
+    __table_args__ = (UniqueConstraint("couple_id", "user_id"),)
+
+
+class EatVisit(Base):
+    """Potwierdzona wizyta (dopiero po „Jak było?” — samo polubienie nie oznacza odwiedzin)."""
+
+    __tablename__ = "eat_visits"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    session_id: Mapped[uuid.UUID | None] = fk("eat_sessions.id", nullable=True, ondelete="SET NULL")
+    place_id: Mapped[str] = mapped_column(String(160))
+    name: Mapped[str] = mapped_column(String(120))  # etykieta zapisana przez parę (ich historia)
+    city: Mapped[str] = mapped_column(String(80), default="")
+    cuisine: Mapped[str] = mapped_column(String(24), default="")
+    status: Mapped[str] = mapped_column(String(12), default="planned")  # planned|saved|visited|skipped
+    source: Mapped[str] = mapped_column(String(16), default="")  # dostawca danych (google|fixture)
+    lat: Mapped[float | None] = mapped_column(Float)
+    lng: Mapped[float | None] = mapped_column(Float)
+    geo_at: Mapped[datetime | None] = ts(nullable=True, default=False)  # Google: współrzędne najwyżej 30 dni
+    planned_for: Mapped[date | None] = mapped_column(Date)
+    visited_on: Mapped[date | None] = mapped_column(Date)
+    memory_id: Mapped[uuid.UUID | None] = fk("memories.id", nullable=True, ondelete="SET NULL")
+    created_at: Mapped[datetime] = ts()
+
+
+class EatReview(Base):
+    """Prywatna ocena jednej osoby. Partner widzi tylko zbiorcze statystyki, nie cudzą notatkę."""
+
+    __tablename__ = "eat_reviews"
+    id: Mapped[uuid.UUID] = pk()
+    visit_id: Mapped[uuid.UUID] = fk("eat_visits.id")
+    user_id: Mapped[uuid.UUID] = fk("users.id")
+    rating: Mapped[int] = mapped_column(Integer)
+    comment: Mapped[str] = mapped_column(String(280), default="")
+    dish: Mapped[str] = mapped_column(String(80), default="")
+    cost_minor: Mapped[int | None] = mapped_column(Integer)
+    currency: Mapped[str] = mapped_column(String(3), default="")
+    media_id: Mapped[uuid.UUID | None] = fk("media.id", nullable=True, ondelete="SET NULL")
+    want_back: Mapped[bool | None] = mapped_column(Boolean)
+    created_at: Mapped[datetime] = ts()
+    __table_args__ = (UniqueConstraint("visit_id", "user_id"),)
+
+
+class ApiUsage(Base):
+    """Monitoring kosztów zewnętrznych API: liczba wywołań na dzień i SKU."""
+
+    __tablename__ = "api_usage"
+    id: Mapped[uuid.UUID] = pk()
+    day: Mapped[date] = mapped_column(Date)
+    provider: Mapped[str] = mapped_column(String(16))
+    sku: Mapped[str] = mapped_column(String(32))
+    calls: Mapped[int] = mapped_column(Integer, default=0)
+    __table_args__ = (UniqueConstraint("day", "provider", "sku"),)

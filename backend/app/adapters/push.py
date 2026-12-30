@@ -24,16 +24,42 @@ SAFE_TEXT = {
            "daily": "La question du jour t'attend", "capsule": "Quelque chose s'est ouvert", "reminder": "Rappel du calendrier"},
 }
 
+# Komunikaty nowych funkcji (klucz = title_key). {name} — imię nadawcy, nic więcej.
+EXTRA_TEXT = {
+    "pl": {"thought_someone": "Ktoś przed chwilą o Tobie pomyślał", "thought_match": "Pomyśleliście o sobie w tym samym momencie",
+           "eat_invite": "{name} chce z Tobą wybrać restaurację", "eat_match": "Macie wspólny wybór restauracji",
+           "eat_review": "Jak było? Oceńcie wspólną kolację"},
+    "en": {"thought_someone": "Someone just thought of you", "thought_match": "You thought of each other at the same moment",
+           "eat_invite": "{name} wants to pick a restaurant with you", "eat_match": "You both picked the same restaurant",
+           "eat_review": "How was it? Rate your dinner together"},
+    "de": {"thought_someone": "Gerade hat jemand an dich gedacht", "thought_match": "Ihr habt im selben Moment aneinander gedacht",
+           "eat_invite": "{name} möchte mit dir ein Restaurant aussuchen", "eat_match": "Ihr habt dasselbe Restaurant gewählt",
+           "eat_review": "Wie war's? Bewertet euer Essen"},
+    "es": {"thought_someone": "Alguien acaba de pensar en ti", "thought_match": "Habéis pensado el uno en el otro a la vez",
+           "eat_invite": "{name} quiere elegir restaurante contigo", "eat_match": "Habéis elegido el mismo restaurante",
+           "eat_review": "¿Qué tal fue? Valorad la cena"},
+    "pt": {"thought_someone": "Alguém acabou de pensar em ti", "thought_match": "Pensaram um no outro no mesmo momento",
+           "eat_invite": "{name} quer escolher um restaurante contigo", "eat_match": "Escolheram o mesmo restaurante",
+           "eat_review": "Como foi? Avaliem o jantar"},
+    "fr": {"thought_someone": "Quelqu'un vient de penser à toi", "thought_match": "Vous avez pensé l'un à l'autre au même moment",
+           "eat_invite": "{name} veut choisir un restaurant avec toi", "eat_match": "Vous avez choisi le même restaurant",
+           "eat_review": "C'était comment ? Notez votre dîner"},
+}
+PUSH_KEYS = set(EXTRA_TEXT["pl"])
+
 sent: list[dict] = []  # dev/test
 
 
-def safe_body(locale: str, category: str) -> str:
+def safe_body(locale: str, category: str, params: dict | None = None) -> str:
+    if category in PUSH_KEYS:
+        name = str((params or {}).get("name") or "")[:40]
+        return EXTRA_TEXT.get(locale, EXTRA_TEXT["en"])[category].replace("{name}", name or "♥")
     t = SAFE_TEXT.get(locale, SAFE_TEXT["en"])
     return t.get(category, t["default"])
 
 
-async def send_push(token: str | None, locale: str, category: str, link: str) -> None:
-    body = safe_body(locale, category)
+async def send_push(token: str | None, locale: str, category: str, link: str, params: dict | None = None) -> None:
+    body = safe_body(locale, category, params)
     msg = {"to": token, "body": body, "data": {"link": link}, "sound": "default"}
     if get_settings().push_backend == "expo" and token:
         async with httpx.AsyncClient(timeout=10) as c:

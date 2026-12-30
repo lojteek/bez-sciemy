@@ -12,7 +12,7 @@ from sqlalchemy.dialects.postgresql import insert
 from ..bus import emit
 from ..deps import Ctx, ctx, err
 from ..models import InventoryItem, Pet, PetAction
-from ..progress import award, level_for, total_xp
+from ..progress import award, level_for
 from ..security import now
 
 router = APIRouter(prefix="/pet", tags=["pet"])
@@ -63,14 +63,15 @@ async def _pet(c: Ctx) -> Pet:
 
 async def pet_out(c: Ctx, p: Pet) -> dict:
     inv = (await c.db.execute(select(InventoryItem).where(InventoryItem.couple_id == c.couple.id))).scalars().all()
-    xp, coins = await total_xp(c.db, c.couple.id)
-    spent = sum(ITEMS.get(i.item_id, {}).get("coins", 0) for i in inv if i.source == "reward")
+    from ..garden.economy import coin_balance
+
+    coins = await coin_balance(c.db, c.couple.id)  # portfel wspólny z ogródkiem
     lvl = level_for(p.xp)
     from ..seasons import active
 
     live = {ev["id"] for ev in active(c.today())}
     return {"name": p.name, "species": p.species, "level": lvl, "fullness": p.fullness, "joy": p.joy, "outfit": p.outfit,
-            "home": p.home, "version": p.version, "coins": coins - spent,
+            "home": p.home, "version": p.version, "coins": coins,
             "inventory": [{"id": i.item_id, "source": i.source} for i in inv],
             "shop": [{"id": k, **v, "owned": any(i.item_id == k for i in inv),
                       "locked": lvl["level"] < v.get("level", 1)} for k, v in ITEMS.items()
@@ -152,6 +153,9 @@ async def unlock(item_id: str, c: Ctx = Depends(ctx)):
     if not meta or meta.get("purchase_only"):
         raise err(404, "not_found")
     p = await _pet(c)
+    from ..garden.economy import lock_garden
+
+    await lock_garden(c.db, c.couple.id)  # blokada portfela: równoległe zakupy (zwierzak + ogródek) nie przekroczą salda
     out = await pet_out(c, p)
     if any(i["id"] == item_id for i in out["inventory"]):
         return out

@@ -23,6 +23,9 @@ def compute(s: Settings | None = None) -> dict[str, bool]:
         "sign_in_google": bool(s.google_client_ids) or not s.is_prod,
         "push_remote": s.push_backend == "expo",
         "demo": s.demo_enabled and not s.is_prod,
+        # „Gdzie jemy?” z prawdziwymi lokalami tylko z kluczem; poza produkcją — dane demonstracyjne
+        "eat_places": (s.places_backend == "google" and bool(s.google_places_key)) or not s.is_prod,
+        "eat_places_demo": not (s.places_backend == "google" and bool(s.google_places_key)) and not s.is_prod,
     }
     out = {k: v and k not in off for k, v in f.items()}
     for sub in ("purchases_sandbox", "purchases_ios", "purchases_android"):

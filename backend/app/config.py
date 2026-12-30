@@ -37,6 +37,13 @@ class Settings(BaseSettings):
     email_codes_per_hour: int = 5  # na adres
     email_failed_per_hour: int = 10  # błędne kody na adres (łącznie z wszystkich kodów)
     push_backend: str = "log"  # log | expo
+    # Gdzie jemy? — dostawca lokali. "" = wyłączone w produkcji; dev/test bez klucza → dane demonstracyjne (fixture).
+    places_backend: str = ""  # google | fixture | ""
+    google_places_key: str = ""  # klucz TYLKO po stronie serwera (ograniczony do Places API i IP serwera)
+    places_daily_call_cap: int = 2000  # globalny bezpiecznik kosztów (wszystkie wywołania płatne / dzień)
+    places_couple_daily_calls: int = 40  # wywołania wyszukiwania na parę dziennie
+    places_session_ttl_h: int = 24  # jak długo trzymamy treść kart sesji (potem zostają same place_id)
+    places_language_region: str = ""  # np. "pl" — domyślnie z języka użytkownika
     purchases_backend: str = "sandbox"  # sandbox | stores
     appstore_bundle_id: str = "app.bezsciemy.ios"
     # App Review i TestFlight kupują w środowisku Sandbox — produkcja musi je akceptować

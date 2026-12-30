@@ -38,6 +38,8 @@ RETENTION = {
     "game_answers": "przechowywane do rozłączenia pary lub usunięcia konta",
     "push_log": "brak treści; tylko kategoria",
     "deleted_account": "dane konta usuwane od razu; kopie zapasowe rotowane w 30 dni",
+    "thought": "wspólne dopasowania „Myślę o Tobie” do rozłączenia pary; nieodwzajemnione kliknięcia 30 dni",
+    "restaurants": "treść kart lokali tylko na czas sesji (domyślnie 24 h); współrzędne lokali Google najwyżej 30 dni",
 }
 
 
@@ -71,7 +73,18 @@ async def export(include_private: bool = False, u: User = Depends(current_user),
         games = (await db.execute(select(GameSession).where(GameSession.couple_id == cid, GameSession.status == "finished"))).scalars().all()
         out["games"] = [{"mode": g.mode, "finished_at": g.finished_at.isoformat() if g.finished_at else None,
                          "summary": {k: v for k, v in (g.summary or {}).items() if k in ("played", "total", "skipped")}} for g in games]
+        from ..models import EatReview, EatVisit, Plant, ThoughtMatch
+
+        tm = (await db.execute(select(ThoughtMatch).where(ThoughtMatch.couple_id == cid))).scalars().all()
+        out["thought_matches"] = [{"at": m.created_at.isoformat(), "delta_ms": m.delta_ms} for m in tm]
+        vs = (await db.execute(select(EatVisit).where(EatVisit.couple_id == cid))).scalars().all()
+        out["restaurants"] = [{"name": v.name, "city": v.city, "status": v.status,
+                               "visited_on": v.visited_on.isoformat() if v.visited_on else None} for v in vs]
+        pl = (await db.execute(select(Plant).where(Plant.couple_id == cid))).scalars().all()
+        out["garden"] = [{"species": p.species, "name": p.name, "planted_at": p.planted_at.isoformat()} for p in pl]
         if include_private:
+            revs = (await db.execute(select(EatReview).where(EatReview.user_id == u.id))).scalars().all()
+            out["my_restaurant_reviews"] = [{"rating": r.rating, "comment": r.comment, "dish": r.dish} for r in revs]
             man = (await db.execute(select(Manual).where(Manual.user_id == u.id, Manual.couple_id == cid))).scalar_one_or_none()
             out["manual"] = man.fields if man else {}
             ans = (await db.execute(select(GameAnswer).where(GameAnswer.user_id == u.id))).scalars().all()
@@ -114,6 +127,12 @@ async def delete_account(b: DeleteIn, u: User = Depends(current_user), db=Depend
                        (WidgetDesign, WidgetDesign.user_id)):
         await db.execute(delete(model).where(col == uid))
     await db.execute(delete(Letter).where(Letter.from_id == uid))
+    from ..models import EatChoice, EatPrefs, EatReview, ThoughtPing
+
+    # prywatne oceny i wybory tej osoby; wspólne dopasowania zostają w historii pary bez autora
+    for model, col in ((EatReview, EatReview.user_id), (EatChoice, EatChoice.user_id), (EatPrefs, EatPrefs.user_id),
+                       (ThoughtPing, ThoughtPing.user_id)):
+        await db.execute(delete(model).where(col == uid))
     await db.execute(update(Memory).where(Memory.author_id == uid).values(media_id=None))
     await db.execute(delete(Reaction).where((Reaction.from_id == uid) | (Reaction.to_id == uid)))
     await db.execute(update(Media).where(Media.owner_id == uid).values(key="deleted", size=0))
@@ -130,7 +149,13 @@ async def purge(db) -> dict:
     cutoff = now() - timedelta(days=90)
     a = (await db.execute(delete(Mood).where(Mood.set_at < cutoff))).rowcount
     b = (await db.execute(delete(Reaction).where(Reaction.created_at < cutoff))).rowcount
+    from ..models import ThoughtPing
+
+    await db.execute(delete(ThoughtPing).where(ThoughtPing.status.in_(["expired", "cancelled"]), ThoughtPing.created_at < now() - timedelta(days=30)))
     c = (await db.execute(update(LocationShare).where(LocationShare.expires_at < now()).values(lat=None, lng=None))).rowcount
+    from .eat import purge_geo
+
+    d = await purge_geo(db)
     await db.commit()
-    return {"moods": a, "reactions": b, "locations": c}
+    return {"moods": a, "reactions": b, "locations": c, "eat_geo": d}
 

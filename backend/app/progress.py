@@ -13,7 +13,12 @@ FREE_ROUNDS_PER_DAY = 5
 FREE_DATES_PER_MONTH = 3
 FREE_CAPSULES_ACTIVE = 1
 
-LEVELS = [0, 50, 120, 220, 350, 520, 740, 1000, 1320, 1700, 2150, 2700, 3350, 4100, 5000]
+# poziomy 1–15 bez zmian; 16–35 dodane dla rozbudowy ogródka (obszar 2 od poziomu 30)
+LEVELS = [0, 50, 120, 220, 350, 520, 740, 1000, 1320, 1700, 2150, 2700, 3350, 4100, 5000,
+          5950, 6950, 8000, 9100, 10250, 11450, 12700, 14000, 15350, 16750, 18200, 19700, 21250, 22850, 24500,
+          26200, 27950, 29750, 31600, 33500]
+LEVEL_UP_COINS = 20  # × nowy poziom
+BADGE_COINS = 30
 
 
 def level_for(xp: int) -> dict:
@@ -40,8 +45,19 @@ async def award(db: AsyncSession, couple_id: uuid.UUID, source: str, source_id: 
         return False
     pet = (await db.execute(select(Pet).where(Pet.couple_id == couple_id))).scalar_one_or_none()
     if pet:
+        before = level_for(pet.xp)["level"]
         pet.xp += amount
+        for lvl in range(before + 1, level_for(pet.xp)["level"] + 1):  # monety za awans (jednorazowo na poziom)
+            await db.execute(insert(XpLedger).values(id=uuid.uuid4(), couple_id=couple_id, source="level_up", source_id=str(lvl),
+                                                     amount=0, coins=LEVEL_UP_COINS * lvl)
+                             .on_conflict_do_nothing(index_elements=["couple_id", "source", "source_id"]))
     await _badges(db, couple_id)
+    from .garden.catalog import AWARD_TO_WATER
+
+    if source in AWARD_TO_WATER:
+        from .garden.economy import grant_water
+
+        await grant_water(db, couple_id, AWARD_TO_WATER[source], source_id)
     return True
 
 
@@ -88,8 +104,12 @@ async def _badges(db: AsyncSession, couple_id: uuid.UUID) -> None:
     if xp >= 1000:
         earned.append("xp_1000")
     for b in earned:
-        await db.execute(insert(Badge).values(id=uuid.uuid4(), couple_id=couple_id, badge=b)
-                         .on_conflict_do_nothing(index_elements=["couple_id", "badge"]))
+        r = await db.execute(insert(Badge).values(id=uuid.uuid4(), couple_id=couple_id, badge=b)
+                             .on_conflict_do_nothing(index_elements=["couple_id", "badge"]))
+        if r.rowcount:  # osiągnięcie = monety (jednorazowo)
+            await db.execute(insert(XpLedger).values(id=uuid.uuid4(), couple_id=couple_id, source="badge", source_id=b,
+                                                     amount=0, coins=BADGE_COINS)
+                             .on_conflict_do_nothing(index_elements=["couple_id", "source", "source_id"]))
 
 
 async def _bump(db: AsyncSession, couple_id: uuid.UUID, key: str, by: int = 1) -> int:

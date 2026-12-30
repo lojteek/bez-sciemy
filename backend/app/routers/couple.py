@@ -228,6 +228,12 @@ async def end_couple(db: AsyncSession, couple: Couple, by: User) -> None:
     await db.execute(update(GameSession).where(GameSession.couple_id == couple.id, GameSession.status.in_(["lobby", "active"]))
                      .values(status="cancelled"))
     await db.execute(update(Job).where(Job.couple_id == couple.id, Job.status == "queued").values(status="cancelled"))
+    # oczekujące „Myślę o Tobie” i otwarte sesje „Gdzie jemy?” wygasają razem z parą
+    from ..models import EatSession, ThoughtPing
+
+    await db.execute(update(ThoughtPing).where(ThoughtPing.couple_id == couple.id, ThoughtPing.status == "pending").values(status="cancelled"))
+    await db.execute(update(EatSession).where(EatSession.couple_id == couple.id, EatSession.status.in_(["invited", "active"]))
+                     .values(status="cancelled", pool=[]))
     await db.execute(update(PairInvite).where(PairInvite.inviter_id == by.id, PairInvite.used_at.is_(None)).values(revoked_at=now()))
     await db.commit()
     # klient czyści cache, widżety i rozłącza kanał

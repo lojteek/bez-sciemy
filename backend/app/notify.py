@@ -5,11 +5,11 @@ from zoneinfo import ZoneInfo
 
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from .adapters.push import send_push
+from .adapters.push import PUSH_KEYS, send_push
 from .bus import emit
 from .models import Notification, User
 
-CATEGORIES = ("default", "game", "reaction", "daily", "capsule", "reminder", "mood")
+CATEGORIES = ("default", "game", "reaction", "daily", "capsule", "reminder", "mood", "thought", "eat", "garden")
 
 
 def in_quiet_hours(u: User, at: datetime | None = None) -> bool:
@@ -26,16 +26,16 @@ def in_quiet_hours(u: User, at: datetime | None = None) -> bool:
 
 
 async def notify(db: AsyncSession, user_id: uuid.UUID, couple_id: uuid.UUID | None, category: str, title_key: str,
-                 link: str) -> None:
+                 link: str, params: dict | None = None) -> None:
     u = await db.get(User, user_id)
     if not u or u.deleted_at:
         return
     n = Notification(user_id=user_id, couple_id=couple_id, category=category, title_key=title_key, link=link)
     muted = set((u.notif or {}).get("muted", []))
     if category not in muted and not in_quiet_hours(u):
-        await send_push(u.push_token, u.locale, category, link)
+        await send_push(u.push_token, u.locale, title_key if title_key in PUSH_KEYS else category, link, params)
         n.pushed = True
     db.add(n)
     await db.commit()
     if couple_id:
-        await emit(couple_id, "notification", {"title_key": title_key, "link": link}, to=user_id)
+        await emit(couple_id, "notification", {"title_key": title_key, "link": link, **({"params": params} if params else {})}, to=user_id)

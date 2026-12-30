@@ -45,6 +45,18 @@ async def handle(db, j: Job) -> None:
                     at = nxt[0] - timedelta(days=e.remind_days)
                     db.add(Job(kind="reminder", couple_id=j.couple_id, payload={"event_id": str(e.id), "on": nxt[0].isoformat()},
                                run_at=datetime.combine(at, datetime.min.time(), tzinfo=UTC) + timedelta(hours=8)))
+    elif j.kind == "thought_expire":
+        from .routers.thought import expire_job
+
+        await expire_job(db, uuid.UUID(j.payload["ping_id"]))
+    elif j.kind == "eat_review":
+        from .routers.eat import review_job
+
+        await review_job(db, uuid.UUID(j.payload["visit_id"]))
+    elif j.kind == "eat_expire":
+        from .routers.eat import expire_session_job
+
+        await expire_session_job(db, uuid.UUID(j.payload["session_id"]))
     elif j.kind == "purge":
         from .routers.privacy import purge
 

@@ -171,8 +171,17 @@ async def map_pins(c: Ctx = Depends(ctx)):
     """Pinezki wspólnych miejsc wpisanych przez parę — nie lokalizacja urządzeń."""
     rows = (await c.db.execute(select(Memory).where(Memory.couple_id == c.couple.id, Memory.lat.is_not(None))
                                .order_by(Memory.day))).scalars().all()
-    return {"pins": [{"id": str(m.id), "title": m.title, "place": m.place_label, "lat": m.lat, "lng": m.lng,
-                      "day": m.day.isoformat()} for m in rows]}
+    pins = [{"id": str(m.id), "title": m.title, "place": m.place_label, "lat": m.lat, "lng": m.lng,
+             "day": m.day.isoformat()} for m in rows]
+    from ..models import EatVisit
+
+    # potwierdzone wizyty „Gdzie jemy?” (współrzędne Google najwyżej 30 dni — potem tylko na liście)
+    have = {m.id for m in rows}
+    visits = (await c.db.execute(select(EatVisit).where(EatVisit.couple_id == c.couple.id, EatVisit.status == "visited",
+                                                        EatVisit.lat.is_not(None)))).scalars().all()
+    pins += [{"id": str(v.memory_id or v.id), "title": v.name, "place": v.city, "lat": v.lat, "lng": v.lng, "kind": "eat",
+              "day": (v.visited_on or v.created_at.date()).isoformat()} for v in visits if v.memory_id not in have]
+    return {"pins": pins}
 
 
 @router.get("/timeline")
