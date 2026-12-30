@@ -1,40 +1,47 @@
 # PROGRESS — Bez Ściemy
 
-## Stan na 2026-12-30
+## Stan na 2026-12-30 (wieczór)
 
-**Backend:** 66 testów zielonych (`cd backend && uv run pytest -q`), ruff czysto, migracja Alembic zgodna z modelami (`alembic check`: brak zmian).
-Zaimplementowane routery: auth, me, couple, games (30 trybów), media, today, closeness, pet, widgets, space (My), dates (+plan), premium, privacy, stats, ws; worker kolejki (`python -m app.worker`).
+**Backend:** 71 testów zielonych (`cd backend && uv run pytest -q`), ruff czysto, migracje Alembic `55923420cb17` → `063383879b27` (sprawdzone up/down/up na czystej bazie).
+Routery: auth, me, couple, games (30+ trybów), media, today, closeness, pet, widgets, space (My), dates (+plan), premium, privacy, stats, seasons, ws; worker kolejki (`python -m app.worker`: kapsuły, przypomnienia, czyszczenie).
 
-**Mobile:** `npx tsc --noEmit` ✅, `npx expo lint` ✅, `npm test` (i18n) 11/11 ✅.
-Gotowe ekrany: welcome, onboarding (język, logowanie, e-mail+kod, profil, data, parowanie z QR/linkiem), Dziś, nastrój, reakcje, pytanie/wyzwanie dnia, zakładka Gry (szybka gra, wznowienie, siatka okładek z oczami, wyszukiwarka, filtry, ulubione), ustawienia trybu, pełna rozgrywka (wszystkie typy odpowiedzi, odkrycie z polaroidami, podsumowanie, rewanż).
-Stuby: zakładki Widżety i My; brak ekranów: ustawienia, Premium, Love Touch, edytor oczu, zwierzak, podstrony My, generator randek.
+**Symulacja 1000 sesji** (`BZ_SIM=1000 uv run pytest -q tests/test_simulation.py -s`): 1000 sesji, 6250 rund, 50 par, 1906 powtórzonych żądań (idempotencja), 3130 kontroli tajności przed odkryciem — 0 wycieków, 0 powtórek kart w sesji i między sesjami do wyczerpania talii. Znaleziony i naprawiony błąd: równoczesne „dalej” na ostatniej rundzie dawało 409 (`engine.next_round`, test regresyjny w `test_games.py`).
 
-**E2E (web, Playwright, dwa konteksty Wojtek/Ola):** `node mobile/e2e/duo.cjs <tryb> <katalog>` — przechodzą `who`, `knowme`, `food`, bez błędów konsoli.
+**Mobile:** `npx tsc --noEmit` ✅, `npx expo lint` ✅, `npm test` 11/11 ✅, eksport web ✅. Wszystkie 4 zakładki (Dziś, Gry, Widżety, My) i podstrony My (oś czasu, wspomnienia, kalendarz, listy, skarbonka, instrukcja, listy/kapsuła, płótno, sekretne zdjęcie, duet, mapa, dystans, Pogódźmy się, wyzwanie 30 dni, statystyki, podsumowanie, zwierzak, edytor oczu, generator randek i planu), ustawienia (profil, para, prywatność, motyw/sezony), Premium (sandbox), Love Touch.
 
-**Treść:** 322 bazowe karty (PL/EN 322; DE/ES/PT/FR 84) + 33 elementy planu randki w 6 językach. Próg 2000 — **niespełniony**.
+**E2E (web, Playwright, dwa konteksty):** `duo.cjs` (who, knowme, food), `touch.cjs` (Love Touch: obecność, jednostronna zgoda = czekanie, dopasowanie u obu) — przechodzą.
+
+**Widżety natywne:** 13 rodzajów, SwiftUI/WidgetKit + Kotlin/Glance, plugin Expo `withWidgets.js`. Android: `jvm-test` 6/6 ✅, `compile-check` (kompilacja Kotlin/Glance) ✅, `expo prebuild` zweryfikowany. iOS: niekompilowany (brak Xcode). Szczegóły: `docs/WIDGETS.md`.
+
+**Treść:** 1017 unikalnych kart bazowych, wszystkie w PL/EN/DE/ES/PT/FR (100%). Walidator (`content/tools/build.py --check`): kopie, parafrazy (Jaccard), formy rodzajowe PL (skośniki, „partner”, przymiotniki) oraz ES/PT/FR. Partie dopisywane `content/tools/add_batch.py`. Próg 2000 — **w toku**.
+
+**Formy neutralne:** usunięto męskoosobowe „partner” z kart PL, tekstów aplikacji i pushy (zastąpione „druga osoba” / „druga połówka”).
+
+**Dokumentacja:** README (dokładne komendy), `docs/STORE.md` (podpisywanie, push, produkty, weryfikacja zakupów, lista przed publikacją), `docs/WIDGETS.md`, `mobile/eas.json`.
 
 ## Ryzyko terminu 14.02.2027
 
-Wysokie. Pozostało ~6 tygodni. Największe pozycje: (1) treść 2000+ kart w 6 językach, (2) natywne widżety (wymagają Xcode/Android SDK — nieosiągalne w tym środowisku), (3) testy na urządzeniach i konfiguracja sklepów/kluczy, (4) ekrany My/Widżety/Premium/Ustawienia.
+Średnio-wysokie. Kod funkcji jest kompletny w trybie deweloperskim; pozostały: treść do 2000+ (w toku), prawdziwe zakupy (StoreKit/Play Billing + weryfikacja serwerowa — wymagają kluczy), build i testy iOS na Macu, testy na fizycznych urządzeniach, recenzja sklepów (wysyłka najpóźniej na początku lutego).
 
 ## Blokady
 
-- Brak Dockera w środowisku — `docker-compose.yml` napisany, nieuruchomiony; lokalnie Postgres i Redis jako usługi systemowe.
-- Brak Xcode / Android SDK / urządzeń — natywne widżety i testy na urządzeniach niewykonalne tutaj (📱).
-- Brak kluczy Apple/Google/App Store/Play/Expo push — działają adaptery deweloperskie.
+- Brak Dockera — `docker-compose.yml` nieuruchomiony; Postgres i Redis jako usługi systemowe.
+- Brak Xcode i urządzeń — iOS (aplikacja + widżety) niekompilowany; żadnych testów na fizycznym urządzeniu nie wykonano.
+- Pełny `assembleDebug` Androida: Maven Central zwracał 429 (limit); kompilacja Kotlin przeszła przez mirror.
+- Brak kluczy Apple/Google/App Store/Play/Expo push — działają adaptery deweloperskie (sandbox, log push, dev OTP).
 
 ## Jak wznowić
 
 ```
 service postgresql start; service redis-server start
-cd backend && uv run uvicorn app.main:app --port 8000      # API
-cd mobile && EXPO_PUBLIC_API_URL=http://localhost:8000 npx expo export --platform web --output-dir dist && node e2e/serve.cjs   # web :8081
-node e2e/duo.cjs who /tmp/shots                              # E2E dwóch osób
+cd backend && uv run uvicorn app.main:app --port 8000
+cd mobile && EXPO_PUBLIC_API_URL=http://localhost:8000 npx expo export --platform web --output-dir dist && node e2e/serve.cjs
+node e2e/duo.cjs who /tmp/shots ; node e2e/touch.cjs
+cd content && python3 tools/build.py --check
 ```
 
 ## Dokładny kolejny krok
 
-1. Mobile: zakładka **My** (profil pary + zwierzak, ostatnie wspomnienie, sekcje Bliskość/Plany/Wspomnienia/Statystyki, wyszukiwanie funkcji, przypinanie) + podstrony: oś czasu/wspomnienie, kalendarz, listy, skarbonka, instrukcja, listy/radio/kapsuła, płótno, sekretne zdjęcie, duet, Pogódźmy się, statystyki, generator randek.
-2. Mobile: zakładka **Widżety** (galeria, moje projekty, edytor z podglądem, zapis, instrukcja), ustawienia, Premium, Love Touch, edytor oczu, zwierzak.
-3. Natywne źródła widżetów (SwiftUI/Glance) + `docs/WIDGETS.md` z macierzą.
-4. Symulacja 1000 sesji, testy WS, treść partiami do 2000+.
+1. Treść: kolejne partie (`add_batch.py`) do ≥2000 kart — priorytet: who, daily, knowme, wouldrather, truth, whatwould, ranking, memorytest; po każdej partii `build.py --check` i commit.
+2. Zaktualizować PLAN.md (statusy) i raport końcowy (działa / przetestowane / wymaga urządzeń lub kluczy / pozostało).
+3. Po uzyskaniu kluczy: adapter `stores` (App Store Server API, Play Developer API), `react-native-iap` w `premium.tsx`.
