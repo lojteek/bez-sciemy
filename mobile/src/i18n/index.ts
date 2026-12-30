@@ -7,6 +7,7 @@ import es from './dict/es';
 import fr from './dict/fr';
 import pl, { type Dict } from './dict/pl';
 import pt from './dict/pt';
+import { pluralCat } from './plural';
 
 export const LANGS = ['pl', 'en', 'de', 'es', 'pt', 'fr'] as const;
 export type Lang = (typeof LANGS)[number];
@@ -42,9 +43,10 @@ export function t(key: Key, p?: Record<string, string | number>): string {
 }
 
 /** Liczba mnoga: klucze key_one / key_few / key_many (pl), key_one / key_other (pozostałe). */
+export { pluralCat };
+
 export function tn(key: string, n: number, p?: Record<string, string | number>): string {
-  const rules = new Intl.PluralRules(current);
-  const cat = rules.select(n);
+  const cat = pluralCat(current, n);
   const order = [cat, 'other', 'many', 'few', 'one'];
   for (const c of order) {
     const k = `${key}_${c}` as Key;
