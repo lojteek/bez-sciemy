@@ -308,3 +308,23 @@ async def test_disconnect_cancels_games(pair):
     s = await start(a, b, "who", 5)
     await b.post("/couple/disconnect")
     await a.get(f"/games/{s['id']}", expect=409)
+
+
+async def test_share_card_png_1080x1920_after_finish(pair):
+    import io
+
+    from PIL import Image
+
+    a, b, c = pair
+    s = await start(a, b, "who", 5)
+    sid = s["id"]
+    await a.get(f"/games/{sid}/share.png", expect=409)
+    for i in range(5):
+        await a.post(f"/games/{sid}/answer", {"idx": i, "answer": {"pick": a.id}, "idem": idem()})
+        await b.post(f"/games/{sid}/answer", {"idx": i, "answer": {"pick": b.id}, "idem": idem()})
+        await a.post(f"/games/{sid}/next", {"idx": i})
+    assert (await a.get(f"/games/{sid}"))["status"] == "finished"
+    r = await b.get(f"/games/{sid}/share.png")
+    im = Image.open(io.BytesIO(r.content))
+    assert im.size == (1080, 1920)
+    await c.get(f"/games/{sid}/share.png", expect=404)

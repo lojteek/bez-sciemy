@@ -1,0 +1,242 @@
+{
+"quick": {
+"pl": "Szybka gra",
+"en": "Quick game",
+"de": "Schnelles Spiel",
+"es": "Partida rápida",
+"pt": "Jogo rápido",
+"fr": "Partie rapide"
+},
+"who": {
+"pl": "Kto z nas?",
+"en": "Which of us?",
+"de": "Wer von uns?",
+"es": "¿Quién de los dos?",
+"pt": "Quem de nós?",
+"fr": "Qui de nous ?"
+},
+"knowme": {
+"pl": "Znasz mnie?",
+"en": "Do you know me?",
+"de": "Kennst du mich?",
+"es": "¿Me conoces?",
+"pt": "Você me conhece?",
+"fr": "Tu me connais ?"
+},
+"honest": {
+"pl": "Bez ściemy",
+"en": "Honestly",
+"de": "Ganz ehrlich",
+"es": "Sinceramente",
+"pt": "Sinceramente",
+"fr": "Franchement"
+},
+"flags": {
+"pl": "Red / green flag",
+"en": "Red / green flag",
+"de": "Red / Green Flag",
+"es": "Red / green flag",
+"pt": "Red / green flag",
+"fr": "Red / green flag"
+},
+"loyalty": {
+"pl": "Test lojalności",
+"en": "Loyalty test",
+"de": "Loyalitätstest",
+"es": "Test de lealtad",
+"pt": "Teste de lealdade",
+"fr": "Test de loyauté"
+},
+"whoright": {
+"pl": "Kto ma rację?",
+"en": "Who's right?",
+"de": "Wer hat recht?",
+"es": "¿Quién tiene razón?",
+"pt": "Quem tem razão?",
+"fr": "Qui a raison ?"
+},
+"wouldrather": {
+"pl": "Co wolisz?",
+"en": "Would you rather?",
+"de": "Was wäre dir lieber?",
+"es": "¿Qué prefieres?",
+"pt": "O que você prefere?",
+"fr": "Tu préfères ?"
+},
+"compat": {
+"pl": "Test zgodności",
+"en": "Compatibility test",
+"de": "Kompatibilitätstest",
+"es": "Test de compatibilidad",
+"pt": "Teste de compatibilidade",
+"fr": "Test de compatibilité"
+},
+"whatwould": {
+"pl": "Co wtedy robisz?",
+"en": "What would you do?",
+"de": "Was würdest du tun?",
+"es": "¿Qué harías?",
+"pt": "O que você faria?",
+"fr": "Que ferais-tu ?"
+},
+"finish": {
+"pl": "Dokończ zdanie",
+"en": "Finish the sentence",
+"de": "Vervollständige den Satz",
+"es": "Termina la frase",
+"pt": "Complete a frase",
+"fr": "Termine la phrase"
+},
+"ranking": {
+"pl": "Ranking",
+"en": "Ranking",
+"de": "Ranking",
+"es": "Ranking",
+"pt": "Ranking",
+"fr": "Classement"
+},
+"rapid": {
+"pl": "Szybkie strzały",
+"en": "Rapid fire",
+"de": "Schnellfeuer",
+"es": "Respuesta rápida",
+"pt": "Respostas rápidas",
+"fr": "Réponses éclair"
+},
+"afterdark": {
+"pl": "Po zmroku",
+"en": "After dark",
+"de": "After Dark",
+"es": "Al caer la noche",
+"pt": "Depois de escurecer",
+"fr": "À la nuit tombée"
+},
+"truthdare": {
+"pl": "Prawda czy wyzwanie",
+"en": "Truth or dare",
+"de": "Wahrheit oder Pflicht",
+"es": "Verdad o reto",
+"pt": "Verdade ou desafio",
+"fr": "Action ou vérité"
+},
+"desire": {
+"pl": "Match pragnień",
+"en": "Desire match",
+"de": "Desire Match",
+"es": "Match de deseos",
+"pt": "Match de desejos",
+"fr": "Match des envies"
+},
+"ourstory": {
+"pl": "Nasza historia",
+"en": "Our story",
+"de": "Unsere Geschichte",
+"es": "Nuestra historia",
+"pt": "Nossa história",
+"fr": "Notre histoire"
+},
+"draw": {
+"pl": "Rysuj i zgaduj",
+"en": "Draw and guess",
+"de": "Zeichnen und raten",
+"es": "Dibuja y adivina",
+"pt": "Desenhe e adivinhe",
+"fr": "Dessine et devine"
+},
+"telepathy": {
+"pl": "Telepatia",
+"en": "Telepathy",
+"de": "Telepathie",
+"es": "Telepatía",
+"pt": "Telepatia",
+"fr": "Télépathie"
+},
+"twotruths": {
+"pl": "Dwie prawdy, jedno kłamstwo",
+"en": "Two truths, one lie",
+"de": "Zwei Wahrheiten, eine Lüge",
+"es": "Dos verdades, una mentira",
+"pt": "Duas verdades, uma mentira",
+"fr": "Deux vérités, un mensonge"
+},
+"guessphoto": {
+"pl": "Zgadnij zdjęcie",
+"en": "Guess the photo",
+"de": "Errate das Foto",
+"es": "Adivina la foto",
+"pt": "Adivinhe a foto",
+"fr": "Devine la photo"
+},
+"reflex": {
+"pl": "Refleks",
+"en": "Reflex",
+"de": "Reflex",
+"es": "Reflejos",
+"pt": "Reflexo",
+"fr": "Réflexe"
+},
+"guessdate": {
+"pl": "Zgadnij datę",
+"en": "Guess the date",
+"de": "Errate das Datum",
+"es": "Adivina la fecha",
+"pt": "Adivinhe a data",
+"fr": "Devine la date"
+},
+"auction": {
+"pl": "Licytacja",
+"en": "Auction",
+"de": "Auktion",
+"es": "Subasta",
+"pt": "Leilão",
+"fr": "Enchères"
+},
+"roulette": {
+"pl": "Ruletka zadań",
+"en": "Task roulette",
+"de": "Aufgabenroulette",
+"es": "Ruleta de retos",
+"pt": "Roleta de tarefas",
+"fr": "Roulette des défis"
+},
+"memorytest": {
+"pl": "Test pamięci",
+"en": "Memory test",
+"de": "Gedächtnistest",
+"es": "Test de memoria",
+"pt": "Teste de memória",
+"fr": "Test de mémoire"
+},
+"food": {
+"pl": "Co jemy?",
+"en": "What are we eating?",
+"de": "Was essen wir?",
+"es": "¿Qué comemos?",
+"pt": "O que vamos comer?",
+"fr": "On mange quoi ?"
+},
+"movies": {
+"pl": "Co oglądamy?",
+"en": "What are we watching?",
+"de": "Was schauen wir?",
+"es": "¿Qué vemos?",
+"pt": "O que vamos assistir?",
+"fr": "On regarde quoi ?"
+},
+"restaurants": {
+"pl": "Gdzie idziemy?",
+"en": "Where are we going?",
+"de": "Wohin gehen wir?",
+"es": "¿Adónde vamos?",
+"pt": "Aonde vamos?",
+"fr": "On va où ?"
+},
+"dates": {
+"pl": "Jaka randka?",
+"en": "Which date?",
+"de": "Welches Date?",
+"es": "¿Qué cita?",
+"pt": "Qual encontro?",
+"fr": "Quel rendez-vous ?"
+}
+}

@@ -1,0 +1,662 @@
+[
+ {
+  "id": "dp-001",
+  "slot": "start",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 30,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Wspólne przygotowanie playlisty na wieczór",
+   "en": "Make a playlist for the evening together",
+   "de": "Gemeinsam eine Playlist für den Abend erstellen",
+   "es": "Hacer juntos una playlist para la noche",
+   "pt": "Montar juntos uma playlist para a noite",
+   "fr": "Créer ensemble une playlist pour la soirée"
+  }
+ },
+ {
+  "id": "dp-002",
+  "slot": "start",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 20,
+  "cost": [
+   0,
+   10
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Herbata lub kawa i pięć pytań z aplikacji",
+   "en": "Tea or coffee and five questions from the app",
+   "de": "Tee oder Kaffee und fünf Fragen aus der App",
+   "es": "Té o café y cinco preguntas de la app",
+   "pt": "Chá ou café e cinco perguntas do app",
+   "fr": "Thé ou café et cinq questions de l'appli"
+  }
+ },
+ {
+  "id": "dp-003",
+  "slot": "start",
+  "place": "out",
+  "outdoor": true,
+  "minutes": 40,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Spacer bez telefonów do pobliskiego parku",
+   "en": "A phone-free walk to a nearby park",
+   "de": "Ein Spaziergang ohne Handy zum nächsten Park",
+   "es": "Un paseo sin móvil hasta un parque cercano",
+   "pt": "Uma caminhada sem celular até um parque próximo",
+   "fr": "Une balade sans téléphone jusqu'à un parc proche"
+  }
+ },
+ {
+  "id": "dp-004",
+  "slot": "start",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 30,
+  "cost": [
+   10,
+   40
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Deser na mieście na rozgrzewkę",
+   "en": "A dessert in town to warm up",
+   "de": "Ein Dessert in der Stadt zum Aufwärmen",
+   "es": "Un postre por la ciudad para empezar",
+   "pt": "Uma sobremesa na cidade para começar",
+   "fr": "Un dessert en ville pour commencer"
+  }
+ },
+ {
+  "id": "dp-005",
+  "slot": "start",
+  "place": "out",
+  "outdoor": true,
+  "minutes": 45,
+  "cost": [
+   0,
+   20
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Przejażdżka rowerami miejskimi",
+   "en": "A ride on city bikes",
+   "de": "Eine Tour mit Leihrädern",
+   "es": "Un paseo en bicis compartidas",
+   "pt": "Um passeio de bicicleta compartilhada",
+   "fr": "Une balade en vélos en libre-service"
+  }
+ },
+ {
+  "id": "dp-006",
+  "slot": "start",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 30,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Mini-sesja zdjęciowa w domu z samowyzwalaczem",
+   "en": "A mini photo shoot at home with a self-timer",
+   "de": "Ein Mini-Fotoshooting zu Hause mit Selbstauslöser",
+   "es": "Una minisesión de fotos en casa con temporizador",
+   "pt": "Um mini ensaio de fotos em casa com temporizador",
+   "fr": "Une mini séance photo à la maison avec retardateur"
+  }
+ },
+ {
+  "id": "dp-007",
+  "slot": "main",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 90,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Wieczór planszówek lub karcianek",
+   "en": "A board or card game night",
+   "de": "Ein Brett- oder Kartenspielabend",
+   "es": "Una noche de juegos de mesa o cartas",
+   "pt": "Uma noite de jogos de tabuleiro ou cartas",
+   "fr": "Une soirée jeux de société ou de cartes"
+  }
+ },
+ {
+  "id": "dp-008",
+  "slot": "main",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 120,
+  "cost": [
+   0,
+   30
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Domowe kino z wybranym wspólnie filmem",
+   "en": "Home cinema with a film you pick together",
+   "de": "Heimkino mit einem gemeinsam gewählten Film",
+   "es": "Cine en casa con una peli elegida juntos",
+   "pt": "Cinema em casa com um filme escolhido juntos",
+   "fr": "Cinéma à la maison avec un film choisi ensemble"
+  }
+ },
+ {
+  "id": "dp-009",
+  "slot": "main",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 90,
+  "cost": [
+   20,
+   80
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Gotowanie kuchni świata, której nie znacie",
+   "en": "Cooking a cuisine neither of you knows",
+   "de": "Eine Küche kochen, die ihr beide nicht kennt",
+   "es": "Cocinar una cocina que ninguno conoce",
+   "pt": "Cozinhar uma culinária que vocês não conhecem",
+   "fr": "Cuisiner une cuisine que vous ne connaissez pas"
+  }
+ },
+ {
+  "id": "dp-010",
+  "slot": "main",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 60,
+  "cost": [
+   0,
+   40
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Wspólne malowanie lub rysowanie",
+   "en": "Painting or drawing together",
+   "de": "Gemeinsam malen oder zeichnen",
+   "es": "Pintar o dibujar juntos",
+   "pt": "Pintar ou desenhar juntos",
+   "fr": "Peindre ou dessiner ensemble"
+  }
+ },
+ {
+  "id": "dp-011",
+  "slot": "main",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 60,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Przegląd starych zdjęć i dopisanie historii do osi czasu",
+   "en": "Looking through old photos and adding stories to your timeline",
+   "de": "Alte Fotos ansehen und Geschichten zur Zeitleiste hinzufügen",
+   "es": "Ver fotos antiguas y añadir historias a vuestra línea del tiempo",
+   "pt": "Ver fotos antigas e adicionar histórias à linha do tempo",
+   "fr": "Regarder de vieilles photos et ajouter des souvenirs à votre frise"
+  }
+ },
+ {
+  "id": "dp-012",
+  "slot": "main",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 75,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Domowy turniej minigier w aplikacji",
+   "en": "A home tournament of the app's minigames",
+   "de": "Ein Minispiel-Turnier zu Hause in der App",
+   "es": "Un torneo casero de minijuegos de la app",
+   "pt": "Um torneio caseiro de minijogos do app",
+   "fr": "Un tournoi maison de mini-jeux de l'appli"
+  }
+ },
+ {
+  "id": "dp-013",
+  "slot": "main",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 120,
+  "cost": [
+   40,
+   120
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Kino — film wybrany przez rzut monetą",
+   "en": "Cinema — film chosen by a coin toss",
+   "de": "Kino — Film per Münzwurf gewählt",
+   "es": "Cine — película elegida a cara o cruz",
+   "pt": "Cinema — filme escolhido no cara ou coroa",
+   "fr": "Cinéma — film choisi à pile ou face"
+  }
+ },
+ {
+  "id": "dp-014",
+  "slot": "main",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 90,
+  "cost": [
+   30,
+   100
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Muzeum lub galeria, do której jeszcze nie zajrzeliście",
+   "en": "A museum or gallery you haven't visited yet",
+   "de": "Ein Museum oder eine Galerie, die ihr noch nicht kennt",
+   "es": "Un museo o galería que aún no conocéis",
+   "pt": "Um museu ou galeria que vocês ainda não visitaram",
+   "fr": "Un musée ou une galerie que vous ne connaissez pas"
+  }
+ },
+ {
+  "id": "dp-015",
+  "slot": "main",
+  "place": "out",
+  "outdoor": true,
+  "minutes": 120,
+  "cost": [
+   0,
+   20
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Piknik z kocem i domowymi kanapkami",
+   "en": "A picnic with a blanket and homemade sandwiches",
+   "de": "Ein Picknick mit Decke und selbstgemachten Sandwiches",
+   "es": "Un pícnic con manta y bocadillos caseros",
+   "pt": "Um piquenique com manta e sanduíches caseiros",
+   "fr": "Un pique-nique avec plaid et sandwichs maison"
+  }
+ },
+ {
+  "id": "dp-016",
+  "slot": "main",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 90,
+  "cost": [
+   40,
+   150
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Kręgle, bilard albo minigolf",
+   "en": "Bowling, pool or mini golf",
+   "de": "Bowling, Billard oder Minigolf",
+   "es": "Bolos, billar o minigolf",
+   "pt": "Boliche, sinuca ou minigolfe",
+   "fr": "Bowling, billard ou minigolf"
+  }
+ },
+ {
+  "id": "dp-017",
+  "slot": "main",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 120,
+  "cost": [
+   80,
+   250
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Warsztaty, np. ceramiki lub tańca",
+   "en": "A workshop, e.g. pottery or dance",
+   "de": "Ein Workshop, z. B. Töpfern oder Tanzen",
+   "es": "Un taller, p. ej. cerámica o baile",
+   "pt": "Uma oficina, por exemplo cerâmica ou dança",
+   "fr": "Un atelier, par ex. poterie ou danse"
+  }
+ },
+ {
+  "id": "dp-018",
+  "slot": "main",
+  "place": "out",
+  "outdoor": true,
+  "minutes": 150,
+  "cost": [
+   0,
+   40
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Wycieczka w nowe miejsce w okolicy",
+   "en": "A trip to a new spot nearby",
+   "de": "Ein Ausflug zu einem neuen Ort in der Nähe",
+   "es": "Una excursión a un sitio nuevo cerca",
+   "pt": "Um passeio a um lugar novo por perto",
+   "fr": "Une sortie vers un endroit nouveau près de chez vous"
+  }
+ },
+ {
+  "id": "dp-019",
+  "slot": "main",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 120,
+  "cost": [
+   60,
+   200
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Koncert, stand-up lub spektakl",
+   "en": "A concert, stand-up or a play",
+   "de": "Ein Konzert, Stand-up oder Theaterstück",
+   "es": "Un concierto, monólogo o una obra",
+   "pt": "Um show, stand-up ou uma peça",
+   "fr": "Un concert, un stand-up ou une pièce"
+  }
+ },
+ {
+  "id": "dp-020",
+  "slot": "main",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 60,
+  "cost": [
+   20,
+   60
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Kawiarnia z grami i jedna partia czegoś nowego",
+   "en": "A board-game café and a round of something new",
+   "de": "Ein Spielecafé und eine Runde von etwas Neuem",
+   "es": "Un café de juegos y una partida de algo nuevo",
+   "pt": "Um café de jogos e uma partida de algo novo",
+   "fr": "Un café jeux et une partie de quelque chose de nouveau"
+  }
+ },
+ {
+  "id": "dp-021",
+  "slot": "food",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 45,
+  "cost": [
+   20,
+   60
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Domowa pizza z dodatkami wybieranymi na zmianę",
+   "en": "Homemade pizza with toppings picked in turns",
+   "de": "Selbstgemachte Pizza, Beläge abwechselnd gewählt",
+   "es": "Pizza casera con ingredientes elegidos por turnos",
+   "pt": "Pizza caseira com coberturas escolhidas em turnos",
+   "fr": "Pizza maison, garnitures choisies à tour de rôle"
+  }
+ },
+ {
+  "id": "dp-022",
+  "slot": "food",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 40,
+  "cost": [
+   30,
+   90
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Zamówione jedzenie z kuchni, której dawno nie jedliście",
+   "en": "Takeaway from a cuisine you haven't had in a while",
+   "de": "Essen bestellen aus einer Küche, die ihr lange nicht hattet",
+   "es": "Pedir comida de una cocina que hace tiempo no probáis",
+   "pt": "Pedir comida de uma culinária que vocês não comem há tempo",
+   "fr": "Commander une cuisine que vous n'avez pas goûtée depuis longtemps"
+  }
+ },
+ {
+  "id": "dp-023",
+  "slot": "food",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 30,
+  "cost": [
+   10,
+   30
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Deska serów, owoce i coś do maczania",
+   "en": "A cheese board, fruit and a dip",
+   "de": "Käseplatte, Obst und ein Dip",
+   "es": "Tabla de quesos, fruta y algo para mojar",
+   "pt": "Tábua de queijos, frutas e um molho",
+   "fr": "Plateau de fromages, fruits et une sauce"
+  }
+ },
+ {
+  "id": "dp-024",
+  "slot": "food",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 60,
+  "cost": [
+   60,
+   140
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Kolacja w lokalu z kuchnią, której nie znacie",
+   "en": "Dinner at a place serving a cuisine you don't know",
+   "de": "Abendessen in einem Lokal mit unbekannter Küche",
+   "es": "Cena en un sitio con una cocina que no conocéis",
+   "pt": "Jantar num lugar com uma culinária desconhecida",
+   "fr": "Dîner dans un endroit à la cuisine inconnue"
+  }
+ },
+ {
+  "id": "dp-025",
+  "slot": "food",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 45,
+  "cost": [
+   30,
+   70
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Jedzenie uliczne i dzielenie się wszystkim po połowie",
+   "en": "Street food and sharing everything half and half",
+   "de": "Streetfood und alles halbe-halbe teilen",
+   "es": "Comida callejera y compartirlo todo a medias",
+   "pt": "Comida de rua e dividir tudo ao meio",
+   "fr": "Street food et tout partager moitié-moitié"
+  }
+ },
+ {
+  "id": "dp-026",
+  "slot": "food",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 90,
+  "cost": [
+   150,
+   300
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Uroczysta kolacja z deserem",
+   "en": "A special dinner with dessert",
+   "de": "Ein festliches Abendessen mit Dessert",
+   "es": "Una cena especial con postre",
+   "pt": "Um jantar especial com sobremesa",
+   "fr": "Un dîner spécial avec dessert"
+  }
+ },
+ {
+  "id": "dp-027",
+  "slot": "food",
+  "place": "out",
+  "outdoor": true,
+  "minutes": 40,
+  "cost": [
+   15,
+   40
+  ],
+  "energy": "active",
+  "t": {
+   "pl": "Lody lub gofry na spacerze",
+   "en": "Ice cream or waffles on a walk",
+   "de": "Eis oder Waffeln beim Spaziergang",
+   "es": "Helado o gofres paseando",
+   "pt": "Sorvete ou waffles caminhando",
+   "fr": "Glace ou gaufres en se promenant"
+  }
+ },
+ {
+  "id": "dp-028",
+  "slot": "end",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 30,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Dwa pytania z Bez ściemy przy świecach",
+   "en": "Two Honestly questions by candlelight",
+   "de": "Zwei Ganz-ehrlich-Fragen bei Kerzenlicht",
+   "es": "Dos preguntas de Sinceramente a la luz de las velas",
+   "pt": "Duas perguntas do Sinceramente à luz de velas",
+   "fr": "Deux questions de Franchement aux chandelles"
+  }
+ },
+ {
+  "id": "dp-029",
+  "slot": "end",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 20,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "List „Otwórz, kiedy…” napisany dla siebie nawzajem",
+   "en": "An “Open when…” letter written for each other",
+   "de": "Ein „Öffne, wenn…“-Brief füreinander",
+   "es": "Una carta «Ábrela cuando…» para el otro",
+   "pt": "Uma carta “Abra quando…” um para o outro",
+   "fr": "Une lettre « Ouvre quand… » l'un pour l'autre"
+  }
+ },
+ {
+  "id": "dp-030",
+  "slot": "end",
+  "place": "home",
+  "outdoor": false,
+  "minutes": 30,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Wspólne płótno — narysujcie wspomnienie z wieczoru",
+   "en": "Shared canvas — draw a memory from tonight",
+   "de": "Gemeinsame Leinwand — zeichnet eine Erinnerung an heute",
+   "es": "Lienzo compartido — dibujad un recuerdo de esta noche",
+   "pt": "Tela compartilhada — desenhem uma lembrança da noite",
+   "fr": "Toile partagée — dessinez un souvenir de la soirée"
+  }
+ },
+ {
+  "id": "dp-031",
+  "slot": "end",
+  "place": "out",
+  "outdoor": true,
+  "minutes": 30,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Spacer do domu dłuższą trasą",
+   "en": "Walking home the long way",
+   "de": "Den längeren Weg nach Hause gehen",
+   "es": "Volver a casa por el camino largo",
+   "pt": "Voltar para casa pelo caminho mais longo",
+   "fr": "Rentrer par le chemin le plus long"
+  }
+ },
+ {
+  "id": "dp-032",
+  "slot": "end",
+  "place": "out",
+  "outdoor": false,
+  "minutes": 30,
+  "cost": [
+   15,
+   50
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Herbata lub drink w spokojnym miejscu",
+   "en": "Tea or a drink somewhere quiet",
+   "de": "Tee oder ein Drink an einem ruhigen Ort",
+   "es": "Un té o una copa en un sitio tranquilo",
+   "pt": "Um chá ou drinque num lugar tranquilo",
+   "fr": "Un thé ou un verre dans un endroit calme"
+  }
+ },
+ {
+  "id": "dp-033",
+  "slot": "end",
+  "place": "out",
+  "outdoor": true,
+  "minutes": 40,
+  "cost": [
+   0,
+   0
+  ],
+  "energy": "calm",
+  "t": {
+   "pl": "Oglądanie gwiazd lub świateł miasta",
+   "en": "Stargazing or watching the city lights",
+   "de": "Sterne oder Stadtlichter anschauen",
+   "es": "Mirar las estrellas o las luces de la ciudad",
+   "pt": "Ver as estrelas ou as luzes da cidade",
+   "fr": "Regarder les étoiles ou les lumières de la ville"
+  }
+ }
+]

@@ -317,3 +317,23 @@ async def test_worker_delivers_capsule_and_rolls_reminders(pair):
         nxt = (await s.execute(select(Job).where(Job.kind == "reminder", Job.status == "queued"))).scalars().all()
         assert len(nxt) == 1 and nxt[0].payload["event_id"] == e["id"]
         assert nxt[0].payload["on"][:4] == str(date.today().year + 1) or (date.today() + timedelta(days=5)).year > date.today().year
+
+
+async def test_date_plan_budget_rain_and_swap(pair):
+    a, b, _ = pair
+    p = await a.post("/dates/plan", {"hours": 4, "place": "out", "budget": "50-150", "start": "17:30"})
+    assert [i["slot"] for i in p["items"]] == ["start", "main", "food", "end"]
+    assert p["items"][0]["start"] == "17:30" and p["cost"]["estimate"] and p["cost"]["max"] <= 150
+    assert all(i["place"] == "out" for i in p["items"])
+    for r in p["rain_plan"]:
+        assert not r["outdoor"] and p["items"][r["replaces"]]["outdoor"]
+    rainy = await a.post("/dates/plan", {"hours": 2, "weather": "rain", "budget": "none"})
+    assert not any(i["outdoor"] for i in rainy["items"])
+    ids = [i["id"] for i in p["items"]]
+    sw = await a.post("/dates/plan/swap", {"hours": 4, "place": "out", "budget": "none", "current": ids, "idx": 1})
+    new = [i["id"] for i in sw["items"]]
+    assert new[0] == ids[0] and new[2:] == ids[2:] and new[1] != ids[1]
+    await a.post("/dates/plan", {"budget": "custom"}, expect=422)
+    third = await b.post("/dates/plan", {"budget": "custom", "budget_max": 0, "place": "home", "hours": 2})
+    assert third["draws_left"] == 0 and third["cost"]["max"] == 0  # limit wspólny dla pary, swap go nie zużywa
+    await a.post("/dates/plan", {}, expect=402)
