@@ -88,13 +88,6 @@ const de: Dict = {
   'err.not_found': 'Nicht gefunden.',
   'err.default': 'Etwas ist schiefgelaufen. Bitte versuch es erneut.',
 
-  'ob.skip_tour': 'Überspringen',
-  'ob.v1.title': 'Näher zusammen,\nohne Fassade.',
-  'ob.v1.body': 'Eine Tagesfrage, Stimmungen und kleine Gesten – auch auf Distanz.',
-  'ob.v2.title': 'Spiele für zwei.',
-  'ob.v2.body': 'Geheime Antworten auf zwei Handys. Aufgedeckt wird erst, wenn beide geantwortet haben.',
-  'ob.v3.title': 'Euer Raum.',
-  'ob.v3.body': 'Erinnerungen, Pläne und Widgets. Privat – nur für euch.',
   'ob.lang.title': 'Sprache wählen',
   'ob.auth.title': 'Konto erstellen',
   'ob.auth.body': 'Dein Konto schützt eure Daten und funktioniert auch auf einem neuen Handy.',
@@ -133,7 +126,8 @@ const de: Dict = {
   'ob.pair.confirm_body': 'Ihr seht eure Stimmungen, Antworten nach dem Aufdecken und gemeinsame Erinnerungen.',
   'ob.pair.waiting': 'Warten, bis der Code eingegeben wird…',
   'ob.pair.done': 'Ihr seid verbunden!',
-  'ob.pair.solo_neutral': 'Erst mal umschauen',
+  'ob.pair.solo_neutral': 'Noch kein Code — rein in die App',
+  'ob.pair.solo_hint': 'Den Code kannst du später auf dem Bildschirm „Heute“ eingeben.',
 
   'today.together_days_one': '{n} Tag zusammen',
   'today.together_days_few': '{n} Tage zusammen',

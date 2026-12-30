@@ -88,13 +88,6 @@ const en: Dict = {
   'err.not_found': 'Not found.',
   'err.default': 'Something went wrong. Please try again.',
 
-  'ob.skip_tour': 'Skip',
-  'ob.v1.title': 'Closer together,\nno pretending.',
-  'ob.v1.body': 'A daily question, moods and small gestures that work even long-distance.',
-  'ob.v2.title': 'Games for two.',
-  'ob.v2.body': 'Secret picks on two phones. The reveal comes only once you both answer.',
-  'ob.v3.title': 'Your own space.',
-  'ob.v3.body': 'Memories, plans and home-screen widgets. Private — just for you two.',
   'ob.lang.title': 'Choose your language',
   'ob.auth.title': 'Create an account',
   'ob.auth.body': 'Your account protects your data and lets you come back on a new phone.',
@@ -133,7 +126,8 @@ const en: Dict = {
   'ob.pair.confirm_body': "You'll see each other's moods, answers after the reveal and shared memories.",
   'ob.pair.waiting': 'Waiting for your partner to enter the code…',
   'ob.pair.done': "You're connected!",
-  'ob.pair.solo_neutral': "I'll look around first",
+  'ob.pair.solo_neutral': 'No code yet — let me in',
+  'ob.pair.solo_hint': "You can enter your partner's code later on the “Today” screen.",
 
   'today.together_days_one': '{n} day together',
   'today.together_days_few': '{n} days together',

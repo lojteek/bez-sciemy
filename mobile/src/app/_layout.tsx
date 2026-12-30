@@ -12,6 +12,7 @@ import { useFlags } from '@/api/flags';
 import { startStore } from '@/api/store';
 import { useLang } from '@/i18n';
 import { useBoot, useSession } from '@/state/session';
+import { LaunchIntro } from '@/ui/LaunchIntro';
 import { ReactionOverlay } from '@/ui/ReactionOverlay';
 import { ToastHost } from '@/ui/kit';
 import { C } from '@/ui/theme';
@@ -53,6 +54,7 @@ export default function Root() {
         </Stack>
         {s.status === 'in' ? <ReactionOverlay /> : null}
         <ToastHost />
+        <LaunchIntro />
       </SafeAreaProvider>
     </GestureHandlerRootView>
   );

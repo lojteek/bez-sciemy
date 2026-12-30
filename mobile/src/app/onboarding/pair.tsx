@@ -27,6 +27,19 @@ export default function Pair() {
   const [err, setErr] = useState<ApiError | null>(null);
   const [busy, setBusy] = useState(false);
   const [scan, setScan] = useState(false);
+  const [solo, setSolo] = useState(false);
+  const goSolo = async () => {
+    setSolo(true);
+    try {
+      await post('/couple/start');
+      await fetchKey('/couple', true);
+      router.replace('/today');
+    } catch (e) {
+      toast(errText(e as ApiError));
+    } finally {
+      setSolo(false);
+    }
+  };
   const [perm, requestPerm] = useCameraPermissions();
 
   const make = useCallback(async () => {
@@ -115,16 +128,12 @@ export default function Pair() {
       eyes={null}
       step={[3, 3]}
       footer={
-        <Btn
-          kind="ghost"
-          label={t('ob.pair.solo_neutral')}
-          onPress={async () => {
-            await post('/couple/start');
-            await fetchKey('/couple', true);
-            router.replace('/today');
-          }}
-          testID="pair-solo"
-        />
+        <>
+          <Btn kind="outline" label={t('ob.pair.solo_neutral')} busy={solo} onPress={goSolo} testID="pair-solo" />
+          <Txt v="small" color={C.muted} center>
+            {t('ob.pair.solo_hint')}
+          </Txt>
+        </>
       }
     >
       <Segmented value={tab} onChange={setTab} options={[{ v: 'show', label: t('ob.pair.my_code') }, { v: 'enter', label: t('ob.pair.enter') }]} />

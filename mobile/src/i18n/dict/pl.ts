@@ -87,13 +87,6 @@ const pl = {
   'err.not_found': 'Nie znaleziono.',
   'err.default': 'Coś poszło nie tak. Spróbuj ponownie.',
 
-  'ob.skip_tour': 'Pomiń',
-  'ob.v1.title': 'Bliżej siebie,\nbez ściemy.',
-  'ob.v1.body': 'Codzienne pytanie, nastroje i drobne gesty, które działają nawet na odległość.',
-  'ob.v2.title': 'Gry dla dwojga.',
-  'ob.v2.body': 'Sekretne wybory na dwóch telefonach. Odkrycie dopiero po odpowiedziach obu osób.',
-  'ob.v3.title': 'Wasza przestrzeń.',
-  'ob.v3.body': 'Wspomnienia, plany i widżety na ekranie. Prywatnie — tylko dla Was.',
   'ob.lang.title': 'Wybierz język',
   'ob.auth.title': 'Załóż konto',
   'ob.auth.body': 'Konto chroni Wasze dane i pozwala wrócić po zmianie telefonu.',
@@ -132,7 +125,8 @@ const pl = {
   'ob.pair.confirm_body': 'Będziecie widzieć swoje nastroje, odpowiedzi po odkryciu i wspólne wspomnienia.',
   'ob.pair.waiting': 'Czekamy, aż druga osoba wpisze kod…',
   'ob.pair.done': 'Jesteście połączeni!',
-  'ob.pair.solo_neutral': 'Najpierw się rozejrzę',
+  'ob.pair.solo_neutral': 'Nie mam kodu — wchodzę',
+  'ob.pair.solo_hint': 'Kod drugiej osoby wpiszesz później na ekranie „Dziś”.',
 
   'today.together_days_one': '{n} dzień razem',
   'today.together_days_few': '{n} dni razem',

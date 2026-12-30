@@ -50,14 +50,17 @@ export function Brow({ width, color = C.ink, tilt = -6, stroke = 12 }: { width: 
   );
 }
 
-/** Mrugnięcie co kilka sekund (wyłączone przy ograniczeniu ruchu). */
-function useBlink(on: boolean) {
+/** Mrugnięcie co kilka sekund; `intro` — pierwsze mrugnięcie zaraz po pokazaniu (wyłączone przy ograniczeniu ruchu). */
+function useBlink(on: boolean, intro = false) {
   const [v] = useState(() => new Animated.Value(1));
   useEffect(() => {
     if (!on) return;
     let alive = true;
     let timer: ReturnType<typeof setTimeout>;
+    let first = intro;
     const loop = () => {
+      const wait = first ? 450 : 2800 + Math.random() * 3500;
+      first = false;
       timer = setTimeout(() => {
         void AccessibilityInfo.isReduceMotionEnabled().then((reduce) => {
           if (!alive) return;
@@ -67,14 +70,14 @@ function useBlink(on: boolean) {
             Animated.timing(v, { toValue: 1, duration: 110, useNativeDriver: Platform.OS !== 'web' }),
           ]).start(() => alive && loop());
         });
-      }, 2800 + Math.random() * 3500);
+      }, wait);
     };
     loop();
     return () => {
       alive = false;
       clearTimeout(timer);
     };
-  }, [on, v]);
+  }, [on, intro, v]);
   return v;
 }
 
@@ -85,7 +88,8 @@ type Props = {
   fill?: string;
   dot?: string;
   lang?: Lang;
-  blink?: boolean;
+  /** true: mruga co kilka sekund; 'intro': mrugnięcie od razu po pokazaniu, potem co kilka sekund */
+  blink?: boolean | 'intro';
 };
 
 export function Logo({ size = 32, color = C.ink, fill = '#FFFFFF', dot = C.tomato, lang, blink = false }: Props) {
@@ -93,7 +97,7 @@ export function Logo({ size = 32, color = C.ink, fill = '#FFFFFF', dot = C.tomat
   const l = lang ?? current;
   const word = WORDMARK[l];
   const hasS = word.includes('ś');
-  const scaleY = useBlink(blink);
+  const scaleY = useBlink(blink !== false, blink === 'intro');
   const em = size;
   const text = { fontFamily: F.display, fontSize: size, lineHeight: size, letterSpacing: -0.035 * size, color, includeFontPadding: false } as const;
 

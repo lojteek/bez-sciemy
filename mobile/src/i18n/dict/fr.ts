@@ -88,13 +88,6 @@ const fr: Dict = {
   'err.not_found': 'Introuvable.',
   'err.default': 'Un problème est survenu. Réessaie.',
 
-  'ob.skip_tour': 'Passer',
-  'ob.v1.title': 'Plus proches,\nsans faux-semblants.',
-  'ob.v1.body': 'Une question par jour, des humeurs et de petits gestes, même à distance.',
-  'ob.v2.title': 'Des jeux à deux.',
-  'ob.v2.body': 'Des choix secrets sur deux téléphones. La révélation ne vient que lorsque vous avez répondu tous les deux.',
-  'ob.v3.title': 'Votre espace.',
-  'ob.v3.body': 'Souvenirs, projets et widgets. Privé — rien que pour vous.',
   'ob.lang.title': 'Choisis ta langue',
   'ob.auth.title': 'Crée un compte',
   'ob.auth.body': 'Ton compte protège vos données et te permet de revenir sur un nouveau téléphone.',
@@ -133,7 +126,8 @@ const fr: Dict = {
   'ob.pair.confirm_body': 'Vous verrez vos humeurs, les réponses après révélation et vos souvenirs communs.',
   'ob.pair.waiting': 'En attente de la saisie du code…',
   'ob.pair.done': 'Vous êtes reliés !',
-  'ob.pair.solo_neutral': 'D’abord jeter un œil',
+  'ob.pair.solo_neutral': 'Pas encore de code — entrer',
+  'ob.pair.solo_hint': 'Tu pourras saisir le code plus tard sur l’écran « Aujourd’hui ».',
 
   'today.together_days_one': '{n} jour ensemble',
   'today.together_days_few': '{n} jours ensemble',

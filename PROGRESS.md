@@ -76,3 +76,9 @@ cd content && python3 tools/build.py --check
 - Wymieniłem 151 ze 152 kart z oceną ≤ 4 z audytu. Numer, kategoria i poziom zostały bez zmian, nowa treść jest w 6 językach. Zestawienie jest w `content/ZAMIANY_KART.md`.
 - Karty 18+ są teraz rzeczywiście intymne i nadal dobrowolne. Usunąłem błąd logiczny rapid-0088 („ja/ty”) i karty zakładające dzieci, ślub albo płeć.
 - Walidator treści nie zgłasza błędów, backend przechodzi 92 testy, a gra we dwoje (who, knowme) działa bez błędów.
+
+## Start aplikacji i wejście bez kodu (30.12.2026)
+- Przy każdym uruchomieniu na chwilę pojawia się logo, a oko w nim mruga (`mobile/src/ui/LaunchIntro.tsx`). Po około 1,4 s logo znika; dotknięcie pomija je od razu. Przy włączonym ograniczeniu ruchu oko nie mruga, a logo znika szybciej.
+- Usunąłem samouczek z 3 slajdów: aplikacja zaczyna od wyboru języka. Usunąłem też jego teksty w 6 językach.
+- Wejście bez kodu drugiej osoby jest wyraźnym przyciskiem „Nie mam kodu — wchodzę”, a pod nim jest podpowiedź, gdzie wpisać kod później. Jeśli serwer zwróci błąd, aplikacja pokazuje komunikat zamiast stać w miejscu.
+- Sprawdziłem w przeglądarce: start z mrugnięciem, nowe konto, pominięcie kodu, ekran „Dziś”, ponowne uruchomienie. Konsola nie pokazała żadnych błędów. Nie sprawdzałem tego na symulatorze iOS.
