@@ -27,7 +27,13 @@ HEAD = re.compile(r"^@([a-z0-9]+-\d{4})\s+(\w+)\s+([123])(?:\s+(\S+))?\s*$")
 GENDERED = re.compile(r"\w+(?:łeś|eś|ny|ty|ły|y|a)/\w+(?:łaś|aś|na|ta|ła|a)\b|\w\(a\)|\w+ / \w+łam\b")
 # typowe przymiotniki/imiesłowy o osobie z rodzajem w es/pt/fr — wymagamy form neutralnych (np. „tener nervios”)
 GENDERED_ROMANCE = {
-    "pl": re.compile(r"\b(partner(a|owi|em|ze)?|zazdrosn[ya]|zdenerwowan[ya]|zmęczon[ya]|szczęśliw[ya])\b", re.I),
+    # pl: także męskoosobowe formy 1./2. os. l.mn. (byliście, zrobiliśmy, żebyśmy spróbowali) i „oboje/obojga”,
+    # które nie pasują do par dwóch kobiet — przeformułuj bezosobowo albo w czasie teraźniejszym.
+    "pl": re.compile(
+        r"\b(partner(a|owi|em|ze)?|zazdrosn[ya]|zdenerwowan[ya]|zmęczon[ya]|szczęśliw[ya]|oboje|obojga|obojgu)\b"
+        r"|\b\w+(liśmy|liście|łyśmy|łyście)\b|\b\w+li(byśmy|byście)\b|\b\w*(byśmy|byście)\s+(\w+\s+)?\w+li\b",
+        re.I,
+    ),
     "es": re.compile(r"\b(cansad[oa]|enfadad[oa]|celos[oa]|nervios[oa]|estresad[oa]|preocupad[oa]|enamorad[oa]|aburrid[oa]|emocionad[oa])\b", re.I),
     "pt": re.compile(r"\b(cansad[oa]|zangad[oa]|ciument[oa]|nervos[oa]|stressad[oa]|preocupad[oa]|apaixonad[oa]|aborrecid[oa])\b", re.I),
     "fr": re.compile(r"\b(fatiguée?|fâchée?|jaloux|jalouse|stressée?|inquiet|inquiète|amoureux|amoureuse|excusée?)\b", re.I),

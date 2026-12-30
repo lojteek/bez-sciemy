@@ -1188,3 +1188,139 @@ de: Wasserschwein
 es: Capibara
 pt: Capivara
 fr: Capybara
+
+@telepathy-0151 daily 1
+pl: Kalendarz
+en: Calendar
+de: Kalender
+es: Calendario
+pt: Calendário
+fr: Calendrier
+
+@telepathy-0152 daily 1
+pl: Róża
+en: Rose
+de: Rose
+es: Rosa
+pt: Rosa
+fr: Rose
+
+@telepathy-0153 daily 1
+pl: Tort
+en: Cake
+de: Torte
+es: Tarta
+pt: Bolo
+fr: Gâteau
+
+@telepathy-0154 daily 1
+pl: Most
+en: Bridge
+de: Brücke
+es: Puente
+pt: Ponte
+fr: Pont
+
+@telepathy-0155 daily 1
+pl: Klucz
+en: Key
+de: Schlüssel
+es: Llave
+pt: Chave
+fr: Clé
+
+@telepathy-0156 daily 1
+pl: Miód
+en: Honey
+de: Honig
+es: Miel
+pt: Mel
+fr: Miel
+
+@telepathy-0157 daily 1
+pl: Rzeka
+en: River
+de: Fluss
+es: Río
+pt: Rio
+fr: Rivière
+
+@telepathy-0158 daily 1
+pl: Motyl
+en: Butterfly
+de: Schmetterling
+es: Mariposa
+pt: Borboleta
+fr: Papillon
+
+@telepathy-0159 daily 1
+pl: Okno
+en: Window
+de: Fenster
+es: Ventana
+pt: Janela
+fr: Fenêtre
+
+@telepathy-0160 daily 1
+pl: Chleb
+en: Bread
+de: Brot
+es: Pan
+pt: Pão
+fr: Pain
+
+@telepathy-0161 daily 1
+pl: Jabłko
+en: Apple
+de: Apfel
+es: Manzana
+pt: Maçã
+fr: Pomme
+
+@telepathy-0162 daily 1
+pl: Serce
+en: Heart
+de: Herz
+es: Corazón
+pt: Coração
+fr: Cœur
+
+@telepathy-0163 daily 1
+pl: Pustynia
+en: Desert
+de: Wüste
+es: Desierto
+pt: Deserto
+fr: Désert
+
+@telepathy-0164 daily 1
+pl: Bajka
+en: Fairy tale
+de: Märchen
+es: Cuento
+pt: Conto de fadas
+fr: Conte
+
+@telepathy-0165 daily 1
+pl: Wulkan
+en: Volcano
+de: Vulkan
+es: Volcán
+pt: Vulcão
+fr: Volcan
+
+@telepathy-0166 daily 1
+pl: Kaktus
+en: Cactus
+de: Kaktus
+es: Cactus
+pt: Cato
+fr: Cactus
+
+@telepathy-0167 daily 1
+pl: Nocne niebo
+en: Night sky
+de: Nachthimmel
+es: Cielo nocturno
+pt: Céu noturno
+fr: Ciel nocturne

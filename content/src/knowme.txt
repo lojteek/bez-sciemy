@@ -48,7 +48,7 @@ pt: Quando me falta energia, o que resulta melhor é… :: Uma sesta / Comer / S
 fr: Quand je manque d'énergie, ce qui marche le mieux, c'est… :: Une sieste / Manger / Le calme / Discuter || Comment vous faciliter ça mutuellement ?
 
 @knowme-0007 money 2
-pl: Nagle 1000 zł ekstra na koncie? Wtedy… :: Odkładam / Wydaję na podróż / Kupuję coś wymarzonego / Dzielę po trochu na wszystko || Na co odłożylibyście razem?
+pl: Nagle 1000 zł ekstra na koncie? Wtedy… :: Odkładam / Wydaję na podróż / Kupuję coś wymarzonego / Dzielę po trochu na wszystko || Na co warto razem odłożyć razem?
 en: If I suddenly got 1,000 in cash, I'd… :: Save it / Spend it on travel / Buy something I've wanted / Split it a bit everywhere || What would you save for together?
 de: Wenn ich plötzlich 1.000 € bekäme, würde ich … :: Es sparen / Es für Reisen ausgeben / Mir einen Wunsch erfüllen / Es überall ein bisschen verteilen || Wofür würdet ihr gemeinsam sparen?
 es: Si de repente me dieran 1.000 €, yo… :: Lo ahorraría / Lo gastaría en viajar / Me compraría un capricho / Lo repartiría un poco en todo || ¿Para qué ahorraríais juntos?
@@ -80,7 +80,7 @@ pt: O que mais me assusta é… :: A solidão / Falhar / Perder quem amo / O té
 fr: Ce qui me fait le plus peur, c'est… :: La solitude / L'échec / Perdre des proches / L'ennui et la stagnation || Comment vous soutenir là-dessus ?
 
 @knowme-0011 humor 1
-pl: Moja supermoc byłaby… :: Teleportacja / Czytanie w myślach / Niewidzialność / Zatrzymywanie czasu || Co byście z nią zrobili razem?
+pl: Moja supermoc byłaby… :: Teleportacja / Czytanie w myślach / Niewidzialność / Zatrzymywanie czasu || Do czego przydałaby się wam razem?
 en: My superpower would be… :: Teleporting / Reading minds / Invisibility / Stopping time || What would you do with it together?
 de: Meine Superkraft wäre … :: Teleportation / Gedankenlesen / Unsichtbarkeit / Zeit anhalten || Was würdet ihr zusammen damit machen?
 es: Mi superpoder sería… :: Teletransporte / Leer mentes / Invisibilidad / Parar el tiempo || ¿Qué haríais juntos con él?

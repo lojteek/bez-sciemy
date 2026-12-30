@@ -98,7 +98,7 @@ pt: Que comida a tua cara-metade não suporta?
 fr: Quel aliment ta moitié ne supporte-t-elle pas ?
 
 @memorytest-0014 daily 1
-pl: Jak nazywa się najbliższa przyjaciółka albo przyjaciel drugiej połówki?
+pl: Jak ma na imię osoba, z którą druga połówka przyjaźni się najbliżej?
 en: What's the name of your other half's best friend?
 de: Wie heißt die beste befreundete Person deines Schatzes?
 es: ¿Cómo se llama la mejor amistad de tu pareja?
@@ -138,7 +138,7 @@ pt: Qual foi o primeiro concerto da tua cara-metade?
 fr: Quel a été le premier concert de ta moitié ?
 
 @memorytest-0019 memories 1
-pl: Gdzie byliśmy na pierwszym wspólnym wyjeździe?
+pl: Dokąd prowadził nasz pierwszy wspólny wyjazd?
 en: Where did we go on our first trip together?
 de: Wohin ging unsere erste gemeinsame Reise?
 es: ¿Adónde fue nuestro primer viaje juntos?
@@ -146,7 +146,7 @@ pt: Para onde foi a nossa primeira viagem a dois?
 fr: Où était notre premier voyage ensemble ?
 
 @memorytest-0020 memories 1
-pl: Co jedliśmy na pierwszej randce?
+pl: Jakie jedzenie było na naszej pierwszej randce?
 en: What did we eat on our first date?
 de: Was haben wir beim ersten Date gegessen?
 es: ¿Qué comimos en nuestra primera cita?
@@ -154,7 +154,7 @@ pt: O que comemos no primeiro encontro?
 fr: Qu'a-t-on mangé au premier rendez-vous ?
 
 @memorytest-0021 memories 1
-pl: Jaki film obejrzeliśmy razem jako pierwszy?
+pl: Jaki był nasz pierwszy wspólny film?
 en: Which film did we watch together first?
 de: Welchen Film haben wir zuerst zusammen gesehen?
 es: ¿Qué peli vimos juntos primero?
@@ -202,7 +202,7 @@ pt: Que piza pede sempre a tua cara-metade?
 fr: Quelle pizza ta moitié commande-t-elle toujours ?
 
 @memorytest-0028 memories 1
-pl: Jakie było pierwsze zdjęcie, które sobie zrobiliśmy?
+pl: Jakie było nasze pierwsze wspólne zdjęcie?
 en: What was the first photo we took together?
 de: Was war unser erstes gemeinsames Foto?
 es: ¿Cuál fue la primera foto que nos hicimos?

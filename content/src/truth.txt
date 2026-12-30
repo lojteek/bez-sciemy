@@ -282,7 +282,7 @@ pt: Onde queres passar os teus 50 anos?
 fr: Où veux-tu passer tes 50 ans ?
 
 @truth-0037 future 1
-pl: Jaką tradycję chcesz, żebyśmy razem stworzyli?
+pl: Jaką wspólną tradycję chcesz stworzyć?
 en: What tradition would you like us to create together?
 de: Welche Tradition sollen wir gemeinsam schaffen?
 es: ¿Qué tradición te gustaría crear en pareja?
@@ -314,7 +314,7 @@ pt: Quem da tua família mais te marcou?
 fr: Quelle personne de ta famille a le plus compté dans ton parcours ?
 
 @truth-0041 family 2
-pl: Jak chcesz, żebyśmy spędzali święta za kilka lat?
+pl: Jak mają wyglądać nasze święta za kilka lat?
 en: How would you like us to spend the holidays in a few years?
 de: Wie sollen wir in ein paar Jahren die Feiertage verbringen?
 es: ¿Cómo te gustaría pasar las fiestas dentro de unos años?
@@ -362,7 +362,7 @@ pt: De que prenda minha te lembras mais?
 fr: De quel cadeau de ma part te souviens-tu le plus ?
 
 @truth-0047 memories 1
-pl: Kiedy najbardziej się razem śmialiśmy?
+pl: Kiedy był nasz największy wspólny atak śmiechu?
 en: When did we laugh together the hardest?
 de: Wann haben wir zusammen am meisten gelacht?
 es: ¿Cuándo nos reímos más en pareja?

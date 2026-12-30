@@ -20,7 +20,7 @@ es: ¿Qué momento nuestro de este mes vas a recordar?
 pt: Que momento nosso deste mês vais guardar?
 fr: Quel moment à nous de ce mois-ci vas-tu retenir ?
 @daily-0004 future 1
-pl: Co chcesz, żebyśmy zrobili razem w ten weekend?
+pl: Co chcesz razem robić w ten weekend?
 en: What do you want us to do together this weekend?
 de: Was möchtest du am Wochenende mit mir zusammen machen?
 es: ¿Qué te apetece que hagamos este fin de semana?
@@ -41,7 +41,7 @@ es: ¿Adónde quieres ir conmigo la próxima vez?
 pt: Onde queres ir comigo a seguir?
 fr: Où veux-tu aller avec moi la prochaine fois ?
 @daily-0007 intimacy 1
-pl: Kiedy ostatnio czuliśmy się naprawdę blisko?
+pl: Kiedy ostatnio była między nami prawdziwa bliskość?
 en: When did you last feel really close to me?
 de: Wann hast du dich mir zuletzt richtig nah gefühlt?
 es: ¿Cuándo sentiste por última vez una gran cercanía entre nosotros?
@@ -840,7 +840,7 @@ pt: Que app abres mais vezes?
 fr: Quelle appli ouvres-tu le plus ?
 
 @daily-0108 daily 1
-pl: Gdzie dziś zjedlibyśmy śniadanie, gdyby wszystko było możliwe?
+pl: Gdzie byłoby nasze dzisiejsze śniadanie, gdyby wszystko było możliwe?
 en: Where would we have breakfast today if anything were possible?
 de: Wo würden wir heute frühstücken, wenn alles möglich wäre?
 es: ¿Dónde desayunaríamos hoy si todo fuera posible?
@@ -1008,7 +1008,7 @@ pt: Que memória te voltou hoje?
 fr: Quel souvenir t'est revenu aujourd'hui ?
 
 @daily-0129 memories 1
-pl: Co robiliśmy rok temu o tej porze?
+pl: Jak wyglądał nasz dzień rok temu o tej porze?
 en: What were we doing this time last year?
 de: Was haben wir letztes Jahr um diese Zeit gemacht?
 es: ¿Qué hacíamos hace un año por estas fechas?

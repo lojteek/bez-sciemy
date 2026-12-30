@@ -184,7 +184,7 @@ pt: Uma história de amor à distância
 fr: Une histoire d'amour à distance
 
 @movies-0025 daily 1
-pl: Film, który oboje już widzieliście
+pl: Film, który już znacie i chcecie zobaczyć znowu
 en: A film you've both seen before
 de: Ein Film, den ihr beide schon kennt
 es: Una peli que ya habéis visto

@@ -195,7 +195,7 @@ pt: Dia 25: ouçam um álbum do início ao fim.
 fr: Jour 25 : écoutez un album du début à la fin.
 
 @challenge30-0026 daily 1
-pl: Dzień 26: zapytajcie o najlepszą radę, jaką dostaliście.
+pl: Dzień 26: zapytajcie się nawzajem o najlepszą radę w życiu.
 en: Day 26: ask about the best advice you ever got.
 de: Tag 26: fragt nach dem besten Rat, den ihr je bekommen habt.
 es: Día 26: preguntaos por el mejor consejo que os han dado.

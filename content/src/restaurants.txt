@@ -313,7 +313,7 @@ pt: Uma taberna de cozinha regional
 fr: Une auberge à la cuisine régionale
 
 @restaurants-0041 daily 1
-pl: Restauracja z kuchnią kraju, w którym nie byliście
+pl: Restauracja z kuchnią kraju, który jest dla was nowy
 en: A restaurant from a country you've never visited
 de: Ein Restaurant aus einem Land, in dem ihr noch nie wart
 es: Un restaurante de un país que no conocéis

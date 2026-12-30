@@ -84,7 +84,7 @@ pt: Alguém assume os próprios erros sem desculpas.
 fr: Quelqu'un reconnaît ses erreurs sans se chercher d'excuses.
 
 @flags-0013 trust 1
-pl: Ktoś pyta o zdanie przed podjęciem decyzji, która dotyczy was obojga.
+pl: Ktoś pyta o zdanie przed podjęciem decyzji, która dotyczy was obu.
 en: Someone asks your opinion before a decision that affects you both.
 de: Jemand fragt nach deiner Meinung vor einer Entscheidung, die euch beide betrifft.
 es: Alguien te pide opinión antes de decidir algo que os afecta en pareja.

@@ -20,7 +20,7 @@ es: Karaoke
 pt: Karaoke
 fr: Karaoké
 @dates-0004 dreams 1 out
-pl: Wycieczka do miasta, w którym nie byliście
+pl: Wycieczka do miasta, które będzie dla was nowe
 en: A trip to a town you've never visited
 de: Ein Ausflug in eine Stadt, in der ihr noch nie wart
 es: Una escapada a una ciudad que no conocéis
@@ -80,7 +80,7 @@ pt: Ver estrelas numa manta
 fr: Observer les étoiles sur un plaid
 
 @dates-0012 daily 1
-pl: Muzeum, w którym jeszcze nie byliście
+pl: Muzeum, które będzie dla was nowe
 en: A museum you haven't visited
 de: Ein Museum, das ihr noch nicht kennt
 es: Un museo que no conocéis

@@ -1,12 +1,12 @@
 {
  "total": {
-  "base": 1686,
-  "pl": 1686,
-  "en": 1686,
-  "de": 1686,
-  "es": 1686,
-  "pt": 1686,
-  "fr": 1686
+  "base": 1765,
+  "pl": 1765,
+  "en": 1765,
+  "de": 1765,
+  "es": 1765,
+  "pt": 1765,
+  "fr": 1765
  },
  "decks": {
   "afterdark": {
@@ -165,15 +165,15 @@
    }
   },
   "draw": {
-   "base": 118,
-   "pl": 118,
-   "en": 118,
-   "de": 118,
-   "es": 118,
-   "pt": 118,
-   "fr": 118,
+   "base": 128,
+   "pl": 128,
+   "en": 128,
+   "de": 128,
+   "es": 128,
+   "pt": 128,
+   "fr": 128,
    "cats": {
-    "daily": 34,
+    "daily": 44,
     "humor": 82,
     "dreams": 2
    }
@@ -430,15 +430,15 @@
    }
   },
   "telepathy": {
-   "base": 150,
-   "pl": 150,
-   "en": 150,
-   "de": 150,
-   "es": 150,
-   "pt": 150,
-   "fr": 150,
+   "base": 167,
+   "pl": 167,
+   "en": 167,
+   "de": 167,
+   "es": 167,
+   "pt": 167,
+   "fr": 167,
    "cats": {
-    "daily": 116,
+    "daily": 133,
     "memories": 1,
     "dreams": 1,
     "humor": 31,
@@ -517,28 +517,28 @@
    }
   },
   "who": {
-   "base": 159,
-   "pl": 159,
-   "en": 159,
-   "de": 159,
-   "es": 159,
-   "pt": 159,
-   "fr": 159,
+   "base": 211,
+   "pl": 211,
+   "en": 211,
+   "de": 211,
+   "es": 211,
+   "pt": 211,
+   "fr": 211,
    "cats": {
-    "conflict": 7,
-    "daily": 45,
-    "humor": 31,
-    "start": 7,
-    "money": 6,
+    "conflict": 9,
+    "daily": 57,
+    "humor": 41,
+    "start": 8,
+    "money": 9,
     "jealousy": 4,
-    "family": 5,
-    "dreams": 8,
-    "trust": 6,
-    "intimacy": 6,
-    "future": 10,
-    "memories": 10,
-    "boundaries": 5,
-    "deep": 9
+    "family": 8,
+    "dreams": 10,
+    "trust": 8,
+    "intimacy": 9,
+    "future": 15,
+    "memories": 12,
+    "boundaries": 6,
+    "deep": 15
    }
   },
   "whoright": {
@@ -584,20 +584,20 @@
   }
  },
  "cats": {
-  "intimacy": 149,
-  "boundaries": 22,
-  "daily": 687,
-  "humor": 355,
-  "deep": 92,
-  "memories": 73,
-  "money": 38,
-  "future": 64,
-  "family": 31,
-  "dreams": 54,
-  "conflict": 43,
-  "trust": 48,
+  "intimacy": 152,
+  "boundaries": 23,
+  "daily": 726,
+  "humor": 365,
+  "deep": 98,
+  "memories": 75,
+  "money": 41,
+  "future": 69,
+  "family": 34,
+  "dreams": 56,
+  "conflict": 45,
+  "trust": 50,
   "jealousy": 16,
-  "start": 14
+  "start": 15
  },
  "missing_cats": []
 }

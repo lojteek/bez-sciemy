@@ -67,7 +67,7 @@ pt: Qual é o teu tipo de beijo preferido?
 fr: Quel est ton type de baiser préféré ?
 
 @afterdark-0010 intimacy 2
-pl: Co chcesz, żebyśmy spróbowali razem — bez presji?
+pl: Czego chcesz razem spróbować — bez presji?
 en: What would you like us to try together — no pressure?
 de: Was würdest du gern mit mir ausprobieren — ohne Druck?
 es: ¿Qué te gustaría probar en pareja, sin presión?
@@ -139,7 +139,7 @@ pt: O que significa para ti «sentir segurança» na intimidade?
 fr: Que signifie pour toi « se sentir en sécurité » dans l'intimité ?
 
 @afterdark-0019 intimacy 2
-pl: Jak chcesz, żebyśmy rozmawiali o tym, co nam się podoba?
+pl: Jak chcesz rozmawiać o tym, co nam się podoba?
 en: How would you like us to talk about what we enjoy?
 de: Wie sollen wir darüber reden, was uns gefällt?
 es: ¿Cómo te gustaría que habláramos de lo que nos gusta?

@@ -934,3 +934,83 @@ de: Schlitten
 es: Trineo
 pt: Trenó
 fr: Luge
+
+@draw-0119 daily 1
+pl: Domek na drzewie
+en: Treehouse
+de: Baumhaus
+es: Casa del árbol
+pt: Casa na árvore
+fr: Cabane dans un arbre
+
+@draw-0120 daily 1
+pl: Gitara
+en: Guitar
+de: Gitarre
+es: Guitarra
+pt: Guitarra
+fr: Guitare
+
+@draw-0121 daily 1
+pl: Księżyc i gwiazdy
+en: Moon and stars
+de: Mond und Sterne
+es: Luna y estrellas
+pt: Lua e estrelas
+fr: Lune et étoiles
+
+@draw-0122 daily 1
+pl: Rolki
+en: Rollerblades
+de: Inlineskates
+es: Patines en línea
+pt: Patins em linha
+fr: Rollers
+
+@draw-0123 daily 1
+pl: Hamburger
+en: Hamburger
+de: Hamburger
+es: Hamburguesa
+pt: Hambúrguer
+fr: Hamburger
+
+@draw-0124 daily 1
+pl: Jednorożec
+en: Unicorn
+de: Einhorn
+es: Unicornio
+pt: Unicórnio
+fr: Licorne
+
+@draw-0125 daily 1
+pl: Pociąg parowy
+en: Steam train
+de: Dampflok
+es: Tren de vapor
+pt: Comboio a vapor
+fr: Train à vapeur
+
+@draw-0126 daily 1
+pl: Kosz piknikowy
+en: Picnic basket
+de: Picknickkorb
+es: Cesta de pícnic
+pt: Cesto de piquenique
+fr: Panier de pique-nique
+
+@draw-0127 daily 1
+pl: Ognisty smok
+en: Fire-breathing dragon
+de: Feuerspeiender Drache
+es: Dragón que escupe fuego
+pt: Dragão que cospe fogo
+fr: Dragon cracheur de feu
+
+@draw-0128 daily 1
+pl: Szachy
+en: Chess
+de: Schach
+es: Ajedrez
+pt: Xadrez
+fr: Échecs

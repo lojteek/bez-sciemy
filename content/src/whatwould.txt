@@ -13,7 +13,7 @@ es: En una fiesta alguien te confunde con una celebridad. ¿Qué haces? :: Le si
 pt: Numa festa alguém te confunde com uma celebridade. O que fazes? :: Entro no jogo / Corrijo logo / Dou autógrafos / Fujo || O que tem mais a ver contigo?
 fr: À une fête, quelqu'un te prend pour une célébrité. Que fais-tu ? :: Je joue le jeu / Je corrige tout de suite / Je signe des autographes / Je file || Qu'est-ce qui te ressemble le plus ?
 @whatwould-0003 money 2
-pl: Znajdujesz 200 zł na chodniku. Co robisz? :: Szukam właściciela / Oddaję na cel charytatywny / Zostawiam / Kolacja we dwoje || Co byście naprawdę zrobili?
+pl: Znajdujesz 200 zł na chodniku. Co robisz? :: Szukam właściciela / Oddaję na cel charytatywny / Zostawiam / Kolacja we dwoje || Co naprawdę by się wydarzyło?
 en: You find 50 on the pavement. What do you do? :: Look for the owner / Give it to charity / Leave it / Dinner for two || What would you really do?
 de: Du findest 50 auf dem Gehweg. Was tust du? :: Den Besitzer suchen / Spenden / Liegen lassen / Abendessen zu zweit || Was würdest du wirklich tun?
 es: Encuentras 50 en la acera. ¿Qué haces? :: Busco a quien lo perdió / Lo dono / Lo dejo ahí / Cena para dos || ¿Qué harías de verdad?
@@ -27,7 +27,7 @@ es: La familia critica a tu pareja en la mesa. ¿Qué haces? :: Defiendo a mi pa
 pt: A família critica a tua cara-metade à mesa. O que fazes? :: Defendo logo / Falo com a família depois / Mudo de assunto / Pergunto à minha cara-metade do que precisa || Como querem apoiar-se?
 fr: La famille critique ta moitié à table. Que fais-tu ? :: Je prends sa défense tout de suite / J'en parle à la famille plus tard / Je change de sujet / Je demande à ma moitié ce dont elle a besoin || Comment voulez-vous vous soutenir ?
 @whatwould-0005 daily 1
-pl: Jest piątek, oboje padnięci, a obiecaliście znajomym wyjście. Co robisz? :: Idziemy na godzinę / Odwołujemy / Zapraszamy ich do nas / Idzie jedno z nas
+pl: Jest piątek, brak sił u was obu, a znajomi czekają na obiecane wyjście. Co robisz? :: Idziemy na godzinę / Odwołujemy / Zapraszamy ich do nas / Idzie jedno z nas
 en: It's Friday, you're both exhausted and you promised friends a night out. What do you do? :: Go for an hour / Cancel / Invite them over / One of us goes
 de: Es ist Freitag, ihr seid beide erschöpft und habt Freunden einen Abend versprochen. Was tut ihr? :: Für eine Stunde hingehen / Absagen / Sie zu uns einladen / Einer von uns geht
 es: Es viernes, no os quedan fuerzas y habéis prometido salir con amistades. ¿Qué hacéis? :: Vamos una hora / Cancelamos / Les invitamos a casa / Va solo una persona
@@ -72,7 +72,7 @@ pt: A tua cara-metade quer um cão e tu tens dúvidas. O que fazes? :: Falo das 
 fr: Ta moitié veut un chien, tu as des doutes. Que fais-tu ? :: Je parle de mes doutes / Je propose d'essayer le bénévolat / J'accepte / Je demande du temps || Comment décider ensemble ?
 
 @whatwould-0011 daily 1
-pl: Wygrywasz weekend dla dwojga, ale termin koliduje z urodzinami przyjaciela. Co robisz? :: Zmieniam termin / Jedziemy mimo to / Oddaję komuś / Świętuję z przyjacielem wcześniej || Co jest dla was ważniejsze?
+pl: Wygrywasz weekend dla dwojga, ale termin koliduje z urodzinami kogoś bliskiego. Co robisz? :: Zmieniam termin / Jedziemy mimo to / Oddaję komuś / Świętuję z tą osobą wcześniej || Co jest dla was ważniejsze?
 en: You win a weekend for two, but it clashes with a friend's birthday. What do you do? :: Change the date / Go anyway / Give it away / Celebrate with the friend early || What matters more to you?
 de: Du gewinnst ein Wochenende zu zweit, aber es kollidiert mit dem Geburtstag einer befreundeten Person. Was tust du? :: Termin ändern / Trotzdem fahren / Verschenken / Vorher feiern || Was ist euch wichtiger?
 es: Ganas un finde para dos, pero coincide con el cumpleaños de una amistad. ¿Qué haces? :: Cambio la fecha / Vamos igual / Lo regalo / Celebro antes || ¿Qué os importa más?
@@ -184,7 +184,7 @@ pt: Recebes uma oferta de emprego de sonho noutro país. O que fazes? :: Falamos
 fr: On te propose le job de tes rêves à l'étranger. Que fais-tu ? :: On en parle avant / J'y vais à l'essai / Je refuse / Je propose le télétravail || Qu'est-ce qui n'est pas négociable ?
 
 @whatwould-0025 future 1
-pl: Wygrywacie mieszkanie, ale w mieście, którego nie znacie. Co robisz? :: Przeprowadzamy się / Wynajmujemy / Sprzedajemy / Jedziemy zobaczyć || Gdzie chcielibyście żyć?
+pl: Wygrywacie mieszkanie, ale w mieście, którego nie znacie. Co robisz? :: Przeprowadzamy się / Wynajmujemy / Sprzedajemy / Jedziemy zobaczyć || Gdzie chcecie kiedyś żyć?
 en: You win a flat, but in a city you don't know. What do you do? :: Move / Rent it out / Sell it / Go and see || Where would you love to live?
 de: Ihr gewinnt eine Wohnung, aber in einer unbekannten Stadt. Was tust du? :: Umziehen / Vermieten / Verkaufen / Erst anschauen || Wo würdet ihr gern leben?
 es: Ganáis un piso en una ciudad que no conocéis. ¿Qué haces? :: Nos mudamos / Lo alquilamos / Lo vendemos / Vamos a verlo || ¿Dónde os gustaría vivir?

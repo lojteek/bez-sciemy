@@ -24,3 +24,18 @@ for (const [name, d] of Object.entries({ en, de, es, pt, fr })) {
 test('pl: no slash/parenthesis gender forms', () => {
   for (const [k, v] of Object.entries(pl)) assert.ok(!/\w\((a|ła|em|am)\)|\w+y\/a\b|\/gotowa|sam\/sama/.test(v), k);
 });
+
+// Neutralne formy PL: bez „partnera”, męskoosobowych form 1./2. os. l.mn. i „oboje/obojga”
+// (nie pasują do par dwóch kobiet). Ta sama reguła działa w content/tools/build.py.
+const PL_GENDERED =
+  /(^|[^\p{L}])(partner(a|owi|em|ze)?|oboje|obojga|obojgu|\p{L}+(liśmy|liście|łyśmy|łyście)|\p{L}+li(byśmy|byście))(?![\p{L}])/iu;
+
+test('pl: neutral forms in UI strings', () => {
+  for (const [k, v] of Object.entries(pl as Record<string, string>)) assert.ok(!PL_GENDERED.test(v.replace(/\{\w+\}/g, "")), `pl:${k}: ${v}`);
+});
+
+test('pl: neutral forms in mode descriptions', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('./modes.ts', import.meta.url), 'utf8');
+  for (const line of src.split('\n')) assert.ok(!PL_GENDERED.test(line), line.trim());
+});
