@@ -1,0 +1,134 @@
+<!doctype html>
+<!-- Źródło znaku „brew i oko”. Ikony aplikacji: node docs/brand/render.cjs (zapisuje do mobile/assets). -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: B; src: url(../../mobile/node_modules/@expo-google-fonts/bricolage-grotesque/800ExtraBold/BricolageGrotesque_800ExtraBold.ttf); }
+@font-face { font-family: I; src: url(../../mobile/node_modules/@expo-google-fonts/inter/500Medium/Inter_500Medium.ttf); }
+:root { --cream:#FAF7ED; --ink:#141414; --tomato:#FF402D; --powder:#FFD3D1; --butter:#FCE699; --lav:#DCCDF2; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--cream); color: var(--ink); font-family: I; width: 1600px; padding: 64px 72px 80px; }
+h1 { font-family: B; font-size: 44px; letter-spacing: -1px; }
+h2 { font-family: B; font-size: 26px; letter-spacing: -0.4px; margin: 52px 0 18px; }
+.sub { font-size: 19px; margin: 12px 0 36px; color: #555; max-width: 1240px; line-height: 1.45; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.card { background: #fff; border-radius: 28px; padding: 30px 40px 34px; border: 1.5px solid #e7e1cf; display: flex; flex-direction: column; gap: 22px; }
+.card.hero { grid-column: span 2; background: var(--butter); border: none; padding-bottom: 46px; }
+.lang { font-size: 17px; color: #555; display: flex; justify-content: space-between; gap: 20px; }
+.lang b { font-family: B; color: var(--ink); font-size: 19px; }
+.logo { font-family: B; line-height: 1; white-space: nowrap; padding-top: .3em; letter-spacing: -0.035em; }
+.logo .dot { color: var(--tomato); }
+.m { position: relative; display: inline-block; }
+.m .o { position: absolute; line-height: 0; } svg { overflow: visible; display: block; }
+.row { display: flex; gap: 24px; align-items: stretch; }
+.tile { border-radius: 28px; padding: 28px 32px; display: flex; gap: 28px; align-items: flex-end; flex-wrap: wrap; }
+.cap { font-size: 15px; color: #555; margin-top: 10px; text-align: center; }
+.sym { display: flex; align-items: center; justify-content: center; flex: none; position: relative; overflow: hidden; }
+#export { position: absolute; left: 0; top: 0; transform: translateX(-5000px); }
+#export > * { margin-bottom: 20px; }
+.rule { font-size: 16px; line-height: 1.5; color: #333; }
+.rule li { margin-left: 20px; }
+</style></head><body>
+<h1>bez ściemy — znak „brew i oko”</h1>
+<p class="sub">Kreska nad <b>Ś</b> to uniesiona, podejrzliwa brew, która kończy się nad okiem zamiast kropki nad <b>i</b>. Oko patrzy z ukosa spod opuszczonej powieki: mina „no weź, serio?”. W każdym języku ta sama mina siedzi na literze „i”, a czerwona kropka zamyka nazwę.</p>
+<div class="grid" id="langs"></div>
+
+<h2>Wersje kolorystyczne i małe rozmiary</h2>
+<div class="row" id="colors"></div>
+
+<h2>Ikona aplikacji</h2>
+<div class="row" id="icons"></div>
+
+<h2>Zasady</h2>
+<ul class="rule">
+  <li>Krój: Bricolage Grotesque ExtraBold, małe litery, światło liter −3,5%. Kropka końcowa zawsze pomidorowa (#FF402D).</li>
+  <li>Brew i oko mają kolor liter; wnętrze oka białe (na ciemnym tle — kolor tła). Oko zawsze patrzy w prawo.</li>
+  <li>Najmniejszy rozmiar napisu: 22 px. Poniżej — sam znak (ikona).</li>
+  <li>Nie obracać, nie rozciągać, nie dodawać cieni ani konturów. Nie zastępować oka emoji.</li>
+</ul>
+
+<div id="export"></div>
+
+<script>
+const INK = '#141414', CREAM = '#FAF7ED', TOMATO = '#FF402D', WHITE = '#FFFFFF';
+// --- geometria znaku (ta sama w mobile/src/ui/Logo.tsx) ---
+const EYE = 'M6 33 C 20 6, 80 4, 94 31 C 80 58, 22 60, 6 33 Z';
+const LID = 'M4 25.6 C 30 16.3, 70 16.3, 96 25';
+const BROW = 'M8 34 C 30 10, 66 6, 94 18';
+let uid = 0;
+function eye(w, { color = INK, fill = WHITE, sw = 9 } = {}) {
+  const id = 'c' + uid++;
+  return `<svg width="${w}" height="${w * 0.62}" viewBox="0 0 100 62">
+    <clipPath id="${id}"><path d="${EYE}"/></clipPath>
+    <path d="${EYE}" fill="${fill}"/>
+    <circle cx="67" cy="37" r="13.5" fill="${color}" clip-path="url(#${id})"/>
+    <path d="${EYE}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linejoin="round"/>
+    <path d="${LID}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round"/>
+  </svg>`;
+}
+function brow(w, { color = INK, tilt = -6, sw = 12 } = {}) {
+  return `<svg width="${w}" height="${w * 0.5}" viewBox="0 0 100 50"><g transform="rotate(${tilt} 50 25)"><path d="${BROW}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round"/></g></svg>`;
+}
+// --- napisy: ś = s + długa brew (PL); ı = oko (+ brew, jeśli w słowie nie ma Ś); ' = oko bez brwi ---
+const WORDS = {
+  pl: ['bez ścıemy', 'Polski', 'oryginał — brew z kreski Ś, oko z kropki nad i'],
+  en: ['no kıdd\u0131ng', 'English', '„no kidding” — dwoje oczu, jedna brew w górze'],
+  de: ['ohne wıtz', 'Deutsch', '„ohne Witz” = bez żartów, serio'],
+  es: ['sın cuentos', 'Español', '„sin cuentos” = bez bajek'],
+  pt: ['sem mentıra', 'Português', '„sem mentira” = bez kłamstwa'],
+  fr: ['sans mentır', 'Français', '„sans mentir” = bez kłamania, szczerze'],
+};
+const M = { eye: 0.44, eyeTop: 0.0, browW: 0.46, browL: -0.17, browTop: -0.31, plBrowW: 0.92, plBrowTop: -0.2 };
+function word(lang, size, { color = INK, fill = WHITE, dot = TOMATO } = {}) {
+  const em = size, txt = WORDS[lang][0];
+  const hasS = txt.includes('ś');
+  let out = '', eyes = 0;
+  for (const ch of txt) {
+    if (ch === 'ś') out += `<span class="m">s<span class="o" style="left:${0.02 * em}px;top:${M.plBrowTop * em}px">${brow(em * M.plBrowW, { color })}</span></span>`;
+    else if (ch === 'ı') {
+      const first = eyes++ === 0;
+      const ew = hasS ? 0.52 : M.eye;
+      out += `<span class="m">ı<span class="o" style="left:${(0.155 - ew) / 2 * em}px;top:${((hasS ? 0.26 : 0.22) - ew * 0.62) * em}px">${eye(em * ew, { color, fill })}</span>`
+        + (!hasS && first ? `<span class="o" style="left:${M.browL * em}px;top:${M.browTop * em}px">${brow(em * M.browW, { color, tilt: -10, sw: 13 })}</span>` : '') + `</span>`;
+    } else out += ch;
+  }
+  return `<div class="logo" style="font-size:${size}px;color:${color}">${out}<span class="dot" style="color:${dot}">.</span></div>`;
+}
+// --- znak (ikona): brew + oko ---
+function symbol(s, { bg = TOMATO, color = INK, fill = WHITE, scale = 1, radius = 0 } = {}) {
+  const k = s * scale;
+  return `<div class="sym" style="width:${s}px;height:${s}px;background:${bg};border-radius:${radius}">
+    <div style="position:relative;width:${k * 0.62}px;height:${k * 0.6}px">
+      <div style="position:absolute;left:${k * 0.06}px;top:${-k * 0.02}px">${brow(k * 0.5, { color, tilt: -8, sw: 13 })}</div>
+      <div style="position:absolute;left:0;top:${k * 0.22}px">${eye(k * 0.62, { color, fill, sw: 8.5 })}</div>
+    </div></div>`;
+}
+document.getElementById('langs').innerHTML = Object.entries(WORDS).map(([k, [, n, note]]) =>
+  `<div class="card ${k === 'pl' ? 'hero' : ''}"><div class="lang"><b>${n}</b><span>${note}</span></div>${word(k, k === 'pl' ? 156 : 100)}</div>`).join('');
+document.getElementById('colors').innerHTML = `
+  <div class="tile" style="background:#fff;border:1.5px solid #e7e1cf;flex:1;flex-direction:column;align-items:flex-start;gap:14px">
+    ${word('pl', 48)}${word('pl', 32)}${word('pl', 22)}<div class="cap" style="margin:0">48 / 32 / 22 px — nagłówek w aplikacji: 32 px</div></div>
+  <div class="tile" style="background:var(--ink);flex:1;align-items:center">${word('pl', 60, { color: CREAM, fill: INK })}</div>
+  <div class="tile" style="background:var(--tomato);flex:1;align-items:center">${word('pl', 60, { color: INK, dot: CREAM })}</div>`;
+const R = '22.4%';
+document.getElementById('icons').innerHTML = `
+  <div class="tile" style="background:var(--powder);flex:1.3">
+    <div>${symbol(220, { radius: R })}<div class="cap">iOS / sklep</div></div>
+    <div>${symbol(120, { radius: R })}<div class="cap">120</div></div>
+    <div>${symbol(60, { radius: R })}<div class="cap">60</div></div>
+    <div>${symbol(40, { radius: R })}<div class="cap">40</div></div>
+  </div>
+  <div class="tile" style="background:var(--lav);flex:1">
+    <div>${symbol(160, { radius: '50%', scale: 0.72 })}<div class="cap">Android (maska koła)</div></div>
+    <div>${symbol(160, { radius: '50%', scale: 0.72, bg: '#2b2b2b', color: '#d8e6c9', fill: '#2b2b2b' })}<div class="cap">ikona tematyczna</div></div>
+    <div>${symbol(160, { radius: R, bg: INK, color: CREAM, fill: INK })}<div class="cap">ciemna</div></div>
+  </div>`;
+// --- elementy do eksportu (render.cjs) ---
+document.getElementById('export').innerHTML = `
+  <div id="x-icon">${symbol(1024)}</div>
+  <div id="x-adaptive">${symbol(1024, { bg: 'transparent', scale: 0.62 })}</div>
+  <div id="x-mono">${symbol(1024, { bg: 'transparent', fill: 'transparent', scale: 0.62 })}</div>
+  <div id="x-notif">${symbol(96, { bg: 'transparent', color: WHITE, fill: 'transparent', scale: 0.9 })}</div>
+  <div id="x-splash">${symbol(1024, { bg: 'transparent', scale: 0.9 })}</div>
+  <div id="x-favicon">${symbol(196, { radius: R })}</div>`;
+</script>
+</body></html>

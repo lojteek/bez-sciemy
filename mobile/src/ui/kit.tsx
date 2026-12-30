@@ -35,13 +35,7 @@ export function Txt({ v = 'body', color = C.ink, center, style, ...p }: TP) {
   return <Text maxFontSizeMultiplier={1.8} {...p} style={[T[v], { color }, center && { textAlign: 'center' }, style]} />;
 }
 
-export function Logo({ color = C.ink }: { color?: string }) {
-  return (
-    <Text accessibilityRole="header" accessibilityLabel="Bez ściemy" style={[T.logo, { color }]} maxFontSizeMultiplier={1.4}>
-      bez ściemy<Text style={{ color: C.tomato }}>.</Text>
-    </Text>
-  );
-}
+export { Logo } from './Logo';
 
 type BtnKind = 'ink' | 'tomato' | 'cream' | 'outline' | 'ghost' | 'white';
 export function Btn({

@@ -28,7 +28,7 @@ export default function Welcome() {
   return (
     <View style={{ flex: 1, backgroundColor: C.cream, paddingTop: ins.top }}>
       <View style={{ paddingHorizontal: S.page, height: 56, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-        <Logo />
+        <Logo blink />
         <Btn small kind="ghost" label={t('ob.skip_tour')} onPress={() => router.push('/onboarding/lang')} />
       </View>
       <FlatList<(typeof SLIDES)[number]>

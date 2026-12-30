@@ -1,5 +1,11 @@
 # PROGRESS — Bez Ściemy
 
+## Logo „brew i oko” (2026-12-30)
+
+- Znak: kreska nad Ś = uniesiona brew, kropka nad i = oko z ukosa. Napis w języku aplikacji: bez ściemy / no kidding / ohne Witz / sin cuentos / sem mentira / sans mentir (`mobile/src/ui/Logo.tsx`, mruga na ekranie powitalnym, bez animacji przy ograniczeniu ruchu).
+- Źródło i zasady: `docs/brand/logo.html`; `node docs/brand/render.cjs` eksportuje arkusz i ikony do `mobile/assets` (ikona iOS, adaptacyjna i monochromatyczna Androida, powiadomienia, splash, favicon), podpięte w `app.json`.
+- Sprawdzone w wersji web (6 języków, nagłówek „Dziś”, podsumowanie na pomidorowym tle). Ikony na urządzeniu i splash natywny — niesprawdzone (brak buildu natywnego).
+
 ## Poprawki P0 z audytu (2026-12-30)
 
 Szczegóły i sposób sprawdzenia: `AUDYT_BEZ_SCIEMY.md` → „Status poprawek P0”.

@@ -91,7 +91,7 @@ export default function Recap() {
           <Pressable accessibilityRole="button" accessibilityHint={t('recap.tap_hint')} onPress={() => go(i + 1)} style={{ alignSelf: 'center' }}>
             <Animated.View style={{ opacity: fade, transform: [{ scale: fade.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }}>
               <View ref={ref} collapsable={false} style={{ width: W, height: H, backgroundColor: s.bg, borderRadius: R.card, padding: S.l, justifyContent: 'space-between' }}>
-                <Logo color={s.fg} />
+                <Logo color={s.fg} fill={s.bg === C.ink ? C.ink : '#FFFFFF'} dot={s.bg === C.tomato ? C.ink : C.tomato} />
                 <View style={{ gap: S.s }}>
                   <Txt v="kicker" color={s.fg}>
                     {s.kicker}
