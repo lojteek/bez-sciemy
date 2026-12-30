@@ -1,0 +1,91 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: B; src: url(BricolageGrotesque_800ExtraBold.ttf); }
+@font-face { font-family: I; src: url(Inter_500Medium.ttf); }
+:root { --cream:#FAF7ED; --ink:#141414; --tomato:#FF402D; --powder:#FFD3D1; --butter:#FCE699; --lav:#DCCDF2; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--cream); color: var(--ink); font-family: I; width: 1600px; padding: 64px 72px; }
+h1 { font-family: B; font-size: 44px; letter-spacing: -1px; }
+.sub { font-size: 20px; margin: 10px 0 40px; color: #555; max-width: 1200px; line-height: 1.4; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.card { background: #fff; border-radius: 28px; padding: 34px 40px 30px; border: 1.5px solid #e7e1cf; min-height: 250px; display: flex; flex-direction: column; justify-content: space-between; }
+.card.pl { grid-column: span 2; background: var(--butter); border: none; min-height: 320px; }
+.lang { font-size: 18px; color: #555; display: flex; justify-content: space-between; }
+.lang b { font-family: B; color: var(--ink); font-size: 20px; letter-spacing: 0; }
+.logo { font-family: B; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; padding-top: .55em; }
+.logo .dot { color: var(--tomato); }
+.m { position: relative; display: inline-block; }
+.m svg { position: absolute; overflow: visible; pointer-events: none; }
+.row2 { display: flex; gap: 28px; margin-top: 28px; }
+.tile { border-radius: 28px; padding: 30px 36px; flex: 1; display: flex; gap: 34px; align-items: center; }
+.icon { border-radius: 22%; display: flex; align-items: center; justify-content: center; flex: none; }
+.cap { font-size: 16px; color: #555; margin-top: 10px; text-align: center; }
+.small { display: flex; flex-direction: column; gap: 18px; }
+</style></head><body>
+<h1>bez ściemy — logo „brew i oko”</h1>
+<p class="sub">Kreska nad <b>Ś</b> to uniesiona, podejrzliwa brew. Kropka nad <b>i</b> to rysowane oko, które patrzy z ukosa — mina „no weź, serio?”. W innych językach brew i oczy siadają na kropkach liter; francuski nie ma kropek, więc oczy stoją obok napisu.</p>
+<div class="grid" id="g"></div>
+<div class="row2" id="r2"></div>
+<script>
+const INK = '#141414', CREAM = '#FAF7ED', TOMATO = '#FF402D';
+// Oko: obrys pędzlem, powieka opuszczona (podejrzliwie), źrenica w bok.
+function eye(w, { gaze = 1, lid = 0.32, color = INK, fill = '#fff', sw = 9 } = {}) {
+  const h = w * 0.62;
+  const px = 50 + gaze * 17, py = 37;
+  return `<svg width="${w}" height="${h}" viewBox="0 0 100 62" style="overflow:visible">
+    <path d="M6 33 C 20 6, 80 4, 94 31 C 80 58, 22 60, 6 33 Z" fill="${fill}" stroke="${color}" stroke-width="${sw}" stroke-linejoin="round"/>
+    <clipPath id="c${w}${gaze}"><path d="M6 33 C 20 6, 80 4, 94 31 C 80 58, 22 60, 6 33 Z"/></clipPath>
+    <circle cx="${px}" cy="${py}" r="13" fill="${color}" clip-path="url(#c${w}${gaze})"/>
+    <path d="M4 ${16 + lid * 30} C 30 ${8 + lid * 26}, 70 ${8 + lid * 26}, 96 ${16 + lid * 28}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round"/>
+  </svg>`;
+}
+// Brew: gruby, lekko łukowaty pociągnięcie pędzla, uniesione w prawą stronę.
+function brow(w, { color = INK, tilt = -14, sw = 13 } = {}) {
+  return `<svg width="${w}" height="${w * 0.5}" viewBox="0 0 100 50" style="overflow:visible">
+    <g transform="rotate(${tilt} 50 25)"><path d="M8 34 C 30 10, 66 6, 94 18" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round"/></g>
+  </svg>`;
+}
+// Słowo: ś → s + brew, ı → oko, ä → a + para oczu
+function word(txt, size, opts = {}) {
+  const em = size;
+  let out = '';
+  for (const ch of txt) {
+    if (ch === 'ś') out += `<span class="m">s<svg style="left:${0.02 * em}px; top:${-0.2 * em}px">${brow(em * 0.92, { tilt: -6, sw: 12 })}</svg></span>`;
+    else if (ch === 'ı') { const ew = opts.eye ?? 0.52; out += `<span class="m">ı<svg style="left:${(0.155 - ew) / 2 * em}px; top:${(0.26 - ew * 0.62) * em}px">${eye(em * ew, { gaze: opts.gaze ?? 1 })}</svg></span>`; }
+    else if (ch === 'Ä') out += `<span class="m">a<svg style="left:${-0.04 * em}px; top:${-0.17 * em}px">${brow(em * 0.34, { tilt: -10, sw: 14 })}</svg><svg style="left:${-0.03 * em}px; top:${0.1 * em}px">${eye(em * 0.27, { gaze: 1, sw: 11 })}</svg><svg style="left:${0.27 * em}px; top:${0.1 * em}px">${eye(em * 0.27, { gaze: 1, sw: 11 })}</svg></span>`;
+    else if (ch === '·') out += `<span class="dot">.</span>`;
+    else if (ch === '¤') out += `<span class="m" style="width:${0.95 * em}px"><svg style="left:${0.1 * em}px; top:${-0.62 * em}px">${brow(em * 0.38, { tilt: -16 })}</svg><svg style="left:${0.06 * em}px; top:${-0.3 * em}px">${eye(em * 0.38, { gaze: -1 })}</svg><svg style="left:${0.5 * em}px; top:${-0.3 * em}px">${eye(em * 0.38, { gaze: -1 })}</svg></span>`;
+    else out += ch;
+  }
+  return `<div class="logo" style="font-size:${size}px">${out}</div>`;
+}
+const L = [
+  ['pl', 'Polski', 'bez ścıemy·', 'oryginał — brew nad Ś, oko nad i', 150, {}],
+  ['en', 'English', 'no kıddıng·', 'dwa oka nad dwoma „i” — pełna mina', 104, { eye: 0.34 }],
+  ['de', 'Deutsch', 'ohne schmÄh·', '„Schmäh” = ściema; kropki nad ä to oczy', 104, {}],
+  ['es', 'Español', 'sın cuentos·', '„sin cuentos” = bez bajek, bez ściemy', 104, { eye: 0.36 }],
+  ['pt', 'Português', 'sem mentıra·', '„sem mentira” = bez kłamstwa, serio', 104, { eye: 0.36 }],
+  ['fr', 'Français', 'sans blague ¤', 'brak kropek — oczy obok napisu', 104, {}],
+];
+document.getElementById('g').innerHTML = L.map(([k, n, w, note, s, o]) =>
+  `<div class="card ${k}"><div class="lang"><b>${n}</b><span>${note}</span></div>${word(w, s, o)}</div>`).join('');
+// ikona aplikacji i małe rozmiary
+const icon = (s, bg, fg) => `<div class="icon" style="width:${s}px;height:${s}px;background:${bg}">
+  <div style="position:relative;width:${s * 0.7}px;height:${s * 0.56}px">
+    <div style="position:absolute;left:${s * 0.1}px;top:${-s * 0.04}px">${brow(s * 0.52, { color: fg, tilt: -8, sw: 13 })}</div>
+    <div style="position:absolute;left:${s * 0.06}px;top:${s * 0.24}px">${eye(s * 0.58, { color: fg, fill: bg === INK ? INK : '#fff', gaze: 1 })}</div>
+  </div></div>`;
+document.getElementById('r2').innerHTML = `
+  <div class="tile" style="background:var(--powder)">
+    <div>${icon(220, TOMATO, INK)}<div class="cap">ikona — sklep / ekran domowy</div></div>
+    <div class="small">${icon(120, TOMATO, INK)}${icon(60, TOMATO, INK)}<div class="cap">120 / 60 px</div></div>
+    <div>${icon(220, INK, CREAM)}<div class="cap">wersja ciemna</div></div>
+  </div>
+  <div class="tile" style="background:var(--lav); flex-direction:column; align-items:flex-start; gap:18px; justify-content:center">
+    <div class="cap" style="margin:0;text-align:left">Rozmiar w aplikacji (32 px, nagłówek):</div>
+    ${word('bez ścıemy·', 32)}
+    <div style="background:var(--ink);border-radius:20px;padding:22px 28px;color:var(--cream)">${word('bez ścıemy·', 56).replaceAll(INK, CREAM)}</div>
+  </div>`;
+</script>
+</body></html>
