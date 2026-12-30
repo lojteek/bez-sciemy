@@ -5,6 +5,7 @@ de: ernsthaft
 es: en serio
 pt: a sério
 fr: sérieusement
+
 @forbidden-0002 daily 1
 pl: dokładnie
 en: exactly
@@ -12,6 +13,7 @@ de: genau
 es: exacto
 pt: exatamente
 fr: exactement
+
 @forbidden-0003 daily 1
 pl: generalnie
 en: basically
@@ -19,6 +21,7 @@ de: eigentlich
 es: básicamente
 pt: basicamente
 fr: en gros
+
 @forbidden-0004 daily 1
 pl: okej
 en: okay
@@ -26,6 +29,7 @@ de: okay
 es: vale
 pt: ok
 fr: d'accord
+
 @forbidden-0005 daily 1
 pl: kawa
 en: coffee
@@ -33,6 +37,7 @@ de: Kaffee
 es: café
 pt: café
 fr: café
+
 @forbidden-0006 daily 1
 pl: zmęczenie
 en: tired
@@ -280,3 +285,43 @@ de: Tee
 es: té
 pt: chá
 fr: thé
+
+@forbidden-0043 daily 1
+pl: może
+en: maybe
+de: vielleicht
+es: quizás
+pt: talvez
+fr: peut-être
+
+@forbidden-0044 daily 1
+pl: zawsze
+en: always
+de: immer
+es: siempre
+pt: sempre
+fr: toujours
+
+@forbidden-0045 daily 1
+pl: nigdy
+en: never
+de: nie
+es: nunca
+pt: nunca
+fr: jamais
+
+@forbidden-0046 daily 1
+pl: dobrze
+en: good
+de: gut
+es: bien
+pt: bem
+fr: bien
+
+@forbidden-0050 daily 1
+pl: też
+en: too
+de: auch
+es: también
+pt: também
+fr: aussi

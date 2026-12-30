@@ -31,6 +31,7 @@ def main() -> int:
     dry = "--dry" in sys.argv
     deck = cat = lvl = None
     tags = ""
+    existing: dict[str, set] = {}
     out: dict[str, list[str]] = {}
     counters: dict[str, int] = {}
     errs = 0
@@ -54,6 +55,17 @@ def main() -> int:
             errs += 1
             continue
         path = ROOT / "src" / f"{deck}.txt"
+        key = (deck, parts[0].split(" || ")[0].strip().lower())
+        if deck not in existing:
+            existing[deck] = {
+                (deck, m.group(1).split(" || ")[0].strip().lower())
+                for m in re.finditer(r"^pl: (.*)$", path.read_text("utf-8") if path.exists() else "", re.M)
+            }
+        if key in existing[deck]:
+            print(f"wiersz {n}: już istnieje w talii {deck}: {parts[0][:50]}")
+            errs += 1
+            continue
+        existing[deck].add(key)
         if deck not in counters:
             counters[deck] = next_id(path, deck)
         cid = f"{deck}-{counters[deck]:04d}"

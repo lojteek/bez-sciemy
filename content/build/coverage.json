@@ -1,12 +1,12 @@
 {
  "total": {
-  "base": 1356,
-  "pl": 1356,
-  "en": 1356,
-  "de": 1356,
-  "es": 1356,
-  "pt": 1356,
-  "fr": 1356
+  "base": 1378,
+  "pl": 1378,
+  "en": 1378,
+  "de": 1378,
+  "es": 1378,
+  "pt": 1378,
+  "fr": 1378
  },
  "decks": {
   "afterdark": {
@@ -164,22 +164,23 @@
    }
   },
   "finish": {
-   "base": 22,
-   "pl": 22,
-   "en": 22,
-   "de": 22,
-   "es": 22,
-   "pt": 22,
-   "fr": 22,
+   "base": 39,
+   "pl": 39,
+   "en": 39,
+   "de": 39,
+   "es": 39,
+   "pt": 39,
+   "fr": 39,
    "cats": {
-    "deep": 7,
-    "humor": 6,
-    "future": 4,
-    "memories": 1,
+    "deep": 13,
+    "humor": 11,
+    "future": 6,
+    "memories": 3,
     "daily": 1,
     "trust": 1,
     "dreams": 1,
-    "conflict": 1
+    "conflict": 1,
+    "intimacy": 2
    }
   },
   "flags": {
@@ -215,15 +216,15 @@
    }
   },
   "forbidden": {
-   "base": 36,
-   "pl": 36,
-   "en": 36,
-   "de": 36,
-   "es": 36,
-   "pt": 36,
-   "fr": 36,
+   "base": 41,
+   "pl": 41,
+   "en": 41,
+   "de": 41,
+   "es": 41,
+   "pt": 41,
+   "fr": 41,
    "cats": {
-    "daily": 6,
+    "daily": 11,
     "humor": 30
    }
   },
@@ -554,14 +555,14 @@
   }
  },
  "cats": {
-  "intimacy": 64,
+  "intimacy": 66,
   "boundaries": 17,
-  "daily": 591,
-  "humor": 303,
-  "deep": 71,
-  "memories": 55,
+  "daily": 596,
+  "humor": 308,
+  "deep": 77,
+  "memories": 57,
   "money": 32,
-  "future": 54,
+  "future": 56,
   "family": 27,
   "dreams": 48,
   "conflict": 33,
