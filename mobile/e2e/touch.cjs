@@ -50,6 +50,23 @@ async function press(p, fx, fy, steps = 6) {
   if (!mw || !mo) fail(`match not shown (w=${mw}, o=${mo})`);
   console.log('ok   same spot → match on both screens');
   await w.mouse.up(); await o.mouse.up();
+  await w.waitForTimeout(300);
+  // przytrzymanie: Wojtek trzyma serce → Ola widzi, że „trzyma serce”; oboje trzymają → „Przytulas!”
+  await press(w, 0.4, 0.4, 10);
+  await w.waitForTimeout(300);
+  if (!(await o.locator('text=/trzyma serce/').count())) fail('partner hold not shown');
+  console.log('ok   hold → partner feels the heartbeat');
+  await press(o, 0.6, 0.6, 10);
+  await o.waitForTimeout(400);
+  const hw = await w.locator('text=/Przytulas/').count();
+  const ho = await o.locator('text=/Przytulas/').count();
+  await o.screenshot({ path: `${out}/touch_hug.png` });
+  if (!hw || !ho) fail(`hug not shown (w=${hw}, o=${ho})`);
+  console.log('ok   both holding → hug on both screens');
+  await w.mouse.up(); await o.mouse.up();
+  await w.waitForTimeout(400);
+  if (await o.locator('text=/Przytulas/').count()) fail('hug did not end after release');
+  console.log('ok   release ends hold');
   if (w.errs.length || o.errs.length) fail('page errors: ' + [...w.errs, ...o.errs].join(' | '));
   await b.close();
   console.log('PASS love-touch');

@@ -21,6 +21,7 @@ presence: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
 sockets: dict[str, set[WebSocket]] = defaultdict(set)
 # Love Touch: ostatnia pozycja w pamięci (znormalizowana 0..1), wygasa po 1.5 s; nic nie jest zapisywane
 touches: dict[str, dict[str, tuple[float, float, float]]] = defaultdict(dict)
+holds: dict[str, dict[str, float]] = defaultdict(dict)  # couple -> user -> początek przytrzymania
 touch_consent: dict[str, dict[str, float]] = defaultdict(dict)  # couple -> user -> ważne do (epoch)
 NEAR = 0.09
 TOUCH_TTL = 1.5
@@ -93,6 +94,7 @@ async def ws_endpoint(ws: WebSocket, ticket: str):
                 else:
                     touch_consent[c].pop(u, None)
                     touches[c].pop(u, None)
+                    holds[c].pop(u, None)
                 both = sum(1 for v in touch_consent[c].values() if v > time.time()) >= 2
                 await emit(cid, "touch.state", {"user_id": u, "on": bool(msg.get("on")), "both": both})
             elif t == "touch":
@@ -108,8 +110,22 @@ async def ws_endpoint(ws: WebSocket, ticket: str):
                 ox, oy, ot = touches[c].get(others[0], (0, 0, 0))
                 if now - ot < TOUCH_TTL and math.hypot(ox - x, oy - y) < NEAR:
                     await emit(cid, "touch.near", {"x": round((x + ox) / 2, 3), "y": round((y + oy) / 2, 3)})
+            elif t == "touch_hold":
+                # przytrzymanie serca: druga osoba czuje bicie serca; oboje naraz = przytulenie
+                now = time.time()
+                on = bool(msg.get("on"))
+                others = [k for k, v in touch_consent[c].items() if k != u and v > now]
+                if on and touch_consent[c].get(u, 0) >= now:
+                    holds[c][u] = now
+                else:
+                    holds[c].pop(u, None)
+                if others:
+                    await emit(cid, "touch.hold", {"from": u, "on": on and u in holds[c]}, to=uuid.UUID(others[0]))
+                    if on and others[0] in holds[c] and u in holds[c]:
+                        await emit(cid, "touch.hug", {})
             elif t == "touch_end":
                 touches[c].pop(u, None)
+                holds[c].pop(u, None)
             elif t in ("stroke", "draw"):
                 # przekaźnik na żywo (płótno zapisuje stroke przez REST; tu tylko podgląd)
                 pts = msg.get("pts")
@@ -128,4 +144,5 @@ async def ws_endpoint(ws: WebSocket, ticket: str):
         if presence[c][u] <= 0:
             touch_consent[c].pop(u, None)
             touches[c].pop(u, None)
+            holds[c].pop(u, None)
             await emit(cid, "presence", {"user_id": u, "here": False})

@@ -50,6 +50,41 @@ export default function LoveTouch() {
   const [reduce, setReduce] = useState(false);
   const [area, setArea] = useState({ w: 1, h: 1 });
   const last = useRef(0);
+  // przytrzymanie: po 0,6 s palca na ekranie serce bije (animacja + wibracje), a druga osoba je czuje
+  const [holding, setHolding] = useState(false);
+  const [partnerHold, setPartnerHold] = useState(false);
+  const [hug, setHug] = useState(false);
+  const [beat] = useState(() => new Animated.Value(0));
+  const holdTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const live = on && both;
+  const beating = holding || partnerHold;
+  useEffect(() => {
+    if (!beating) return;
+    const nd = Platform.OS !== 'web';
+    const loop = reduce
+      ? null
+      : Animated.loop(
+          Animated.sequence([
+            Animated.timing(beat, { toValue: 1, duration: 110, useNativeDriver: nd }),
+            Animated.timing(beat, { toValue: 0.35, duration: 110, useNativeDriver: nd }),
+            Animated.timing(beat, { toValue: 0.8, duration: 110, useNativeDriver: nd }),
+            Animated.timing(beat, { toValue: 0, duration: 520, useNativeDriver: nd }),
+          ]),
+        );
+    loop?.start();
+    const thump = () => {
+      if (Platform.OS === 'web') return;
+      void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy).catch(() => {});
+      setTimeout(() => void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {}), 220);
+    };
+    thump();
+    const iv = setInterval(thump, 850);
+    return () => {
+      loop?.stop();
+      beat.setValue(0);
+      clearInterval(iv);
+    };
+  }, [beating, reduce, beat]);
 
   useEffect(() => {
     void connect();
@@ -75,25 +110,47 @@ export default function LoveTouch() {
       if (Platform.OS !== 'web') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
       if (!reduce)
         Animated.sequence([Animated.timing(pulse, { toValue: 1, duration: 160, useNativeDriver: Platform.OS !== 'web' }), Animated.spring(pulse, { toValue: 0, useNativeDriver: Platform.OS !== 'web' })]).start();
+    } else if (e.type === 'touch.hold') {
+      setPartnerHold(!!e.data.on);
+      if (!e.data.on) setHug(false);
+    } else if (e.type === 'touch.hug') {
+      setHug(true);
+      if (Platform.OS !== 'web') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
     } else if (e.type === 'presence' && !e.data.here) {
       setPartner(null);
       setBoth(false);
+      setPartnerHold(false);
+      setHug(false);
     }
   });
 
+  const grant = (ev: GestureResponderEvent) => {
+    if (holdTimer.current) clearTimeout(holdTimer.current);
+    holdTimer.current = setTimeout(() => {
+      setHolding(true);
+      if (live) send({ t: 'touch_hold', on: true });
+    }, 600);
+    move(ev);
+  };
   const move = (ev: GestureResponderEvent) => {
     const { locationX: x, locationY: y } = ev.nativeEvent;
     const { w, h } = area;
     setMine({ x, y });
+    if (!live) return; // w pojedynkę tylko lokalne bicie serca — nic nie wysyłamy
     const now = Date.now();
     if (now - last.current < 50) return; // ~20 Hz
     last.current = now;
     send({ t: 'touch', x: x / w, y: y / h, w, h }); // 0–1; serwer przelicza do wspólnego kwadratu
   };
   const end = () => {
+    if (holdTimer.current) clearTimeout(holdTimer.current);
+    holdTimer.current = null;
+    if (holding && live) send({ t: 'touch_hold', on: false });
+    setHolding(false);
+    setHug(false);
     setMine(null);
     setMatch(false);
-    send({ t: 'touch_end' });
+    if (live) send({ t: 'touch_end' });
   };
   const here = status === 'partner';
   const side = Math.min(area.w, area.h);
@@ -112,26 +169,41 @@ export default function LoveTouch() {
       <View style={{ alignItems: 'center', gap: S.s, paddingHorizontal: S.page }}>
         <Eyes expression={match ? 'excited' : 'open'} width={Math.min(240, width * 0.55)} color={C.ink} fill={C.powder} gaze={[0, 0.9]} rays={match} />
         <Txt v="h1" color={C.cream} center style={{ fontSize: 34, lineHeight: 38 }}>
-          {match ? t('touch.match') : t('touch.title')}
+          {match ? t('touch.match') : hug ? t('touch.hug') : t('touch.title')}
         </Txt>
       </View>
       <View
         style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}
         onLayout={(e) => setArea({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}
-        onStartShouldSetResponder={() => on && both}
-        onMoveShouldSetResponder={() => on && both}
-        onResponderGrant={move}
+        onStartShouldSetResponder={() => true}
+        onMoveShouldSetResponder={() => true}
+        onResponderGrant={grant}
         onResponderMove={move}
         onResponderRelease={end}
         onResponderTerminate={end}
         accessible
         accessibilityLabel={t('touch.area')}
         testID="touch-area"
-        accessibilityHint={on && both ? t('touch.area_hint') : t('touch.need_both', { name: pn })}
+        accessibilityHint={live ? t('touch.area_hint') : t('touch.hold_hint')}
       >
-        <View pointerEvents="none">
+        <Animated.View pointerEvents="none" style={{ transform: [{ scale: beat.interpolate({ inputRange: [0, 1], outputRange: [1, hug ? 1.22 : 1.12] }) }] }}>
           <PrintHeart size={size} pulse={pulse} />
-        </View>
+        </Animated.View>
+        {beating ? (
+          <Animated.View
+            pointerEvents="none"
+            style={{
+              position: 'absolute',
+              width: size * 0.9,
+              height: size * 0.9,
+              borderRadius: size,
+              borderWidth: 4,
+              borderColor: C.cream,
+              opacity: beat.interpolate({ inputRange: [0, 1], outputRange: [0, 0.6] }),
+              transform: [{ scale: beat.interpolate({ inputRange: [0, 1], outputRange: [0.9, 1.25] }) }],
+            }}
+          />
+        ) : null}
         {partner ? (
           <View
             pointerEvents="none"
@@ -150,10 +222,7 @@ export default function LoveTouch() {
           />
         ) : null}
         {mine ? (
-          <View
-            pointerEvents="none"
-            style={{ position: 'absolute', left: mine.x, top: mine.y, width: 56, height: 56, marginLeft: -28, marginTop: -28, borderRadius: 28, backgroundColor: 'rgba(20,20,20,0.25)' }}
-          />
+          <View pointerEvents="none" style={{ position: 'absolute', left: mine.x, top: mine.y, width: 56, height: 56, marginLeft: -28, marginTop: -28, borderRadius: 28, backgroundColor: 'rgba(20,20,20,0.25)' }} />
         ) : null}
       </View>
       <View style={{ paddingHorizontal: S.page, gap: S.m, alignItems: 'center' }}>
@@ -166,9 +235,13 @@ export default function LoveTouch() {
           </>
         ) : !both ? (
           <Txt color={C.cream} center>
-            {t('touch.waiting', { name: pn })}
+            {holding ? t('touch.hold_alone', { name: pn }) : t('touch.waiting', { name: pn })}
           </Txt>
-        ) : null}
+        ) : (
+          <Txt color={C.cream} center>
+            {hug ? t('touch.hug_sub') : partnerHold && !holding ? t('touch.hold_partner', { name: pn }) : holding ? t('touch.hold_me', { name: pn }) : t('touch.hold_hint')}
+          </Txt>
+        )}
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: S.s }} accessibilityLiveRegion="polite">
           <View style={{ width: 14, height: 14, borderRadius: 7, backgroundColor: here ? C.online : 'rgba(250,247,237,0.5)' }} />
           <Txt v="title" color={C.cream}>
