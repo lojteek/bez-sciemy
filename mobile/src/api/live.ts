@@ -48,6 +48,9 @@ const INVALIDATE: Record<string, string[]> = {
   duet: ['/duet'],
   makeup: ['/makeup'],
   distance: ['/distance'],
+  thought: ['/thought', '/today'],
+  garden: ['/garden', '/pet'],
+  eat: ['/eat'],
 };
 
 export function onLive(f: L) {

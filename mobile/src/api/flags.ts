@@ -15,7 +15,17 @@ export type Flags = {
 };
 
 // Bez odpowiedzi serwera (ładowanie, offline bez cache) — ostrożnie: nic, co wymaga dostawcy.
-export const SAFE: Flags = { purchases: false, purchases_sandbox: false, purchases_ios: false, purchases_android: false, sign_in_email: false, sign_in_apple: false, sign_in_google: false, push_remote: false, demo: false };
+export const SAFE: Flags = {
+  purchases: false,
+  purchases_sandbox: false,
+  purchases_ios: false,
+  purchases_android: false,
+  sign_in_email: false,
+  sign_in_apple: false,
+  sign_in_google: false,
+  push_remote: false,
+  demo: false,
+};
 
 export function useFlags(): Flags & { loaded: boolean } {
   const q = useQuery<{ flags: Partial<Flags> }>('/flags');

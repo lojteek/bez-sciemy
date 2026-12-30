@@ -19,6 +19,13 @@ struct Battery: Codable { let me: Level?; let partner: Level? }
 struct Distance: Codable { let km: String }
 struct MemoryLine: Codable { let title: String; let year: Int }
 struct Stroke: Codable { let pts: [Double]; let c: String?; let w: Double? }
+struct ThoughtLast: Codable { let tier: String; let delta_ms: Int; let at: String }
+/// Tylko własny stan oczekiwania — nigdy oczekujący gest drugiej osoby.
+struct ThoughtSnap: Codable { let waiting: Bool; let last: ThoughtLast? }
+struct PlantSnap: Codable { let id: String; let species: String; let name: String?; let stage: Int; let stage_name: String; let progress: Double; let needs_water: Bool; let bloom: Bool }
+struct GardenSnap: Codable { let water: Int; let water_cap: Int; let plants: [PlantSnap]; let bloom: Int }
+struct TreeSnap: Codable { let stage: String; let stage_idx: Int; let days: Int }
+struct GardenPetSnap: Codable { let name: String; let species: String }
 
 struct Snapshot: Codable {
   let premium: Bool
@@ -35,6 +42,11 @@ struct Snapshot: Codable {
   let distance: Distance?
   let memories: [MemoryLine]
   let drawing: [Stroke]?
+  // nowe funkcje — opcjonalne, żeby starsza migawka w App Group wciąż się dekodowała
+  let thought: ThoughtSnap?
+  let garden: GardenSnap?
+  let tree: TreeSnap?
+  let garden_pet: GardenPetSnap?
   let valid_until: String?
 }
 

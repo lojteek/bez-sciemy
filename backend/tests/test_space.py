@@ -219,7 +219,8 @@ async def test_overview_counts(pair):
 async def test_widgets_free_limits_and_snapshot_privacy(pair):
     a, b, _ = pair
     cat = await a.get("/widgets/catalog")
-    assert sum(1 for k in cat["kinds"] if not k["locked"]) == 3
+    # 3 klasyczne + 5 podstawowych z nowych funkcji (Myślę o Tobie, ogródek) w planie darmowym
+    assert sum(1 for k in cat["kinds"] if not k["locked"]) == 8
     await a.post("/widgets", {"kind": "counter", "config": {"bg": "tomato", "size": "small", "names": True}})
     await a.post("/widgets", {"kind": "photo"}, expect=402)
     await a.post("/widgets", {"kind": "counter", "config": {"bg": "neon"}}, expect=422)

@@ -79,9 +79,7 @@ export async function buy(sku: string, type: 'subs' | 'in-app', accountToken: st
   const done = new Promise<boolean>((resolve, reject) => waiting.set(sku, { resolve, reject }));
   if (type === 'subs') {
     const offers =
-      'subscriptionOffers' in product && Array.isArray(product.subscriptionOffers)
-        ? product.subscriptionOffers.filter((o) => o.offerTokenAndroid).map((o) => ({ sku, offerToken: o.offerTokenAndroid as string }))
-        : [];
+      'subscriptionOffers' in product && Array.isArray(product.subscriptionOffers) ? product.subscriptionOffers.filter((o) => o.offerTokenAndroid).map((o) => ({ sku, offerToken: o.offerTokenAndroid as string })) : [];
     await m.requestPurchase({
       type: 'subs',
       request: { apple: { sku, appAccountToken: accountToken }, google: { skus: [sku], obfuscatedAccountId: accountToken, subscriptionOffers: offers.slice(0, 1) } },

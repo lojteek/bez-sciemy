@@ -14,6 +14,7 @@ import { useLang } from '@/i18n';
 import { useBoot, useSession } from '@/state/session';
 import { LaunchIntro } from '@/ui/LaunchIntro';
 import { ReactionOverlay } from '@/ui/ReactionOverlay';
+import { ThoughtMatchOverlay } from '@/ui/ThoughtMatchOverlay';
 import { ToastHost } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
@@ -53,6 +54,7 @@ export default function Root() {
           <Stack.Screen name="premium" options={{ presentation: 'modal' }} />
         </Stack>
         {s.status === 'in' ? <ReactionOverlay /> : null}
+        {s.status === 'in' ? <ThoughtMatchOverlay /> : null}
         <ToastHost />
         <LaunchIntro />
       </SafeAreaProvider>

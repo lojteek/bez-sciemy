@@ -18,7 +18,13 @@ enum class Kind(val id: String, val free: Boolean, val sizes: List<String>, val 
     EYES("eyes", false, listOf("small", "medium"), "us/eyes"),
     DISTANCE("distance", false, listOf("small", "lock"), "us/distance"),
     MEMORIES("memories", false, listOf("medium", "large"), "us/timeline"),
-    DRAWING("drawing", false, listOf("small", "medium", "large"), "us/canvas");
+    DRAWING("drawing", false, listOf("small", "medium", "large"), "us/canvas"),
+    // tap=1 / water=1: aplikacja po otwarciu sama wykonuje gest (token nie trafia do widżetu)
+    THOUGHT("thought", true, listOf("small", "lock"), "thought?tap=1"),
+    GARDEN("garden", true, listOf("medium", "large"), "us/garden"),
+    PLANT("plant", true, listOf("small", "lock"), "us/garden?water=1"),
+    TREE("tree", true, listOf("small", "medium"), "us/tree"),
+    GARDEN_PET("garden_pet", true, listOf("small", "medium"), "us/garden");
 
     val deepLink: String get() = "bezsciemy:///$link"
 }
@@ -32,6 +38,9 @@ object WidgetData {
 
     fun daysSince(iso: String?, today: LocalDate = LocalDate.now()): Int? =
         iso?.let { runCatching { maxOf(0, ChronoUnit.DAYS.between(LocalDate.parse(it), today).toInt()) }.getOrNull() }
+
+    private fun plantName(p: JSONObject, t: (String) -> String) =
+        p.optString("name").takeIf { it.isNotEmpty() && it != "null" } ?: t("plant." + p.optString("species"))
 
     fun fg(bg: String) = if (bg == "ink" || bg == "tomato") "cream" else "ink"
 
@@ -65,6 +74,21 @@ object WidgetData {
             Kind.DISTANCE -> (obj("distance")?.opt("km")?.let { if (it.toString() == "<2") t("distance.close") else "$it km" } ?: "—") to (if (obj("distance") == null) t("widget.distance_off") else t("widget.apart"))
             Kind.MEMORIES -> s.optJSONArray("memories")?.let { a -> (0 until a.length()).joinToString("\n") { val m = a.getJSONObject(it); "${m.optInt("year")} · ${m.optString("title")}" } }?.takeIf { it.isNotEmpty() }.let { (it ?: t("widget.no_memories")) to t("memory.on_this_day") }
             Kind.DRAWING -> (if ((s.optJSONArray("drawing")?.length() ?: 0) > 0) "" else t("widget.no_drawing")) to ""
+            // tylko własny stan oczekiwania — migawka nigdy nie zawiera oczekującego gestu drugiej osoby
+            Kind.THOUGHT -> "♥" to t(if (obj("thought")?.optBoolean("waiting") == true) "widget.thought.waiting" else "widget.thought.tap")
+            Kind.GARDEN -> obj("garden")?.let { g ->
+                val pl = g.optJSONArray("plants")
+                "💧 ${g.optInt("water")}/${g.optInt("water_cap")}" to (if ((pl?.length() ?: 0) == 0) t("widget.garden.empty")
+                else (0 until minOf(3, pl!!.length())).joinToString("\n") { val p = pl.getJSONObject(it); "${plantName(p, t)} · ${(p.optDouble("progress") * 100).toInt()}%" })
+            } ?: (t("widget.garden.empty") to "")
+            Kind.PLANT -> obj("garden")?.optJSONArray("plants")?.let { pl ->
+                val all = (0 until pl.length()).map { pl.getJSONObject(it) }
+                (all.firstOrNull { it.optBoolean("needs_water") } ?: all.firstOrNull())?.let { p ->
+                    plantName(p, t) to "${t("garden.stage." + p.optString("stage_name"))} · ${t(if (p.optBoolean("bloom")) "widget.plant.bloom" else if (p.optBoolean("needs_water")) "widget.plant.thirsty" else "widget.plant.ok")}"
+                }
+            } ?: (t("widget.garden.empty") to "")
+            Kind.TREE -> obj("tree")?.let { t("tree.stage." + it.optString("stage")) to "${it.optInt("days")} ${t("widget.days")}" } ?: ("—" to "")
+            Kind.GARDEN_PET -> (obj("garden_pet")?.optString("name") ?: "—") to t("widget.garden_pet.sub")
         }
         return Render(big, sub, false, bg, fg(bg), kind.deepLink)
     }

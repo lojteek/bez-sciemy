@@ -34,6 +34,12 @@ KINDS = {
     "distance": {"free": False, "sizes": ["small", "lock"]},
     "memories": {"free": False, "sizes": ["medium", "large"]},
     "drawing": {"free": False, "sizes": ["small", "medium", "large"]},
+    # nowe: Myślę o Tobie i ogródek — podstawowe wersje w planie darmowym
+    "thought": {"free": True, "sizes": ["small", "lock"]},
+    "garden": {"free": True, "sizes": ["medium", "large"]},
+    "plant": {"free": True, "sizes": ["small", "lock"]},
+    "tree": {"free": True, "sizes": ["small", "medium"]},
+    "garden_pet": {"free": True, "sizes": ["small", "medium"]},
 }
 BGS = ("cream", "ink", "tomato", "powder", "butter", "lavender")
 
@@ -188,6 +194,32 @@ async def snapshot(c: Ctx = Depends(ctx)):
         "distance": dist,
         "memories": [{"title": m.title, "year": m.day.year} for m in otd[:3]],
         "drawing": [{"pts": s.stroke["pts"][:200], "c": s.stroke.get("c"), "w": s.stroke.get("w")} for s in reversed(strokes)] if prem else None,
+        **(await _garden_snap(c)),
+    }
+
+
+async def _garden_snap(c: Ctx) -> dict:
+    """Myślę o Tobie (tylko własny stan i ostatnie wspólne spotkanie — nigdy oczekujący gest drugiej osoby) i ogródek."""
+    from ..garden import catalog as K
+    from ..models import Garden, Pet, Plant, ThoughtMatch, ThoughtPing
+    from .garden import progress_of, tree_out
+    from .thought import clock
+
+    t = clock()
+    mine = (await c.db.execute(select(ThoughtPing).where(ThoughtPing.user_id == c.user.id, ThoughtPing.status == "pending"))).scalar_one_or_none()
+    last = (await c.db.execute(select(ThoughtMatch).where(ThoughtMatch.couple_id == c.couple.id).order_by(ThoughtMatch.created_at.desc()).limit(1))).scalar_one_or_none()
+    g = (await c.db.execute(select(Garden).where(Garden.couple_id == c.couple.id))).scalar_one_or_none()
+    plants = (await c.db.execute(select(Plant).where(Plant.couple_id == c.couple.id, Plant.archived.is_(False)).order_by(Plant.planted_at))).scalars().all()
+    pet = (await c.db.execute(select(Pet).where(Pet.couple_id == c.couple.id))).scalar_one_or_none()
+    tr = await tree_out(c) if c.partner_id else None
+    pl = [{"id": str(p.id), "species": p.species, "name": p.name, **{k: v for k, v in progress_of(p, t).items() if k in ("stage", "stage_name", "progress", "needs_water", "bloom")}}
+          for p in plants[:8] if p.species in K.SPECIES]
+    return {
+        "thought": {"waiting": bool(mine and (t - mine.created_at).total_seconds() * 1000 <= 300_000),
+                    "last": {"tier": last.tier, "delta_ms": last.delta_ms, "at": last.created_at.isoformat()} if last else None},
+        "garden": {"water": g.water, "water_cap": g.water_cap, "plants": pl, "bloom": sum(1 for p in pl if p["bloom"])} if g else None,
+        "tree": {"stage": tr["stage"], "stage_idx": tr["stage_idx"], "days": tr["days"]} if tr else None,
+        "garden_pet": {"name": pet.name, "species": pet.species} if pet else None,
     }
 
 

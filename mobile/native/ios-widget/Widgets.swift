@@ -1,4 +1,4 @@
-// 13 widżetów Bez Ściemy. Dostępność rozmiarów: docs/WIDGETS.md (macierz zgodna z backend/app/routers/widgets.py KINDS).
+// 18 widżetów Bez Ściemy. Dostępność rozmiarów: docs/WIDGETS.md (macierz zgodna z backend/app/routers/widgets.py KINDS).
 // Odświeżanie: aplikacja zapisuje migawkę i woła WidgetCenter.reloadAllTimelines(); oś czasu prosi o kolejną po 30 min.
 import SwiftUI
 import WidgetKit
@@ -26,7 +26,8 @@ struct Provider: TimelineProvider {
 
 enum Kind: String, CaseIterable {
   case counter, mood, question, heart, countdown, streak, photo, note, battery, eyes, distance, memories, drawing
-  var free: Bool { [.counter, .mood, .question].contains(self) }
+  case thought, garden, plant, tree, garden_pet
+  var free: Bool { [.counter, .mood, .question, .thought, .garden, .plant, .tree, .garden_pet].contains(self) }
   var families: [WidgetFamily] {
     switch self {
     case .counter, .mood, .countdown: return [.systemSmall, .systemMedium, .accessoryRectangular, .accessoryCircular]
@@ -35,6 +36,9 @@ enum Kind: String, CaseIterable {
     case .photo, .drawing: return [.systemSmall, .systemMedium, .systemLarge]
     case .note, .eyes: return [.systemSmall, .systemMedium]
     case .memories: return [.systemMedium, .systemLarge]
+    case .thought, .plant: return [.systemSmall, .accessoryCircular, .accessoryRectangular]
+    case .garden: return [.systemMedium, .systemLarge]
+    case .tree, .garden_pet: return [.systemSmall, .systemMedium]
     }
   }
   /// Głębokie linki — trasy expo-router (src/app).
@@ -52,6 +56,11 @@ enum Kind: String, CaseIterable {
     case .eyes: path = "us/eyes"
     case .distance: path = "us/distance"
     case .drawing: path = "us/canvas"
+    // tap=1 / water=1: aplikacja po otwarciu sama wykonuje gest (bez tokenu w rozszerzeniu widżetu)
+    case .thought: path = "thought?tap=1"
+    case .plant: path = "us/garden?water=1"
+    case .garden, .garden_pet: path = "us/garden"
+    case .tree: path = "us/tree"
     }
     return URL(string: "bezsciemy:///\(path)")!
   }
@@ -155,6 +164,53 @@ struct KindView: View {
           ctx.stroke(p, with: .color(st.c.map { BZ.stroke($0) } ?? fg), style: StrokeStyle(lineWidth: (st.w ?? 6) * size.width / 360, lineCap: .round, lineJoin: .round))
         }
       }
+    case .thought:
+      VStack(spacing: 4) {
+        ZStack {
+          Image(systemName: "heart.fill").font(.system(size: small ? 40 : 56)).foregroundStyle(e.isLock ? fg : BZ.tomato)
+          DrawnEyes(color: e.isLock ? Color.white : BZ.ink, sleepy: false).frame(width: small ? 26 : 34, height: small ? 14 : 18).offset(y: -2)
+        }
+        if !e.isLock {
+          Text(NSLocalizedString(s.thought?.waiting == true ? "widget.thought.waiting" : "widget.thought.tap", comment: "")).font(BZ.body(12)).multilineTextAlignment(.center).lineLimit(2)
+        }
+      }.foregroundStyle(fg).accessibilityLabel(NSLocalizedString("widget.thought", comment: ""))
+    case .plant:
+      if let p = s.garden?.plants.first(where: { $0.needs_water }) ?? s.garden?.plants.first {
+        VStack(alignment: .leading, spacing: 4) {
+          Text(p.name ?? NSLocalizedString("plant.\(p.species)", comment: "")).font(BZ.display(small ? 15 : 18)).lineLimit(1)
+          Text(NSLocalizedString("garden.stage.\(p.stage_name)", comment: "")).font(BZ.body(12))
+          Gauge(value: p.progress, in: 0...1) { EmptyView() }.gaugeStyle(.linearCapacity).tint(e.isLock ? fg : BZ.tomato)
+          if !e.isLock { Text(NSLocalizedString(p.bloom ? "widget.plant.bloom" : (p.needs_water ? "widget.plant.thirsty" : "widget.plant.ok"), comment: "")).font(BZ.body(11)) }
+        }.foregroundStyle(fg)
+      } else { Text(NSLocalizedString("widget.garden.empty", comment: "")).font(BZ.body(12)).foregroundStyle(fg) }
+    case .garden:
+      if let g = s.garden {
+        VStack(alignment: .leading, spacing: 6) {
+          HStack { Image(systemName: "drop.fill"); Text("\(g.water)/\(g.water_cap)").font(BZ.display(16)); Spacer(); Text("\(g.plants.count) · \(g.bloom) ✿").font(BZ.body(12)) }
+          ForEach(Array(g.plants.prefix(family == .systemLarge ? 8 : 3).enumerated()), id: \.offset) { _, p in
+            HStack {
+              Text(p.name ?? NSLocalizedString("plant.\(p.species)", comment: "")).font(BZ.body(13)).lineLimit(1)
+              Spacer()
+              Gauge(value: p.progress, in: 0...1) { EmptyView() }.gaugeStyle(.linearCapacity).tint(BZ.tomato).frame(width: 70)
+            }
+          }
+          if g.plants.isEmpty { Text(NSLocalizedString("widget.garden.empty", comment: "")).font(BZ.body(13)) }
+        }.foregroundStyle(fg)
+      } else { Text(NSLocalizedString("widget.garden.empty", comment: "")).font(BZ.body(12)).foregroundStyle(fg) }
+    case .tree:
+      VStack(alignment: .leading, spacing: 4) {
+        Image(systemName: (s.tree?.stage_idx ?? 0) < 2 ? "leaf" : "tree").font(.system(size: small ? 30 : 40))
+        Text(s.tree.map { NSLocalizedString("tree.stage.\($0.stage)", comment: "") } ?? "—").font(BZ.display(15)).lineLimit(2)
+        if let t = s.tree, !small { Text("\(t.days) " + NSLocalizedString("widget.days", comment: "")).font(BZ.body(12)) }
+      }.foregroundStyle(fg)
+    case .garden_pet:
+      HStack(spacing: 10) {
+        DrawnEyes(color: fg, sleepy: (s.garden?.plants.isEmpty ?? true)).frame(width: small ? 56 : 80, height: small ? 30 : 44)
+        VStack(alignment: .leading) {
+          Text(s.garden_pet?.name ?? "—").font(BZ.display(15))
+          if !small { Text(NSLocalizedString("widget.garden_pet.sub", comment: "")).font(BZ.body(12)) }
+        }
+      }.foregroundStyle(fg)
     }
   }
 }
@@ -177,5 +233,6 @@ struct BezSciemyWidgets: WidgetBundle {
     BZWidget(kind: .countdown); BZWidget(kind: .streak); BZWidget(kind: .photo); BZWidget(kind: .note)
     BZWidget(kind: .battery); BZWidget(kind: .eyes); BZWidget(kind: .distance); BZWidget(kind: .memories)
     BZWidget(kind: .drawing)
+    BZWidget(kind: .thought); BZWidget(kind: .garden); BZWidget(kind: .plant); BZWidget(kind: .tree); BZWidget(kind: .garden_pet)
   }
 }

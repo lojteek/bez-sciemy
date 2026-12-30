@@ -3,6 +3,11 @@
 <resources>
     <string name="bz_cal_none" formatted="false">No hay eventos en este periodo.</string>
     <string name="bz_distance_close" formatted="false">Estáis cerca</string>
+    <string name="bz_garden_stage_bloom" formatted="false">En flor</string>
+    <string name="bz_garden_stage_grown" formatted="false">Planta crecida</string>
+    <string name="bz_garden_stage_seed" formatted="false">Semilla</string>
+    <string name="bz_garden_stage_small" formatted="false">Planta pequeña</string>
+    <string name="bz_garden_stage_sprout" formatted="false">Brote</string>
     <string name="bz_memory_on_this_day" formatted="false">Tal día como hoy</string>
     <string name="bz_mood_angry" formatted="false">Enfado</string>
     <string name="bz_mood_anxious" formatted="false">Inquietud</string>
@@ -30,8 +35,42 @@
     <string name="bz_mood_stressed" formatted="false">Estrés</string>
     <string name="bz_mood_tired" formatted="false">Cansancio</string>
     <string name="bz_mood_title" formatted="false">¿Cómo te sientes?</string>
+    <string name="bz_plant_bamboo" formatted="false">Bambú</string>
+    <string name="bz_plant_bonsai" formatted="false">Bonsái</string>
+    <string name="bz_plant_cactus" formatted="false">Cactus</string>
+    <string name="bz_plant_crystal_tree" formatted="false">Árbol de cristal</string>
+    <string name="bz_plant_daisy" formatted="false">Margarita</string>
+    <string name="bz_plant_golden_rose" formatted="false">Rosa dorada</string>
+    <string name="bz_plant_lavender" formatted="false">Lavanda</string>
+    <string name="bz_plant_lotus" formatted="false">Loto</string>
+    <string name="bz_plant_love_tree" formatted="false">Árbol del amor</string>
+    <string name="bz_plant_magnolia" formatted="false">Magnolia</string>
+    <string name="bz_plant_monstera" formatted="false">Monstera</string>
+    <string name="bz_plant_moon_flower" formatted="false">Flor de luna</string>
+    <string name="bz_plant_orchid" formatted="false">Orquídea</string>
+    <string name="bz_plant_palm" formatted="false">Palmera</string>
+    <string name="bz_plant_peony" formatted="false">Peonía</string>
+    <string name="bz_plant_phoenix_flower" formatted="false">Flor fénix</string>
+    <string name="bz_plant_rainbow_sunflower" formatted="false">Girasol arcoíris</string>
+    <string name="bz_plant_rose" formatted="false">Rosa</string>
+    <string name="bz_plant_royal_fern" formatted="false">Helecho real</string>
+    <string name="bz_plant_sakura" formatted="false">Cerezo en flor</string>
+    <string name="bz_plant_sunflower" formatted="false">Girasol</string>
+    <string name="bz_plant_tulip" formatted="false">Tulipán</string>
+    <string name="bz_plant_waterlily" formatted="false">Nenúfar</string>
+    <string name="bz_plant_wisteria" formatted="false">Glicinia</string>
     <string name="bz_stats_streak" formatted="false">Racha</string>
     <string name="bz_today_question_kicker" formatted="false">Pregunta del día</string>
+    <string name="bz_tree_stage_big" formatted="false">Árbol grande</string>
+    <string name="bz_tree_stage_blooming" formatted="false">Árbol en flor</string>
+    <string name="bz_tree_stage_decorated" formatted="false">Árbol con luces</string>
+    <string name="bz_tree_stage_leaves" formatted="false">Primeras hojas</string>
+    <string name="bz_tree_stage_legendary" formatted="false">Árbol legendario</string>
+    <string name="bz_tree_stage_sapling" formatted="false">Arbolito</string>
+    <string name="bz_tree_stage_seed" formatted="false">Semilla</string>
+    <string name="bz_tree_stage_special" formatted="false">Árbol especial</string>
+    <string name="bz_tree_stage_sprout" formatted="false">Brote</string>
+    <string name="bz_tree_stage_young" formatted="false">Árbol joven</string>
     <string name="bz_widget_apart" formatted="false">entre vosotros</string>
     <string name="bz_widget_battery" formatted="false">Batería de cercanía</string>
     <string name="bz_widget_battery_desc" formatted="false">Cuánta energía tiene hoy la otra persona</string>
@@ -48,6 +87,12 @@
     <string name="bz_widget_drawing_desc" formatted="false">Vuestro dibujo compartido</string>
     <string name="bz_widget_eyes" formatted="false">Nuestros ojos</string>
     <string name="bz_widget_eyes_desc" formatted="false">Vuestros ojos dibujados</string>
+    <string name="bz_widget_garden" formatted="false">Jardín</string>
+    <string name="bz_widget_garden_desc" formatted="false">Vuestras plantas, agua y flores</string>
+    <string name="bz_widget_garden_empty" formatted="false">Plantad la primera semilla</string>
+    <string name="bz_widget_garden_pet" formatted="false">Mascota en el jardín</string>
+    <string name="bz_widget_garden_pet_desc" formatted="false">Vuestra mascota pasea por el jardín</string>
+    <string name="bz_widget_garden_pet_sub" formatted="false">pasea por el jardín</string>
     <string name="bz_widget_heart" formatted="false">Te quiero</string>
     <string name="bz_widget_heart_desc" formatted="false">Toca para enviar un corazón</string>
     <string name="bz_widget_memories" formatted="false">Recuerdos</string>
@@ -66,11 +111,22 @@
     <string name="bz_widget_partner_answered" formatted="false">La otra persona ya respondió</string>
     <string name="bz_widget_photo" formatted="false">Foto</string>
     <string name="bz_widget_photo_desc" formatted="false">La foto más reciente de vuestros recuerdos</string>
+    <string name="bz_widget_plant" formatted="false">Planta</string>
+    <string name="bz_widget_plant_bloom" formatted="false">¡Florece! Recoge la recompensa</string>
+    <string name="bz_widget_plant_desc" formatted="false">Etapa de crecimiento de una planta</string>
+    <string name="bz_widget_plant_ok" formatted="false">Crece a su ritmo</string>
+    <string name="bz_widget_plant_thirsty" formatted="false">Toca para regar</string>
     <string name="bz_widget_private_hidden" formatted="false">Oculto en la pantalla de bloqueo</string>
     <string name="bz_widget_question" formatted="false">Pregunta del día</string>
     <string name="bz_widget_question_desc" formatted="false">La pregunta de hoy y si la otra persona respondió</string>
     <string name="bz_widget_streak" formatted="false">Racha</string>
     <string name="bz_widget_streak_desc" formatted="false">Vuestra racha de días</string>
     <string name="bz_widget_tap_heart" formatted="false">Toca para enviar</string>
+    <string name="bz_widget_thought" formatted="false">Pienso en ti</string>
+    <string name="bz_widget_thought_desc" formatted="false">Un corazón con ojos: tócalo cuando pienses en la otra persona</string>
+    <string name="bz_widget_thought_tap" formatted="false">Toca el corazón</string>
+    <string name="bz_widget_thought_waiting" formatted="false">Esperamos 5 minutos</string>
+    <string name="bz_widget_tree" formatted="false">Árbol de la relación</string>
+    <string name="bz_widget_tree_desc" formatted="false">El árbol crece con vuestra relación</string>
     <string name="bz_widgets_premium_kind" formatted="false">Este widget es Premium</string>
 </resources>

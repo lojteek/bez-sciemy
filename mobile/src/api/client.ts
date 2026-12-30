@@ -5,9 +5,7 @@ import { secure } from '@/lib/store';
 
 const fromConfig = (Constants.expoConfig?.extra as { apiUrl?: string } | undefined)?.apiUrl;
 export const API_URL: string =
-  (process.env.EXPO_PUBLIC_API_URL as string | undefined) ??
-  (Platform.OS === 'android' && fromConfig?.includes('localhost') ? fromConfig.replace('localhost', '10.0.2.2') : fromConfig) ??
-  'http://localhost:8000';
+  (process.env.EXPO_PUBLIC_API_URL as string | undefined) ?? (Platform.OS === 'android' && fromConfig?.includes('localhost') ? fromConfig.replace('localhost', '10.0.2.2') : fromConfig) ?? 'http://localhost:8000';
 
 export type User = {
   id: string;
@@ -137,6 +135,7 @@ export async function api<T = unknown>(path: string, o: Opts = {}): Promise<T> {
 export const get = <T>(p: string) => api<T>(p);
 export const post = <T>(p: string, body: unknown = {}) => api<T>(p, { method: 'POST', body });
 export const patch = <T>(p: string, body: unknown) => api<T>(p, { method: 'PATCH', body });
+export const put = <T>(p: string, body: unknown) => api<T>(p, { method: 'PUT', body });
 export const del = <T>(p: string) => api<T>(p, { method: 'DELETE' });
 
 export const uuid = () =>

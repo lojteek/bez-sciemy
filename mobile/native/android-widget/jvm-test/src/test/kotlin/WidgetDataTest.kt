@@ -53,9 +53,29 @@ class WidgetDataTest {
         assertEquals("widget.open_app", WidgetData.render("{broken", Kind.MOOD, false, t, today).big)
     }
 
-    @Test fun thirteenKindsWithDeepLinks() {
-        assertEquals(13, Kind.values().size)
+    @Test fun eighteenKindsWithDeepLinks() {
+        assertEquals(18, Kind.values().size)
         Kind.values().forEach { assertTrue(it.deepLink.startsWith("bezsciemy:///")) }
-        assertEquals(3, Kind.values().count { it.free })
+        assertEquals(8, Kind.values().count { it.free })
+    }
+
+    @Test fun thoughtAndGardenFromSnapshot() {
+        val snap = """{"designs":[],"saved_at":"x","lock":{},"home":{"premium":false,"names":{"me":"A","partner":"B"},
+          "thought":{"waiting":true,"last":null},
+          "garden":{"water":40,"water_cap":200,"bloom":0,"plants":[
+            {"id":"1","species":"daisy","name":null,"stage":1,"stage_name":"sprout","progress":0.3,"needs_water":false,"bloom":false},
+            {"id":"2","species":"tulip","name":"Tula","stage":2,"stage_name":"small","progress":0.5,"needs_water":true,"bloom":false}]},
+          "tree":{"stage":"sapling","stage_idx":2,"days":40},"garden_pet":{"name":"Pestka","species":"chmurka"}}}"""
+        val t: (String) -> String = { it }
+        val th = WidgetData.render(snap, Kind.THOUGHT, lock = false, t = t)
+        assertEquals("widget.thought.waiting", th.sub)
+        assertEquals("bezsciemy:///thought?tap=1", th.link)
+        val pl = WidgetData.render(snap, Kind.PLANT, lock = false, t = t)
+        assertEquals("Tula", pl.big)  // najpierw roślina, która potrzebuje wody
+        assertTrue(pl.sub.contains("widget.plant.thirsty"))
+        assertTrue(WidgetData.render(snap, Kind.GARDEN, lock = false, t = t).big.contains("40/200"))
+        assertEquals("tree.stage.sapling", WidgetData.render(snap, Kind.TREE, lock = false, t = t).big)
+        assertEquals("Pestka", WidgetData.render(snap, Kind.GARDEN_PET, lock = false, t = t).big)
+        assertEquals("widget.garden.empty", WidgetData.render(snap.replace("\"garden\":{", "\"gardenX\":{"), Kind.PLANT, lock = false, t = t).big)
     }
 }

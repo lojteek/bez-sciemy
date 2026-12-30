@@ -37,8 +37,15 @@ export default function Games() {
           {(d) => (
             <>
               {resume ? (
-                <BigCard tint="tomato" title={t('games.resume')} sub={`${modeName(resume.mode)} · ${t('games.resume_sub', { n: resume.current + 1, of: resume.length })}`} onPress={() => router.push(`/game/${resume.id}`)} ex="side" />
+                <BigCard
+                  tint="tomato"
+                  title={t('games.resume')}
+                  sub={`${modeName(resume.mode)} · ${t('games.resume_sub', { n: resume.current + 1, of: resume.length })}`}
+                  onPress={() => router.push(`/game/${resume.id}`)}
+                  ex="side"
+                />
               ) : null}
+              <BigCard tint="butter" title={t('eat.where')} sub={t('eat.games_sub')} onPress={() => router.push('/eat')} ex="side" testID="eat-card" />
               <BigCard tint="ink" title={t('games.quick')} sub={t('games.quick_sub')} onPress={() => router.push('/games/setup/quick')} ex="side" testID="quick-game" />
               {d.rounds_left !== null ? (
                 <Txt v="small" color={C.muted}>
@@ -149,7 +156,16 @@ function BigCard({ tint, title, sub, onPress, ex, testID }: { tint: Tint; title:
         tap();
         onPress();
       }}
-      style={({ pressed }) => ({ backgroundColor: TINT_BG[tint], borderRadius: R.card, padding: S.page, minHeight: 150, flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', opacity: pressed ? 0.92 : 1 })}
+      style={({ pressed }) => ({
+        backgroundColor: TINT_BG[tint],
+        borderRadius: R.card,
+        padding: S.page,
+        minHeight: 150,
+        flexDirection: 'row',
+        alignItems: 'flex-end',
+        justifyContent: 'space-between',
+        opacity: pressed ? 0.92 : 1,
+      })}
     >
       <View style={{ flex: 1, gap: 4 }}>
         <Txt v="h2" color={fgc}>

@@ -145,3 +145,20 @@ async def test_premium_style_and_match_water(pair, clock):
     assert r["match"]["tier"] == "telepathy" and r["water"] == 5
     st = await a.get("/thought/stats")
     assert st["extended"]["month"] == 1 and st["extended"]["best_streak_days"] == 1
+
+
+async def test_widget_snapshot_never_shows_partner_waiting(pair, clock):
+    """Widżet pokazuje tylko własny oczekujący gest; drugi telefon nie może się z niego niczego dowiedzieć."""
+    a, b, _ = pair
+    await a.post("/thought", {"idem": idem()})
+    sa, sb = await a.get("/widgets/snapshot"), await b.get("/widgets/snapshot")
+    assert sa["thought"]["waiting"] is True
+    assert sb["thought"] == {"waiting": False, "last": None}
+    clock["t"] += timedelta(seconds=12)
+    await b.post("/thought", {"idem": idem()})
+    sb = await b.get("/widgets/snapshot")
+    assert sb["thought"]["waiting"] is False and sb["thought"]["last"]["tier"] == "sync"
+    assert sb["tree"]["stage_idx"] >= 0 and "garden" in sb and "garden_pet" in sb
+    kinds = {k["id"]: k for k in (await a.get("/widgets/catalog"))["kinds"]}
+    for k in ("thought", "garden", "plant", "tree", "garden_pet"):
+        assert kinds[k]["locked"] is False

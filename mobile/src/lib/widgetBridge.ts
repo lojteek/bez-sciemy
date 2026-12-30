@@ -6,12 +6,15 @@ import { NativeModules, Platform } from 'react-native';
 type Bridge = { setSnapshot(json: string): Promise<void>; reload(): Promise<void> };
 const mod: Bridge | undefined = Platform.OS === 'web' ? undefined : (NativeModules.BezSciemyWidgets as Bridge | undefined);
 
+// własne nazwy roślin nie trafiają na ekran blokady (zostaje nazwa gatunku)
+const lockGarden = (g: unknown) => (g && typeof g === 'object' ? { ...(g as object), plants: ((g as { plants?: object[] }).plants ?? []).map((p) => ({ ...p, name: null })) } : g);
+
 export const widgetsAvailable = !!mod;
 
 /** Usuwa treści prywatne, gdy użytkownik chce je ukryć na ekranie blokady. */
 export function forLockScreen<T extends Record<string, unknown>>(snap: T, hidePrivate: boolean): T {
   if (!hidePrivate) return snap;
-  return { ...snap, note: null, photo: null, drawing: null, question: { ...(snap.question as object), q: null }, hide_private_on_lock: true };
+  return { ...snap, note: null, photo: null, drawing: null, question: { ...(snap.question as object), q: null }, garden: lockGarden(snap.garden), hide_private_on_lock: true };
 }
 
 export async function pushSnapshot(snap: Record<string, unknown>, designs: unknown[], hidePrivate: boolean) {

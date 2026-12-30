@@ -4,7 +4,7 @@ Użycie (z katalogu mobile): python3 e2e/gen_native_strings.py"""
 import json, re, os
 from xml.sax.saxutils import escape
 
-PREFIXES = ("widget.", "widgets.premium_kind", "mood.", "today.question_kicker", "cal.none", "stats.streak", "distance.close", "memory.on_this_day")
+PREFIXES = ("widget.", "plant.", "garden.stage.", "tree.stage.", "widgets.premium_kind", "mood.", "today.question_kicker", "cal.none", "stats.streak", "distance.close", "memory.on_this_day")
 LANGS = ["pl", "en", "de", "es", "pt", "fr"]
 
 

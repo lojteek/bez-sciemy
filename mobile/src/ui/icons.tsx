@@ -53,7 +53,14 @@ export type IconName =
   | 'flag'
   | 'undo'
   | 'pencil'
-  | 'filter';
+  | 'filter'
+  | 'leaf'
+  | 'fork'
+  | 'drop'
+  | 'phone'
+  | 'nav'
+  | 'coin'
+  | 'info';
 
 const P: Record<IconName, string> = {
   home: 'M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z',
@@ -108,6 +115,13 @@ const P: Record<IconName, string> = {
   undo: 'M9 14 4.5 9.5 9 5M4.5 9.5H14a5.5 5.5 0 0 1 0 11h-3',
   pencil: 'M15.5 4.5l4 4L9 19H5v-4z',
   filter: 'M4 6h16M7 12h10M10 18h4',
+  leaf: 'M5 19C5 10 10 5 19 5c0 9-5 14-14 14zM5 19l7-7',
+  fork: 'M7 3v7a2 2 0 0 0 4 0V3M9 10v11M16 3c-2 1.5-2.5 4-2.5 7H17V3zM17 10v11',
+  drop: 'M12 3.5s6 6.4 6 10.5a6 6 0 0 1-12 0c0-4.1 6-10.5 6-10.5z',
+  phone: 'M6.5 3.5h3l1.5 4-2 1.3a10 10 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z',
+  nav: 'M4 11l16-7-7 16-2-7z',
+  info: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7.5v.5',
+  coin: 'M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17zM12 7.5v9M9.5 9.5c0-1 1.1-1.7 2.5-1.7s2.5.7 2.5 1.7-1 1.4-2.5 1.8-2.5.8-2.5 1.9 1.1 1.8 2.5 1.8 2.5-.7 2.5-1.7',
 };
 
 export function Icon({ name, size = 24, color = '#141414', stroke = 2 }: { name: IconName; size?: number; color?: string; stroke?: number }) {

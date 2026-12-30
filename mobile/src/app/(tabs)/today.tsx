@@ -10,7 +10,10 @@ import { ago, fmtDate, t, tn, type Key } from '@/i18n';
 import { modeName } from '@/i18n/modes';
 import { useAccent } from '@/state/accent';
 import { partnerName } from '@/state/session';
+import { sendThought, tierTitle, type ThoughtState } from '@/features/thought';
 import { Eyes, MOOD_EYES } from '@/ui/Eyes';
+import { ThoughtHeart } from '@/ui/ThoughtHeart';
+import { presentThoughtMatch } from '@/ui/ThoughtMatchOverlay';
 import { Icon, type IconName } from '@/ui/icons';
 import { Btn, Card, errText, IconBtn, Logo, QueryView, Txt, tap, toast } from '@/ui/kit';
 import { C, F, R, S } from '@/ui/theme';
@@ -80,6 +83,7 @@ function Body({ d }: { d: Today }) {
       )}
 
       {!solo ? <KissButton /> : null}
+      {!solo ? <ThoughtCard /> : null}
 
       {d.active_games[0] ? (
         <Card
@@ -105,6 +109,8 @@ function Body({ d }: { d: Today }) {
       {!solo ? <SeasonBanner /> : null}
 
       <View style={{ gap: S.s }}>
+        <Shortcut icon="leaf" label={t('feat.garden')} sub={t('today.garden_sub')} onPress={() => router.push('/us/garden')} />
+        {!solo ? <Shortcut icon="fork" label={t('eat.where')} sub={t('today.eat_sub')} onPress={() => router.push('/eat')} /> : null}
         <Shortcut icon="dice" label={t('today.shortcut.date')} sub={d.limits ? `${d.limits.date_draws_left}/3` : undefined} onPress={() => router.push('/us/dates')} />
         {!solo && d.challenge ? <Shortcut icon="star" label={t('today.shortcut.challenge')} sub={d.challenge.card.q} onPress={() => router.push('/daily/challenge')} done={d.challenge.state !== 'open'} /> : null}
         {!solo ? <Shortcut icon="games" label={t('today.shortcut.quick')} sub={t('games.quick_sub')} onPress={() => router.push('/games/setup/quick')} /> : null}
@@ -163,6 +169,51 @@ function MoodCard({ d }: { d: Today }) {
       <MoodHalf who={partnerName(d.couple)} name={partnerName(d.couple)} mood={d.moods.partner} />
       <View style={{ width: 1.5, backgroundColor: 'rgba(20,20,20,0.12)', marginVertical: S.m }} />
       <MoodHalf who={t('common.you')} name={t('common.you')} mood={d.moods.me} onPress={() => router.push('/mood')} mine />
+    </View>
+  );
+}
+
+/** Myślę o Tobie: jedno dotknięcie serca. Nadawca nigdy nie dowiaduje się o braku odpowiedzi. */
+function ThoughtCard() {
+  const q = useQuery<ThoughtState>('/thought', { pollMs: 30000 });
+  const [busy, setBusy] = useState(false);
+  const [closed, setClosed] = useState(false);
+  const d = q.data;
+  const go = async () => {
+    if (busy) return;
+    setBusy(true);
+    setClosed(true);
+    try {
+      const r = await sendThought();
+      if (r.state === 'matched' && r.match) presentThoughtMatch(r.match);
+      else if (r.state === 'waiting') toast(t('thought.sent'));
+    } catch (e) {
+      toast(errText(e as never));
+    } finally {
+      setBusy(false);
+      setTimeout(() => setClosed(false), 900);
+    }
+  };
+  const name = d?.partner?.name ?? '';
+  return (
+    <View style={{ backgroundColor: C.white, borderRadius: R.card, padding: S.m, flexDirection: 'row', alignItems: 'center', gap: S.m }}>
+      <ThoughtHeart
+        size={88}
+        style={d?.style ?? 'classic'}
+        expression={closed ? 'closed' : d?.state === 'waiting' ? 'sleepy' : 'open'}
+        pulsing={d?.state === 'waiting'}
+        onPress={go}
+        disabled={busy}
+        label={t('thought.tap_a11y', { name })}
+        testID="today-thought"
+      />
+      <Pressable style={{ flex: 1, gap: 2, minHeight: 64, justifyContent: 'center' }} accessibilityRole="button" accessibilityLabel={t('thought.title')} onPress={() => router.push('/thought')}>
+        <Txt v="title">{t('thought.title')}</Txt>
+        <Txt v="small" color={C.muted} numberOfLines={2}>
+          {d?.state === 'waiting' ? t('thought.waiting') : d?.last_match ? `${tierTitle(d.last_match.tier)} · ${ago(d.last_match.at)}` : t('thought.today_sub', { name })}
+        </Txt>
+      </Pressable>
+      <Icon name="chevron" size={20} />
     </View>
   );
 }

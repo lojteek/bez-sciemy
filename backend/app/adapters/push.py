@@ -26,7 +26,7 @@ SAFE_TEXT = {
 
 # Komunikaty nowych funkcji (klucz = title_key). {name} — imię nadawcy, nic więcej.
 EXTRA_TEXT = {
-    "pl": {"thought_someone": "Ktoś przed chwilą o Tobie pomyślał", "thought_match": "Pomyśleliście o sobie w tym samym momencie",
+    "pl": {"thought_someone": "Ktoś przed chwilą o Tobie pomyślał", "thought_match": "Wasze myśli spotkały się w tym samym momencie",
            "eat_invite": "{name} chce z Tobą wybrać restaurację", "eat_match": "Macie wspólny wybór restauracji",
            "eat_review": "Jak było? Oceńcie wspólną kolację"},
     "en": {"thought_someone": "Someone just thought of you", "thought_match": "You thought of each other at the same moment",

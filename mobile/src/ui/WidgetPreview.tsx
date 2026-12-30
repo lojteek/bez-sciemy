@@ -4,6 +4,10 @@ import { Image, View } from 'react-native';
 import { fmtNum, t, type Key } from '@/i18n';
 import { StrokesView } from '@/game/DrawPad';
 import { Eyes, MOOD_EYES } from './Eyes';
+import Svg from 'react-native-svg';
+import { PlantArt, TreeArt } from './garden/art';
+import { PetView } from './Pet';
+import { HeartShape } from './ThoughtHeart';
 import { Icon } from './icons';
 import { Txt } from './kit';
 import { C, TINT_BG, type Tint } from './theme';
@@ -24,7 +28,13 @@ export type Snapshot = {
   distance: { km: number | string } | null;
   memories: { title: string; year: number }[];
   drawing: { pts: number[]; c?: string; w?: number }[] | null;
+  thought?: { waiting: boolean; last: { tier: string; delta_ms: number; at: string } | null };
+  garden?: { water: number; water_cap: number; bloom: number; plants: WPlant[] } | null;
+  tree?: { stage: string; stage_idx: number; days: number } | null;
+  garden_pet?: { name: string; species: string } | null;
 };
+type WPlant = { id: string; species: string; name: string | null; stage: number; stage_name: string; progress: number; needs_water: boolean; bloom: boolean };
+const plantName = (p: WPlant) => p.name || t(`plant.${p.species}` as Key);
 export type Size = 'small' | 'medium' | 'large' | 'lock';
 export const DIM: Record<Size, [number, number]> = { small: [158, 158], medium: [338, 158], large: [338, 354], lock: [158, 72] };
 
@@ -186,6 +196,106 @@ export function WidgetPreview({ kind, size, bg, names, s, now }: { kind: string;
           </Txt>
           {s?.memories.length ? s.memories.map((m) => <Txt key={m.title + m.year} v="title" color={fg} numberOfLines={1}>{`${m.year} · ${m.title}`}</Txt>) : <Txt color={fg}>{t('widget.no_memories')}</Txt>}
         </View>
+      );
+      break;
+    case 'thought':
+      body = (
+        <View style={{ alignItems: 'center', gap: 4 }}>
+          <View style={{ width: lock ? 40 : 72, height: lock ? 40 : 72, alignItems: 'center', justifyContent: 'center' }}>
+            <HeartShape size={lock ? 40 : 72} fill={lock ? C.cream : C.tomato} ink={lock ? C.cream : C.ink} seed={3} />
+            <View style={{ position: 'absolute', top: lock ? 12 : 22 }}>
+              <Eyes expression={s?.thought?.waiting ? 'side' : 'open'} width={lock ? 22 : 40} color={C.ink} />
+            </View>
+          </View>
+          {!lock ? (
+            <Txt v="small" color={fg} center>
+              {t(s?.thought?.waiting ? 'widget.thought.waiting' : 'widget.thought.tap')}
+            </Txt>
+          ) : null}
+        </View>
+      );
+      break;
+    case 'plant': {
+      const p = s?.garden?.plants.find((x) => x.needs_water) ?? s?.garden?.plants[0];
+      body = p ? (
+        <View style={{ flexDirection: size === 'small' ? 'column' : 'row', alignItems: size === 'small' ? 'flex-start' : 'center', gap: size === 'small' ? 2 : 10 }}>
+          {!lock ? (
+            <Svg width={size === 'small' ? 44 : 56} height={size === 'small' ? 52 : 70}>
+              <PlantArt species={p.species} stage={p.stage} pot="pot_clay" cx={size === 'small' ? 22 : 28} by={size === 'small' ? 50 : 66} s={size === 'small' ? 44 : 56} thirsty={p.needs_water} />
+            </Svg>
+          ) : null}
+          <View style={{ flex: size === 'small' ? undefined : 1, alignSelf: 'stretch', gap: 4 }}>
+            <Txt v="title" color={fg} numberOfLines={1}>
+              {plantName(p)}
+            </Txt>
+            <View style={{ height: 6, borderRadius: 3, backgroundColor: dark || lock ? 'rgba(255,255,255,0.25)' : C.line }}>
+              <View style={{ width: `${Math.round(p.progress * 100)}%`, height: '100%', borderRadius: 3, backgroundColor: dark || lock ? C.cream : C.tomato }} />
+            </View>
+            {!lock ? (
+              <Txt v="small" color={fg} numberOfLines={2}>
+                {t(p.bloom ? 'widget.plant.bloom' : p.needs_water ? 'widget.plant.thirsty' : 'widget.plant.ok')}
+              </Txt>
+            ) : null}
+          </View>
+        </View>
+      ) : (
+        <Txt color={fg}>{t('widget.garden.empty')}</Txt>
+      );
+      break;
+    }
+    case 'garden': {
+      const g = s?.garden;
+      body = g?.plants.length ? (
+        <View style={{ gap: 8 }}>
+          <Row>
+            <Icon name="drop" size={18} color={fg} />
+            <Txt v="title" color={fg}>{`${g.water}/${g.water_cap}`}</Txt>
+          </Row>
+          <View style={{ flexDirection: 'row', gap: 6, alignItems: 'flex-end' }}>
+            {g.plants.slice(0, size === 'large' ? 8 : 5).map((p) => (
+              <Svg key={p.id} width={52} height={size === 'large' ? 90 : 70}>
+                <PlantArt species={p.species} stage={p.stage} pot="pot_clay" cx={26} by={size === 'large' ? 86 : 66} s={50} thirsty={p.needs_water} />
+              </Svg>
+            ))}
+          </View>
+        </View>
+      ) : (
+        <Txt color={fg}>{t('widget.garden.empty')}</Txt>
+      );
+      break;
+    }
+    case 'tree':
+      body = (
+        <Row>
+          <Svg width={size === 'small' ? 120 : 130} height={120} viewBox="0 0 200 200">
+            <TreeArt stage={s?.tree?.stage_idx ?? 0} cx={100} by={190} s={200} />
+          </Svg>
+          {size !== 'small' && s?.tree ? (
+            <View style={{ flex: 1 }}>
+              <Txt v="title" color={fg}>
+                {t(`tree.stage.${s.tree.stage}` as Key)}
+              </Txt>
+              <Txt v="small" color={fg}>{`${fmtNum(s.tree.days)} ${t('widget.days')}`}</Txt>
+            </View>
+          ) : null}
+        </Row>
+      );
+      break;
+    case 'garden_pet':
+      body = (
+        <Row>
+          <PetView size={size === 'small' ? 90 : 100} mood="happy" />
+          {size !== 'small' ? (
+            <View style={{ flex: 1 }}>
+              <Txt v="title" color={fg}>
+                {s?.garden_pet?.name ?? '—'}
+              </Txt>
+              <Txt v="small" color={fg}>
+                {t('widget.garden_pet.sub')}
+              </Txt>
+            </View>
+          ) : null}
+        </Row>
       );
       break;
     case 'drawing':

@@ -72,7 +72,7 @@ async def config(c: Ctx = Depends(ctx)):
         "attribution": prov.attribution if prov else "", "premium": prem, "currency": cur, "budgets": R.BUDGETS.get(cur, R.BUDGETS["EUR"]),
         "radii": list(RADII), "min_ratings": list(MIN_RATINGS), "min_reviews": list(MIN_REVIEWS), "cuisines": list(CUISINES),
         "sizes": list(SIZES) if prem else [FREE_SIZE], "advanced": list(ADVANCED), "advanced_locked": not prem,
-        "left": (PREMIUM_PER_DAY - used_day) if prem else max(0, FREE_PER_WEEK - used_week), "period": "day" if prem else "week",
+        "left": max(0, PREMIUM_PER_DAY - used_day) if prem else max(0, FREE_PER_WEEK - used_week), "period": "day" if prem else "week",
         "locations": {"partner": pa is not None, "midpoint": bool(me and pa), "mine_shared": me is not None},
     }
 

@@ -51,6 +51,7 @@ export const SECTIONS: { key: Key; items: Feature[] }[] = [
       { id: 'mission', key: 'feat.mission', icon: 'flag', to: '/us/mission' },
       { id: 'forbidden', key: 'feat.forbidden', icon: 'x', to: '/us/forbidden' },
       { id: 'distance', key: 'feat.distance', icon: 'map', to: '/us/distance' },
+      { id: 'thought', key: 'feat.thought', icon: 'heart', to: '/thought' },
     ],
   },
   {
@@ -58,6 +59,7 @@ export const SECTIONS: { key: Key; items: Feature[] }[] = [
     items: [
       { id: 'calendar', key: 'feat.calendar', icon: 'calendar', to: '/us/calendar' },
       { id: 'dates', key: 'feat.date_gen', icon: 'dice', to: '/us/dates' },
+      { id: 'eat_history', key: 'feat.eat_history', icon: 'fork', to: '/eat/history' },
       { id: 'dreams', key: 'feat.dreams', icon: 'star', to: '/us/lists/dream' },
       { id: 'gifts', key: 'feat.gifts', icon: 'gift', to: '/us/lists/gift' },
       { id: 'coupons', key: 'feat.coupons', icon: 'ticket', to: '/us/lists/coupon' },
@@ -70,6 +72,8 @@ export const SECTIONS: { key: Key; items: Feature[] }[] = [
     items: [
       { id: 'stats', key: 'feat.stats', icon: 'chart', to: '/us/stats' },
       { id: 'recap', key: 'feat.recap', icon: 'sparkle', to: '/us/recap' },
+      { id: 'garden', key: 'feat.garden', icon: 'leaf', to: '/us/garden' },
+      { id: 'tree', key: 'feat.tree', icon: 'leaf', to: '/us/tree' },
       { id: 'pet', key: 'feat.pet', icon: 'paw', to: '/us/pet' },
       { id: 'eyes', key: 'feat.eyes', icon: 'eye', to: '/us/eyes' },
     ],
@@ -118,7 +122,13 @@ export default function Us() {
               <Txt v="small">{badge(f.id)}</Txt>
             </View>
           ) : null}
-          <Pressable accessibilityRole="button" accessibilityLabel={pins.includes(f.id) ? t('us.unpin') : t('us.pin')} hitSlop={8} onPress={() => togglePin(f.id)} style={{ width: 36, height: 44, alignItems: 'center', justifyContent: 'center' }}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={pins.includes(f.id) ? t('us.unpin') : t('us.pin')}
+            hitSlop={8}
+            onPress={() => togglePin(f.id)}
+            style={{ width: 36, height: 44, alignItems: 'center', justifyContent: 'center' }}
+          >
             <Icon name="pin" size={18} color={pins.includes(f.id) ? C.tomato : C.dim} />
           </Pressable>
         </View>
@@ -148,9 +158,7 @@ export default function Us() {
             <PetView size={140} mood={pet.data?.mood} outfit={pet.data?.outfit} heart />
             <View style={{ flex: 1, gap: S.s }}>
               <Txt v="h2">{pet.data?.name ?? '…'}</Txt>
-              <Txt v="title">
-                {t('us.level', { n: pet.data?.level.level ?? 1 })}
-              </Txt>
+              <Txt v="title">{t('us.level', { n: pet.data?.level.level ?? 1 })}</Txt>
               <View style={{ borderWidth: 2, borderColor: C.ink, borderRadius: 10, padding: 2 }}>
                 <Progress value={pet.data?.level.progress ?? 0} color={C.tomato} bg="transparent" h={10} />
               </View>
