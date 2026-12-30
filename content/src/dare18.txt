@@ -16,12 +16,12 @@ pt: Sussurra-me ao ouvido o que mais gostas em mim.
 fr: Chuchote-moi à l'oreille ce que tu préfères chez moi.
 
 @dare18-0003 intimacy 2
-pl: Daj mi dwuminutowy masaż karku.
-en: Give me a two-minute neck massage.
-de: Gib mir eine zweiminütige Nackenmassage.
-es: Dame un masaje de cuello de dos minutos.
-pt: Dá-me uma massagem no pescoço de dois minutos.
-fr: Offre-moi un massage de la nuque de deux minutes.
+pl: Rozmasuj mi plecy olejkiem — powoli, przez dwie minuty.
+en: Massage my back with oil — slowly, for two minutes.
+de: Massier meinen Rücken mit Öl — langsam, zwei Minuten lang.
+es: Masajéame la espalda con aceite, despacio, durante dos minutos.
+pt: Massaja-me as costas com óleo, devagar, durante dois minutos.
+fr: Masse-moi le dos à l'huile, lentement, pendant deux minutes.
 
 @dare18-0004 intimacy 2
 pl: Zatańcz dla mnie przez jedną piosenkę.
@@ -48,20 +48,20 @@ pt: Durante um minuto, toca só nas minhas mãos.
 fr: Pendant une minute, ne touche que mes mains.
 
 @dare18-0007 intimacy 2
-pl: Napisz mi teraz wiadomość, którą przeczytam jutro rano.
-en: Write me a message now that I'll read tomorrow morning.
-de: Schreib mir jetzt eine Nachricht, die ich morgen früh lese.
-es: Escríbeme ahora un mensaje que leeré mañana por la mañana.
-pt: Escreve-me agora uma mensagem que vou ler amanhã de manhã.
-fr: Écris-moi maintenant un message que je lirai demain matin.
+pl: Napisz mi wiadomość o tym, co chcesz ze mną zrobić — przeczytam ją jutro rano.
+en: Write me a message about what you want to do with me — I'll read it tomorrow morning.
+de: Schreib mir eine Nachricht darüber, was du mit mir machen willst — ich lese sie morgen früh.
+es: Escríbeme un mensaje con lo que quieres hacer conmigo; lo leeré mañana por la mañana.
+pt: Escreve-me uma mensagem sobre o que queres fazer comigo — leio amanhã de manhã.
+fr: Écris-moi un message sur ce que tu veux faire avec moi — je le lirai demain matin.
 
 @dare18-0008 intimacy 2
-pl: Wybierz playlistę na nasz wieczór.
-en: Pick a playlist for our evening.
-de: Wähl eine Playlist für unseren Abend.
-es: Elige una lista de reproducción para nuestra noche.
-pt: Escolhe uma playlist para a nossa noite.
-fr: Choisis une playlist pour notre soirée.
+pl: Zdejmij ze mnie jedną rzecz — jeśli powiem „tak”.
+en: Take one item of clothing off me — if I say yes.
+de: Zieh mir ein Kleidungsstück aus — wenn ich Ja sage.
+es: Quítame una prenda, si te digo que sí.
+pt: Tira-me uma peça de roupa — se eu disser que sim.
+fr: Retire-moi un vêtement — si je dis oui.
 
 @dare18-0009 intimacy 2
 pl: Pocałuj mnie powoli przez dziesięć sekund.

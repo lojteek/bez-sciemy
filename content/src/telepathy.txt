@@ -302,12 +302,12 @@ pt: Almofada
 fr: Oreiller
 
 @telepathy-0040 daily 1
-pl: Wakacje nad jeziorem
-en: A lake holiday
-de: Urlaub am See
-es: Vacaciones en un lago
-pt: Férias num lago
-fr: Vacances au bord d'un lac
+pl: Latawiec
+en: Kite
+de: Drachen
+es: Cometa
+pt: Papagaio de papel
+fr: Cerf-volant
 
 @telepathy-0041 daily 1
 pl: Ślub
@@ -342,12 +342,12 @@ pt: Anel
 fr: Bague
 
 @telepathy-0045 daily 1
-pl: Ser
-en: Cheese
-de: Käse
-es: Queso
-pt: Queijo
-fr: Fromage
+pl: Fondue
+en: Fondue
+de: Fondue
+es: Fondue
+pt: Fondue
+fr: Fondue
 
 @telepathy-0046 daily 1
 pl: Ptak
@@ -510,12 +510,12 @@ pt: Concerto
 fr: Concert
 
 @telepathy-0066 daily 1
-pl: Mydło
-en: Soap
-de: Seife
-es: Jabón
-pt: Sabonete
-fr: Savon
+pl: Bańki mydlane
+en: Soap bubbles
+de: Seifenblasen
+es: Pompas de jabón
+pt: Bolas de sabão
+fr: Bulles de savon
 
 @telepathy-0067 daily 1
 pl: Zamek
@@ -534,12 +534,12 @@ pt: Chapéu
 fr: Chapeau
 
 @telepathy-0069 daily 1
-pl: Morze Śródziemne
-en: The Mediterranean
-de: Mittelmeer
-es: Mediterráneo
-pt: Mediterrâneo
-fr: Méditerranée
+pl: Statek
+en: Ship
+de: Schiff
+es: Barco
+pt: Navio
+fr: Bateau
 
 @telepathy-0070 daily 1
 pl: Pierwszy pocałunek
@@ -846,12 +846,12 @@ pt: Pijama
 fr: Pyjama
 
 @telepathy-0108 daily 1
-pl: Kubek
-en: Mug
-de: Becher
-es: Taza
-pt: Caneca
-fr: Mug
+pl: Walizka
+en: Suitcase
+de: Koffer
+es: Maleta
+pt: Mala
+fr: Valise
 
 @telepathy-0109 daily 1
 pl: Lodówka
@@ -934,12 +934,12 @@ pt: Café
 fr: Café
 
 @telepathy-0119 daily 1
-pl: Las sosnowy
-en: Pine forest
-de: Kiefernwald
-es: Pinar
-pt: Pinhal
-fr: Pinède
+pl: Choinka
+en: Christmas tree
+de: Weihnachtsbaum
+es: Árbol de Navidad
+pt: Árvore de Natal
+fr: Sapin de Noël
 
 @telepathy-0120 daily 1
 pl: Kemping
@@ -1046,12 +1046,12 @@ pt: Churrasco
 fr: Barbecue
 
 @telepathy-0133 daily 1
-pl: Jesienne liście
-en: Autumn leaves
-de: Herbstlaub
-es: Hojas de otoño
-pt: Folhas de outono
-fr: Feuilles d'automne
+pl: Kasztany
+en: Chestnuts
+de: Kastanien
+es: Castañas
+pt: Castanhas
+fr: Châtaignes
 
 @telepathy-0134 daily 1
 pl: Wodospad
@@ -1094,20 +1094,20 @@ pt: Piquenique
 fr: Pique-nique
 
 @telepathy-0139 daily 1
-pl: Kwiaciarnia
-en: Florist
-de: Blumenladen
-es: Floristería
-pt: Florista
-fr: Fleuriste
+pl: Perfumy
+en: Perfume
+de: Parfüm
+es: Perfume
+pt: Perfume
+fr: Parfum
 
 @telepathy-0140 daily 1
-pl: Toast
-en: Toast (cheers)
-de: Trinkspruch
-es: Brindis
-pt: Brinde
-fr: Toast
+pl: Szampan
+en: Champagne
+de: Sekt
+es: Champán
+pt: Champanhe
+fr: Champagne
 
 @telepathy-0141 humor 1
 pl: Kangur
@@ -1190,12 +1190,12 @@ pt: Capivara
 fr: Capybara
 
 @telepathy-0151 daily 1
-pl: Kalendarz
-en: Calendar
-de: Kalender
-es: Calendario
-pt: Calendário
-fr: Calendrier
+pl: Fajerwerki
+en: Fireworks
+de: Feuerwerk
+es: Fuegos artificiales
+pt: Fogo de artifício
+fr: Feu d'artifice
 
 @telepathy-0152 daily 1
 pl: Róża

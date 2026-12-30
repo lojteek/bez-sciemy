@@ -160,12 +160,12 @@ pt: Que coisa queres largar hoje?
 fr: Quelle chose veux-tu lâcher aujourd'hui ?
 
 @daily-0022 daily 1
-pl: Co dziś zrobiło ci się miło?
-en: What made you feel good today?
-de: Was hat dir heute gutgetan?
-es: ¿Qué te ha hecho sentir bien hoy?
-pt: O que te soube bem hoje?
-fr: Qu'est-ce qui t'a fait du bien aujourd'hui ?
+pl: Co miłego cię dziś spotkało?
+en: What nice thing happened to you today?
+de: Was Schönes ist dir heute passiert?
+es: ¿Qué te ha pasado hoy que te haya alegrado?
+pt: Que coisa boa te aconteceu hoje?
+fr: Qu'est-ce qui t'est arrivé de chouette aujourd'hui ?
 
 @daily-0023 daily 1
 pl: Jakie słowo opisuje twój dzień?
@@ -552,12 +552,12 @@ pt: Pelo que te agradeces hoje?
 fr: De quoi te remercies-tu aujourd'hui ?
 
 @daily-0071 deep 2
-pl: Kiedy ostatnio było ci dane poczucie, że ktoś cię rozumie?
-en: What lately made you feel understood?
-de: Was hat dir zuletzt das Gefühl gegeben, verstanden zu werden?
-es: ¿Qué te ha hecho sentir comprensión últimamente?
-pt: O que te fez sentir compreensão ultimamente?
-fr: Quand as-tu récemment senti qu'on te comprenait vraiment ?
+pl: Kiedy ostatnio ktoś naprawdę cię zrozumiał?
+en: When did someone last truly understand you?
+de: Wann hat dich zuletzt jemand wirklich verstanden?
+es: ¿Cuándo fue la última vez que alguien te entendió de verdad?
+pt: Quando foi a última vez que alguém te compreendeu a sério?
+fr: À quand remonte la dernière fois où quelqu'un a vraiment su te comprendre ?
 
 @daily-0072 deep 2
 pl: O jakiej swojej potrzebie mówisz za rzadko?
@@ -808,12 +808,12 @@ pt: Que coisa queres fazer diferente amanhã?
 fr: Quelle chose veux-tu faire autrement demain ?
 
 @daily-0104 daily 1
-pl: Kogo dziś najbardziej masz ochotę przytulić?
-en: Who would you most like to hug today?
-de: Wen würdest du heute am liebsten umarmen?
-es: ¿A quién te gustaría abrazar hoy?
-pt: Quem gostavas mais de abraçar hoje?
-fr: Qui aimerais-tu le plus serrer dans tes bras aujourd'hui ?
+pl: Czego twoje ciało dziś najbardziej potrzebuje?
+en: What does your body need most today?
+de: Was braucht dein Körper heute am meisten?
+es: ¿Qué necesita hoy más tu cuerpo?
+pt: De que precisa mais o teu corpo hoje?
+fr: De quoi ton corps a-t-il le plus besoin aujourd'hui ?
 
 @daily-0105 daily 1
 pl: Jaki zapach przypomina ci dom?
@@ -832,12 +832,12 @@ pt: O que te motivou ultimamente?
 fr: Qu'est-ce qui t'a donné de la motivation récemment ?
 
 @daily-0107 daily 1
-pl: Jaką aplikację otwierasz najczęściej?
-en: Which app do you open most?
-de: Welche App öffnest du am häufigsten?
-es: ¿Qué app abres más?
-pt: Que app abres mais vezes?
-fr: Quelle appli ouvres-tu le plus ?
+pl: Na co dziś czekasz najbardziej?
+en: What are you looking forward to most today?
+de: Worauf freust du dich heute am meisten?
+es: ¿Qué es lo que más esperas hoy?
+pt: Pelo que é que mais esperas hoje?
+fr: Qu'est-ce que tu attends le plus aujourd'hui ?
 
 @daily-0108 daily 1
 pl: Gdzie byłoby nasze dzisiejsze śniadanie, gdyby wszystko było możliwe?
@@ -944,12 +944,12 @@ pt: Com que palavra nos descreverias hoje?
 fr: Quel mot nous décrirait aujourd'hui ?
 
 @daily-0121 future 1
-pl: Co chcesz zrobić razem w ten weekend?
-en: What do you want to do together this weekend?
-de: Was willst du dieses Wochenende mit mir machen?
-es: ¿Qué quieres hacer en pareja este finde?
-pt: O que queres fazer a dois este fim de semana?
-fr: Que veux-tu faire ensemble ce week-end ?
+pl: Co dziś odpuszczasz bez wyrzutów sumienia?
+en: What are you letting go of today, guilt-free?
+de: Was lässt du heute ohne schlechtes Gewissen sein?
+es: ¿Qué dejas pasar hoy sin culpa?
+pt: O que deixas para lá hoje, sem culpa?
+fr: Qu'est-ce que tu laisses tomber aujourd'hui, sans culpabiliser ?
 
 @daily-0122 future 1
 pl: Gdzie chcesz pojechać, gdy zrobi się ciepło?
@@ -1000,20 +1000,20 @@ pt: Se pudesses trocar de lugar com alguém por uma hora hoje, com quem?
 fr: Si tu pouvais échanger ta place avec quelqu'un pendant une heure, qui ?
 
 @daily-0128 memories 1
-pl: Jakie wspomnienie dziś wróciło do ciebie?
-en: Which memory came back to you today?
-de: Welche Erinnerung kam dir heute in den Sinn?
-es: ¿Qué recuerdo te vino hoy?
-pt: Que memória te voltou hoje?
-fr: Quel souvenir t'est revenu aujourd'hui ?
+pl: Jaki zapach przypomniał ci dziś coś miłego?
+en: Which smell reminded you of something nice today?
+de: Welcher Geruch hat dich heute an etwas Schönes erinnert?
+es: ¿Qué olor te ha recordado hoy algo bonito?
+pt: Que cheiro te lembrou hoje algo bom?
+fr: Quelle odeur t'a rappelé quelque chose d'agréable aujourd'hui ?
 
 @daily-0129 memories 1
-pl: Jak wyglądał nasz dzień rok temu o tej porze?
-en: What were we doing this time last year?
-de: Was haben wir letztes Jahr um diese Zeit gemacht?
-es: ¿Qué hacíamos hace un año por estas fechas?
-pt: O que fazíamos há um ano por esta altura?
-fr: Que faisait-on l'an dernier à la même époque ?
+pl: Co u nas zmieniło się od zeszłego roku?
+en: What has changed for us since last year?
+de: Was hat sich bei uns seit letztem Jahr verändert?
+es: ¿Qué ha cambiado en lo nuestro desde el año pasado?
+pt: O que mudou em nós desde o ano passado?
+fr: Qu'est-ce qui a changé entre nous depuis l'an dernier ?
 
 @daily-0130 daily 1
 pl: Co dziś zabrało ci najwięcej energii?
@@ -1080,12 +1080,12 @@ pt: O que aprendeste hoje de novo?
 fr: Qu'as-tu appris de nouveau aujourd'hui ?
 
 @daily-0138 daily 1
-pl: Ile szklanek wody już dziś za tobą?
-en: How much water have you drunk today?
-de: Wie viel Wasser hast du heute getrunken?
-es: ¿Cuánta agua has bebido hoy?
-pt: Quanta água bebeste hoje?
-fr: Combien d'eau as-tu bu aujourd'hui ?
+pl: Co dziś zrobiło ci dobrze?
+en: What did you good today?
+de: Was hat dir heute gutgetan?
+es: ¿Qué te ha sentado bien hoy?
+pt: O que te fez bem hoje?
+fr: Qu'est-ce qui t'a fait du bien aujourd'hui ?
 
 @daily-0139 daily 1
 pl: Co dziś sprawiło, że się uśmiechasz?

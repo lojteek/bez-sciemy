@@ -316,12 +316,12 @@ pt: Tortilha espanhola
 fr: Tortilla espagnole
 
 @food-0042 daily 1
-pl: Pierś z kurczaka z ryżem
-en: Chicken and rice
-de: Hähnchen mit Reis
-es: Pollo con arroz
-pt: Frango com arroz
-fr: Poulet riz
+pl: Kurczak teriyaki z ryżem
+en: Teriyaki chicken with rice
+de: Teriyaki-Hähnchen mit Reis
+es: Pollo teriyaki con arroz
+pt: Frango teriyaki com arroz
+fr: Poulet teriyaki et riz
 
 @food-0043 daily 1 asian
 pl: Pierożki gyoza
@@ -332,12 +332,12 @@ pt: Gyozas
 fr: Gyozas
 
 @food-0045 daily 1 asian,spicy
-pl: Curry tajskie
-en: Thai curry
-de: Thai-Curry
-es: Curry tailandés
-pt: Caril tailandês
-fr: Curry thaï
+pl: Musaka
+en: Moussaka
+de: Moussaka
+es: Musaka
+pt: Moussaka
+fr: Moussaka
 
 @food-0046 daily 1 polish
 pl: Żurek

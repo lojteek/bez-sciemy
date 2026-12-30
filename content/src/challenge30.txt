@@ -147,12 +147,12 @@ pt: Dia 19: vejam fotos do início da relação.
 fr: Jour 19 : regardez des photos de vos débuts.
 
 @challenge30-0020 daily 1
-pl: Dzień 20: wspólny spacer o zachodzie słońca.
-en: Day 20: a sunset walk together.
-de: Tag 20: ein gemeinsamer Spaziergang bei Sonnenuntergang.
-es: Día 20: un paseo al atardecer.
-pt: Dia 20: um passeio ao pôr do sol.
-fr: Jour 20 : une balade au coucher du soleil.
+pl: Dzień 20: zróbcie razem coś, czego żadne z was jeszcze nie robiło.
+en: Day 20: do something together that neither of you has done before.
+de: Tag 20: Macht zusammen etwas, das noch keiner von euch gemacht hat.
+es: Día 20: haced algo que nunca hayáis hecho.
+pt: Dia 20: façam algo que nunca tenham feito.
+fr: Jour 20 : faites ensemble quelque chose que vous n'avez jamais fait.
 
 @challenge30-0021 daily 1
 pl: Dzień 21: zróbcie listę wspólnych marzeń.

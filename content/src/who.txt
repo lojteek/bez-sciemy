@@ -208,12 +208,12 @@ pt: Quem pede ajuda mais cedo quando as coisas ficam difíceis? || Como pode ped
 fr: Qui demande de l'aide le plus vite quand c'est dur ? || Comment rendre la demande plus facile ?
 
 @who-0027 humor 1
-pl: Kto gorzej znosi przegraną w planszówkach, nawet z dzieckiem? || Zagrajcie dziś w coś.
-en: Who would lose a board game to a kid and sulk? || Play something today.
-de: Wer würde gegen ein Kind im Brettspiel verlieren und schmollen? || Spielt heute etwas.
-es: ¿Quién perdería contra un niño a un juego de mesa y se enfadaría? || Jugad a algo hoy.
-pt: Quem perdia um jogo de tabuleiro contra uma criança e ficava amuado? || Joguem alguma coisa hoje.
-fr: Qui perdrait à un jeu de société contre un enfant et bouderait ? || Jouez à quelque chose ce soir.
+pl: Kto gorzej znosi przegraną w planszówkach? || Zagrajcie dziś w coś.
+en: Who's the worse loser at board games? || Play something tonight.
+de: Wer verliert bei Brettspielen schlechter? || Spielt heute etwas.
+es: ¿Quién lleva peor perder en los juegos de mesa? || Jugad a algo hoy.
+pt: Quem lida pior com perder em jogos de tabuleiro? || Joguem algo hoje.
+fr: Qui supporte le moins de perdre aux jeux de société ? || Jouez à quelque chose ce soir.
 
 @who-0028 money 2
 pl: Kto lepiej oszczędza? || Na co chcecie razem odkładać?
@@ -248,12 +248,12 @@ pt: Quem entra em pânico mais depressa ao ver uma aranha? || Quem salva a situa
 fr: Qui paniquerait le plus vite devant une araignée ? || Qui sauve la situation ensuite ?
 
 @who-0032 future 1
-pl: Kto lepiej odnajdzie się na emeryturze? || Jak wygląda wasz idealny wtorek za 40 lat?
-en: Who will be better at retirement? || What does your ideal Tuesday in 40 years look like?
-de: Wer wird der bessere Rentner? || Wie sieht euer perfekter Dienstag in 40 Jahren aus?
-es: ¿Quién sería mejor jubilado? || ¿Cómo sería vuestro martes ideal dentro de 40 años?
-pt: Quem vai ser melhor reformado? || Como é a vossa terça-feira ideal daqui a 40 anos?
-fr: Qui sera le meilleur retraité ? || À quoi ressemble votre mardi idéal dans 40 ans ?
+pl: Kto prędzej rzuciłby pracę dla pasji? || Jaka to byłaby pasja?
+en: Who would sooner quit their job for a passion? || What passion would it be?
+de: Wer würde eher den Job für eine Leidenschaft hinschmeißen? || Welche Leidenschaft wäre es?
+es: ¿Quién dejaría antes el trabajo por una pasión? || ¿Qué pasión sería?
+pt: Quem largaria primeiro o emprego por uma paixão? || Que paixão seria?
+fr: Qui quitterait plus vite son travail pour une passion ? || Laquelle ?
 
 @who-0033 daily 1
 pl: Kto częściej zostawia naczynia „na później”? || Jak dzielicie domowe obowiązki?
@@ -296,20 +296,20 @@ pt: Quem dança melhor quando ninguém está a ver? || Demonstração em 3, 2, 1
 fr: Qui danse le mieux quand personne ne regarde ? || Démo dans 3, 2, 1…
 
 @who-0038 family 2
-pl: Kto będzie bardziej na luzie w roli rodzica? || Co chcecie przekazać dalej?
-en: Who would be the more laid-back parent or carer? || What would you want to pass on?
-de: Wer wäre das entspanntere Elternteil oder die entspanntere Bezugsperson? || Was würdet ihr gern weitergeben?
-es: ¿Quién sería el padre, madre o tutor más relajado? || ¿Qué os gustaría transmitir?
-pt: Quem seria o pai, mãe ou cuidador mais descontraído? || O que gostavam de passar adiante?
-fr: Qui serait le parent ou l'adulte référent le plus détendu ? || Que voudriez-vous transmettre ?
+pl: Kto prędzej zorganizowałby znajomym imprezę-niespodziankę? || Co by na niej było?
+en: Who would sooner throw friends a surprise party? || What would it include?
+de: Wer würde eher eine Überraschungsparty für Freunde organisieren? || Was gäbe es dort?
+es: ¿Quién organizaría antes una fiesta sorpresa para sus amistades? || ¿Qué habría en ella?
+pt: Quem organizaria primeiro uma festa surpresa para os amigos? || O que haveria na festa?
+fr: Qui organiserait plus vite une fête surprise pour des amis ? || Qu'est-ce qu'il y aurait ?
 
 @who-0039 daily 1
-pl: Kto szybciej wydaje ostatnie pieniądze z portfela na przekąski? || Jaka przekąska jest waszą ulubioną?
-en: Who blows their last cash on snacks faster? || What's your favourite snack?
-de: Wer gibt das letzte Geld schneller für Snacks aus? || Was ist euer Lieblingssnack?
-es: ¿Quién se gasta antes lo último que tiene en picoteo? || ¿Cuál es vuestro snack favorito?
-pt: Quem gasta mais depressa o último dinheiro em snacks? || Qual é o vosso snack preferido?
-fr: Qui dépense le plus vite ses derniers sous en grignotage ? || C'est quoi votre snack préféré ?
+pl: Kto częściej wydaje drobne na przekąski? || Jaka przekąska jest waszą ulubioną?
+en: Who more often spends spare change on snacks? || What's your favourite snack?
+de: Wer gibt öfter Kleingeld für Snacks aus? || Was ist euer Lieblingssnack?
+es: ¿Quién gasta más a menudo las monedas en picoteo? || ¿Cuál es vuestro snack favorito?
+pt: Quem gasta mais vezes os trocos em snacks? || Qual é o vosso snack preferido?
+fr: Qui dépense le plus souvent sa monnaie en grignotage ? || Quel est votre en-cas préféré ?
 
 @who-0040 deep 2
 pl: Kto bardziej się zmienił, odkąd jesteście razem? || Na lepsze — w czym?
@@ -656,12 +656,12 @@ pt: Quem imita melhor vozes? || Mostra uma.
 fr: Qui imite le mieux les voix ? || Montre-en une.
 
 @who-0083 humor 1
-pl: Kto prędzej założyłby profil z kotami dla tysięcy obserwujących? || Jak nazywałby się profil?
-en: Who would sooner run a social account for their cat? || What would the account be called?
-de: Wer würde eher einen Katzen-Account mit tausenden Followern starten? || Wie hieße der Account?
-es: ¿Quién acabaría antes siendo influencer de gatos? || ¿Cómo se llamaría la cuenta?
-pt: Quem viraria primeiro influencer de gatos? || Como se chamaria a conta?
-fr: Qui lancerait plus vite un compte de chats à des milliers d'abonnés ? || Comment s'appellerait le compte ?
+pl: Kto prędzej zagada do obcej osoby w kolejce? || O czym?
+en: Who would sooner strike up a chat with a stranger in a queue? || About what?
+de: Wer spricht eher in der Warteschlange jemand Fremdes an? || Worüber?
+es: ¿Quién se pondría antes a hablar con alguien desconocido en una cola? || ¿De qué?
+pt: Quem metia conversa primeiro com alguém desconhecido numa fila? || Sobre quê?
+fr: Qui engagerait plus vite la conversation avec une personne inconnue dans une file ? || Sur quoi ?
 
 @who-0084 humor 1
 pl: Kto dłużej udaje, że zna drogę? || Gdzie to było?
@@ -728,12 +728,12 @@ pt: Quem se lembra melhor do que vestiam no primeiro encontro? || Vejam as fotos
 fr: Qui se rappelle le mieux vos tenues du premier rendez-vous ? || Regardez les photos.
 
 @who-0092 memories 1
-pl: Kto pierwszy zaproponował wspólne mieszkanie albo nocowanie? || Jak to było?
-en: Who first suggested moving in or staying over? || How did it go?
-de: Wer hat zuerst Zusammenziehen oder Übernachten vorgeschlagen? || Wie war das?
-es: ¿Quién propuso antes vivir juntos o quedarse a dormir? || ¿Cómo fue?
-pt: Quem propôs primeiro morar juntos ou ficar a dormir? || Como foi?
-fr: Qui a proposé en premier d'emménager ou de rester dormir ? || Ça s'est passé comment ?
+pl: Kto pierwszy został na noc? || Jak to było?
+en: Who stayed the night first? || How did it go?
+de: Wer ist zuerst über Nacht geblieben? || Wie war das?
+es: ¿Quién se quedó a dormir primero? || ¿Cómo fue?
+pt: Quem ficou a dormir primeiro? || Como foi?
+fr: Qui a dormi chez l'autre en premier ? || C'était comment ?
 
 @who-0093 memories 1
 pl: Kto zrobił pierwsze wspólne selfie? || Gdzie ono jest?
@@ -856,12 +856,12 @@ pt: Quem perdoa mais depressa? || O que facilita o perdão?
 fr: Qui pardonne le plus vite ? || Qu'est-ce qui rend le pardon plus facile ?
 
 @who-0108 deep 2
-pl: Kto częściej myśli o przyszłości, a kto o teraz? || Jak się uzupełniacie?
-en: Who thinks about the future more, and who about now? || How do you balance each other?
-de: Wer denkt mehr an die Zukunft, wer ans Jetzt? || Wie ergänzt ihr euch?
-es: ¿Quién piensa más en el futuro y quién en el ahora? || ¿Cómo os complementáis?
-pt: Quem pensa mais no futuro e quem no agora? || Como se complementam?
-fr: Qui pense plus à l'avenir, et qui au présent ? || Comment vous complétez-vous ?
+pl: Kto częściej martwi się na zapas? || Co wtedy pomaga?
+en: Who worries ahead of time more often? || What helps then?
+de: Wer macht sich öfter im Voraus Sorgen? || Was hilft dann?
+es: ¿Quién se preocupa más a menudo antes de tiempo? || ¿Qué ayuda entonces?
+pt: Quem se preocupa mais vezes antes do tempo? || O que ajuda nessas alturas?
+fr: Qui se fait le plus souvent du souci à l'avance ? || Qu'est-ce qui aide alors ?
 
 @who-0109 trust 1
 pl: Kto lepiej wie, kiedy drugiej osobie potrzeba ciszy? || Po czym to poznać?
@@ -1072,12 +1072,12 @@ pt: Quem ri mais na pior altura? || Quando foi o pior?
 fr: Qui rit le plus souvent au mauvais moment ? || C'était quand, le pire ?
 
 @who-0135 humor 1
-pl: Kto prędzej przegrałby z robotem w kamień-papier-nożyce? || Zagrajcie raz.
-en: Who would sooner lose rock-paper-scissors to a robot? || Play one round.
-de: Wer würde eher gegen einen Roboter bei Schere-Stein-Papier verlieren? || Spielt eine Runde.
-es: ¿Quién perdería antes a piedra, papel o tijera contra un robot? || Jugad una ronda.
-pt: Quem perderia primeiro a pedra-papel-tesoura contra um robô? || Joguem uma ronda.
-fr: Qui perdrait le plus vite à pierre-feuille-ciseaux contre un robot ? || Faites une manche.
+pl: Kto prędzej przegrałby kłótnię z asystentem głosowym? || Odegrajcie tę scenę.
+en: Who would sooner lose an argument with a voice assistant? || Act out the scene.
+de: Wer würde eher einen Streit mit einem Sprachassistenten verlieren? || Spielt die Szene nach.
+es: ¿Quién perdería antes una discusión con un asistente de voz? || Representad la escena.
+pt: Quem perderia primeiro uma discussão com um assistente de voz? || Encenem a cena.
+fr: Qui perdrait plus vite une dispute contre un assistant vocal ? || Jouez la scène.
 
 @who-0136 humor 1
 pl: Kto ma więcej zdjęć zachodów słońca w telefonie? || Pokażcie najlepsze.

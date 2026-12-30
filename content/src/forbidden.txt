@@ -135,20 +135,20 @@ pt: amor
 fr: mon cœur
 
 @forbidden-0018 humor 1
-pl: tak
-en: yes
-de: ja
-es: sí
-pt: sim
-fr: oui
+pl: konkretnie
+en: specifically
+de: konkret
+es: concretamente
+pt: concretamente
+fr: concrètement
 
 @forbidden-0019 humor 1
-pl: nie
-en: no
-de: nein
-es: no
-pt: não
-fr: non
+pl: totalnie
+en: totally
+de: total
+es: totalmente
+pt: totalmente
+fr: carrément
 
 @forbidden-0020 humor 1
 pl: dzisiaj
@@ -199,12 +199,12 @@ pt: sinceramente
 fr: franchement
 
 @forbidden-0026 humor 1
-pl: mama
-en: mum
-de: Mama
-es: mamá
-pt: mãe
-fr: maman
+pl: w ogóle
+en: at all
+de: überhaupt
+es: para nada
+pt: de todo
+fr: du tout
 
 @forbidden-0027 humor 1
 pl: pogoda

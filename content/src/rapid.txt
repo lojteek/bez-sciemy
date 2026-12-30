@@ -100,12 +100,12 @@ pt: Rápido! :: Pequeno-almoço doce / Pequeno-almoço salgado
 fr: Vite ! :: Petit-déj sucré / Petit-déj salé
 
 @rapid-0015 daily 1
-pl: Szybko! :: Miód / Dżem
-en: Quick! :: Honey / Jam
-de: Schnell! :: Honig / Marmelade
-es: ¡Rápido! :: Miel / Mermelada
-pt: Rápido! :: Mel / Compota
-fr: Vite ! :: Miel / Confiture
+pl: Szybko! :: Ostatni kawałek pizzy na pół / Kto pierwszy, ten lepszy
+en: Quick! :: Split the last slice / First come, first served
+de: Schnell! :: Letztes Stück teilen / Wer zuerst kommt, isst zuerst
+es: ¡Rápido! :: Último trozo a medias / Quien llegue antes
+pt: Rápido! :: Última fatia a meias / Quem chegar primeiro
+fr: Vite ! :: Dernière part à partager / Premier arrivé, premier servi
 
 @rapid-0016 daily 1
 pl: Szybko! :: Kino / Teatr
@@ -172,20 +172,20 @@ pt: Rápido! :: Comprar na loja / Comprar online
 fr: Vite ! :: En magasin / En ligne
 
 @rapid-0024 daily 1
-pl: Szybko! :: Woda gazowana / Woda niegazowana
-en: Quick! :: Sparkling water / Still water
-de: Schnell! :: Sprudel / Stilles Wasser
-es: ¡Rápido! :: Agua con gas / Agua sin gas
-pt: Rápido! :: Água com gás / Água sem gás
-fr: Vite ! :: Eau gazeuse / Eau plate
+pl: Szybko! :: Kolacja na mieście / Kolacja z dostawą
+en: Quick! :: Dinner out / Dinner delivered
+de: Schnell! :: Essen gehen / Essen bestellen
+es: ¡Rápido! :: Cenar fuera / Pedir a domicilio
+pt: Rápido! :: Jantar fora / Pedir entrega
+fr: Vite ! :: Dîner dehors / Se faire livrer
 
 @rapid-0025 daily 1
-pl: Szybko! :: Zielona herbata / Czarna herbata
-en: Quick! :: Green tea / Black tea
-de: Schnell! :: Grüner Tee / Schwarzer Tee
-es: ¡Rápido! :: Té verde / Té negro
-pt: Rápido! :: Chá verde / Chá preto
-fr: Vite ! :: Thé vert / Thé noir
+pl: Szybko! :: Prezent-niespodzianka / Prezent z listy życzeń
+en: Quick! :: Surprise gift / Gift from a wishlist
+de: Schnell! :: Überraschungsgeschenk / Geschenk von der Wunschliste
+es: ¡Rápido! :: Regalo sorpresa / Regalo de la lista de deseos
+pt: Rápido! :: Presente surpresa / Presente da lista de desejos
+fr: Vite ! :: Cadeau surprise / Cadeau de la liste d'envies
 
 @rapid-0026 daily 1
 pl: Szybko! :: Pisanie / Dzwonienie
@@ -220,12 +220,12 @@ pt: Rápido! :: Sopa de tomate / Canja
 fr: Vite ! :: Soupe de tomates / Bouillon de poulet
 
 @rapid-0030 daily 1
-pl: Szybko! :: Kubek / Filiżanka
-en: Quick! :: Mug / Cup
-de: Schnell! :: Becher / Tasse
-es: ¡Rápido! :: Taza grande / Tacita
-pt: Rápido! :: Caneca / Chávena
-fr: Vite ! :: Mug / Tasse
+pl: Szybko! :: Pobudka z pocałunkiem / Pobudka z kawą
+en: Quick! :: Woken with a kiss / Woken with coffee
+de: Schnell! :: Mit einem Kuss geweckt werden / Mit Kaffee geweckt werden
+es: ¡Rápido! :: Despertar con un beso / Despertar con café
+pt: Rápido! :: Acordar com um beijo / Acordar com café
+fr: Vite ! :: Réveil avec un bisou / Réveil avec un café
 
 @rapid-0031 daily 1
 pl: Szybko! :: Pełna lodówka / Pusta lodówka i zamawianie
@@ -348,12 +348,12 @@ pt: Rápido! :: Piratas / Ninjas
 fr: Vite ! :: Pirates / Ninjas
 
 @rapid-0046 future 1
-pl: Szybko! :: Jedno dziecko / Gromadka
-en: Quick! :: One child / A whole bunch
-de: Schnell! :: Ein Kind / Eine ganze Rasselbande
-es: ¡Rápido! :: Un hijo / Una tribu
-pt: Rápido! :: Um filho / Uma ninhada
-fr: Vite ! :: Un enfant / Une tribu
+pl: Szybko! :: Weekend w łóżku / Weekend w drodze
+en: Quick! :: Weekend in bed / Weekend on the road
+de: Schnell! :: Wochenende im Bett / Wochenende unterwegs
+es: ¡Rápido! :: Finde en la cama / Finde de viaje
+pt: Rápido! :: Fim de semana na cama / Fim de semana na estrada
+fr: Vite ! :: Week-end au lit / Week-end sur la route
 
 @rapid-0047 humor 1
 pl: Szybko! :: Disco polo / Opera
@@ -364,12 +364,12 @@ pt: Rápido! :: Pimba / Ópera
 fr: Vite ! :: Variété / Opéra
 
 @rapid-0048 humor 1
-pl: Szybko! :: Wąsy / Broda
-en: Quick! :: Moustache / Beard
-de: Schnell! :: Schnurrbart / Vollbart
-es: ¡Rápido! :: Bigote / Barba
-pt: Rápido! :: Bigode / Barba
-fr: Vite ! :: Moustache / Barbe
+pl: Szybko! :: Wyjaśniać od razu / Wyjaśniać na spokojnie
+en: Quick! :: Sort it out now / Sort it out later, calmly
+de: Schnell! :: Sofort klären / Später in Ruhe klären
+es: ¡Rápido! :: Aclararlo en el momento / Aclararlo en frío
+pt: Rápido! :: Resolver logo / Resolver a frio
+fr: Vite ! :: Régler ça tout de suite / Régler ça à froid
 
 @rapid-0049 humor 1
 pl: Szybko! :: Dinozaury / Smoki
@@ -380,12 +380,12 @@ pt: Rápido! :: Dinossauros / Dragões
 fr: Vite ! :: Dinosaures / Dragons
 
 @rapid-0050 humor 1
-pl: Szybko! :: Krawat / Mucha
-en: Quick! :: Tie / Bow tie
-de: Schnell! :: Krawatte / Fliege
-es: ¡Rápido! :: Corbata / Pajarita
-pt: Rápido! :: Gravata / Laço
-fr: Vite ! :: Cravate / Nœud papillon
+pl: Szybko! :: Budzik jeden / Drzemka pięć razy
+en: Quick! :: One alarm / Snooze five times
+de: Schnell! :: Ein Wecker / Fünfmal schlummern
+es: ¡Rápido! :: Una alarma / Posponer cinco veces
+pt: Rápido! :: Um alarme / Adiar cinco vezes
+fr: Vite ! :: Un seul réveil / Cinq fois snooze
 
 @rapid-0051 humor 1
 pl: Szybko! :: Karaoke solo / Karaoke w duecie
@@ -436,9 +436,9 @@ pt: Rápido! :: Velas / Luzinhas
 fr: Vite ! :: Bougies / Guirlande lumineuse
 
 @rapid-0057 intimacy 1
-pl: Szybko! :: Trzymanie za rękę / Ramię w ramię
+pl: Szybko! :: Trzymanie za rękę / Pod rękę
 en: Quick! :: Holding hands / Arm in arm
-de: Schnell! :: Händchenhalten / Arm in Arm
+de: Schnell! :: Händchen halten / Eingehakt
 es: ¡Rápido! :: De la mano / Del brazo
 pt: Rápido! :: De mãos dadas / De braço dado
 fr: Vite ! :: Main dans la main / Bras dessus bras dessous
@@ -556,12 +556,12 @@ pt: Rápido! :: Festas em nossa casa / Festas com a família
 fr: Vite ! :: Fêtes chez nous / Fêtes en famille
 
 @rapid-0072 family 1
-pl: Szybko! :: Duża rodzina / Mała rodzina
-en: Quick! :: Big family / Small family
-de: Schnell! :: Große Familie / Kleine Familie
-es: ¡Rápido! :: Familia grande / Familia pequeña
-pt: Rápido! :: Família grande / Família pequena
-fr: Vite ! :: Grande famille / Petite famille
+pl: Szybko! :: Święta w dużym gronie / Święta we dwoje
+en: Quick! :: Holidays with a crowd / Holidays just the two of us
+de: Schnell! :: Feiertage mit vielen / Feiertage zu zweit
+es: ¡Rápido! :: Fiestas con mucha gente / Fiestas a solas
+pt: Rápido! :: Festas com muita gente / Festas a dois
+fr: Vite ! :: Les fêtes en grand comité / Les fêtes à deux
 
 @rapid-0073 family 1
 pl: Szybko! :: Niedzielny obiad / Niedzielny brunch
@@ -684,12 +684,12 @@ pt: Rápido! :: Encontro num café / Encontro a passear
 fr: Vite ! :: Rencard au café / Rencard en balade
 
 @rapid-0088 start 1
-pl: Szybko! :: Pierwszy krok ja / Pierwszy krok ty
-en: Quick! :: I make the first move / You make the first move
-de: Schnell! :: Ich mache den ersten Schritt / Du machst den ersten Schritt
-es: ¡Rápido! :: Doy yo el primer paso / Das tú el primer paso
-pt: Rápido! :: Dou eu o primeiro passo / Dás tu o primeiro passo
-fr: Vite ! :: Je fais le premier pas / Tu fais le premier pas
+pl: Szybko! :: Poznać się przez znajomych / Poznać się przypadkiem
+en: Quick! :: Meet through friends / Meet by chance
+de: Schnell! :: Über Freunde kennenlernen / Zufällig kennenlernen
+es: ¡Rápido! :: Conocerse por amistades / Conocerse por casualidad
+pt: Rápido! :: Conhecer-se através de amigos / Conhecer-se por acaso
+fr: Vite ! :: Se rencontrer par des amis / Se rencontrer par hasard
 
 @rapid-0089 jealousy 1
 pl: Szybko! :: Lajki u byłych są okej / Lajki u byłych nie są okej
@@ -972,12 +972,12 @@ pt: Rápido! :: Casa antiga com charme / Casa nova com elevador
 fr: Vite ! :: Appart ancien avec du charme / Appart neuf avec ascenseur
 
 @rapid-0124 future 1
-pl: Szybko! :: Wesele latem / Wesele zimą
-en: Quick! :: Summer wedding / Winter wedding
-de: Schnell! :: Hochzeit im Sommer / Hochzeit im Winter
-es: ¡Rápido! :: Boda en verano / Boda en invierno
-pt: Rápido! :: Casamento no verão / Casamento no inverno
-fr: Vite ! :: Mariage en été / Mariage en hiver
+pl: Szybko! :: Rocznica w domu / Rocznica na wyjeździe
+en: Quick! :: Anniversary at home / Anniversary away
+de: Schnell! :: Jahrestag zu Hause / Jahrestag auf Reisen
+es: ¡Rápido! :: Aniversario en casa / Aniversario de viaje
+pt: Rápido! :: Aniversário em casa / Aniversário fora
+fr: Vite ! :: Anniversaire à la maison / Anniversaire en voyage
 
 @rapid-0125 money 1
 pl: Szybko! :: Wspólne konto / Osobne konta
@@ -1124,12 +1124,12 @@ pt: Rápido! :: Sábado / Domingo
 fr: Vite ! :: Samedi / Dimanche
 
 @rapid-0146 daily 1
-pl: Szybko! :: Pomarańczowy sok / Jabłkowy sok
-en: Quick! :: Orange juice / Apple juice
-de: Schnell! :: Orangensaft / Apfelsaft
-es: ¡Rápido! :: Zumo de naranja / Zumo de manzana
-pt: Rápido! :: Sumo de laranja / Sumo de maçã
-fr: Vite ! :: Jus d'orange / Jus de pomme
+pl: Szybko! :: Zakupy z listą / Zakupy na czuja
+en: Quick! :: Shopping with a list / Shopping by feel
+de: Schnell! :: Einkaufen mit Liste / Einkaufen nach Gefühl
+es: ¡Rápido! :: Compra con lista / Compra a ojo
+pt: Rápido! :: Compras com lista / Compras a olho
+fr: Vite ! :: Courses avec liste / Courses au feeling
 
 @rapid-0147 daily 1
 pl: Szybko! :: Wiadomość tekstowa / Emoji
@@ -1148,20 +1148,20 @@ pt: Rápido! :: Chá quente / Limonada fresca
 fr: Vite ! :: Thé chaud / Limonade fraîche
 
 @rapid-0149 daily 1
-pl: Szybko! :: Tramwaj / Autobus
-en: Quick! :: Tram / Bus
-de: Schnell! :: Straßenbahn / Bus
-es: ¡Rápido! :: Tranvía / Autobús
-pt: Rápido! :: Elétrico / Autocarro
-fr: Vite ! :: Tram / Bus
+pl: Szybko! :: Bilet w jedną stronę / Bilet powrotny
+en: Quick! :: One-way ticket / Return ticket
+de: Schnell! :: Einfache Fahrt / Hin und zurück
+es: ¡Rápido! :: Billete de ida / Billete de ida y vuelta
+pt: Rápido! :: Bilhete só de ida / Bilhete de ida e volta
+fr: Vite ! :: Aller simple / Aller-retour
 
 @rapid-0150 daily 1
-pl: Szybko! :: Długie włosy / Krótkie włosy
-en: Quick! :: Long hair / Short hair
-de: Schnell! :: Lange Haare / Kurze Haare
-es: ¡Rápido! :: Pelo largo / Pelo corto
-pt: Rápido! :: Cabelo comprido / Cabelo curto
-fr: Vite ! :: Cheveux longs / Cheveux courts
+pl: Szybko! :: Selfie / Zdjęcie zrobione przez przechodnia
+en: Quick! :: Selfie / Photo taken by a stranger
+de: Schnell! :: Selfie / Foto von jemand Fremdem
+es: ¡Rápido! :: Selfi / Foto que hace alguien que pasa
+pt: Rápido! :: Selfie / Foto tirada por alguém que passa
+fr: Vite ! :: Selfie / Photo prise par quelqu'un dans la rue
 
 @rapid-0151 daily 1
 pl: Szybko! :: Wschód słońca / Zachód słońca
@@ -1204,20 +1204,20 @@ pt: Rápido! :: Só sussurrar / Só gritar
 fr: Vite ! :: Seulement chuchoter / Seulement crier
 
 @rapid-0156 humor 1
-pl: Szybko! :: Ogon / Skrzydła
-en: Quick! :: A tail / Wings
-de: Schnell! :: Schwanz / Flügel
-es: ¡Rápido! :: Cola / Alas
-pt: Rápido! :: Cauda / Asas
-fr: Vite ! :: Une queue / Des ailes
+pl: Szybko! :: Spontanicznie / Według planu
+en: Quick! :: Spontaneous / By the plan
+de: Schnell! :: Spontan / Nach Plan
+es: ¡Rápido! :: Improvisar / Seguir el plan
+pt: Rápido! :: Improvisar / Seguir o plano
+fr: Vite ! :: Au feeling / Selon le plan
 
 @rapid-0157 humor 1
-pl: Szybko! :: Taniec / Śpiew
-en: Quick! :: Dance / Sing
-de: Schnell! :: Tanzen / Singen
-es: ¡Rápido! :: Bailar / Cantar
-pt: Rápido! :: Dançar / Cantar
-fr: Vite ! :: Danser / Chanter
+pl: Szybko! :: Koncert na stadionie / Mały klub
+en: Quick! :: Stadium concert / Small club gig
+de: Schnell! :: Stadionkonzert / Kleiner Club
+es: ¡Rápido! :: Concierto en estadio / Sala pequeña
+pt: Rápido! :: Concerto em estádio / Clube pequeno
+fr: Vite ! :: Concert au stade / Petite salle
 
 @rapid-0158 humor 1
 pl: Szybko! :: Rozmawiać ze zwierzętami / Znać wszystkie języki
@@ -1252,12 +1252,12 @@ pt: Rápido! :: Casa com jardim / Apartamento com terraço
 fr: Vite ! :: Maison avec jardin / Appart avec terrasse
 
 @rapid-0162 future 1
-pl: Szybko! :: Kamper / Żaglówka
-en: Quick! :: Camper van / Sailboat
-de: Schnell! :: Wohnmobil / Segelboot
-es: ¡Rápido! :: Autocaravana / Velero
-pt: Rápido! :: Autocaravana / Veleiro
-fr: Vite ! :: Camping-car / Voilier
+pl: Szybko! :: Hotel z basenem / Domek w górach
+en: Quick! :: Hotel with a pool / Mountain cabin
+de: Schnell! :: Hotel mit Pool / Hütte in den Bergen
+es: ¡Rápido! :: Hotel con piscina / Cabaña en la montaña
+pt: Rápido! :: Hotel com piscina / Cabana na montanha
+fr: Vite ! :: Hôtel avec piscine / Chalet à la montagne
 
 @rapid-0163 future 1
 pl: Szybko! :: Praca na etacie / Własna firma

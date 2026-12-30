@@ -85,12 +85,12 @@ pt: Sobre o que era realmente esta discussão?
 fr: De quoi parlait vraiment cette dispute ?
 
 @makeup-0012 conflict 2
-pl: Które moje zdanie zabolało najbardziej?
-en: Which thing I said hurt the most?
-de: Welcher Satz von mir hat am meisten wehgetan?
-es: ¿Qué frase mía dolió más?
-pt: Que frase minha doeu mais?
-fr: Quelle phrase de ma part a fait le plus mal ?
+pl: Które moje słowa najbardziej cię zabolały?
+en: Which of my words hurt you the most?
+de: Welche meiner Worte haben dich am meisten verletzt?
+es: ¿Qué palabras mías te dolieron más?
+pt: Que palavras minhas te magoaram mais?
+fr: Lesquelles de mes paroles t'ont fait le plus mal ?
 
 @makeup-0013 conflict 2
 pl: Co doceniasz w tym, jak próbujemy to naprawić?

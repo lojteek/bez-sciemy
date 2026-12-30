@@ -6,12 +6,12 @@ es: ¿Cuál es el plato favorito de tu pareja?
 pt: Qual é o prato preferido da tua cara-metade?
 fr: Quel est le plat préféré de ta moitié ?
 @memorytest-0002 memories 1
-pl: Jak miał na imię pierwszy zwierzak drugiej połówki (albo wymarzony)?
-en: What was your partner's first pet called (or the dream one)?
-de: Wie hieß das erste Haustier deines Schatzes (oder das Traumhaustier)?
-es: ¿Cómo se llamaba la primera mascota de tu pareja (o la soñada)?
-pt: Como se chamava o primeiro animal da tua cara-metade (ou o de sonho)?
-fr: Comment s'appelait le premier animal de ta moitié (ou celui rêvé) ?
+pl: Jaką supermoc wybrałaby druga połówka?
+en: Which superpower would your other half pick?
+de: Welche Superkraft würde deine bessere Hälfte wählen?
+es: ¿Qué superpoder elegiría tu pareja?
+pt: Que superpoder escolheria o teu par?
+fr: Quel super-pouvoir choisirait ta moitié ?
 @memorytest-0003 memories 1
 pl: W jakim mieście urodziła się twoja druga połówka?
 en: Which city was your partner born in?
@@ -98,12 +98,12 @@ pt: Que comida a tua cara-metade não suporta?
 fr: Quel aliment ta moitié ne supporte-t-elle pas ?
 
 @memorytest-0014 daily 1
-pl: Jak ma na imię osoba, z którą druga połówka przyjaźni się najbliżej?
-en: What's the name of your other half's best friend?
-de: Wie heißt die beste befreundete Person deines Schatzes?
-es: ¿Cómo se llama la mejor amistad de tu pareja?
-pt: Como se chama a melhor amizade da tua cara-metade?
-fr: Comment s'appelle le meilleur ami ou la meilleure amie de ta moitié ?
+pl: Dokąd druga połówka najbardziej chce kiedyś pojechać?
+en: Where does your other half most want to travel one day?
+de: Wohin möchte deine bessere Hälfte eines Tages am liebsten reisen?
+es: ¿Adónde quiere viajar tu pareja algún día más que a ningún sitio?
+pt: Para onde é que o teu par mais quer viajar um dia?
+fr: Où ta moitié rêve-t-elle le plus de voyager un jour ?
 
 @memorytest-0015 daily 1
 pl: O której druga połówka najchętniej chodzi spać?
@@ -138,36 +138,36 @@ pt: Qual foi o primeiro concerto da tua cara-metade?
 fr: Quel a été le premier concert de ta moitié ?
 
 @memorytest-0019 memories 1
-pl: Dokąd prowadził nasz pierwszy wspólny wyjazd?
-en: Where did we go on our first trip together?
-de: Wohin ging unsere erste gemeinsame Reise?
-es: ¿Adónde fue nuestro primer viaje juntos?
-pt: Para onde foi a nossa primeira viagem a dois?
-fr: Où était notre premier voyage ensemble ?
+pl: Czego druga połówka nie znosi w porannej rutynie?
+en: What does your other half hate about mornings?
+de: Was hasst deine bessere Hälfte an Morgen?
+es: ¿Qué odia tu pareja de las mañanas?
+pt: O que é que o teu par detesta nas manhãs?
+fr: Qu'est-ce que ta moitié déteste le matin ?
 
 @memorytest-0020 memories 1
-pl: Jakie jedzenie było na naszej pierwszej randce?
-en: What did we eat on our first date?
-de: Was haben wir beim ersten Date gegessen?
-es: ¿Qué comimos en nuestra primera cita?
-pt: O que comemos no primeiro encontro?
-fr: Qu'a-t-on mangé au premier rendez-vous ?
+pl: Jaką piosenkę druga połówka śpiewa pod prysznicem?
+en: What song does your other half sing in the shower?
+de: Welches Lied singt deine bessere Hälfte unter der Dusche?
+es: ¿Qué canción canta tu pareja en la ducha?
+pt: Que música canta o teu par no duche?
+fr: Quelle chanson ta moitié chante-t-elle sous la douche ?
 
 @memorytest-0021 memories 1
-pl: Jaki był nasz pierwszy wspólny film?
-en: Which film did we watch together first?
-de: Welchen Film haben wir zuerst zusammen gesehen?
-es: ¿Qué peli vimos juntos primero?
-pt: Que filme vimos juntos primeiro?
-fr: Quel film a-t-on vu ensemble en premier ?
+pl: Na co druga połówka wydałaby najpierw wygraną na loterii?
+en: What would your other half spend lottery winnings on first?
+de: Wofür würde deine bessere Hälfte einen Lottogewinn zuerst ausgeben?
+es: ¿En qué gastaría primero tu pareja un premio de lotería?
+pt: Em que gastaria primeiro o teu par um prémio da lotaria?
+fr: Pour quoi ta moitié dépenserait-elle d'abord un gain au loto ?
 
 @memorytest-0022 memories 1
-pl: Jakiego koloru była rzecz, którą druga połówka miała na sobie przy pierwszym spotkaniu?
-en: What colour was what your other half wore when you first met?
-de: Welche Farbe trug dein Schatz beim ersten Treffen?
-es: ¿De qué color era la ropa de tu pareja el primer día?
-pt: De que cor era a roupa da tua cara-metade no primeiro encontro?
-fr: De quelle couleur était la tenue de ta moitié à la première rencontre ?
+pl: W jakim kolorze druga połówka była na pierwszym spotkaniu?
+en: What colour was your other half wearing when you first met?
+de: Welche Farbe trug deine bessere Hälfte beim ersten Treffen?
+es: ¿De qué color iba vestida tu pareja en vuestro primer encuentro?
+pt: De que cor vestia o teu par no primeiro encontro?
+fr: De quelle couleur était habillée ta moitié lors de votre première rencontre ?
 
 @memorytest-0023 memories 1
 pl: Jak nazywało się pierwsze zwierzę drugiej połówki?
@@ -194,20 +194,20 @@ pt: Que número calça a tua cara-metade?
 fr: Quelle est la pointure de ta moitié ?
 
 @memorytest-0027 memories 1
-pl: Jakiej pizzy druga połówka zawsze zamawia?
+pl: Jaką pizzę druga połówka zawsze zamawia?
 en: Which pizza does your other half always order?
-de: Welche Pizza bestellt dein Schatz immer?
+de: Welche Pizza bestellt deine bessere Hälfte immer?
 es: ¿Qué pizza pide siempre tu pareja?
-pt: Que piza pede sempre a tua cara-metade?
+pt: Que pizza pede sempre o teu par?
 fr: Quelle pizza ta moitié commande-t-elle toujours ?
 
 @memorytest-0028 memories 1
-pl: Jakie było nasze pierwsze wspólne zdjęcie?
-en: What was the first photo we took together?
-de: Was war unser erstes gemeinsames Foto?
-es: ¿Cuál fue la primera foto que nos hicimos?
-pt: Qual foi a primeira foto que tirámos juntos?
-fr: Quelle a été notre première photo ensemble ?
+pl: Co ostatnio doprowadziło drugą połówkę do łez ze śmiechu?
+en: What last made your other half cry with laughter?
+de: Worüber hat deine bessere Hälfte zuletzt Tränen gelacht?
+es: ¿Qué hizo llorar de risa a tu pareja la última vez?
+pt: O que fez o teu par chorar a rir da última vez?
+fr: Qu'est-ce qui a fait pleurer de rire ta moitié la dernière fois ?
 
 @memorytest-0029 memories 1
 pl: Jaki prezent dała ci druga połówka jako pierwszy?

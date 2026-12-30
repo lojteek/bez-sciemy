@@ -106,12 +106,12 @@ pt: Contem uma memória de infância cada.
 fr: Racontez-vous un souvenir d’enfance à tour de rôle.
 
 @challenge-0015 daily 1
-pl: Posprzątajcie razem jedną szufladę.
-en: Tidy one drawer together.
-de: Räumt gemeinsam eine Schublade auf.
-es: Ordenad un cajón a dos.
-pt: Arrumem uma gaveta a dois.
-fr: Rangez un tiroir ensemble.
+pl: Wyrzućcie razem pięć niepotrzebnych rzeczy i opowiedzcie, skąd je macie.
+en: Throw out five useless things together and tell each other where they came from.
+de: Werft zusammen fünf unnötige Dinge weg und erzählt, woher sie stammen.
+es: Tirad cinco cosas inútiles y contaos de dónde salieron.
+pt: Deitem fora cinco coisas inúteis e contem de onde vieram.
+fr: Jetez ensemble cinq objets inutiles et racontez-vous d'où ils viennent.
 
 @challenge-0016 daily 1
 pl: Zróbcie listę pięciu miejsc, które chcecie odwiedzić.
@@ -146,12 +146,12 @@ pt: Planeiem juntos uma refeição para amanhã.
 fr: Planifiez ensemble un repas pour demain.
 
 @challenge-0020 daily 1
-pl: Wyślijcie sobie piosenkę, która opisuje wasz dzień.
-en: Send each other a song that sums up your day.
-de: Schickt euch einen Song, der euren Tag beschreibt.
-es: Enviaos una canción que resuma vuestro día.
-pt: Enviem uma música que resuma o vosso dia.
-fr: Envoyez-vous une chanson qui résume votre journée.
+pl: Nagrajcie sobie nawzajem 30-sekundową wiadomość głosową z raportem z dnia.
+en: Send each other a 30-second voice note reporting on your day.
+de: Schickt euch gegenseitig eine 30-Sekunden-Sprachnachricht mit eurem Tagesbericht.
+es: Enviaos un audio de 30 segundos con el parte del día.
+pt: Troquem um áudio de 30 segundos com o relato do dia.
+fr: Envoyez-vous un vocal de 30 secondes avec le compte rendu de la journée.
 
 @challenge-0022 daily 1
 pl: Zróbcie sobie nawzajem herbatę albo kawę bez pytania o szczegóły.
@@ -234,20 +234,20 @@ pt: Escrevam juntos uma lista de 10 coisas para este ano.
 fr: Écrivez ensemble une liste de 10 choses à faire cette année.
 
 @challenge-0032 daily 1
-pl: Ugotujcie coś tylko z tego, co jest w szafce.
-en: Cook something only from what's in the cupboard.
-de: Kocht etwas nur aus dem, was im Schrank ist.
-es: Cocinad algo solo con lo que haya en el armario.
-pt: Cozinhem algo só com o que houver no armário.
-fr: Cuisinez quelque chose avec seulement ce qu'il y a dans le placard.
+pl: Zdobądźcie jedną przekąskę, której jeszcze nie znacie, i oceńcie ją w skali 1–10.
+en: Get one snack you've never tried and rate it from 1 to 10.
+de: Besorgt einen Snack, den ihr noch nicht kennt, und bewertet ihn von 1 bis 10.
+es: Conseguid un snack que todavía no conozcáis y puntuadlo del 1 al 10.
+pt: Arranjem um snack que ainda não conheçam e deem-lhe nota de 1 a 10.
+fr: Trouvez un en-cas que vous ne connaissez pas et notez-le de 1 à 10.
 
 @challenge-0033 daily 1
-pl: Zróbcie razem 5 minut rozciągania.
-en: Do 5 minutes of stretching together.
-de: Dehnt euch 5 Minuten zusammen.
-es: Haced 5 minutos de estiramientos juntos.
-pt: Façam 5 minutos de alongamentos juntos.
-fr: Faites 5 minutes d'étirements ensemble.
+pl: Zagrajcie jedną rundę zgadywania piosenek — tylko nucąc, bez słów.
+en: Play one round of name-that-tune — humming only, no words.
+de: Spielt eine Runde Lieder-Raten — nur summen, keine Worte.
+es: Jugad una ronda de adivinar canciones tarareando, sin letra.
+pt: Joguem uma ronda de adivinhar músicas a trautear, sem letra.
+fr: Faites une manche de « devine la chanson » en fredonnant, sans paroles.
 
 @challenge-0034 daily 1
 pl: Każde z was poleca drugiemu jeden odcinek podcastu.
@@ -274,12 +274,12 @@ pt: Tirem uma selfie num sítio onde nunca tiram.
 fr: Prenez un selfie à un endroit où vous n'en faites jamais.
 
 @challenge-0037 deep 2
-pl: Powiedzcie sobie po jednej rzeczy, którą w sobie nawzajem podziwiacie.
-en: Each say one thing you admire in the other.
-de: Sagt einander je eine Sache, die ihr aneinander bewundert.
-es: Decid cada cual una cosa que admiráis de la otra persona.
-pt: Digam cada um uma coisa que admiram na outra pessoa.
-fr: Dites chacun une chose que vous admirez chez l'autre.
+pl: Opowiedzcie sobie o chwili, w której było już jasne, że to coś poważnego.
+en: Tell each other about the moment it became clear this was serious.
+de: Erzählt euch von dem Moment, in dem klar war, dass es ernst ist.
+es: Contaos el momento en que quedó claro que esto iba en serio.
+pt: Partilhem o momento em que ficou claro que isto era a sério.
+fr: Racontez-vous le moment où il est devenu clair que c'était sérieux.
 
 @challenge-0038 deep 2
 pl: Opowiedzcie sobie o jednym marzeniu z dzieciństwa.

@@ -272,36 +272,36 @@ pt: Cinema em casa com bilhetes e intervalo para pipocas
 fr: Ciné maison avec billets et entracte pop-corn
 
 @dates-0036 daily 1 home,free
-pl: Wspólne układanie puzzli przy muzyce
-en: A jigsaw puzzle with music on
-de: Gemeinsam puzzeln mit Musik
-es: Hacer un puzle con música
-pt: Fazer um puzzle com música
-fr: Un puzzle à deux en musique
+pl: Nocne zakupy w całodobowym sklepie i kolacja z małym budżetem
+en: Late-night shopping at a 24-hour store and a tiny-budget dinner
+de: Nachts im 24-Stunden-Laden einkaufen und ein Abendessen mit Mini-Budget
+es: Compra nocturna en un súper 24 horas y cena con presupuesto mínimo
+pt: Compras noturnas num supermercado 24 horas e jantar com orçamento mínimo
+fr: Courses de nuit dans une supérette ouverte 24 h/24 et dîner à petit budget
 
 @dates-0037 daily 1 home,free
-pl: Wieczór bez telefonów z planszówką
-en: A phone-free board-game night
-de: Ein handyfreier Spieleabend
-es: Noche de juegos de mesa sin móviles
-pt: Noite de jogos de tabuleiro sem telemóveis
-fr: Une soirée jeux de société sans téléphone
+pl: Wieczór nauki kilku zdań w nowym języku
+en: An evening learning a few phrases in a new language
+de: Ein Abend, an dem ihr ein paar Sätze einer neuen Sprache lernt
+es: Una tarde aprendiendo unas frases en un idioma nuevo
+pt: Uma noite a aprender umas frases numa língua nova
+fr: Une soirée à apprendre quelques phrases dans une nouvelle langue
 
 @dates-0038 daily 1 home,free
-pl: Gotowanie dania z kraju, którego nie znacie
-en: Cooking a dish from a country you don't know
-de: Ein Gericht aus einem unbekannten Land kochen
-es: Cocinar un plato de un país que no conocéis
-pt: Cozinhar um prato de um país que não conhecem
-fr: Cuisiner un plat d'un pays que vous ne connaissez pas
+pl: Ogród botaniczny albo palmiarnia
+en: A botanical garden or palm house
+de: Botanischer Garten oder Palmenhaus
+es: Jardín botánico o invernadero
+pt: Jardim botânico ou estufa
+fr: Jardin botanique ou serre tropicale
 
 @dates-0039 daily 1 home,free
-pl: Domowe spa: maseczki, herbata i spokojna muzyka
-en: A home spa: face masks, tea and calm music
-de: Wellness zu Hause: Masken, Tee und ruhige Musik
-es: Spa en casa: mascarillas, té y música tranquila
-pt: Spa em casa: máscaras, chá e música calma
-fr: Spa maison : masques, thé et musique douce
+pl: Zajęcia jogi na próbę
+en: A trial yoga class
+de: Eine Yoga-Probestunde
+es: Una clase de yoga de prueba
+pt: Uma aula experimental de ioga
+fr: Un cours d'essai de yoga
 
 @dates-0040 daily 1 home,free
 pl: Wspólne pisanie listu do siebie za rok
@@ -328,12 +328,12 @@ pt: Construir um forte de mantas
 fr: Construire une cabane en couvertures
 
 @dates-0043 daily 1 home,free
-pl: Wieczór tańca w kuchni
-en: A kitchen dance night
-de: Ein Tanzabend in der Küche
-es: Noche de baile en la cocina
-pt: Noite de dança na cozinha
-fr: Une soirée danse dans la cuisine
+pl: Wieczór gotowania z rodzinnego przepisu
+en: Cooking from a family recipe
+de: Ein Abend mit einem Familienrezept
+es: Una noche cocinando una receta familiar
+pt: Uma noite a cozinhar uma receita de família
+fr: Une soirée à cuisiner une recette de famille
 
 @dates-0044 daily 1 out,free
 pl: Wschód słońca z termosem kawy
@@ -352,12 +352,12 @@ pt: Um passeio pelos sítios do vosso início
 fr: Une balade sur les lieux de vos débuts
 
 @dates-0046 daily 1 out,free
-pl: Wycieczka rowerowa bez celu
-en: A bike ride with no destination
-de: Eine Radtour ohne Ziel
-es: Una ruta en bici sin destino
-pt: Um passeio de bicicleta sem destino
-fr: Une balade à vélo sans destination
+pl: Zwiedzanie własnego miasta jak turyści, z przewodnikiem z internetu
+en: Touring your own city like tourists, with an online guide
+de: Die eigene Stadt wie Touristen erkunden, mit Online-Guide
+es: Recorrer vuestra ciudad como turistas, con una guía online
+pt: Explorar a vossa cidade como turistas, com um guia online
+fr: Visiter votre ville comme des touristes, avec un guide en ligne
 
 @dates-0047 daily 1 out,free
 pl: Oglądanie gwiazd za miastem
@@ -416,12 +416,12 @@ pt: Bowling ou bilhar
 fr: Bowling ou billard
 
 @dates-0054 daily 1 out,cheap
-pl: Wieczór karaoke
-en: A karaoke night
-de: Ein Karaoke-Abend
-es: Una noche de karaoke
-pt: Uma noite de karaoke
-fr: Une soirée karaoké
+pl: Wieczór budowania czegoś z klocków
+en: An evening building something out of bricks
+de: Ein Abend, an dem ihr etwas aus Bausteinen baut
+es: Una noche construyendo algo con bloques
+pt: Uma noite a construir algo com blocos
+fr: Une soirée à construire quelque chose en briques
 
 @dates-0055 daily 1 out,cheap
 pl: Pociąg do pobliskiego miasteczka na cały dzień
@@ -440,12 +440,12 @@ pt: Pequeno-almoço num café que ainda não conhecem
 fr: Petit-déj dans un café que vous ne connaissez pas
 
 @dates-0057 daily 1 out
-pl: Warsztaty ceramiki dla dwojga
-en: A pottery workshop for two
-de: Ein Töpferkurs zu zweit
-es: Un taller de cerámica para dos
-pt: Um workshop de cerâmica a dois
-fr: Un atelier poterie à deux
+pl: Lepienie pierogów od zera
+en: Making dumplings from scratch
+de: Teigtaschen von Grund auf selbst machen
+es: Hacer empanadillas desde cero
+pt: Fazer pastéis caseiros do zero
+fr: Faire des raviolis maison de A à Z
 
 @dates-0058 daily 1 out
 pl: Ścianka wspinaczkowa
@@ -480,12 +480,12 @@ pt: Uma noite a lerem em voz alta um ao outro
 fr: Une soirée lecture à voix haute
 
 @dates-0063 daily 1 home,free
-pl: Domowe karaoke z YouTube
-en: Home karaoke with online videos
-de: Karaoke zu Hause mit Online-Videos
-es: Karaoke en casa con vídeos online
-pt: Karaoke em casa com vídeos online
-fr: Karaoké maison avec des vidéos en ligne
+pl: Park trampolin
+en: A trampoline park
+de: Ein Trampolinpark
+es: Un parque de camas elásticas
+pt: Um parque de trampolins
+fr: Un parc de trampolines
 
 @dates-0064 daily 1 home,free
 pl: Wspólne planowanie wymarzonej podróży z mapą
@@ -616,12 +616,12 @@ pt: Minigolfe
 fr: Minigolf
 
 @dates-0080 daily 1 out,cheap
-pl: Kino plenerowe
-en: An open-air cinema
-de: Ein Freiluftkino
-es: Un cine al aire libre
-pt: Um cinema ao ar livre
-fr: Un cinéma en plein air
+pl: Wieczór w planetarium
+en: An evening at the planetarium
+de: Ein Abend im Planetarium
+es: Una tarde en el planetario
+pt: Uma noite no planetário
+fr: Une soirée au planétarium
 
 @dates-0081 daily 1 out,cheap
 pl: Gofry nad wodą

@@ -20,12 +20,12 @@ es: Un documental de naturaleza
 pt: Um documentário sobre a natureza
 fr: Un documentaire animalier
 @movies-0004 daily 1 animation
-pl: Animacja dla dorosłych dzieci
-en: An animation for grown-up kids
-de: Ein Animationsfilm für große Kinder
-es: Una de animación para niños grandes
-pt: Uma animação para crianças crescidas
-fr: Un film d'animation pour grands enfants
+pl: Animacja, na której płaczą dorośli
+en: An animated film that makes adults cry
+de: Ein Animationsfilm, bei dem Erwachsene weinen
+es: Una película de animación que hace llorar a los adultos
+pt: Uma animação que faz chorar adultos
+fr: Un film d'animation qui fait pleurer les adultes
 @movies-0005 daily 1 thriller
 pl: Thriller kryminalny
 en: A crime thriller
@@ -176,12 +176,12 @@ pt: Um drama de tribunal
 fr: Un drame judiciaire
 
 @movies-0024 daily 1
-pl: Film o miłości na odległość
-en: A long-distance love story
-de: Eine Fernbeziehungs-Liebesgeschichte
-es: Una historia de amor a distancia
-pt: Uma história de amor à distância
-fr: Une histoire d'amour à distance
+pl: Komedia kryminalna
+en: Crime comedy
+de: Krimikomödie
+es: Comedia policíaca
+pt: Comédia policial
+fr: Comédie policière
 
 @movies-0025 daily 1
 pl: Film, który już znacie i chcecie zobaczyć znowu
@@ -344,12 +344,12 @@ pt: Um conto de fadas para adultos
 fr: Un conte pour adultes
 
 @movies-0045 daily 1 animation
-pl: Animacja studia ze łzami w oczach
-en: A heartfelt animated film
-de: Ein berührender Animationsfilm
-es: Una peli de animación emotiva
-pt: Um filme de animação comovente
-fr: Un film d'animation émouvant
+pl: Film o dorastaniu
+en: Coming-of-age film
+de: Coming-of-Age-Film
+es: Película sobre hacerse mayor
+pt: Filme sobre crescer
+fr: Film sur le passage à l'âge adulte
 
 @movies-0046 daily 1 animation
 pl: Film poklatkowy
@@ -368,12 +368,12 @@ pt: Um documentário de crimes reais
 fr: Un documentaire true crime
 
 @movies-0048 deep 1 documentary
-pl: Dokument o jedzeniu
-en: A food documentary
-de: Eine Food-Doku
-es: Un documental de comida
-pt: Um documentário de comida
-fr: Un documentaire culinaire
+pl: Film szpiegowski
+en: Spy film
+de: Agentenfilm
+es: Película de espías
+pt: Filme de espionagem
+fr: Film d'espionnage
 
 @movies-0049 deep 1 documentary
 pl: Dokument muzyczny

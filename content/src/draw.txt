@@ -776,12 +776,12 @@ pt: Trampolim
 fr: Trampoline
 
 @draw-0099 daily 1
-pl: Kierownica
-en: Steering wheel
-de: Lenkrad
-es: Volante
-pt: Volante
-fr: Volant
+pl: Bolid wyścigowy
+en: Race car
+de: Rennwagen
+es: Coche de carreras
+pt: Carro de corrida
+fr: Voiture de course
 
 @draw-0100 daily 1
 pl: Okulary do pływania
@@ -944,12 +944,12 @@ pt: Casa na árvore
 fr: Cabane dans un arbre
 
 @draw-0120 daily 1
-pl: Gitara
-en: Guitar
-de: Gitarre
-es: Guitarra
-pt: Guitarra
-fr: Guitare
+pl: Perkusja
+en: Drum kit
+de: Schlagzeug
+es: Batería
+pt: Bateria
+fr: Batterie
 
 @draw-0121 daily 1
 pl: Księżyc i gwiazdy
@@ -1000,12 +1000,12 @@ pt: Cesto de piquenique
 fr: Panier de pique-nique
 
 @draw-0127 daily 1
-pl: Ognisty smok
-en: Fire-breathing dragon
-de: Feuerspeiender Drache
-es: Dragón que escupe fuego
-pt: Dragão que cospe fogo
-fr: Dragon cracheur de feu
+pl: Pies na desce surfingowej
+en: Dog on a surfboard
+de: Hund auf einem Surfbrett
+es: Perro en una tabla de surf
+pt: Cão numa prancha de surf
+fr: Chien sur une planche de surf
 
 @draw-0128 daily 1
 pl: Szachy

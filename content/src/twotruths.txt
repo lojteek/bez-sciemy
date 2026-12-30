@@ -100,12 +100,12 @@ pt: Tema: sonhos
 fr: Thème : les rêves
 
 @twotruths-0014 humor 1
-pl: Temat: nasza znajomość
-en: Theme: our relationship
-de: Thema: unsere Beziehung
-es: Tema: nuestra relación
-pt: Tema: a nossa relação
-fr: Thème : notre couple
+pl: Temat: najdziwniejsze prezenty
+en: Topic: the weirdest gifts
+de: Thema: die seltsamsten Geschenke
+es: Tema: los regalos más raros
+pt: Tema: as prendas mais estranhas
+fr: Thème : les cadeaux les plus bizarres
 
 @twotruths-0015 humor 1
 pl: Temat: kuchnia i gotowanie
@@ -124,12 +124,12 @@ pt: Tema: festas
 fr: Thème : les fêtes
 
 @twotruths-0017 humor 1
-pl: Temat: pierwsze randki
-en: Theme: first dates
-de: Thema: erste Dates
-es: Tema: primeras citas
-pt: Tema: primeiros encontros
-fr: Thème : premiers rendez-vous
+pl: Temat: randki przed naszym związkiem
+en: Topic: dates before our relationship
+de: Thema: Dates vor unserer Beziehung
+es: Tema: citas antes de nuestra relación
+pt: Tema: encontros antes da nossa relação
+fr: Thème : les rendez-vous avant notre couple
 
 @twotruths-0018 humor 1
 pl: Temat: rzeczy, których się boję
@@ -156,12 +156,12 @@ pt: Tema: piores cortes de cabelo
 fr: Thème : pires coupes de cheveux
 
 @twotruths-0021 daily 1
-pl: Temat: moje szkolne lata
-en: Topic: my school years
-de: Thema: meine Schulzeit
-es: Tema: mis años de colegio
-pt: Tema: os meus anos de escola
-fr: Thème : mes années d'école
+pl: Temat: moje dziwne nawyki
+en: Topic: my weird habits
+de: Thema: meine seltsamen Angewohnheiten
+es: Tema: mis manías raras
+pt: Tema: as minhas manias estranhas
+fr: Thème : mes manies bizarres
 
 @twotruths-0022 daily 1
 pl: Temat: wakacje z dzieciństwa
@@ -180,12 +180,12 @@ pt: Tema: comida que não suporto
 fr: Thème : la nourriture que je déteste
 
 @twotruths-0024 daily 1
-pl: Temat: moje ukryte talenty
-en: Topic: my hidden talents
-de: Thema: meine versteckten Talente
-es: Tema: mis talentos ocultos
-pt: Tema: os meus talentos escondidos
-fr: Thème : mes talents cachés
+pl: Temat: najgorsze prace i dorywcze zajęcia
+en: Topic: worst jobs and side gigs
+de: Thema: die schlimmsten Jobs und Nebenjobs
+es: Tema: los peores trabajos y curros
+pt: Tema: os piores trabalhos e biscates
+fr: Thème : les pires boulots et petits jobs
 
 @twotruths-0025 daily 1
 pl: Temat: spotkania ze znanymi osobami

@@ -196,12 +196,12 @@ pt: Tradições familiares :: Todas / Algumas / Criar as nossas
 fr: Traditions familiales :: Toutes / Certaines / Créer les nôtres
 
 @compat-0028 future 1
-pl: Dzieci w przyszłości :: Tak / Może / Raczej nie / Jeszcze nie wiem
-en: Children in the future :: Yes / Maybe / Probably not / Don't know yet
-de: Kinder in der Zukunft :: Ja / Vielleicht / Eher nicht / Weiß noch nicht
-es: Hijos en el futuro :: Sí / Quizá / Mejor no / Aún no lo sé
-pt: Filhos no futuro :: Sim / Talvez / Talvez não / Ainda não sei
-fr: Des enfants plus tard :: Oui / Peut-être / Plutôt non / Je ne sais pas encore
+pl: Dzieci w przyszłości :: Tak / Nie / Jeszcze nie wiem
+en: Children in the future :: Yes / No / Don't know yet
+de: Kinder in der Zukunft :: Ja / Nein / Weiß noch nicht
+es: Hijos en el futuro :: Sí / No / Aún no lo sé
+pt: Filhos no futuro :: Sim / Não / Ainda não sei
+fr: Des enfants plus tard :: Oui / Non / Je ne sais pas encore
 
 @compat-0029 future 1
 pl: Praca zdalna czy biuro? :: Tylko zdalnie / Hybrydowo / Biuro
@@ -340,12 +340,12 @@ pt: Um carro no futuro :: Próprio / Partilhado / Basta a bicicleta
 fr: Une voiture plus tard :: La nôtre / Autopartage / Un vélo suffit
 
 @compat-0046 future 1
-pl: Emerytura marzeń :: Nad morzem / W górach / W mieście / W podróży
-en: Dream retirement :: By the sea / In the mountains / In the city / Travelling
-de: Traum-Ruhestand :: Am Meer / In den Bergen / In der Stadt / Auf Reisen
-es: La jubilación soñada :: En la costa / En la montaña / En la ciudad / Viajando
-pt: A reforma de sonho :: Junto ao mar / Na montanha / Na cidade / A viajar
-fr: La retraite rêvée :: À la mer / À la montagne / En ville / En voyage
+pl: Jak świętować ważną rocznicę :: Wyjazd / Kolacja na mieście / W domu we dwoje / Ze znajomymi
+en: How to celebrate a big anniversary :: A trip / Dinner out / At home, just us / With friends
+de: Wie einen großen Jahrestag feiern :: Eine Reise / Essen gehen / Zu Hause, nur wir / Mit Freunden
+es: Cómo celebrar un aniversario importante :: Un viaje / Cena fuera / En casa, a solas / Con amistades
+pt: Como celebrar um aniversário importante :: Uma viagem / Jantar fora / Em casa, a dois / Com amigos
+fr: Comment fêter un grand anniversaire :: Un voyage / Un dîner dehors / À la maison, à deux / Avec des amis
 
 @compat-0047 money 1
 pl: Prezenty na święta :: Ustalony limit / Bez limitu / Tylko robione samemu / Jedna wspólna rzecz

@@ -144,12 +144,12 @@ pt: Preciso mais de espaço quando… :: Estou com stress / Estou sem energia / 
 fr: J'ai le plus besoin d'espace quand… :: J'ai du stress / Je manque d'énergie / Je rentre du travail / La colère monte || Comment se donner cet espace sans se blesser ?
 
 @knowme-0019 start 1
-pl: Pierwsze, co zwróciło twoją uwagę we mnie, to… :: Uśmiech / Oczy / Głos / Poczucie humoru || Przyznajcie się, co było naprawdę.
-en: The first thing you noticed about me was… :: My smile / My eyes / My voice / My sense of humour || Confess what it really was.
-de: Das Erste, was dir an mir aufgefallen ist, war … :: Mein Lächeln / Meine Augen / Meine Stimme / Mein Humor || Gebt zu, was es wirklich war.
-es: Lo primero que te llamó de mí fue… :: Mi sonrisa / Mis ojos / Mi voz / Mi sentido del humor || Confesad qué fue de verdad.
-pt: A primeira coisa que reparaste em mim foi… :: O sorriso / Os olhos / A voz / O sentido de humor || Confessem o que foi mesmo.
-fr: La première chose que tu as remarquée chez moi, c'est… :: Mon sourire / Mes yeux / Ma voix / Mon humour || Avouez ce que c'était vraiment.
+pl: Pierwsze, co zwróciło moją uwagę w tobie, to… :: Uśmiech / Oczy / Głos / Poczucie humoru || Przyznajcie się, co było naprawdę.
+en: The first thing I noticed about you was… :: Smile / Eyes / Voice / Sense of humour || Confess what it really was.
+de: Das Erste, was mir an dir aufgefallen ist, war… :: Lächeln / Augen / Stimme / Humor || Gesteht, was es wirklich war.
+es: Lo primero que me llamó la atención de ti fue… :: La sonrisa / Los ojos / La voz / El humor || Confesad qué fue de verdad.
+pt: A primeira coisa que reparei em ti foi… :: O sorriso / Os olhos / A voz / O humor || Confessem o que foi mesmo.
+fr: La première chose que j'ai remarquée chez toi, c'est… :: Le sourire / Les yeux / La voix / L'humour || Avouez ce que c'était vraiment.
 
 @knowme-0020 daily 1
 pl: Gdy nie mogę zasnąć, zwykle… :: Scrolluję telefon / Czytam / Myślę o wszystkim naraz / Wstaję coś zjeść || Jaki rytuał przed snem możecie wprowadzić?
@@ -208,12 +208,12 @@ pt: Num dia livre acordo… :: Antes das 8 / 8–10 / 10–12 / À tarde
 fr: Un jour de repos, je me réveille… :: Avant 8 h / 8 h–10 h / 10 h–12 h / L'après-midi
 
 @knowme-0027 daily 1
-pl: Mój ulubiony deser :: Czekoladowy / Owocowy / Lody / Sernik
-en: My favourite dessert :: Chocolate / Fruity / Ice cream / Cheesecake
-de: Mein Lieblingsdessert :: Schokolade / Obst / Eis / Käsekuchen
-es: Mi postre favorito :: De chocolate / De fruta / Helado / Tarta de queso
-pt: A minha sobremesa preferida :: Chocolate / Fruta / Gelado / Cheesecake
-fr: Mon dessert préféré :: Chocolat / Fruité / Glace / Cheesecake
+pl: W złym humorze najbardziej pomaga mi… :: Cisza / Przytulenie / Rozmowa / Jedzenie
+en: When I'm in a bad mood, what helps most is… :: Quiet / A hug / Talking / Food
+de: Wenn ich schlecht drauf bin, hilft mir am meisten… :: Ruhe / Eine Umarmung / Reden / Essen
+es: Cuando estoy de mal humor, lo que más me ayuda es… :: Silencio / Un abrazo / Hablar / Comida
+pt: Quando estou de mau humor, o que mais me ajuda é… :: Silêncio / Um abraço / Conversar / Comida
+fr: Quand je suis de mauvaise humeur, ce qui m'aide le plus, c'est… :: Le calme / Un câlin / Parler / Manger
 
 @knowme-0028 daily 1
 pl: Najchętniej słucham… :: Popu / Rocka / Hip-hopu / Elektroniki / Wszystkiego
@@ -376,12 +376,12 @@ pt: Num apocalipse zombie o meu papel é… :: A estratégia / A cozinha / A pri
 fr: Dans une apocalypse zombie, mon rôle, c'est… :: La stratégie / La cuisine / La première victime / Le leadership
 
 @knowme-0048 humor 1
-pl: Moja przekąskowa wersja to… :: Chipsy / Czekolada / Orzechy / Owoc
-en: If I were a snack, I'd be… :: Crisps / Chocolate / Nuts / Fruit
-de: Wenn ich ein Snack wäre, dann… :: Chips / Schokolade / Nüsse / Obst
-es: Si fuera un picoteo, sería… :: Patatas fritas / Chocolate / Frutos secos / Fruta
-pt: Se fosse um petisco, seria… :: Batatas fritas / Chocolate / Frutos secos / Fruta
-fr: Si j'étais un en-cas, je serais… :: Des chips / Du chocolat / Des noix / Un fruit
+pl: Najbardziej boję się… :: Pająków / Wysokości / Ciemności / Wystąpień publicznych
+en: What scares me most is… :: Spiders / Heights / The dark / Public speaking
+de: Am meisten Angst habe ich vor… :: Spinnen / Höhe / Dunkelheit / Reden vor Publikum
+es: Lo que más miedo me da es… :: Las arañas / Las alturas / La oscuridad / Hablar en público
+pt: O que mais me assusta é… :: Aranhas / Alturas / O escuro / Falar em público
+fr: Ce qui me fait le plus peur, c'est… :: Les araignées / Le vide / Le noir / Parler en public
 
 @knowme-0049 humor 1
 pl: Mój talent na teleturniej to… :: Ciekawostki / Szybkość / Blef / Szczęście
@@ -448,12 +448,12 @@ pt: As minhas melhores férias de infância foram… :: Na praia / Na montanha /
 fr: Mes meilleures vacances d'enfance, c'était… :: À la mer / À la montagne / En famille / En colonie
 
 @knowme-0057 memories 1
-pl: Mój ulubiony przedmiot w szkole to… :: Matematykę / Język / Wf / Plastykę / Przerwy
-en: At school my favourite subject was… :: Maths / Languages / PE / Art / Breaks
-de: In der Schule mochte ich am liebsten… :: Mathe / Sprachen / Sport / Kunst / Pausen
-es: En el colegio mi asignatura favorita era… :: Mates / Lengua / Educación física / Plástica / El recreo
-pt: Na escola a minha disciplina preferida era… :: Matemática / Línguas / Educação física / Artes / O intervalo
-fr: À l'école, ma matière préférée était… :: Les maths / Les langues / Le sport / Les arts plastiques / La récré
+pl: Mój ulubiony przedmiot w szkole to… :: Matematyka / Języki / WF / Plastyka / Przerwy
+en: My favourite school subject was… :: Maths / Languages / PE / Art / Breaks
+de: Mein Lieblingsfach in der Schule war… :: Mathe / Sprachen / Sport / Kunst / Pausen
+es: Mi asignatura favorita en el colegio era… :: Matemáticas / Idiomas / Educación física / Plástica / El recreo
+pt: A minha disciplina preferida na escola era… :: Matemática / Línguas / Educação física / Artes / Os intervalos
+fr: Ma matière préférée à l'école, c'était… :: Les maths / Les langues / Le sport / Les arts plastiques / La récré
 
 @knowme-0058 deep 2
 pl: Najbardziej motywuje mnie… :: Uznanie / Pieniądze / Ciekawość / Ludzie

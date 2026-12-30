@@ -14,12 +14,12 @@ es: Un masaje de cuerpo entero con aceite
 pt: Uma massagem de corpo inteiro com óleo
 fr: Un massage du corps entier à l'huile
 @desire-0003 intimacy 2
-pl: Wieczór bez telefonów, tylko my
-en: An evening with no phones, just us
-de: Ein Abend ohne Handys, nur wir
-es: Una noche sin móviles, solo para la pareja
-pt: Uma noite sem telemóveis, só a dois
-fr: Une soirée sans téléphones, juste nous
+pl: Seks przy lustrze
+en: Sex in front of a mirror
+de: Sex vor dem Spiegel
+es: Sexo frente al espejo
+pt: Sexo em frente ao espelho
+fr: Faire l'amour devant un miroir
 @desire-0004 intimacy 3
 pl: Weekend w hotelu bez planu
 en: A hotel weekend with no plans
@@ -35,12 +35,12 @@ es: Ropa interior nueva como sorpresa
 pt: Roupa interior nova como surpresa
 fr: De nouveaux sous-vêtements en surprise
 @desire-0006 intimacy 2
-pl: Taniec przytulany w kuchni
-en: A slow dance in the kitchen
-de: Ein langsamer Tanz in der Küche
-es: Un baile lento en la cocina
-pt: Uma dança lenta na cozinha
-fr: Un slow dans la cuisine
+pl: Kochanie się przy zapalonym świetle
+en: Making love with the lights on
+de: Sex bei eingeschaltetem Licht
+es: Hacer el amor con la luz encendida
+pt: Fazer amor com a luz acesa
+fr: Faire l'amour lumière allumée
 @desire-0007 intimacy 3
 pl: Opaska na oczy
 en: A blindfold
@@ -81,12 +81,12 @@ pt: Lingerie surpresa
 fr: Lingerie surprise
 
 @desire-0013 intimacy 2
-pl: Taniec przy świecach
-en: Dancing by candlelight
-de: Tanzen bei Kerzenlicht
-es: Bailar a la luz de las velas
-pt: Dançar à luz das velas
-fr: Danser aux chandelles
+pl: Wiązanie rąk szalikiem
+en: Tying hands with a scarf
+de: Hände mit einem Schal fesseln
+es: Atar las manos con un pañuelo
+pt: Atar as mãos com um lenço
+fr: S'attacher les mains avec un foulard
 
 @desire-0014 intimacy 2
 pl: Pikantne wiadomości w ciągu dnia
@@ -161,12 +161,12 @@ pt: Uma massagem nos pés com creme
 fr: Un massage des pieds à la crème
 
 @desire-0023 intimacy 2
-pl: Wolne, długie całowanie bez niczego więcej
-en: Slow, long kissing and nothing more
-de: Langes, langsames Küssen und nichts weiter
-es: Besos largos y lentos, sin nada más
-pt: Beijos longos e lentos, sem mais nada
-fr: De longs baisers lents, sans rien de plus
+pl: Mówienie sobie na głos, czego się chce, w trakcie
+en: Saying out loud what we want, in the moment
+de: Währenddessen laut sagen, was man will
+es: Decir en voz alta lo que queremos en el momento
+pt: Dizer em voz alta o que queremos, no momento
+fr: Dire à voix haute ce qu'on veut, sur le moment
 
 @desire-0024 intimacy 2
 pl: Zdjęcia tylko dla nas dwojga
@@ -209,20 +209,20 @@ pt: Uma noite só com velas, sem eletricidade
 fr: Une soirée aux bougies, sans électricité
 
 @desire-0029 intimacy 2
-pl: Spontaniczny wypad za miasto na noc
-en: A spontaneous overnight trip out of town
-de: Ein spontaner Übernachtungstrip
-es: Una escapada espontánea de una noche
-pt: Uma escapadinha espontânea de uma noite
-fr: Une escapade spontanée d'une nuit
+pl: Noc w miejscu, gdzie ktoś mógłby nas usłyszeć
+en: A night somewhere someone might hear us
+de: Eine Nacht an einem Ort, an dem man uns hören könnte
+es: Una noche en un sitio donde alguien podría oírnos
+pt: Uma noite num sítio onde alguém nos possa ouvir
+fr: Une nuit dans un endroit où quelqu'un pourrait nous entendre
 
 @desire-0030 intimacy 2
-pl: Wspólne oglądanie romantycznego filmu pod kocem
-en: Watching a romantic film under a blanket
-de: Gemeinsam unter einer Decke einen romantischen Film schauen
-es: Ver una peli romántica bajo la manta
-pt: Ver um filme romântico debaixo da manta
-fr: Regarder un film romantique sous un plaid
+pl: Seks rano, zanim zadzwoni budzik
+en: Morning sex before the alarm goes off
+de: Sex am Morgen, bevor der Wecker klingelt
+es: Sexo por la mañana antes de que suene el despertador
+pt: Sexo de manhã antes de o despertador tocar
+fr: L'amour le matin avant que le réveil sonne
 
 @desire-0031 intimacy 2
 pl: Gra w rozbierane karty
@@ -249,20 +249,20 @@ pt: Beijos no elevador
 fr: S'embrasser dans l'ascenseur
 
 @desire-0034 intimacy 2
-pl: Wspólna drzemka w środku dnia
-en: A midday nap together
-de: Ein gemeinsames Mittagsschläfchen
-es: Una siesta juntos a mediodía
-pt: Uma sesta a dois a meio do dia
-fr: Une sieste à deux en pleine journée
+pl: Szybki numerek w środku dnia
+en: A quickie in the middle of the day
+de: Ein Quickie mitten am Tag
+es: Un rapidito a mitad del día
+pt: Uma rapidinha a meio do dia
+fr: Un petit coup rapide en pleine journée
 
 @desire-0035 intimacy 2
-pl: Liścik z zaproszeniem na wspólny wieczór
-en: A note inviting me to the evening
-de: Ein Zettel mit Einladung für den Abend
-es: Una nota invitándome a la noche
-pt: Um bilhete com convite para a noite
-fr: Un mot d'invitation pour la soirée
+pl: Jedna osoba decyduje o wszystkim przez cały wieczór
+en: One person calls all the shots for the whole evening
+de: Eine Person bestimmt den ganzen Abend alles
+es: Una persona decide todo durante toda la noche
+pt: Uma pessoa decide tudo durante a noite inteira
+fr: Une seule personne décide de tout pendant toute la soirée
 
 @desire-0036 intimacy 2
 pl: Wspólna sauna
@@ -329,12 +329,12 @@ pt: Uma noite sem palavras, só toque
 fr: Une soirée sans mots, juste le toucher
 
 @desire-0044 intimacy 2
-pl: Weekend w domku w lesie
-en: A weekend in a forest cabin
-de: Ein Wochenende in einer Waldhütte
-es: Un finde en una cabaña en el bosque
-pt: Um fim de semana numa cabana na floresta
-fr: Un week-end dans une cabane en forêt
+pl: Kochanie się w samochodzie, w bezpiecznym miejscu
+en: Making love in the car, somewhere safe
+de: Sex im Auto an einem sicheren Ort
+es: Hacer el amor en el coche, en un lugar seguro
+pt: Fazer amor no carro, num sítio seguro
+fr: Faire l'amour en voiture, dans un endroit sûr
 
 @desire-0045 intimacy 2
 pl: Wspólne zdjęcia przy świecach

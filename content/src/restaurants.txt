@@ -161,12 +161,12 @@ pt: Um churrasco coreano
 fr: Un barbecue coréen
 
 @restaurants-0022 daily 1
-pl: Bar mleczny z deserami
-en: A dessert bar
-de: Eine Dessertbar
-es: Un bar de postres
-pt: Um bar de sobremesas
-fr: Un bar à desserts
+pl: Restauracja etiopska
+en: Ethiopian restaurant
+de: Äthiopisches Restaurant
+es: Restaurante etíope
+pt: Restaurante etíope
+fr: Restaurant éthiopien
 
 @restaurants-0023 daily 1
 pl: Piknik z jedzeniem na wynos
@@ -193,12 +193,12 @@ pt: Um restaurante vietnamita
 fr: Un petit resto vietnamien
 
 @restaurants-0026 daily 1 asian
-pl: Koreański grill
-en: A Korean barbecue
-de: Ein koreanisches Grillrestaurant
-es: Una barbacoa coreana
-pt: Um churrasco coreano
-fr: Un barbecue coréen
+pl: Restauracja libańska
+en: Lebanese restaurant
+de: Libanesisches Restaurant
+es: Restaurante libanés
+pt: Restaurante libanês
+fr: Restaurant libanais
 
 @restaurants-0027 daily 1 italian
 pl: Pizzeria z piecem opalanym drewnem
@@ -209,12 +209,12 @@ pt: Uma pizzaria com forno a lenha
 fr: Une pizzeria au feu de bois
 
 @restaurants-0028 daily 1 cheap
-pl: Food truck
-en: A food truck
-de: Ein Foodtruck
-es: Un food truck
-pt: Uma roulotte de comida
-fr: Un food truck
+pl: Bar z owocami morza
+en: Seafood bar
+de: Meeresfrüchte-Bar
+es: Marisquería
+pt: Marisqueira
+fr: Bar à fruits de mer
 
 @restaurants-0029 daily 1 cheap
 pl: Kebab po północy
@@ -225,20 +225,20 @@ pt: Um kebab depois da meia-noite
 fr: Un kebab après minuit
 
 @restaurants-0030 daily 1 cheap
-pl: Hala z jedzeniem z wielu kuchni
-en: A food hall with many cuisines
-de: Eine Markthalle mit vielen Küchen
-es: Un mercado gastronómico
-pt: Um mercado gastronómico
-fr: Un food court aux mille cuisines
+pl: Kolacja w ciemności
+en: Dinner in the dark
+de: Dinner im Dunkeln
+es: Cena a oscuras
+pt: Jantar às escuras
+fr: Dîner dans le noir
 
 @restaurants-0031 daily 1 fancy
-pl: Restauracja z widokiem na miasto
-en: A restaurant with a city view
-de: Ein Restaurant mit Stadtblick
-es: Un restaurante con vistas a la ciudad
-pt: Um restaurante com vista para a cidade
-fr: Un restaurant avec vue sur la ville
+pl: Grecka tawerna
+en: Greek taverna
+de: Griechische Taverne
+es: Taberna griega
+pt: Taberna grega
+fr: Taverne grecque
 
 @restaurants-0032 daily 1 breakfast
 pl: Brunch z naleśnikami
@@ -257,12 +257,12 @@ pt: Uma padaria com café
 fr: Une boulangerie-café
 
 @restaurants-0034 daily 1 bar
-pl: Bar z grami planszowymi
-en: A board-game bar
-de: Eine Brettspielbar
-es: Un bar de juegos de mesa
-pt: Um bar de jogos de tabuleiro
-fr: Un bar à jeux
+pl: Pijalnia czekolady
+en: Chocolate café
+de: Schokoladencafé
+es: Chocolatería
+pt: Chocolataria
+fr: Bar à chocolat
 
 @restaurants-0035 daily 1 bar
 pl: Winiarnia z przekąskami

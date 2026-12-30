@@ -158,12 +158,12 @@ pt: O que me queres pedir mas tens vergonha? || «Vou pensar» é uma resposta v
 fr: Que veux-tu me demander sans oser ? || « J'y réfléchis » est une réponse valable.
 
 @honest-0022 deep 2
-pl: Kiedy ostatnio pojawiło się w tobie poczucie pominięcia przeze mnie? || Bez tłumaczenia się — najpierw zrozumienie.
-en: When did you last feel left out by me? || No excuses — understanding first.
-de: Wann hast du dich zuletzt von mir übergangen gefühlt? || Keine Rechtfertigung — erst verstehen.
-es: ¿Cuándo sentiste por última vez que te dejaba de lado? || Sin excusas: primero comprender.
-pt: Quando sentiste pela última vez que te deixei de parte? || Sem desculpas — primeiro compreender.
-fr: Quand as-tu eu l'impression que je te mettais de côté ? || Pas d'excuses : d'abord comprendre.
+pl: Kiedy ostatnio zabrakło ci mojej uwagi? || Bez tłumaczenia się — najpierw zrozumienie.
+en: When did you last miss my attention? || No excuses — understanding first.
+de: Wann hat dir zuletzt meine Aufmerksamkeit gefehlt? || Keine Rechtfertigung — erst verstehen.
+es: ¿Cuándo echaste de menos mi atención por última vez? || Sin excusas: primero comprender.
+pt: Quando foi a última vez que te faltou a minha atenção? || Sem desculpas — primeiro compreender.
+fr: Quand as-tu manqué de mon attention pour la dernière fois ? || Pas d'excuses : d'abord comprendre.
 
 @honest-0023 deep 2
 pl: Co jest dla ciebie najtrudniejsze w mówieniu „nie” mnie? || Ustalcie jedno zdanie, które to ułatwi.

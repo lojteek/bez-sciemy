@@ -162,12 +162,12 @@ pt: Canta a lista de compras como uma ópera.
 fr: Chante la liste de courses comme un opéra.
 
 @dare-0023 humor 1
-pl: Mów przez dwie minuty wyłącznie pytaniami.
-en: Speak only in questions for two minutes.
-de: Sprich zwei Minuten lang nur in Fragen.
-es: Habla solo con preguntas durante dos minutos.
-pt: Fala só com perguntas durante dois minutos.
-fr: Ne parle qu'en questions pendant deux minutes.
+pl: Przez minutę mów z akcentem, który wybierze druga połówka.
+en: For one minute, talk in an accent your other half picks.
+de: Sprich eine Minute lang mit einem Akzent, den deine bessere Hälfte aussucht.
+es: Habla durante un minuto con el acento que elija tu pareja.
+pt: Fala durante um minuto com o sotaque que o teu par escolher.
+fr: Parle pendant une minute avec l'accent choisi par ta moitié.
 
 @dare-0024 humor 1
 pl: Pokaż swój najlepszy taniec z czasów szkolnych.
@@ -186,12 +186,12 @@ pt: Sussurra à tua cara-metade três coisas que adoras.
 fr: Chuchote à ta moitié trois choses que tu adores chez elle.
 
 @dare-0026 intimacy 2
-pl: Daj drugiej połówce minutowy masaż dłoni.
-en: Give your other half a one-minute hand massage.
-de: Gib deinem Schatz eine einminütige Handmassage.
-es: Da a tu pareja un masaje de manos de un minuto.
-pt: Dá à tua cara-metade uma massagem de mãos de um minuto.
-fr: Offre à ta moitié un massage des mains d'une minute.
+pl: Pozwól drugiej połówce ułożyć ci fryzurę i zrób z nią selfie.
+en: Let your other half style your hair and take a selfie with it.
+de: Lass dir von deiner besseren Hälfte die Haare machen und mach ein Selfie damit.
+es: Deja que tu pareja te peine como quiera y hazte un selfie.
+pt: Deixa o teu par pentear-te como quiser e tira uma selfie.
+fr: Laisse ta moitié te coiffer comme bon lui semble et fais un selfie.
 
 @dare-0027 daily 1
 pl: Opowiedz najzabawniejszą historię z dzieciństwa w minutę.

@@ -14,12 +14,12 @@ es: Kai gastó los ahorros comunes en una bici cara sin preguntar. Robin lo llev
 pt: Kai gastou as poupanças comuns numa bicicleta cara sem perguntar. Robin ficou com raiva. :: Kai — foi quem mais poupou / Robin — o dinheiro comum precisa de conversa || Que regras querem ter?
 fr: Kai a dépensé l'épargne commune dans un vélo cher sans demander. Robin le prend mal. :: Kai — c'est la personne qui a le plus épargné / Robin — l'argent commun mérite une discussion || Quelles règles voulez-vous ?
 @whoright-0003 family 2
-pl: Marta chce święta u swoich rodziców, Tomek chce u swoich. Trzeci rok z rzędu. :: Marta — jej rodzina jest dalej / Tomek — w zeszłym roku było u Marty || Jak dzielicie święta?
-en: Jordan wants the holidays with their parents, Casey with theirs. Third year in a row. :: Jordan — their family lives further away / Casey — last year was at Jordan's || How do you split holidays?
-de: Jordan möchte die Feiertage bei den eigenen Eltern verbringen, Casey bei den eigenen. Zum dritten Mal in Folge. :: Jordan — die Familie wohnt weiter weg / Casey — letztes Jahr war es bei Jordans Familie || Wie teilt ihr die Feiertage auf?
-es: Jordan quiere pasar las fiestas con su familia y Casey con la suya. Tercer año seguido. :: Jordan — su familia vive más lejos / Casey — el año pasado fue con la familia de Jordan || ¿Cómo repartís las fiestas?
-pt: Jordan quer passar as festas com a própria família e Casey com a sua. Terceiro ano seguido. :: Jordan — a família vive mais longe / Casey — no ano passado foi com a família de Jordan || Como dividem as festas?
-fr: Jordan veut passer les fêtes chez sa famille, Casey chez la sienne. Troisième année de suite. :: Jordan — sa famille habite plus loin / Casey — l'an dernier, c'était chez la famille de Jordan || Comment partagez-vous les fêtes ?
+pl: Marta chce trzeci rok z rzędu spędzić święta u swoich rodziców. Tomek chce w tym roku u swoich. :: Marta — jej rodzice mieszkają sami / Tomek — trzy lata z rzędu to nie jest podział || Jak dzielicie święta?
+en: For the third year running, Marta wants the holidays at her parents'. Tomek wants his parents' this year. :: Marta — her parents live alone / Tomek — three years in a row isn't sharing || How do you split the holidays?
+de: Marta will zum dritten Mal in Folge die Feiertage bei ihren Eltern verbringen. Tomek will dieses Jahr zu seinen. :: Marta — ihre Eltern leben allein / Tomek — dreimal in Folge ist keine Aufteilung || Wie teilt ihr die Feiertage auf?
+es: Marta quiere pasar las fiestas con sus padres por tercer año seguido. Tomek quiere ir con los suyos este año. :: Marta — sus padres viven solos / Tomek — tres años seguidos no es repartir || ¿Cómo os repartís las fiestas?
+pt: A Marta quer passar as festas com os pais pelo terceiro ano seguido. O Tomek quer ir aos pais dele este ano. :: Marta — os pais vivem sozinhos / Tomek — três anos seguidos não é dividir || Como dividem as festas?
+fr: Marta veut passer les fêtes chez ses parents pour la troisième année de suite. Tomek veut aller chez les siens cette année. :: Marta — ses parents vivent seuls / Tomek — trois ans de suite, ce n'est pas partager || Comment partagez-vous les fêtes ?
 @whoright-0004 jealousy 2
 pl: Igor lajkuje zdjęcia byłej. Zosia uważa, że to brak szacunku. :: Igor — to tylko lajk / Zosia — liczy się to, jak to odbiera druga strona || Gdzie jest wasza granica?
 en: Rowan likes their ex's photos. Taylor thinks it's disrespectful. :: Rowan — it's just a like / Taylor — what matters is how the partner feels || Where's your line?
@@ -116,12 +116,12 @@ pt: A Natália quer planear as férias com meio ano de antecedência; o Igor uma
 fr: Natalie veut planifier les vacances six mois avant, Igor une semaine avant. :: Natalie — moins cher et plus serein / Igor — la spontanéité, c'est l'aventure || Comment concilier ?
 
 @whoright-0016 daily 1
-pl: Ola zostawia naczynia „do namoczenia” na noc, Kasia zmywa od razu. :: Ola — namaczanie to metoda / Kasia — rano nikt nie chce tego widzieć || Jak jest u was?
-en: Ola leaves dishes "to soak" overnight, Kasia washes up straight away. :: Ola — soaking is a method / Kasia — nobody wants to see that in the morning || How is it for you?
-de: Ola lässt Geschirr über Nacht „einweichen“, Kasia spült sofort. :: Ola — Einweichen ist eine Methode / Kasia — morgens will das keiner sehen || Wie ist es bei euch?
-es: Ola deja los platos «en remojo» toda la noche, Kasia friega enseguida. :: Ola — el remojo es un método / Kasia — por la mañana nadie quiere verlo || ¿Cómo es en vuestra casa?
-pt: A Ola deixa a loiça «de molho» durante a noite, a Kasia lava logo. :: Ola — o molho é um método / Kasia — de manhã ninguém quer ver aquilo || Como é aí em casa?
-fr: Ola laisse la vaisselle « tremper » toute la nuit, Kasia la fait tout de suite. :: Ola — le trempage est une méthode / Kasia — le matin personne ne veut voir ça || Et chez vous ?
+pl: Kasia co wieczór przegląda telefon w łóżku, Ola chce zasypiać bez ekranów. :: Kasia — to jej sposób na wyciszenie / Ola — światło ekranu nie daje jej spać || Jakie macie zasady w sypialni?
+en: Kasia scrolls her phone in bed every night; Ola wants to fall asleep screen-free. :: Kasia — it's how she winds down / Ola — the screen light keeps her awake || What are your bedroom rules?
+de: Kasia scrollt jeden Abend im Bett am Handy, Ola will ohne Bildschirm einschlafen. :: Kasia — so kommt sie zur Ruhe / Ola — das Licht hält sie wach || Welche Regeln habt ihr im Schlafzimmer?
+es: Kasia mira el móvil en la cama cada noche; Ola quiere dormirse sin pantallas. :: Kasia — así se relaja / Ola — la luz no la deja dormir || ¿Qué normas tenéis en el dormitorio?
+pt: A Kasia vê o telemóvel na cama todas as noites; a Ola quer adormecer sem ecrãs. :: Kasia — é assim que relaxa / Ola — a luz não a deixa dormir || Que regras têm no quarto?
+fr: Kasia regarde son téléphone au lit chaque soir ; Ola veut s'endormir sans écran. :: Kasia — c'est sa façon de décompresser / Ola — la lumière l'empêche de dormir || Quelles règles avez-vous dans la chambre ?
 
 @whoright-0017 daily 1
 pl: Marek chce psa, Tomek mówi, że najpierw kwiatek, żeby sprawdzić, czy przeżyje. :: Marek — pies to radość / Tomek — test kwiatka ma sens || A u was?

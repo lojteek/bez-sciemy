@@ -71,3 +71,8 @@ cd content && python3 tools/build.py --check
 - Systemowo: neutralne chipy (kolor znaczy tylko „zaznaczone”), przyciski bez łamania etykiet na 3 linie, spokojniejszy kicker, tint `white` dla kart z listą.
 - Ekrany: ustawienia gry, nastrój, pytanie i wyzwanie dnia, podsumowanie gry, płótno, skarbonka, zwierzak, My, parowanie, kod z e-maila, Dziś na małym ekranie.
 - Testy: tsc, lint i `npm test` 13/13 przechodzą; gra we dwoje (who, knowme, food) bez błędów konsoli. Bez testu na urządzeniu.
+
+## Wymiana najsłabszych kart (30.12.2026)
+- Wymieniłem 151 ze 152 kart z oceną ≤ 4 z audytu. Numer, kategoria i poziom zostały bez zmian, nowa treść jest w 6 językach. Zestawienie jest w `content/ZAMIANY_KART.md`.
+- Karty 18+ są teraz rzeczywiście intymne i nadal dobrowolne. Usunąłem błąd logiczny rapid-0088 („ja/ty”) i karty zakładające dzieci, ślub albo płeć.
+- Walidator treści nie zgłasza błędów, backend przechodzi 92 testy, a gra we dwoje (who, knowme) działa bez błędów.

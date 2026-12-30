@@ -124,12 +124,12 @@ pt: Quantos cafés de manhã vais fazer à tua cara-metade esta semana?
 fr: Combien de cafés du matin feras-tu à ta moitié cette semaine ?
 
 @auction-0017 daily 1
-pl: Ile minut masażu stóp oferujesz dziś wieczorem?
-en: How many minutes of foot massage will you offer tonight?
-de: Wie viele Minuten Fußmassage bietest du heute Abend?
-es: ¿Cuántos minutos de masaje de pies ofreces esta noche?
-pt: Quantos minutos de massagem nos pés ofereces esta noite?
-fr: Combien de minutes de massage des pieds offres-tu ce soir ?
+pl: Ile minut przytulania na kanapie oferujesz dziś wieczorem?
+en: How many minutes of sofa cuddles do you offer tonight?
+de: Wie viele Minuten Kuscheln auf dem Sofa bietest du heute Abend?
+es: ¿Cuántos minutos de mimos en el sofá ofreces esta noche?
+pt: Quantos minutos de mimos no sofá ofereces esta noite?
+fr: Combien de minutes de câlins sur le canapé offres-tu ce soir ?
 
 @auction-0018 daily 1
 pl: Ile wieczorów bez telefonu wytrzymasz w tym miesiącu?
@@ -140,12 +140,12 @@ pt: Quantas noites sem telemóvel aguentas este mês?
 fr: Combien de soirées sans téléphone tiendras-tu ce mois-ci ?
 
 @auction-0019 daily 1
-pl: Ile razy w tym tygodniu wyniesiesz śmieci bez przypominania?
-en: How many times this week will you take the bins out unprompted?
-de: Wie oft bringst du diese Woche ungefragt den Müll raus?
-es: ¿Cuántas veces sacarás la basura esta semana sin que te lo pidan?
-pt: Quantas vezes vais levar o lixo esta semana sem te pedirem?
-fr: Combien de fois sortiras-tu les poubelles cette semaine sans qu'on te le demande ?
+pl: Ile razy w tym tygodniu oddasz mi ostatni kęs deseru?
+en: How many times this week will you give me the last bite of dessert?
+de: Wie oft gibst du mir diese Woche den letzten Bissen vom Dessert?
+es: ¿Cuántas veces esta semana me dejas el último bocado del postre?
+pt: Quantas vezes esta semana me deixas a última dentada da sobremesa?
+fr: Combien de fois cette semaine me laisses-tu la dernière bouchée du dessert ?
 
 @auction-0020 daily 1
 pl: Ile nowych przepisów wypróbujesz w tym miesiącu?

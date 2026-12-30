@@ -268,12 +268,12 @@ pt: Alguém diz-te a verdade mesmo quando é desconfortável.
 fr: Quelqu'un te dit la vérité même quand elle dérange.
 
 @flags-0036 trust 1
-pl: Ktoś zabrania ci spotykać się z przyjaciółmi.
-en: Someone forbids you from seeing your friends.
-de: Jemand verbietet dir, Freunde zu treffen.
-es: Alguien te prohíbe ver a tus amistades.
-pt: Alguém te proíbe de ver os teus amigos.
-fr: Quelqu'un t'interdit de voir tes amis.
+pl: Ktoś odstawia pusty karton po mleku z powrotem do lodówki.
+en: Someone puts the empty milk carton back in the fridge.
+de: Jemand stellt die leere Milchpackung zurück in den Kühlschrank.
+es: Alguien devuelve el cartón de leche vacío a la nevera.
+pt: Alguém volta a pôr o pacote de leite vazio no frigorífico.
+fr: Quelqu'un remet la brique de lait vide au frigo.
 
 @flags-0037 trust 1
 pl: Ktoś przedstawia cię znajomym z dumą.
@@ -324,12 +324,12 @@ pt: Depois de uma discussão, alguém propõe conversar com um chá.
 fr: Après une dispute, quelqu'un propose d'en parler autour d'un thé.
 
 @flags-0043 conflict 1
-pl: Ktoś w złości obraża twoją rodzinę.
-en: Someone insults your family when angry.
-de: Jemand beleidigt deine Familie, wenn Wut aufkommt.
-es: Alguien insulta a tu familia cuando se enfada.
-pt: Alguém insulta a tua família quando se irrita.
-fr: Quelqu'un insulte ta famille sous le coup de la colère.
+pl: Ktoś po kłótni przynosi twoją ulubioną przekąskę zamiast przeprosić.
+en: After a fight, someone brings your favourite snack instead of apologising.
+de: Nach einem Streit bringt jemand deinen Lieblingssnack, statt sich zu entschuldigen.
+es: Tras una pelea, alguien te trae tu snack favorito en vez de pedir perdón.
+pt: Depois de uma discussão, alguém traz o teu snack preferido em vez de pedir desculpa.
+fr: Après une dispute, quelqu'un t'apporte ton en-cas préféré au lieu de s'excuser.
 
 @flags-0044 humor 1
 pl: Ktoś trzyma 14 słoików bez pokrywek „na wszelki wypadek”.
@@ -468,12 +468,12 @@ pt: Alguém vê os teus gostos nas redes sociais.
 fr: Quelqu'un épluche tes likes sur les réseaux.
 
 @flags-0061 daily 1
-pl: Ktoś zawsze zostawia ci ostatni kawałek ciasta.
-en: Someone always saves you the last slice of cake.
-de: Jemand lässt dir immer das letzte Stück Kuchen.
-es: Alguien siempre te guarda el último trozo de tarta.
-pt: Alguém guarda-te sempre a última fatia de bolo.
-fr: Quelqu'un te garde toujours la dernière part de gâteau.
+pl: Ktoś planuje urlop co do godziny i wysyła wam arkusz.
+en: Someone plans the holiday down to the hour and sends you a spreadsheet.
+de: Jemand plant den Urlaub stundengenau und schickt euch eine Tabelle.
+es: Alguien planifica las vacaciones hora a hora y os manda una hoja de cálculo.
+pt: Alguém planeia as férias hora a hora e envia-vos uma folha de cálculo.
+fr: Quelqu'un planifie les vacances à l'heure près et vous envoie un tableur.
 
 @flags-0062 daily 1
 pl: Ktoś odpisuje „k” na długą wiadomość.

@@ -26,6 +26,10 @@ Ustalenia poniżej opisują stan z dnia audytu i zostają bez zmian. Co naprawio
 Przy okazji znalezione i naprawione: przywracanie zakupów gubiło kolejne paragony po pierwszym błędnym (rollback unieważniał
 użytkownika); szybkie wielokrotne „Kup” tworzyło dwa zakupy (blokada synchroniczna w `premium.tsx`, sprawdzone w przeglądarce).
 
+## Status wymiany kart (2026-12-30, po audycie)
+
+Wymieniłem treść 151 ze 152 kart z oceną ≤ 4. Karty zachowały numer, kategorię i poziom, a zmiana objęła wszystkie 6 języków. food-0028 zostaje, bo duplikat rozwiązuje wymiana food-0045. Szczegóły i zestawienie „było → jest” są w `content/ZAMIANY_KART.md`. Oceny i tabela w załączniku A opisują stan sprzed wymiany.
+
 ## 0. Werdykt w jednym akapicie
 
 **Gra nie nadaje się jeszcze do publikacji w sklepach.** Rdzeń (Kto z nas?, Znasz mnie?, Bez ściemy, swipe'y, Love Touch) działa i jest przemyślany. Tajność odpowiedzi jest dobrze pilnowana, testy przechodzą, a styl graficzny ma własny charakter. Premierę blokują jednak trzy rzeczy: (1) **w buildzie produkcyjnym nie da się zalogować** (brak wysyłki kodu e-mail, a Apple/Google bez kluczy są ukryte), (2) **zakupy w sklepach nie są zaimplementowane**, (3) **limit darmowych rund da się obejść na cztery sposoby**. Do tego **tryb 18+ jest tylko z nazwy odważniejszy**. Ma 110 kart, z których spora część to zwykła czułość, a tryb Prawda/wyzwanie 18+ ma tylko 32 karty. Treść jest poprawna, ale przeciętna: średnia ocena kart to **6,36/10**, a w 533 kartach wykryto duplikat lub bliźniaka znaczeniowego.

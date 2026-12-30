@@ -1,11 +1,11 @@
 # Prawda 18+ — tylko po osobnej zgodzie obu dorosłych; zawsze można pominąć bez tłumaczenia.
 @truth18-0001 intimacy 2
-pl: Kiedy ostatnio w ciągu dnia pojawiła się u ciebie taka myśl o mnie?
-en: When did you last think of me that way during the day?
-de: Wann hast du zuletzt tagsüber auf diese Weise an mich gedacht?
-es: ¿Cuándo pensaste en mí de esa manera por última vez durante el día?
-pt: Quando pensaste em mim dessa forma pela última vez durante o dia?
-fr: Quand as-tu pensé à moi de cette façon pour la dernière fois en pleine journée ?
+pl: Kiedy ostatnio w ciągu dnia myśl o seksie ze mną wybiła cię z rytmu?
+en: When did thinking about sex with me last throw you off during the day?
+de: Wann hat dich tagsüber zuletzt der Gedanke an Sex mit mir aus dem Konzept gebracht?
+es: ¿Cuándo te sacó de tu rutina por última vez pensar en sexo conmigo?
+pt: Quando foi a última vez que pensar em sexo comigo te tirou do ritmo durante o dia?
+fr: Quand l'idée de faire l'amour avec moi t'a-t-elle fait perdre le fil de ta journée ?
 
 @truth18-0002 intimacy 2
 pl: Jaki mój ubiór najbardziej na ciebie działa?
@@ -32,12 +32,12 @@ pt: O que te dá confiança comigo na cama?
 fr: Qu'est-ce qui te donne confiance avec moi dans l'intimité ?
 
 @truth18-0005 intimacy 2
-pl: Jakie miejsce w domu jest twoim zdaniem niedocenione?
-en: Which spot at home do you think is underrated for intimacy?
-de: Welcher Ort zu Hause wird für Zweisamkeit unterschätzt?
-es: ¿Qué rincón de casa está infravalorado para la intimidad?
-pt: Que canto da casa é subestimado para a intimidade?
-fr: Quel endroit de la maison est sous-estimé pour l'intimité ?
+pl: W jakim miejscu w domu chcesz się ze mną kochać, a jeszcze się nie zdarzyło?
+en: Where at home do you want to make love with me that hasn't happened yet?
+de: An welchem Ort zu Hause willst du mit mir schlafen, wo es noch nie passiert ist?
+es: ¿En qué lugar de casa quieres hacer el amor conmigo donde aún no ha pasado?
+pt: Em que sítio da casa queres fazer amor comigo onde ainda não aconteceu?
+fr: Dans quel endroit de la maison veux-tu faire l'amour avec moi, là où ce n'est encore jamais arrivé ?
 
 @truth18-0006 intimacy 2
 pl: Jaka pora dnia jest dla ciebie najlepsza na bliskość?
@@ -48,20 +48,20 @@ pt: Que altura do dia é melhor para ti para a intimidade?
 fr: Quel moment de la journée préfères-tu pour la proximité ?
 
 @truth18-0007 intimacy 2
-pl: Co mam robić częściej?
-en: What would you like me to do more often?
-de: Was sollte ich öfter tun?
-es: ¿Qué te gustaría que hiciera más a menudo?
-pt: O que gostavas que eu fizesse mais vezes?
-fr: Qu'aimerais-tu que je fasse plus souvent ?
+pl: Co mam robić częściej w łóżku?
+en: What should I do more often in bed?
+de: Was soll ich im Bett öfter machen?
+es: ¿Qué debería hacer más a menudo en la cama?
+pt: O que devia fazer mais vezes na cama?
+fr: Qu'est-ce que je devrais faire plus souvent au lit ?
 
 @truth18-0008 intimacy 2
-pl: Jaki mój dotyk najbardziej cię uspokaja?
-en: Which touch of mine calms you most?
-de: Welche Berührung von mir beruhigt dich am meisten?
-es: ¿Qué caricia mía te calma más?
-pt: Que toque meu te acalma mais?
-fr: Quel geste tendre de ma part t'apaise le plus ?
+pl: Jaki mój dotyk najszybciej cię rozpala?
+en: Which touch of mine turns you on fastest?
+de: Welche Berührung von mir macht dich am schnellsten an?
+es: ¿Qué caricia mía te enciende más rápido?
+pt: Que toque meu te acende mais depressa?
+fr: Quelle caresse de ma part t'excite le plus vite ?
 
 @truth18-0009 intimacy 2
 pl: Jakie słowa chcesz częściej słyszeć w intymnych chwilach?
@@ -72,12 +72,12 @@ pt: Que palavras gostavas de ouvir mais nos momentos íntimos?
 fr: Quels mots aimerais-tu entendre plus souvent dans les moments intimes ?
 
 @truth18-0010 intimacy 2
-pl: Jaki zapach kojarzy ci się z naszą bliskością?
-en: Which scent do you associate with our closeness?
-de: Welchen Duft verbindest du mit unserer Nähe?
-es: ¿Qué olor asocias a nuestra intimidad?
-pt: Que cheiro associas à nossa intimidade?
-fr: Quelle odeur associes-tu à notre intimité ?
+pl: Jaką fantazję chcesz mi zdradzić tylko szeptem?
+en: Which fantasy would you only tell me in a whisper?
+de: Welche Fantasie würdest du mir nur flüsternd verraten?
+es: ¿Qué fantasía me contarías solo en un susurro?
+pt: Que fantasia me contarias só em sussurro?
+fr: Quel fantasme me confierais-tu seulement à voix basse ?
 
 @truth18-0011 intimacy 2
 pl: Co najbardziej cię kręci w moim charakterze?

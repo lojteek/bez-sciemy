@@ -58,12 +58,12 @@ pt: Ordena os pequenos-almoços ideais :: Ovos mexidos / Papas de aveia / Panque
 fr: Classe les petits-déjeuners idéaux :: Œufs brouillés / Porridge / Pancakes / Tartines / Yaourt aux fruits
 
 @ranking-0009 daily 1
-pl: Uszereguj pory roku :: Wiosna / Lato / Jesień / Zima
-en: Rank the seasons :: Spring / Summer / Autumn / Winter
-de: Ordne die Jahreszeiten :: Frühling / Sommer / Herbst / Winter
-es: Ordena las estaciones :: Primavera / Verano / Otoño / Invierno
-pt: Ordena as estações :: Primavera / Verão / Outono / Inverno
-fr: Classe les saisons :: Printemps / Été / Automne / Hiver
+pl: Uszereguj idealne wakacje :: Plaża / Góry / Miasto / Kemping
+en: Rank the perfect holiday :: Beach / Mountains / City / Camping
+de: Ordne den perfekten Urlaub :: Strand / Berge / Stadt / Camping
+es: Ordena las vacaciones ideales :: Playa / Montaña / Ciudad / Camping
+pt: Ordena as férias ideais :: Praia / Montanha / Cidade / Campismo
+fr: Classe les vacances idéales :: Plage / Montagne / Ville / Camping
 
 @ranking-0010 daily 1
 pl: Uszereguj sposoby na leniwą niedzielę :: Serial / Spacer / Gotowanie / Drzemka / Gry
@@ -146,12 +146,12 @@ pt: Ordena gestos de carinho :: Beijo na testa / Dar as mãos / Abraço por trá
 fr: Classe les gestes tendres :: Bisou sur le front / Se tenir la main / Câlin par derrière / Caresser les cheveux / Massage
 
 @ranking-0020 intimacy 2
-pl: Uszereguj języki miłości :: Słowa / Czas / Dotyk / Pomoc / Prezenty
-en: Rank love languages :: Words / Time / Touch / Help / Gifts
-de: Ordne Liebessprachen :: Worte / Zeit / Berührung / Hilfe / Geschenke
-es: Ordena lenguajes del amor :: Palabras / Tiempo / Contacto / Ayuda / Regalos
-pt: Ordena linguagens do amor :: Palavras / Tempo / Toque / Ajuda / Presentes
-fr: Classe les langages de l'amour :: Mots / Temps / Toucher / Aide / Cadeaux
+pl: Uszereguj, co najbardziej poprawia ci humor :: Jedzenie / Sen / Ruch / Rozmowa / Muzyka
+en: Rank what lifts your mood most :: Food / Sleep / Exercise / A talk / Music
+de: Ordne, was deine Laune am meisten hebt :: Essen / Schlaf / Bewegung / Gespräch / Musik
+es: Ordena lo que más te sube el ánimo :: Comida / Dormir / Moverse / Hablar / Música
+pt: Ordena o que mais te melhora o humor :: Comida / Dormir / Mexer-se / Conversar / Música
+fr: Classe ce qui te remonte le plus le moral :: Manger / Dormir / Bouger / Parler / La musique
 
 @ranking-0021 humor 1
 pl: Uszereguj najgorsze miejsca na randkę :: Poczekalnia u dentysty / Pralnia / Parking / Kolejka w urzędzie / Winda

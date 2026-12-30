@@ -90,12 +90,12 @@ pt: Qual é a tua combinação de comida mais estranha?
 fr: Quel est ton mélange alimentaire le plus bizarre ?
 
 @truth-0013 humor 1
-pl: Kiedy ostatnio słuchanie było tylko na niby i dlaczego?
-en: When did you last pretend to listen, and why?
-de: Wann hast du zuletzt nur so getan, als würdest du zuhören, und warum?
-es: ¿Cuándo fingiste escuchar por última vez y por qué?
-pt: Quando fingiste ouvir pela última vez, e porquê?
-fr: Quand as-tu fait semblant d'écouter pour la dernière fois, et pourquoi ?
+pl: Przy jakim temacie tylko udajesz, że słuchasz?
+en: Which topic do you only pretend to listen to?
+de: Bei welchem Thema tust du nur so, als würdest du zuhören?
+es: ¿Con qué tema solo finges escuchar?
+pt: Em que assunto só finges que estás a ouvir?
+fr: Sur quel sujet fais-tu seulement semblant d'écouter ?
 
 @truth-0014 humor 1
 pl: Jaka jest twoja najbardziej bezużyteczna umiejętność?
@@ -122,20 +122,20 @@ pt: Qual é a coisa mais tonta em que já acreditaste?
 fr: Quelle est la chose la plus bête que tu as crue ?
 
 @truth-0017 deep 2
-pl: Czego mnie nauczyło bycie z tobą, choć o tym nie wiesz?
-en: What have I learned from you without you knowing?
-de: Was habe ich von dir gelernt, ohne dass du es weißt?
-es: ¿Qué he aprendido de ti sin que lo sepas?
-pt: O que aprendi contigo sem saberes?
-fr: Qu'ai-je appris de toi sans que tu le saches ?
+pl: Czego nauczyło cię bycie ze mną?
+en: What has being with me taught you?
+de: Was hat dich die Zeit mit mir gelehrt?
+es: ¿Qué te ha enseñado estar conmigo?
+pt: O que te ensinou estar comigo?
+fr: Qu'est-ce qu'être avec moi t'a appris ?
 
 @truth-0018 deep 2
-pl: Kiedy ostatnio poczucie docenienia było naprawdę mocne?
-en: When did you last feel truly appreciated?
-de: Wann hast du dich zuletzt wirklich wertgeschätzt gefühlt?
-es: ¿Cuándo sentiste por última vez un aprecio de verdad?
-pt: Quando sentiste da última vez um reconhecimento verdadeiro?
-fr: Quand as-tu ressenti pour la dernière fois une vraie reconnaissance ?
+pl: Kiedy ostatnio ktoś naprawdę cię docenił?
+en: When did someone last really appreciate you?
+de: Wann hat dich zuletzt jemand wirklich wertgeschätzt?
+es: ¿Cuándo te valoró alguien de verdad por última vez?
+pt: Quando foi a última vez que alguém te valorizou a sério?
+fr: À quand remonte la dernière fois où quelqu'un t'a vraiment montré sa reconnaissance ?
 
 @truth-0019 deep 2
 pl: Jaka decyzja z przeszłości najbardziej cię ukształtowała?
@@ -162,20 +162,20 @@ pt: Com o que sonhas mas tens medo de dizer em voz alta?
 fr: De quoi rêves-tu sans oser le dire à voix haute ?
 
 @truth-0022 deep 2
-pl: Czego nowego ostatnio o sobie wiesz?
-en: What have you recently learned about yourself?
-de: Was hast du kürzlich über dich selbst gelernt?
-es: ¿Qué has descubierto de ti hace poco?
-pt: O que descobriste sobre ti recentemente?
-fr: Qu'as-tu appris sur toi récemment ?
+pl: Co ostatnio odkrywasz w sobie?
+en: What are you discovering about yourself lately?
+de: Was entdeckst du in letzter Zeit an dir?
+es: ¿Qué estás descubriendo de ti últimamente?
+pt: O que tens descoberto sobre ti ultimamente?
+fr: Qu'est-ce que tu découvres sur toi en ce moment ?
 
 @truth-0023 deep 2
-pl: Kiedy ostatnio była w tobie prawdziwa duma?
-en: When did you last feel truly proud?
-de: Wann warst du zuletzt richtig stolz?
-es: ¿Cuándo sentiste orgullo de verdad por última vez?
-pt: Quando sentiste orgulho a sério pela última vez?
-fr: Quand as-tu ressenti une vraie fierté pour la dernière fois ?
+pl: Co ostatnio napawa cię dumą?
+en: What has made you proud lately?
+de: Was macht dich in letzter Zeit stolz?
+es: ¿Qué te enorgullece últimamente?
+pt: O que te tem dado orgulho ultimamente?
+fr: De quoi tires-tu de la fierté ces temps-ci ?
 
 @truth-0024 deep 2
 pl: Co sprawia, że czujesz się przy mnie bezpiecznie?
@@ -298,12 +298,12 @@ pt: O que da tua casa de família gostavas de repetir na nossa?
 fr: Qu'est-ce de ta famille aimerais-tu reproduire chez nous ?
 
 @truth-0039 family 2
-pl: A czego zdecydowanie nie chcesz powtarzać?
-en: And what would you definitely not repeat?
-de: Und was willst du auf keinen Fall wiederholen?
-es: ¿Y qué no quieres repetir de ninguna manera?
-pt: E o que não queres repetir de forma nenhuma?
-fr: Et que ne veux-tu surtout pas reproduire ?
+pl: Czego z domu rodzinnego nie chcesz powtarzać u nas?
+en: What from the home you grew up in don't you want to repeat in ours?
+de: Was aus deinem Elternhaus willst du bei uns nicht wiederholen?
+es: ¿Qué de la casa en la que creciste no quieres repetir en la nuestra?
+pt: O que da casa onde cresceste não queres repetir na nossa?
+fr: Qu'est-ce que tu ne veux pas reproduire chez nous de ta famille ?
 
 @truth-0040 family 2
 pl: Kto z rodziny najbardziej cię ukształtował?
@@ -410,12 +410,12 @@ pt: Em que música ouves sempre mal a letra?
 fr: De quelle chanson entends-tu toujours mal les paroles ?
 
 @truth-0053 intimacy 2
-pl: Jaki drobny gest daje ci poczucie, że jest miłość?
-en: Which small gesture makes you feel loved?
-de: Welche kleine Geste lässt dich geliebt fühlen?
-es: ¿Qué pequeño gesto te hace sentir amor?
-pt: Que pequeno gesto te faz sentir amor?
-fr: Quel petit geste te fait sentir de l'amour ?
+pl: Jaki drobny gest mówi ci najwięcej o miłości?
+en: Which small gesture tells you the most about love?
+de: Welche kleine Geste sagt dir am meisten über Liebe?
+es: ¿Qué pequeño gesto te dice más sobre el amor?
+pt: Que pequeno gesto te diz mais sobre o amor?
+fr: Quel petit geste t'en dit le plus sur l'amour ?
 
 @truth-0054 intimacy 2
 pl: Który komplement ode mnie został ci w pamięci?
@@ -474,12 +474,12 @@ pt: De que mensagem minha do início te lembras?
 fr: De quel message du début te souviens-tu ?
 
 @truth-0061 dreams 1
-pl: Jakie marzenie czeka u ciebie na później?
-en: Which dream have you put on hold?
-de: Welchen Traum hast du auf später verschoben?
-es: ¿Qué sueño has dejado para más adelante?
-pt: Que sonho deixaste para mais tarde?
-fr: Quel rêve as-tu mis de côté pour plus tard ?
+pl: Co chcesz zacząć, zanim skończy się ten rok?
+en: What do you want to start before this year is over?
+de: Was willst du anfangen, bevor dieses Jahr vorbei ist?
+es: ¿Qué quieres empezar antes de que acabe este año?
+pt: O que queres começar antes de este ano acabar?
+fr: Qu'est-ce que tu veux commencer avant la fin de l'année ?
 
 @truth-0062 dreams 1
 pl: Rok przerwy od wszystkiego — jak by wyglądał?

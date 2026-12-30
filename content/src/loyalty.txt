@@ -60,12 +60,12 @@ pt: Numa viagem de trabalho ficas no mesmo hotel que alguém do teu passado amor
 fr: En déplacement pro, tu loges dans le même hôtel qu'une ancienne relation. :: Je le dis tout de suite / Je le dis au retour / Je ne dis rien, il ne se passe rien || Qu'attendez-vous ?
 
 @loyalty-0009 trust 2
-pl: Ktoś z twojej przeszłości pisze „tęsknię” w środku nocy. :: Mówię od razu / Odpisuję grzecznie i mówię rano / Blokuję bez słowa || Czego się po sobie spodziewacie?
-en: Someone from your past texts "I miss you" in the middle of the night. :: Tell straight away / Reply politely and tell in the morning / Block without a word || What do you expect of each other?
-de: Jemand aus deiner Vergangenheit schreibt mitten in der Nacht „Ich vermisse dich“. :: Sofort erzählen / Höflich antworten und morgens erzählen / Wortlos blockieren || Was erwartet ihr voneinander?
-es: Alguien de tu pasado te escribe «te echo de menos» de madrugada. :: Lo cuento enseguida / Respondo con educación y lo cuento por la mañana / Bloqueo sin decir nada || ¿Qué esperáis el uno del otro?
-pt: Alguém do teu passado escreve «tenho saudades» a meio da noite. :: Conto logo / Respondo com educação e conto de manhã / Bloqueio sem dizer nada || O que esperam um do outro?
-fr: Quelqu'un de ton passé t'écrit « tu me manques » en pleine nuit. :: Je le dis tout de suite / Je réponds poliment et le dis au matin / Je bloque sans un mot || Qu'attendez-vous l'un de l'autre ?
+pl: Na imprezie ktoś z twoich przyjaciół źle mówi o drugiej połówce, gdy jej nie ma. :: Reaguję od razu / Mówię o tym później na osobności / Nie reaguję || Czego oczekujecie od siebie w takiej chwili?
+en: At a party, one of your friends badmouths your other half while they're away. :: I react right away / I bring it up later in private / I don't react || What do you expect from each other in that moment?
+de: Auf einer Party lästert jemand aus deinem Freundeskreis über deine bessere Hälfte, während sie nicht da ist. :: Ich reagiere sofort / Ich spreche es später unter vier Augen an / Ich reagiere nicht || Was erwartet ihr in so einem Moment voneinander?
+es: En una fiesta, alguien de tu grupo habla mal de tu pareja cuando no está. :: Reacciono enseguida / Lo hablo luego en privado / No reacciono || ¿Qué os pedís en un momento así?
+pt: Numa festa, alguém do teu grupo fala mal do teu par quando não está. :: Reajo logo / Falo disso depois em privado / Não reajo || O que esperam nesse momento?
+fr: À une soirée, une personne de ton entourage dit du mal de ta moitié en son absence. :: Je réagis tout de suite / J'en parle plus tard en privé / Je ne réagis pas || Qu'attendez-vous à ce moment-là ?
 
 @loyalty-0010 trust 2
 pl: Na imprezie ktoś nieznajomy mocno z tobą flirtuje. :: Ucinam od razu / Rozmawiam, ale stawiam granicę / Szukam drugiej połówki || Gdzie jest dla was granica?
@@ -124,12 +124,12 @@ pt: Propõem-te um projeto com alguém com quem tiveste algo. :: Aceito e conto 
 fr: On te propose un projet avec une ancienne relation. :: J'accepte et je le dis / Je refuse / Je demande d'abord à ma moitié || Comment en parler ?
 
 @loyalty-0017 trust 2
-pl: Ktoś z przeszłości pisze „tęsknię za naszymi rozmowami”. :: Odpisuję neutralnie / Pokazuję drugiej połówce / Nie odpisuję || Co byłoby dla was w porządku?
-en: Someone from your past texts "I miss our talks". :: I reply neutrally / I show my other half / I don't reply || What would be okay for you?
-de: Jemand von früher schreibt: „Ich vermisse unsere Gespräche“. :: Ich antworte neutral / Ich zeige es meinem Schatz / Ich antworte nicht || Was wäre für euch okay?
-es: Alguien del pasado te escribe «echo de menos nuestras charlas». :: Respondo neutral / Se lo enseño a mi pareja / No respondo || ¿Qué os parecería bien?
-pt: Alguém do passado escreve «tenho saudades das nossas conversas». :: Respondo de forma neutra / Mostro à minha cara-metade / Não respondo || O que seria aceitável para vocês?
-fr: Quelqu'un de ton passé t'écrit « nos discussions me manquent ». :: Je réponds de façon neutre / Je montre à ma moitié / Je ne réponds pas || Qu'est-ce qui serait ok pour vous ?
+pl: Ktoś z twojej przeszłości uczuciowej prosi o pomoc w przeprowadzce. :: Pomagam / Pomagam, jeśli druga połówka jedzie ze mną / Odmawiam || Co byłoby dla was w porządku?
+en: Someone from your romantic past asks for help moving house. :: I help / I help if my other half comes too / I say no || What would feel okay to you?
+de: Jemand aus deiner Liebesvergangenheit bittet dich um Hilfe beim Umzug. :: Ich helfe / Ich helfe, wenn meine bessere Hälfte mitkommt / Ich sage ab || Was wäre für euch in Ordnung?
+es: Alguien de tu pasado sentimental te pide ayuda con una mudanza. :: Ayudo / Ayudo si viene mi pareja / Digo que no || ¿Qué os parecería bien?
+pt: Alguém do teu passado amoroso pede-te ajuda numa mudança. :: Ajudo / Ajudo se o meu par for comigo / Recuso || O que seria aceitável para vocês?
+fr: Une personne de ton passé sentimental te demande de l'aider à déménager. :: J'aide / J'aide si ma moitié vient aussi / Je refuse || Qu'est-ce qui vous semblerait acceptable ?
 
 @loyalty-0018 trust 2
 pl: Znajomi planują wyjazd bez par. :: Jadę / Pytam drugą połówkę / Odmawiam || Jakie macie zasady?
@@ -140,9 +140,9 @@ pt: Os amigos planeiam uma viagem sem os pares. :: Vou / Falo com a minha cara-m
 fr: Tes amis prévoient un voyage sans les couples. :: J'y vais / J'en parle à ma moitié / Je refuse || Quelles sont vos règles ?
 
 @loyalty-0019 trust 2
-pl: Ktoś na imprezie wyraźnie z tobą flirtuje. :: Ucinam od razu / Mówię, że mam drugą połówkę / Rozmawiam dalej, bez flirtu || Gdzie jest wasza granica?
-en: Someone at a party is clearly flirting with you. :: I cut it off / I mention my other half / I keep chatting, no flirting || Where's your line?
-de: Jemand flirtet auf einer Party deutlich mit dir. :: Ich beende es sofort / Ich erwähne meinen Schatz / Ich rede weiter, ohne Flirt || Wo ist eure Grenze?
-es: Alguien en una fiesta está claramente ligando contigo. :: Lo corto ya / Digo que tengo pareja / Sigo hablando, sin ligar || ¿Dónde está vuestro límite?
-pt: Alguém numa festa está claramente a fazer-te olhinhos. :: Corto logo / Digo que tenho cara-metade / Continuo a conversar, sem flirt || Onde está o vosso limite?
-fr: Quelqu'un te drague clairement à une soirée. :: Je coupe court / Je parle de ma moitié / Je discute, sans flirter || Où est votre limite ?
+pl: Ktoś z pracy co tydzień zaprasza cię na lunch tylko we dwoje. :: Chodzę, to nic takiego / Chodzę, ale mówię o tym w domu / Proponuję, żeby dołączyli inni || Co jest dla was w porządku?
+en: Someone from work invites you to lunch, just the two of you, every week. :: I go, it's nothing / I go but mention it at home / I suggest others join || What feels okay to you?
+de: Jemand von der Arbeit lädt dich jede Woche zum Mittagessen zu zweit ein. :: Ich gehe, ist doch nichts / Ich gehe, erzähle es aber zu Hause / Ich schlage vor, dass andere mitkommen || Was ist für euch in Ordnung?
+es: Alguien del trabajo te invita cada semana a comer a solas. :: Voy, no pasa nada / Voy, pero lo cuento en casa / Propongo que se apunten más || ¿Qué os parece bien?
+pt: Alguém do trabalho convida-te todas as semanas para almoçar a dois. :: Vou, não é nada / Vou, mas conto em casa / Proponho que venham outros || O que é aceitável para vocês?
+fr: Quelqu'un du travail t'invite chaque semaine à déjeuner en tête-à-tête. :: J'y vais, ce n'est rien / J'y vais, mais j'en parle à la maison / Je propose que d'autres viennent || Qu'est-ce qui vous semble acceptable ?

@@ -43,12 +43,12 @@ pt: Que sinal significa para ti «mais devagar» ou «pára»? || Combinem uma p
 fr: Quel signal veut dire « doucement » ou « stop » pour toi ? || Mettez-vous d'accord sur un mot qui marche toujours.
 
 @afterdark-0007 intimacy 2
-pl: Co sprawia, że wieczór we dwoje jest dla ciebie wyjątkowy?
-en: What makes an evening for two special to you?
-de: Was macht einen Abend zu zweit für dich besonders?
-es: ¿Qué hace especial una noche a dos para ti?
-pt: O que torna especial uma noite a dois para ti?
-fr: Qu'est-ce qui rend une soirée à deux spéciale pour toi ?
+pl: Co sprawia, że wieczór we dwoje kończy się w sypialni?
+en: What makes an evening together end up in the bedroom?
+de: Was führt dazu, dass ein gemeinsamer Abend im Schlafzimmer endet?
+es: ¿Qué hace que una noche a solas termine en el dormitorio?
+pt: O que faz uma noite a dois acabar no quarto?
+fr: Qu'est-ce qui fait qu'une soirée à deux finit dans la chambre ?
 
 @afterdark-0008 intimacy 2
 pl: Jakie uwodzenie najbardziej na ciebie działa?
@@ -123,12 +123,12 @@ pt: Onde fora de casa gostavas de passar uma noite romântica?
 fr: Où, hors de la maison, aimerais-tu passer une nuit romantique à deux ?
 
 @afterdark-0017 intimacy 2
-pl: Jaka muzyka najlepiej buduje nastrój?
-en: Which music sets the mood best?
-de: Welche Musik schafft am besten Stimmung?
-es: ¿Qué música crea mejor ambiente?
-pt: Que música cria melhor o ambiente?
-fr: Quelle musique crée le mieux l'ambiance ?
+pl: Która część mojego ciała najbardziej cię kusi?
+en: Which part of my body tempts you the most?
+de: Welcher Teil meines Körpers reizt dich am meisten?
+es: ¿Qué parte de mi cuerpo te tienta más?
+pt: Que parte do meu corpo te tenta mais?
+fr: Quelle partie de mon corps te tente le plus ?
 
 @afterdark-0018 intimacy 2
 pl: Co znaczy dla ciebie „czuć się bezpiecznie” w intymności?
@@ -171,20 +171,20 @@ pt: O que gostas de fazer logo a seguir?
 fr: Qu'aimes-tu faire juste après ?
 
 @afterdark-0023 intimacy 2
-pl: Kiedy ostatnio coś cię między nami zaskoczyło pozytywnie?
-en: When did something between us last surprise you in a good way?
-de: Wann hat dich zwischen uns zuletzt etwas positiv überrascht?
-es: ¿Cuándo te sorprendió algo nuestro para bien?
-pt: Quando é que algo entre nós te surpreendeu pela positiva?
-fr: Quand avons-nous vécu une belle surprise entre nous ?
+pl: Co ostatnio zaskoczyło cię w łóżku — pozytywnie?
+en: What surprised you in bed lately — in a good way?
+de: Was hat dich im Bett zuletzt positiv überrascht?
+es: ¿Qué te sorprendió para bien en la cama últimamente?
+pt: O que te surpreendeu pela positiva na cama ultimamente?
+fr: Quelle surprise au lit t'a plu dernièrement ?
 
 @afterdark-0024 intimacy 2
-pl: Jak wyglądałby nasz leniwy poranek idealny?
-en: What would our perfect lazy morning look like?
-de: Wie sähe unser perfekter fauler Morgen aus?
-es: ¿Cómo sería nuestra mañana perezosa perfecta?
-pt: Como seria a nossa manhã preguiçosa perfeita?
-fr: À quoi ressemblerait notre matinée paresseuse idéale ?
+pl: Jak wyglądałby nasz idealny poranek, w którym nie wychodzimy z łóżka?
+en: What would our perfect morning look like if we never left the bed?
+de: Wie sähe unser perfekter Morgen aus, an dem wir das Bett nicht verlassen?
+es: ¿Cómo sería nuestra mañana perfecta sin salir de la cama?
+pt: Como seria a nossa manhã perfeita sem sair da cama?
+fr: À quoi ressemblerait notre matinée parfaite sans quitter le lit ?
 
 @afterdark-0025 intimacy 2
 pl: Jakie słowo ode mnie najbardziej cię rozgrzewa?

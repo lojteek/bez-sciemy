@@ -152,12 +152,12 @@ pt: Têm um dia sem obrigações nem limite de dinheiro. O que fazes? :: Durmo a
 fr: Vous avez une journée sans obligations ni limite de budget. Que fais-tu ? :: Je dors jusqu'à midi / On va au bord de l'eau / On cuisine un grand repas / On ne prévoit rien || Quand le faire ?
 
 @whatwould-0021 conflict 2
-pl: Druga połówka zapomina o ważnej dla ciebie dacie. Co robisz? :: Mówię wprost, że mi przykro / Udaję, że nic się nie stało / Przypominam z humorem / Czekam, aż przypomni sobie bez mnie || Co by wam pomogło?
-en: Your other half forgets a date that matters to you. What do you do? :: Say plainly I'm hurt / Pretend nothing happened / Remind with humour / Wait for them to remember || What would help you?
-de: Dein Schatz vergisst ein Datum, das dir wichtig ist. Was tust du? :: Offen sagen, dass es wehtut / So tun, als wäre nichts / Mit Humor erinnern / Warten, bis es auffällt || Was würde euch helfen?
-es: Tu pareja olvida una fecha importante para ti. ¿Qué haces? :: Digo claramente que me duele / Hago como si nada / Lo recuerdo con humor / Espero a que lo recuerde || ¿Qué os ayudaría?
-pt: A tua cara-metade esquece uma data importante para ti. O que fazes? :: Digo claramente que me magoou / Finjo que nada aconteceu / Lembro com humor / Espero que se recorde || O que vos ajudaria?
-fr: Ta moitié oublie une date importante pour toi. Que fais-tu ? :: Je dis franchement que ça me blesse / Je fais comme si de rien n'était / Je le rappelle avec humour / J'attends que ça lui revienne || Qu'est-ce qui vous aiderait ?
+pl: Druga połówka dostaje awans, który oznacza mniej wspólnego czasu. Co robisz? :: Cieszę się i szukamy rozwiązań / Mówię, że się boję / Proszę o czas do namysłu || Jak dbacie o wspólny czas, gdy jest go mało?
+en: Your other half gets a promotion that means less time together. What do you do? :: I'm glad and we look for solutions / I say I'm worried / I ask for time to think || How do you protect time together when it's scarce?
+de: Deine bessere Hälfte wird befördert, was weniger gemeinsame Zeit bedeutet. Was tust du? :: Ich freue mich und wir suchen Lösungen / Ich sage, dass ich Angst habe / Ich bitte um Bedenkzeit || Wie schützt ihr gemeinsame Zeit, wenn sie knapp ist?
+es: Tu pareja consigue un ascenso que significa menos tiempo en común. ¿Qué haces? :: Me alegro y buscamos soluciones / Digo que me da miedo / Pido tiempo para pensarlo || ¿Cómo cuidáis el tiempo en común cuando escasea?
+pt: O teu par recebe uma promoção que significa menos tempo a dois. O que fazes? :: Fico feliz e procuramos soluções / Digo que tenho receio / Peço tempo para pensar || Como protegem o tempo a dois quando é pouco?
+fr: Ta moitié obtient une promotion qui signifie moins de temps à deux. Que fais-tu ? :: Je m'en réjouis et on cherche des solutions / Je dis que j'ai peur / Je demande le temps de réfléchir || Comment protégez-vous votre temps à deux quand il manque ?
 
 @whatwould-0022 conflict 2
 pl: W środku kłótni dzwoni ktoś z rodziny. Co robisz? :: Odbieram i wracam do rozmowy / Nie odbieram / Proponuję przerwę na spokojnie || Jak przerwy wpływają na wasze kłótnie?
@@ -176,12 +176,12 @@ pt: Não se entendem sobre onde passar as festas. O que fazes? :: Tiramos à sor
 fr: Vous n'êtes pas d'accord sur où passer les fêtes. Que fais-tu ? :: On tire au sort / On alterne chaque année / On fait nos propres fêtes / On partage les jours || Comment décidez-vous ces choses-là ?
 
 @whatwould-0024 future 1
-pl: Dostajesz ofertę pracy marzeń w innym kraju. Co robisz? :: Rozmawiamy przed decyzją / Jadę na próbę / Odmawiam / Proponuję pracę zdalną || Co jest dla was nienegocjowalne?
-en: You get a dream job offer abroad. What do you do? :: We talk before deciding / Go for a trial / Decline / Ask to work remotely || What's non-negotiable for you?
-de: Du bekommst ein Traumjobangebot im Ausland. Was tust du? :: Vor der Entscheidung reden / Auf Probe gehen / Ablehnen / Remote vorschlagen || Was ist für euch nicht verhandelbar?
-es: Te ofrecen el trabajo de tus sueños en otro país. ¿Qué haces? :: Lo hablamos antes / Voy de prueba / Lo rechazo / Propongo teletrabajo || ¿Qué no es negociable?
-pt: Recebes uma oferta de emprego de sonho noutro país. O que fazes? :: Falamos antes de decidir / Vou à experiência / Recuso / Proponho teletrabalho || O que não é negociável?
-fr: On te propose le job de tes rêves à l'étranger. Que fais-tu ? :: On en parle avant / J'y vais à l'essai / Je refuse / Je propose le télétravail || Qu'est-ce qui n'est pas négociable ?
+pl: Znajomi zapraszają was na dwa tygodnie wspólnych wakacji. Co robisz? :: Jadę z radością / Proponuję tydzień / Wolę wyjazd we dwoje || Ile czasu ze znajomymi to dla was dużo?
+en: Friends invite you both on a two-week holiday with them. What do you do? :: I'm in / I suggest one week / I'd rather go just us two || How much time with friends is a lot for you?
+de: Freunde laden euch zu zwei Wochen gemeinsamem Urlaub ein. Was tust du? :: Ich bin dabei / Ich schlage eine Woche vor / Lieber zu zweit || Wie viel Zeit mit Freunden ist für euch viel?
+es: Unas amistades os invitan a pasar dos semanas de vacaciones en grupo. ¿Qué haces? :: Me apunto / Propongo una semana / Prefiero un viaje a solas || ¿Cuánto tiempo con amistades os parece mucho?
+pt: Amigos convidam-vos para duas semanas de férias em grupo. O que fazes? :: Alinho / Proponho uma semana / Prefiro ir a dois || Quanto tempo com amigos é muito para vocês?
+fr: Des amis vous invitent à deux semaines de vacances en groupe. Que fais-tu ? :: Ça me va / Je propose une semaine / Je préfère partir à deux || À partir de combien de temps entre amis, c'est trop pour vous ?
 
 @whatwould-0025 future 1
 pl: Wygrywacie mieszkanie, ale w mieście, którego nie znacie. Co robisz? :: Przeprowadzamy się / Wynajmujemy / Sprzedajemy / Jedziemy zobaczyć || Gdzie chcecie kiedyś żyć?
