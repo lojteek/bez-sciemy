@@ -343,7 +343,32 @@ class Pet(Base):
     outfit: Mapped[dict] = mapped_column(J, default=dict)
     home: Mapped[dict] = mapped_column(J, default=dict)
     version: Mapped[int] = mapped_column(Integer, default=0)
+    # --- gra zwierzaka (petgame): potrzeby liczone leniwie od needs_at; joy = „zabawa” ---
+    energy: Mapped[int] = mapped_column(Integer, default=80, server_default="80")
+    hygiene: Mapped[int] = mapped_column(Integer, default=80, server_default="80")
+    closeness: Mapped[int] = mapped_column(Integer, default=70, server_default="70")
+    needs_at: Mapped[datetime | None] = ts(nullable=True, default=False)
+    sleep_since: Mapped[datetime | None] = ts(nullable=True, default=False)
+    care_xp: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
+    personality: Mapped[str] = mapped_column(String(16), default="curious", server_default="curious")
+    look: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")
+    pantry: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")  # {food_id: liczba}; podstawowe jedzenie bez limitu
+    tricks: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")  # {trick_id: 0-100}
+    adopt: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")  # propozycje adopcji obu osób
+    adopted_at: Mapped[datetime | None] = ts(nullable=True, default=False)
     __table_args__ = (UniqueConstraint("couple_id"),)
+
+
+class PetEvent(Base):
+    """Krótka historia wspólnej opieki („Ola przygotowała śniadanie”). Bez rankingów opiekunów."""
+
+    __tablename__ = "pet_events"
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    user_id: Mapped[uuid.UUID | None] = fk("users.id", nullable=True, ondelete="SET NULL")
+    kind: Mapped[str] = mapped_column(String(24))
+    data: Mapped[dict] = mapped_column(J, default=dict)
+    created_at: Mapped[datetime] = ts()
 
 
 class InventoryItem(Base):

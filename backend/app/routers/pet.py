@@ -11,8 +11,10 @@ from sqlalchemy.dialects.postgresql import insert
 
 from ..bus import emit
 from ..deps import Ctx, ctx, err
-from ..models import InventoryItem, Pet, PetAction
-from ..progress import award, level_for
+from ..models import InventoryItem, Pet, PetAction, PetEvent
+from ..petgame import catalog as PK
+from ..petgame import needs as PN
+from ..progress import _bump, award, level_for
 from ..security import now
 
 router = APIRouter(prefix="/pet", tags=["pet"])
@@ -43,9 +45,59 @@ FOOD = {"apple": 10, "cookie": 15, "soup": 25}
 
 
 def _decay(p: Pet) -> None:
-    """Łagodny spadek liczony leniwie, z dolną granicą 40 — nieobecność nie karze."""
-    p.fullness = max(40, min(100, p.fullness))
-    p.joy = max(40, min(100, p.joy))
+    """Potrzeby liczone leniwie od needs_at (patrz petgame/needs.py); nieobecność nie karze."""
+    t = now()
+    if p.needs_at is None:
+        p.needs_at = t
+        return
+    cur = {"fullness": p.fullness, "energy": p.energy, "hygiene": p.hygiene, "fun": p.joy, "closeness": p.closeness}
+    n = PN.advance(cur, p.needs_at, t, p.personality, asleep=p.sleep_since is not None)
+    p.fullness, p.energy, p.hygiene, p.joy, p.closeness = n["fullness"], n["energy"], n["hygiene"], n["fun"], n["closeness"]
+    if t > p.needs_at:
+        p.needs_at = t
+
+
+def _needs(p: Pet) -> dict:
+    return {"fullness": p.fullness, "energy": p.energy, "hygiene": p.hygiene, "fun": p.joy, "closeness": p.closeness}
+
+
+async def _locked(c: Ctx) -> Pet:
+    await _pet(c)
+    p = (await c.db.execute(select(Pet).where(Pet.couple_id == c.couple.id).with_for_update())).scalar_one()
+    _decay(p)
+    return p
+
+
+def _adopted(p: Pet) -> bool:
+    return p.species in PK.SPECIES
+
+
+async def _care_reward(c: Ctx, p: Pet, kind: str, idem: str) -> dict:
+    """XP opieki (rozwój zwierzaka) + XP pary, w dziennym limicie na rodzaj czynności."""
+    meta = PK.CARE[kind]
+    used = await _bump(c.db, c.couple.id, f"petcare:{kind}:{c.today()}")
+    if used > meta["daily"]:
+        return {"xp": 0, "coins": 0}
+    before = PN.level_of(p.care_xp)["level"]
+    p.care_xp += meta["xp"]
+    after = PN.level_of(p.care_xp)["level"]
+    await award(c.db, c.couple.id, "pet", idem, meta["xp"], coins=meta["coins"])
+    for lv in range(before + 1, after + 1):  # nagroda za poziom zwierzaka — jednorazowo
+        await award(c.db, c.couple.id, "pet_level", str(lv), 0, coins=5 + lv)
+        await _event(c, "level", {"level": lv, "reward": PK.REWARDS.get(lv)}, user=False)
+    return {"xp": meta["xp"], "coins": meta["coins"], "level_up": after if after > before else None}
+
+
+async def _event(c: Ctx, kind: str, data: dict, user: bool = True) -> None:
+    c.db.add(PetEvent(couple_id=c.couple.id, user_id=c.user.id if user else None, kind=kind, data=data))
+
+
+async def _idem(c: Ctx, key: str, action: str) -> bool:
+    """True = to żądanie już było (ponowione kliknięcie / zerwane połączenie)."""
+    if (await c.db.execute(select(PetAction.id).where(PetAction.idem_key == key))).first():
+        return True
+    c.db.add(PetAction(couple_id=c.couple.id, user_id=c.user.id, action=action[:16], idem_key=key))
+    return False
 
 
 async def _pet(c: Ctx) -> Pet:
@@ -70,20 +122,275 @@ async def pet_out(c: Ctx, p: Pet) -> dict:
     from ..seasons import active
 
     live = {ev["id"] for ev in active(c.today())}
-    return {"name": p.name, "species": p.species, "level": lvl, "fullness": p.fullness, "joy": p.joy, "outfit": p.outfit,
+    plv = PN.level_of(p.care_xp)
+    asleep = p.sleep_since is not None
+    n = _needs(p)
+    pantry = {k: v for k, v in (p.pantry or {}).items() if v > 0 and k in PK.FOOD}
+    game = {
+        "adopted": _adopted(p), "species": p.species if _adopted(p) else None, "personality": p.personality,
+        "look": {**PK.DEFAULT_LOOK.get(p.species, {}), **(p.look or {})} if _adopted(p) else {},
+        "adopted_at": p.adopted_at.isoformat() if p.adopted_at else None,
+        "needs": n, "mood": PN.mood(n, asleep), "asleep": asleep, "sleep_since": p.sleep_since.isoformat() if asleep else None,
+        "pet_level": plv, "stage": PN.stage_of(plv["level"]), "rewards": {str(k): v for k, v in PK.REWARDS.items()},
+        "pantry": pantry, "free_food": [k for k, v in PK.FOOD.items() if v["price"] == 0],
+        "foods": {k: {**v} for k, v in PK.FOOD.items()}, "recipes": PK.RECIPES, "cook_level": PK.COOK_LEVEL,
+        "tricks": p.tricks or {}, "proposals": p.adopt or {},
+    }
+    return {**game, "name": p.name, "level": lvl, "fullness": p.fullness, "joy": p.joy, "outfit": p.outfit,
             "home": p.home, "version": p.version, "coins": coins,
             "inventory": [{"id": i.item_id, "source": i.source} for i in inv],
             "shop": [{"id": k, **v, "owned": any(i.item_id == k for i in inv),
                       "locked": lvl["level"] < v.get("level", 1)} for k, v in ITEMS.items()
                      if not v.get("seasonal") or v["seasonal"] in live or any(i.item_id == k for i in inv)],
-            "mood": "happy" if p.joy >= 70 else "calm"}
+            "legacy_mood": "happy" if p.joy >= 70 else "calm"}
 
 
 @router.get("")
 async def get_pet(c: Ctx = Depends(ctx)):
-    p = await _pet(c)
-    _decay(p)
+    p = await _locked(c)
+    await c.db.commit()
     return await pet_out(c, p)
+
+
+@router.get("/events")
+async def events(c: Ctx = Depends(ctx)):
+    rows = (await c.db.execute(select(PetEvent).where(PetEvent.couple_id == c.couple.id).order_by(PetEvent.created_at.desc()).limit(30))).scalars().all()
+    return {"events": [{"kind": e.kind, "data": e.data, "user_id": str(e.user_id) if e.user_id else None, "at": e.created_at.isoformat()} for e in rows]}
+
+
+# ---------------- adopcja: obie osoby proponują, druga akceptuje (albo losowanie między propozycjami) ----------------
+class Proposal(BaseModel):
+    species: Literal["dog", "cat"]
+    name: str = Field(min_length=1, max_length=24)
+    personality: str
+    look: dict = Field(default_factory=dict)
+
+
+def _clean_look(species: str, look: dict) -> dict:
+    allowed = PK.LOOK[species]
+    out = dict(PK.DEFAULT_LOOK[species])
+    for k, v in look.items():
+        if k not in allowed or v not in allowed[k]:
+            raise err(400, "bad_look")
+        out[k] = v
+    return out
+
+
+async def _do_adopt(c: Ctx, p: Pet, prop: dict) -> None:
+    p.species, p.name, p.personality, p.look = prop["species"], prop["name"], prop["personality"], prop["look"]
+    p.adopted_at = now()
+    p.adopt = {}
+    p.needs_at = now()
+    p.fullness, p.energy, p.hygiene, p.joy, p.closeness = 70, 85, 80, 75, 70
+    p.pantry = {**PK.STARTER_PANTRY, **(p.pantry or {})}
+    p.version += 1
+    await _event(c, "adopted", {"species": p.species, "name": p.name})
+
+
+@router.post("/adopt")
+async def propose(b: Proposal, c: Ctx = Depends(ctx)):
+    if b.personality not in PK.PERSONALITIES:
+        raise err(400, "bad_personality")
+    p = await _locked(c)
+    if _adopted(p):
+        raise err(409, "already_adopted")
+    prop = {"species": b.species, "name": b.name.strip(), "personality": b.personality, "look": _clean_look(b.species, b.look)}
+    if not c.partner_id:  # w pojedynkę adopcja od razu (partner dołączy do tego samego zwierzaka)
+        await _do_adopt(c, p, prop)
+    else:
+        p.adopt = {**(p.adopt or {}), str(c.user.id): prop}
+        p.version += 1
+    await c.db.commit()
+    await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "adopt"})
+    return await pet_out(c, p)
+
+
+class Accept(BaseModel):
+    of: Literal["partner", "random"]
+
+
+@router.post("/adopt/accept")
+async def accept(b: Accept, c: Ctx = Depends(ctx)):
+    p = await _locked(c)
+    if _adopted(p):
+        return await pet_out(c, p)
+    props = p.adopt or {}
+    theirs = props.get(str(c.partner_id)) if c.partner_id else None
+    if not theirs:
+        raise err(409, "no_proposal")
+    if b.of == "random":
+        mine = props.get(str(c.user.id))
+        if not mine:
+            raise err(409, "no_proposal")
+        import secrets
+
+        theirs = secrets.choice([mine, theirs])  # losowanie po stronie serwera — nikt nie „wylosuje sobie” wyniku
+    await _do_adopt(c, p, theirs)
+    await c.db.commit()
+    await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "adopt"})
+    return await pet_out(c, p)
+
+
+# ---------------- kuchnia: karmienie gestem kończy się tym wywołaniem (dopiero wtedy jedzenie znika) ----------------
+class Feed(BaseModel):
+    food: str
+    idem: str = Field(min_length=8, max_length=64)
+
+
+@router.post("/feed")
+async def feed(b: Feed, c: Ctx = Depends(ctx)):
+    meta = PK.FOOD.get(b.food)
+    if not meta:
+        raise err(404, "not_found")
+    p = await _locked(c)
+    if not _adopted(p):
+        raise err(409, "not_adopted")
+    if await _idem(c, b.idem, "feed"):
+        await c.db.commit()
+        return {**await pet_out(c, p), "result": "duplicate"}
+    if p.sleep_since is not None:
+        raise err(409, "pet_asleep")
+    if meta["kind"] != "drink" and p.fullness >= PK.FULL:
+        raise err(409, "pet_full")  # odmawia — jedzenie zostaje w spiżarni
+    if meta["price"] > 0:
+        have = (p.pantry or {}).get(b.food, 0)
+        if have <= 0:
+            raise err(409, "no_food")
+        p.pantry = {**p.pantry, b.food: have - 1}
+    taste = PN.taste(p.species, b.food)
+    k = {"love": 1.3, "like": 1.0, "meh": 0.8, "dislike": 0.5}[taste]
+    p.fullness = PN.clamp(p.fullness + meta["full"] * (1 if taste != "dislike" else 0.7))
+    p.energy = PN.clamp(p.energy + meta["energy"])
+    p.joy = PN.clamp(p.joy + meta["mood"] * k - (3 if taste == "dislike" else 0))
+    p.version += 1
+    rew = await _care_reward(c, p, "feed", b.idem)
+    await _event(c, "fed", {"food": b.food, "taste": taste})
+    await c.db.commit()
+    await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "feed", "food": b.food})
+    return {**await pet_out(c, p), "result": taste, "reward": rew}
+
+
+class Buy(BaseModel):
+    food: str
+    qty: int = Field(ge=1, le=10)
+    idem: str = Field(min_length=8, max_length=64)
+
+
+@router.post("/buy")
+async def buy(b: Buy, c: Ctx = Depends(ctx)):
+    meta = PK.FOOD.get(b.food)
+    if not meta or meta["price"] == 0:
+        raise err(404, "not_found")
+    from ..garden.economy import lock_garden, spend
+
+    await lock_garden(c.db, c.couple.id)  # wspólny portfel: równoległe zakupy nie zejdą poniżej zera
+    p = await _locked(c)
+    if PN.level_of(p.care_xp)["level"] < meta["level"]:
+        raise err(403, "level_required")
+    ok = await spend(c.db, c.couple.id, "pet_food", b.idem, meta["price"] * b.qty)
+    if ok is False:
+        raise err(402, "not_enough_coins")
+    if ok:
+        p.pantry = {**(p.pantry or {}), b.food: (p.pantry or {}).get(b.food, 0) + b.qty}
+        p.version += 1
+        await _event(c, "bought", {"food": b.food, "qty": b.qty})
+    await c.db.commit()
+    await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "buy"})
+    return await pet_out(c, p)
+
+
+class Cook(BaseModel):
+    recipe: str
+    idem: str = Field(min_length=8, max_length=64)
+
+
+@router.post("/cook")
+async def cook(b: Cook, c: Ctx = Depends(ctx)):
+    rec = PK.RECIPES.get(b.recipe)
+    if not rec:
+        raise err(404, "not_found")
+    p = await _locked(c)
+    if PN.level_of(p.care_xp)["level"] < PK.COOK_LEVEL:
+        raise err(403, "level_required")
+    if await _idem(c, b.idem, "cook"):
+        await c.db.commit()
+        return await pet_out(c, p)
+    pantry = dict(p.pantry or {})
+    for ing, n in rec.items():
+        if PK.FOOD[ing]["price"] > 0 and pantry.get(ing, 0) < n:
+            raise err(409, "missing_ingredients")
+    for ing, n in rec.items():
+        if PK.FOOD[ing]["price"] > 0:
+            pantry[ing] -= n
+    pantry[b.recipe] = pantry.get(b.recipe, 0) + 1
+    p.pantry = pantry
+    p.version += 1
+    await _care_reward(c, p, "cook", b.idem)
+    await _event(c, "cooked", {"recipe": b.recipe})
+    await c.db.commit()
+    await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "cook"})
+    return await pet_out(c, p)
+
+
+# ---------------- opieka wykonywana gestami; serwer sprawdza warunki (np. kąpiel: pokrycie i czas) ----------------
+class Care(BaseModel):
+    kind: Literal["pet", "bath", "brush", "play", "sleep", "wake"]
+    idem: str = Field(min_length=8, max_length=64)
+    coverage: float | None = Field(default=None, ge=0, le=1)
+    ms: int | None = Field(default=None, ge=0, le=3_600_000)
+    toy: str | None = Field(default=None, max_length=24)
+    zone: Literal["head", "belly", "back", "chin"] | None = None
+
+
+@router.post("/care")
+async def care(b: Care, c: Ctx = Depends(ctx)):
+    p = await _locked(c)
+    if not _adopted(p):
+        raise err(409, "not_adopted")
+    if await _idem(c, b.idem, b.kind):
+        await c.db.commit()
+        return await pet_out(c, p)
+    rew = None
+    if b.kind == "sleep":
+        if p.sleep_since is None:
+            p.sleep_since = now()
+            await _event(c, "sleep", {})
+    elif b.kind == "wake":
+        if p.sleep_since is not None:
+            slept = (now() - p.sleep_since).total_seconds()
+            p.sleep_since = None
+            if slept >= 1800:  # nagroda dopiero za prawdziwą drzemkę
+                rew = await _care_reward(c, p, "sleep", b.idem)
+            await _event(c, "wake", {"min": int(slept // 60)})
+    else:
+        if p.sleep_since is not None and b.kind != "pet":
+            raise err(409, "pet_asleep")
+        if b.kind == "bath":
+            if (b.coverage or 0) < PK.BATH_MIN_COVERAGE or (b.ms or 0) < PK.BATH_MIN_MS:
+                raise err(422, "bath_incomplete")
+            p.hygiene = 100
+            p.joy = PN.clamp(p.joy + 4)
+        elif b.kind == "brush":
+            p.hygiene = PN.clamp(p.hygiene + 8)
+            p.closeness = PN.clamp(p.closeness + 4)
+        elif b.kind == "pet":
+            fav = {"cuddly": 1.5, "shy": 1.2}.get(p.personality, 1.0)
+            p.closeness = PN.clamp(p.closeness + 6 * fav)
+            p.joy = PN.clamp(p.joy + 2)
+        elif b.kind == "play":
+            if p.energy < 15:
+                raise err(409, "pet_tired")
+            fav = 1.4 if b.toy in PK.SPECIES[p.species]["fav_toys"] else 1.0
+            p.joy = PN.clamp(p.joy + 9 * fav)
+            p.energy = PN.clamp(p.energy - 4)
+            p.hygiene = PN.clamp(p.hygiene - 2)
+        rew = await _care_reward(c, p, b.kind, b.idem)
+        if b.kind in ("bath", "play"):
+            await _event(c, b.kind, {"toy": b.toy} if b.toy else {})
+    p.version += 1
+    await c.db.commit()
+    await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": b.kind})
+    return {**await pet_out(c, p), "reward": rew}
 
 
 class PetAct(BaseModel):
@@ -94,7 +401,7 @@ class PetAct(BaseModel):
 
 @router.post("/action")
 async def act(b: PetAct, c: Ctx = Depends(ctx)):
-    p = (await c.db.execute(select(Pet).where(Pet.couple_id == (await _pet(c)).couple_id).with_for_update())).scalar_one()
+    p = await _locked(c)
     dup = (await c.db.execute(select(PetAction.id).where(PetAction.idem_key == b.idem))).first()
     if dup:
         return await pet_out(c, p)
@@ -107,6 +414,7 @@ async def act(b: PetAct, c: Ctx = Depends(ctx)):
         p.joy = min(100, p.joy + 12)
     else:
         p.joy = min(100, p.joy + 5)
+        p.closeness = min(100, p.closeness + 4)
     if len(recent) < 3:  # XP za opiekę z limitem, żeby nie farmić
         await award(c.db, c.couple.id, "pet", b.idem, 3, coins=1)
     p.version += 1
