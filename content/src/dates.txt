@@ -54,3 +54,203 @@ de: Spieleabend mit Brettspielen
 es: Noche de juegos de mesa
 pt: Noite de jogos de tabuleiro
 fr: Soirée jeux de société
+
+@dates-0009 daily 1
+pl: Wieczór gier wideo w kooperacji
+en: A co-op video game night
+de: Ein Koop-Videospielabend
+es: Noche de videojuegos cooperativos
+pt: Noite de videojogos cooperativos
+fr: Soirée jeux vidéo en coop
+
+@dates-0010 daily 1
+pl: Wspólne pieczenie chleba
+en: Baking bread together
+de: Zusammen Brot backen
+es: Hornear pan a dos
+pt: Fazer pão a dois
+fr: Faire du pain à deux
+
+@dates-0011 daily 1
+pl: Wieczór gwiazd na kocu
+en: Stargazing on a blanket
+de: Sterne gucken auf einer Decke
+es: Ver estrellas sobre una manta
+pt: Ver estrelas numa manta
+fr: Observer les étoiles sur un plaid
+
+@dates-0012 daily 1
+pl: Muzeum, w którym jeszcze nie byliście
+en: A museum you haven't visited
+de: Ein Museum, das ihr noch nicht kennt
+es: Un museo que no conocéis
+pt: Um museu que não conhecem
+fr: Un musée que vous ne connaissez pas
+
+@dates-0013 daily 1
+pl: Wycieczka rowerowa
+en: A bike ride
+de: Eine Radtour
+es: Una ruta en bici
+pt: Um passeio de bicicleta
+fr: Une balade à vélo
+
+@dates-0014 daily 1
+pl: Warsztaty ceramiki
+en: A pottery class
+de: Ein Töpferkurs
+es: Un taller de cerámica
+pt: Um workshop de cerâmica
+fr: Un atelier de poterie
+
+@dates-0015 daily 1
+pl: Wieczór wspólnego czytania
+en: A reading night together
+de: Ein gemeinsamer Leseabend
+es: Una noche de lectura a dos
+pt: Uma noite de leitura a dois
+fr: Une soirée lecture à deux
+
+@dates-0016 daily 1
+pl: Śniadanie o wschodzie słońca
+en: Breakfast at sunrise
+de: Frühstück bei Sonnenaufgang
+es: Desayuno al amanecer
+pt: Pequeno-almoço ao nascer do sol
+fr: Petit-déj au lever du soleil
+
+@dates-0017 daily 1
+pl: Spacer z aparatem i zadaniem foto
+en: A photo-challenge walk
+de: Ein Spaziergang mit Foto-Aufgabe
+es: Paseo con reto de fotos
+pt: Passeio com desafio fotográfico
+fr: Balade avec défi photo
+
+@dates-0018 daily 1
+pl: Wspólne malowanie obrazu
+en: Painting a picture together
+de: Zusammen ein Bild malen
+es: Pintar un cuadro a dos
+pt: Pintar um quadro a dois
+fr: Peindre un tableau à deux
+
+@dates-0019 daily 1
+pl: Lodowisko
+en: Ice skating
+de: Eislaufen
+es: Patinaje sobre hielo
+pt: Patinagem no gelo
+fr: Patinoire
+
+@dates-0020 daily 1
+pl: Kręgle
+en: Bowling
+de: Bowling
+es: Bolos
+pt: Bowling
+fr: Bowling
+
+@dates-0021 daily 1
+pl: Escape room
+en: An escape room
+de: Ein Escape Room
+es: Un escape room
+pt: Uma sala de fuga
+fr: Un escape game
+
+@dates-0022 daily 1
+pl: Wieczór tańca w salonie
+en: A living-room dance night
+de: Ein Tanzabend im Wohnzimmer
+es: Noche de baile en el salón
+pt: Noite de dança na sala
+fr: Soirée danse au salon
+
+@dates-0023 daily 1
+pl: Wycieczka do lasu z termosem
+en: A forest walk with a thermos
+de: Ein Waldspaziergang mit Thermoskanne
+es: Paseo por el bosque con termo
+pt: Passeio na floresta com termo
+fr: Balade en forêt avec un thermos
+
+@dates-0024 daily 1
+pl: Wieczór degustacji czekolady
+en: A chocolate-tasting night
+de: Ein Schokoladen-Tasting
+es: Noche de cata de chocolate
+pt: Noite de prova de chocolate
+fr: Soirée dégustation de chocolat
+
+@dates-0025 daily 1
+pl: Wspólne układanie puzzli
+en: A jigsaw together
+de: Gemeinsam puzzeln
+es: Hacer un puzle a dos
+pt: Fazer um puzzle a dois
+fr: Faire un puzzle à deux
+
+@dates-0026 daily 1
+pl: Wieczór quizów w pubie
+en: A pub quiz
+de: Ein Kneipenquiz
+es: Un quiz en un bar
+pt: Um quiz num bar
+fr: Un quiz au bar
+
+@dates-0027 daily 1
+pl: Spontaniczny wyjazd pociągiem w nieznane
+en: A spontaneous train trip
+de: Eine spontane Zugfahrt ins Blaue
+es: Un viaje en tren improvisado
+pt: Uma viagem de comboio espontânea
+fr: Un voyage en train improvisé
+
+@dates-0028 daily 1
+pl: Domowe spa
+en: A home spa night
+de: Ein Wellnessabend zu Hause
+es: Spa en casa
+pt: Spa em casa
+fr: Un spa maison
+
+@dates-0029 daily 1
+pl: Kolacja bez sztućców
+en: A dinner without cutlery
+de: Ein Abendessen ohne Besteck
+es: Una cena sin cubiertos
+pt: Um jantar sem talheres
+fr: Un dîner sans couverts
+
+@dates-0030 daily 1
+pl: Wieczór filmów z dzieciństwa
+en: A childhood-films night
+de: Ein Abend mit Kindheitsfilmen
+es: Noche de pelis de la infancia
+pt: Noite de filmes de infância
+fr: Soirée films d'enfance
+
+@dates-0031 daily 1
+pl: Wspólny wolontariat
+en: Volunteering together
+de: Gemeinsam ehrenamtlich helfen
+es: Voluntariado a dos
+pt: Voluntariado a dois
+fr: Du bénévolat à deux
+
+@dates-0032 daily 1
+pl: Kurs gotowania online
+en: An online cooking class
+de: Ein Online-Kochkurs
+es: Una clase de cocina online
+pt: Uma aula de culinária online
+fr: Un cours de cuisine en ligne
+
+@dates-0033 daily 1
+pl: Spacer po targu
+en: A stroll through a market
+de: Ein Bummel über den Markt
+es: Paseo por un mercado
+pt: Passeio por um mercado
+fr: Balade au marché

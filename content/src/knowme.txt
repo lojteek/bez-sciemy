@@ -190,3 +190,115 @@ de: Worauf bin ich in letzter Zeit am stolzesten? || Sagt einander, worauf ihr b
 es: ¿De qué estoy más orgulloso últimamente? || Decíos de qué estáis orgullosos el uno del otro.
 pt: De que estou mais orgulhoso ultimamente? || Digam um ao outro do que se orgulham.
 fr: De quoi suis-je le plus fier ces derniers temps ? || Dites-vous de quoi vous êtes fiers l'un de l'autre.
+
+@knowme-0025 daily 1
+pl: Moja ulubiona pora roku to… :: Wiosna / Lato / Jesień / Zima
+en: My favourite season is… :: Spring / Summer / Autumn / Winter
+de: Meine Lieblingsjahreszeit ist… :: Frühling / Sommer / Herbst / Winter
+es: Mi estación favorita es… :: Primavera / Verano / Otoño / Invierno
+pt: A minha estação preferida é… :: Primavera / Verão / Outono / Inverno
+fr: Ma saison préférée, c'est… :: Le printemps / L'été / L'automne / L'hiver
+
+@knowme-0026 daily 1
+pl: W wolny dzień budzę się o… :: Przed 8 / 8–10 / 10–12 / Po południu
+en: On a day off I wake up… :: Before 8 / 8–10 / 10–12 / In the afternoon
+de: An einem freien Tag wache ich auf… :: Vor 8 / 8–10 / 10–12 / Am Nachmittag
+es: En un día libre me despierto… :: Antes de las 8 / 8–10 / 10–12 / Por la tarde
+pt: Num dia livre acordo… :: Antes das 8 / 8–10 / 10–12 / À tarde
+fr: Un jour de repos, je me réveille… :: Avant 8 h / 8 h–10 h / 10 h–12 h / L'après-midi
+
+@knowme-0027 daily 1
+pl: Mój ulubiony deser :: Czekoladowy / Owocowy / Lody / Sernik
+en: My favourite dessert :: Chocolate / Fruity / Ice cream / Cheesecake
+de: Mein Lieblingsdessert :: Schokolade / Obst / Eis / Käsekuchen
+es: Mi postre favorito :: De chocolate / De fruta / Helado / Tarta de queso
+pt: A minha sobremesa preferida :: Chocolate / Fruta / Gelado / Cheesecake
+fr: Mon dessert préféré :: Chocolat / Fruité / Glace / Cheesecake
+
+@knowme-0028 daily 1
+pl: Najchętniej słucham… :: Popu / Rocka / Hip-hopu / Elektroniki / Wszystkiego
+en: I mostly listen to… :: Pop / Rock / Hip-hop / Electronic / Everything
+de: Ich höre am liebsten… :: Pop / Rock / Hip-Hop / Elektro / Alles
+es: Escucho sobre todo… :: Pop / Rock / Hip-hop / Electrónica / De todo
+pt: Ouço sobretudo… :: Pop / Rock / Hip-hop / Eletrónica / De tudo
+fr: J'écoute surtout… :: De la pop / Du rock / Du hip-hop / De l'électro / De tout
+
+@knowme-0029 daily 1
+pl: Gdy pada deszcz, najchętniej… :: Śpię / Czytam / Oglądam serial / Idę na spacer mimo to
+en: When it rains, I'd rather… :: Sleep / Read / Watch a series / Walk anyway
+de: Wenn es regnet, am liebsten… :: Schlafen / Lesen / Serie schauen / Trotzdem spazieren
+es: Cuando llueve, prefiero… :: Dormir / Leer / Ver una serie / Pasear igual
+pt: Quando chove, prefiro… :: Dormir / Ler / Ver uma série / Passear na mesma
+fr: Quand il pleut, je préfère… :: Dormir / Lire / Regarder une série / Me balader quand même
+
+@knowme-0030 daily 1
+pl: Moja ulubiona przekąska na wieczór :: Chipsy / Popcorn / Owoce / Czekolada
+en: My favourite evening snack :: Crisps / Popcorn / Fruit / Chocolate
+de: Mein liebster Abendsnack :: Chips / Popcorn / Obst / Schokolade
+es: Mi picoteo nocturno favorito :: Patatas fritas / Palomitas / Fruta / Chocolate
+pt: O meu petisco noturno preferido :: Batatas fritas / Pipocas / Fruta / Chocolate
+fr: Mon grignotage préféré du soir :: Chips / Pop-corn / Fruits / Chocolat
+
+@knowme-0031 daily 1
+pl: Na urlopie najbardziej cieszy mnie… :: Jedzenie / Widoki / Spanie / Nowi ludzie
+en: On holiday I enjoy most… :: Food / Views / Sleep / New people
+de: Im Urlaub freut mich am meisten… :: Essen / Aussicht / Schlafen / Neue Leute
+es: En vacaciones disfruto más de… :: La comida / Las vistas / Dormir / Gente nueva
+pt: Nas férias gosto mais de… :: Comida / Vistas / Dormir / Pessoas novas
+fr: En vacances, ce que je préfère… :: La bouffe / Les paysages / Dormir / Les rencontres
+
+@knowme-0032 daily 1
+pl: Moja wymarzona praca w innym życiu :: Gotowanie / Muzyka / Podróże / Ogrodnictwo
+en: My dream job in another life :: Cooking / Music / Travel / Gardening
+de: Mein Traumjob in einem anderen Leben :: Kochen / Musik / Reisen / Gärtnern
+es: Mi trabajo soñado en otra vida :: Cocina / Música / Viajes / Jardinería
+pt: O meu trabalho de sonho noutra vida :: Cozinha / Música / Viagens / Jardinagem
+fr: Mon métier de rêve dans une autre vie :: La cuisine / La musique / Le voyage / Le jardinage
+
+@knowme-0033 daily 1
+pl: Najbardziej relaksuje mnie… :: Kąpiel / Sport / Gry / Natura
+en: What relaxes me most… :: A bath / Exercise / Games / Nature
+de: Am meisten entspannt mich… :: Ein Bad / Sport / Spiele / Natur
+es: Lo que más me relaja… :: Un baño / Deporte / Juegos / Naturaleza
+pt: O que mais me relaxa… :: Banho / Desporto / Jogos / Natureza
+fr: Ce qui me détend le plus… :: Un bain / Le sport / Les jeux / La nature
+
+@knowme-0034 daily 1
+pl: Mój styl na imprezie :: Parkiet / Kuchnia i rozmowy / Wychodzę najwcześniej / Organizuję wszystko
+en: My party style :: Dance floor / Kitchen chats / First to leave / Running everything
+de: Mein Partystil :: Tanzfläche / Küchengespräche / Als Erstes weg / Alles organisieren
+es: Mi estilo en fiestas :: Pista de baile / Charlas en la cocina / Me voy antes / Lo organizo todo
+pt: O meu estilo nas festas :: Pista de dança / Conversas na cozinha / Saio primeiro / Organizo tudo
+fr: Mon style en soirée :: Piste de danse / Discussions en cuisine / Je file tôt / J'organise tout
+
+@knowme-0035 deep 2
+pl: Najbardziej doceniam w ludziach… :: Szczerość / Humor / Lojalność / Ciekawość
+en: What I value most in people… :: Honesty / Humour / Loyalty / Curiosity
+de: Am meisten schätze ich an Menschen… :: Ehrlichkeit / Humor / Loyalität / Neugier
+es: Lo que más valoro en la gente… :: Sinceridad / Humor / Lealtad / Curiosidad
+pt: O que mais valorizo nas pessoas… :: Sinceridade / Humor / Lealdade / Curiosidade
+fr: Ce que j'apprécie le plus chez les gens… :: L'honnêteté / L'humour / La loyauté / La curiosité
+
+@knowme-0036 deep 2
+pl: Gdy jest mi źle, najbardziej pomaga… :: Rozmowa / Cisza / Ruch / Coś dobrego do jedzenia
+en: When I'm down, what helps most… :: Talking / Quiet / Moving / Good food
+de: Wenn es mir schlecht geht, hilft am meisten… :: Reden / Ruhe / Bewegung / Gutes Essen
+es: Cuando lo paso mal, lo que más ayuda… :: Hablar / Silencio / Moverme / Buena comida
+pt: Quando as coisas correm mal, o que mais ajuda… :: Conversar / Silêncio / Mexer-me / Boa comida
+fr: Quand ça ne va pas, ce qui aide le plus… :: Parler / Le calme / Bouger / Bien manger
+
+@knowme-0037 deep 2
+pl: Moja największa duma :: Praca / Relacje / Pasja / Pokonanie trudności
+en: My biggest pride :: Work / Relationships / A passion / Overcoming difficulty
+de: Mein größter Stolz :: Arbeit / Beziehungen / Eine Leidenschaft / Schwierigkeiten gemeistert
+es: Mi mayor orgullo :: El trabajo / Las relaciones / Una pasión / Superar dificultades
+pt: O meu maior orgulho :: Trabalho / Relações / Uma paixão / Superar dificuldades
+fr: Ma plus grande fierté :: Le travail / Les relations / Une passion / Les difficultés surmontées
+
+@knowme-0038 deep 2
+pl: Najważniejsze w związku jest dla mnie… :: Zaufanie / Śmiech / Bliskość / Wspólne cele
+en: What matters most in a relationship… :: Trust / Laughter / Closeness / Shared goals
+de: Am wichtigsten in einer Beziehung… :: Vertrauen / Lachen / Nähe / Gemeinsame Ziele
+es: Lo más importante en una relación… :: Confianza / Risas / Cercanía / Metas comunes
+pt: O mais importante numa relação… :: Confiança / Riso / Proximidade / Objetivos comuns
+fr: Le plus important dans un couple… :: La confiance / Le rire / La proximité / Des objectifs communs

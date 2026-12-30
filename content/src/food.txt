@@ -82,3 +82,243 @@ de: Falafel mit Hummus
 es: Falafel con hummus
 pt: Falafel com húmus
 fr: Falafels et houmous
+
+@food-0013 daily 1
+pl: Kebab
+en: Kebab
+de: Döner
+es: Kebab
+pt: Kebab
+fr: Kebab
+
+@food-0014 daily 1
+pl: Gołąbki
+en: Cabbage rolls
+de: Kohlrouladen
+es: Rollos de col
+pt: Charutos de couve
+fr: Chou farci
+
+@food-0015 daily 1
+pl: Risotto z grzybami
+en: Mushroom risotto
+de: Pilzrisotto
+es: Risotto de setas
+pt: Risoto de cogumelos
+fr: Risotto aux champignons
+
+@food-0016 daily 1
+pl: Pho
+en: Pho
+de: Pho
+es: Pho
+pt: Pho
+fr: Phở
+
+@food-0017 daily 1
+pl: Paella
+en: Paella
+de: Paella
+es: Paella
+pt: Paelha
+fr: Paella
+
+@food-0018 daily 1
+pl: Lasagne
+en: Lasagne
+de: Lasagne
+es: Lasaña
+pt: Lasanha
+fr: Lasagnes
+
+@food-0019 daily 1
+pl: Dim sum
+en: Dim sum
+de: Dim Sum
+es: Dim sum
+pt: Dim sum
+fr: Dim sum
+
+@food-0020 daily 1
+pl: Bowl z łososiem
+en: Salmon poke bowl
+de: Poke Bowl mit Lachs
+es: Poke de salmón
+pt: Poke de salmão
+fr: Poke bowl au saumon
+
+@food-0021 daily 1
+pl: Zapiekanka
+en: Open baguette toastie
+de: Überbackenes Baguette
+es: Baguette gratinada
+pt: Baguete gratinada
+fr: Baguette gratinée
+
+@food-0022 daily 1
+pl: Shakshuka
+en: Shakshuka
+de: Shakshuka
+es: Shakshuka
+pt: Shakshuka
+fr: Chakchouka
+
+@food-0023 daily 1
+pl: Placki ziemniaczane
+en: Potato pancakes
+de: Kartoffelpuffer
+es: Tortitas de patata
+pt: Panquecas de batata
+fr: Galettes de pommes de terre
+
+@food-0024 daily 1
+pl: Chili con carne
+en: Chili con carne
+de: Chili con Carne
+es: Chili con carne
+pt: Chili com carne
+fr: Chili con carne
+
+@food-0025 daily 1
+pl: Gnocchi
+en: Gnocchi
+de: Gnocchi
+es: Ñoquis
+pt: Nhoque
+fr: Gnocchis
+
+@food-0026 daily 1
+pl: Burrito
+en: Burrito
+de: Burrito
+es: Burrito
+pt: Burrito
+fr: Burrito
+
+@food-0027 daily 1
+pl: Zupa krem z dyni
+en: Pumpkin soup
+de: Kürbissuppe
+es: Crema de calabaza
+pt: Sopa de abóbora
+fr: Velouté de potiron
+
+@food-0028 daily 1
+pl: Tajskie zielone curry
+en: Thai green curry
+de: Grünes Thai-Curry
+es: Curry verde tailandés
+pt: Caril verde tailandês
+fr: Curry vert thaï
+
+@food-0029 daily 1
+pl: Naleśniki z twarogiem
+en: Crêpes with sweet cheese
+de: Pfannkuchen mit Quark
+es: Crepes con requesón
+pt: Crepes com requeijão
+fr: Crêpes au fromage blanc
+
+@food-0030 daily 1
+pl: Grillowane warzywa
+en: Grilled vegetables
+de: Gegrilltes Gemüse
+es: Verduras a la parrilla
+pt: Legumes grelhados
+fr: Légumes grillés
+
+@food-0031 daily 1
+pl: Fondue serowe
+en: Cheese fondue
+de: Käsefondue
+es: Fondue de queso
+pt: Fondue de queijo
+fr: Fondue au fromage
+
+@food-0032 daily 1
+pl: Kurczak tikka masala
+en: Chicken tikka masala
+de: Chicken Tikka Masala
+es: Pollo tikka masala
+pt: Frango tikka masala
+fr: Poulet tikka masala
+
+@food-0033 daily 1
+pl: Bibimbap
+en: Bibimbap
+de: Bibimbap
+es: Bibimbap
+pt: Bibimbap
+fr: Bibimbap
+
+@food-0034 daily 1
+pl: Gyros
+en: Gyros
+de: Gyros
+es: Gyros
+pt: Gyros
+fr: Gyros
+
+@food-0035 daily 1
+pl: Śniadanie na obiad
+en: Breakfast for dinner
+de: Frühstück zum Abendessen
+es: Desayuno para cenar
+pt: Pequeno-almoço ao jantar
+fr: Petit-déj au dîner
+
+@food-0036 daily 1
+pl: Quesadilla
+en: Quesadilla
+de: Quesadilla
+es: Quesadilla
+pt: Quesadilla
+fr: Quesadilla
+
+@food-0037 daily 1
+pl: Pasta z pesto
+en: Pesto pasta
+de: Pasta mit Pesto
+es: Pasta al pesto
+pt: Massa com pesto
+fr: Pâtes au pesto
+
+@food-0038 daily 1
+pl: Bao z pieczonym mięsem
+en: Bao buns
+de: Bao Buns
+es: Bollos bao
+pt: Pãezinhos bao
+fr: Bao buns
+
+@food-0039 daily 1
+pl: Deska serów i winogron
+en: Cheese and grape board
+de: Käseplatte mit Trauben
+es: Tabla de quesos y uvas
+pt: Tábua de queijos e uvas
+fr: Plateau de fromages et raisins
+
+@food-0040 daily 1
+pl: Zupa miso
+en: Miso soup
+de: Misosuppe
+es: Sopa de miso
+pt: Sopa miso
+fr: Soupe miso
+
+@food-0041 daily 1
+pl: Tortilla hiszpańska
+en: Spanish omelette
+de: Spanische Tortilla
+es: Tortilla de patatas
+pt: Tortilha espanhola
+fr: Tortilla espagnole
+
+@food-0042 daily 1
+pl: Pierś z kurczaka z ryżem
+en: Chicken and rice
+de: Hähnchen mit Reis
+es: Pollo con arroz
+pt: Frango com arroz
+fr: Poulet riz

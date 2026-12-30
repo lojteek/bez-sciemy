@@ -55,3 +55,123 @@ de: Eine Spielebar mit Snacks
 es: Un bar de juegos de mesa con picoteo
 pt: Um bar de jogos de tabuleiro com petiscos
 fr: Un bar à jeux avec grignotage
+
+@restaurants-0009 daily 1
+pl: Bistro z kuchnią francuską
+en: A French bistro
+de: Ein französisches Bistro
+es: Un bistró francés
+pt: Um bistrô francês
+fr: Un bistrot français
+
+@restaurants-0010 daily 1
+pl: Pierogarnia
+en: A dumpling place
+de: Ein Teigtaschen-Lokal
+es: Un sitio de empanadillas
+pt: Um sítio de pastéis
+fr: Un resto de raviolis
+
+@restaurants-0011 daily 1
+pl: Steakhouse
+en: A steakhouse
+de: Ein Steakhouse
+es: Un asador
+pt: Uma churrascaria
+fr: Un grill
+
+@restaurants-0012 daily 1
+pl: Restauracja gruzińska
+en: A Georgian restaurant
+de: Ein georgisches Restaurant
+es: Un restaurante georgiano
+pt: Um restaurante georgiano
+fr: Un restaurant géorgien
+
+@restaurants-0013 daily 1
+pl: Bar tapas
+en: A tapas bar
+de: Eine Tapas-Bar
+es: Un bar de tapas
+pt: Um bar de petiscos
+fr: Un bar à tapas
+
+@restaurants-0014 daily 1
+pl: Knajpka z widokiem
+en: A spot with a view
+de: Ein Lokal mit Aussicht
+es: Un sitio con vistas
+pt: Um sítio com vista
+fr: Un endroit avec vue
+
+@restaurants-0015 daily 1
+pl: Lodziarnia rzemieślnicza
+en: An artisan ice-cream shop
+de: Eine handwerkliche Eisdiele
+es: Una heladería artesana
+pt: Uma gelataria artesanal
+fr: Un glacier artisanal
+
+@restaurants-0016 daily 1
+pl: Hala z jedzeniem
+en: A food hall
+de: Eine Markthalle mit Ständen
+es: Un mercado gastronómico
+pt: Um mercado de comida
+fr: Un food court
+
+@restaurants-0017 daily 1
+pl: Restauracja indyjska
+en: An Indian restaurant
+de: Ein indisches Restaurant
+es: Un restaurante indio
+pt: Um restaurante indiano
+fr: Un restaurant indien
+
+@restaurants-0018 daily 1
+pl: Pizzeria neapolitańska
+en: A Neapolitan pizzeria
+de: Eine neapolitanische Pizzeria
+es: Una pizzería napolitana
+pt: Uma pizaria napolitana
+fr: Une pizzeria napolitaine
+
+@restaurants-0019 daily 1
+pl: Kawiarnia z ciastami
+en: A cake café
+de: Ein Café mit Kuchen
+es: Una cafetería con tartas
+pt: Um café com bolos
+fr: Un salon de thé avec gâteaux
+
+@restaurants-0020 daily 1
+pl: Restauracja meksykańska
+en: A Mexican restaurant
+de: Ein mexikanisches Restaurant
+es: Un restaurante mexicano
+pt: Um restaurante mexicano
+fr: Un restaurant mexicain
+
+@restaurants-0021 daily 1
+pl: Restauracja koreańska z grillem
+en: A Korean barbecue
+de: Ein koreanisches Grillrestaurant
+es: Una barbacoa coreana
+pt: Um churrasco coreano
+fr: Un barbecue coréen
+
+@restaurants-0022 daily 1
+pl: Bar mleczny z deserami
+en: A dessert bar
+de: Eine Dessertbar
+es: Un bar de postres
+pt: Um bar de sobremesas
+fr: Un bar à desserts
+
+@restaurants-0023 daily 1
+pl: Piknik z jedzeniem na wynos
+en: A takeaway picnic
+de: Ein Picknick mit Essen zum Mitnehmen
+es: Pícnic con comida para llevar
+pt: Piquenique com comida para levar
+fr: Un pique-nique à emporter

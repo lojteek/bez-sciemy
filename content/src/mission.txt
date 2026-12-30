@@ -55,3 +55,83 @@ de: Bring eure erste gemeinsame Reise zur Sprache.
 es: Saca el tema de vuestro primer viaje en pareja.
 pt: Puxa o assunto da vossa primeira viagem a dois.
 fr: Évoque votre premier voyage à deux.
+
+@mission-0009 daily 1
+pl: Wpleć dziś słowo „ananas” dwa razy w rozmowę.
+en: Slip the word "pineapple" into conversation twice today.
+de: Bring heute zweimal das Wort „Ananas“ ins Gespräch.
+es: Cuela la palabra «piña» dos veces hoy en una conversación.
+pt: Mete a palavra «ananás» duas vezes numa conversa hoje.
+fr: Glisse le mot « ananas » deux fois dans une conversation aujourd'hui.
+
+@mission-0010 daily 1
+pl: Spraw, żeby druga połówka zaśmiała się trzy razy przed kolacją.
+en: Make your other half laugh three times before dinner.
+de: Bring deinen Schatz vor dem Abendessen dreimal zum Lachen.
+es: Haz reír a tu pareja tres veces antes de cenar.
+pt: Faz a tua cara-metade rir três vezes antes do jantar.
+fr: Fais rire ta moitié trois fois avant le dîner.
+
+@mission-0011 daily 1
+pl: Zapytaj o ulubiony film z dzieciństwa, nie zdradzając misji.
+en: Ask about their favourite childhood film without giving the mission away.
+de: Frag nach dem Lieblingsfilm aus der Kindheit, ohne die Mission zu verraten.
+es: Pregunta por su peli favorita de la infancia sin delatar la misión.
+pt: Pergunta pelo filme preferido da infância sem revelar a missão.
+fr: Demande son film d'enfance préféré sans dévoiler la mission.
+
+@mission-0012 daily 1
+pl: Użyj w rozmowie cytatu z filmu.
+en: Use a film quote in conversation.
+de: Verwende ein Filmzitat im Gespräch.
+es: Usa una frase de película en una conversación.
+pt: Usa uma citação de filme numa conversa.
+fr: Place une réplique de film dans la conversation.
+
+@mission-0013 daily 1
+pl: Przytul drugą połówkę od tyłu raz w ciągu dnia.
+en: Hug your other half from behind once today.
+de: Umarme deinen Schatz heute einmal von hinten.
+es: Abraza a tu pareja por la espalda una vez hoy.
+pt: Abraça a tua cara-metade por trás uma vez hoje.
+fr: Fais un câlin à ta moitié par derrière une fois aujourd'hui.
+
+@mission-0014 daily 1
+pl: Pochwal coś, co druga połówka ma na sobie.
+en: Compliment something your other half is wearing.
+de: Mach deinem Schatz ein Kompliment zur Kleidung.
+es: Elogia algo que lleve puesto tu pareja.
+pt: Elogia algo que a tua cara-metade tenha vestido.
+fr: Complimente quelque chose que porte ta moitié.
+
+@mission-0015 daily 1
+pl: Zanuć piosenkę z waszej pierwszej randki.
+en: Hum a song from your first date.
+de: Summe einen Song von eurem ersten Date.
+es: Tararea una canción de vuestra primera cita.
+pt: Trauteia uma música do vosso primeiro encontro.
+fr: Fredonne une chanson de votre premier rendez-vous.
+
+@mission-0016 daily 1
+pl: Zaproponuj wspólny spacer bez podawania powodu.
+en: Suggest a walk together without giving a reason.
+de: Schlag einen gemeinsamen Spaziergang vor, ohne Grund zu nennen.
+es: Propón un paseo sin dar motivo.
+pt: Propõe um passeio sem dar motivo.
+fr: Propose une balade sans donner de raison.
+
+@mission-0017 daily 1
+pl: Powiedz „dziękuję” za coś drobnego trzy razy.
+en: Say thank you for small things three times.
+de: Bedank dich dreimal für Kleinigkeiten.
+es: Da las gracias por pequeñas cosas tres veces.
+pt: Agradece pequenas coisas três vezes.
+fr: Dis merci pour de petites choses trois fois.
+
+@mission-0018 daily 1
+pl: Spraw, żeby druga połówka sama zaproponowała herbatę.
+en: Get your other half to offer tea without asking.
+de: Bring deinen Schatz dazu, von sich aus Tee anzubieten.
+es: Consigue que tu pareja te ofrezca un té sin pedirlo.
+pt: Faz a tua cara-metade oferecer um chá sem pedires.
+fr: Fais en sorte que ta moitié propose un thé d'elle-même.

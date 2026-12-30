@@ -40,3 +40,83 @@ de: Sucht euer ältestes gemeinsames Foto und erzählt seine Geschichte.
 es: Buscad vuestra foto en pareja más antigua y contad su historia.
 pt: Procurem a vossa foto mais antiga a dois e contem a história dela.
 fr: Retrouvez votre plus vieille photo ensemble et racontez son histoire.
+
+@challenge-0007 daily 1
+pl: Zróbcie razem 10-minutowe rozciąganie.
+en: Do a 10-minute stretch together.
+de: Macht zusammen 10 Minuten Dehnübungen.
+es: Haced 10 minutos de estiramientos a dos.
+pt: Façam 10 minutos de alongamentos a dois.
+fr: Faites 10 minutes d'étirements ensemble.
+
+@challenge-0008 daily 1
+pl: Wyślijcie sobie piosenkę, która opisuje dzisiejszy humor.
+en: Send each other a song that matches today's mood.
+de: Schickt euch einen Song, der zur heutigen Stimmung passt.
+es: Enviaos una canción que describa vuestro ánimo de hoy.
+pt: Enviem uma música que descreva o humor de hoje.
+fr: Envoyez-vous une chanson qui décrit votre humeur du jour.
+
+@challenge-0009 daily 1
+pl: Ugotujcie coś z trzech składników, które już macie.
+en: Cook something from three ingredients you already have.
+de: Kocht etwas aus drei Zutaten, die ihr schon habt.
+es: Cocinad algo con tres ingredientes que ya tengáis.
+pt: Cozinhem algo com três ingredientes que já têm.
+fr: Cuisinez quelque chose avec trois ingrédients déjà à la maison.
+
+@challenge-0010 daily 1
+pl: Napiszcie po jednym zdaniu o tym, co was dziś ucieszyło.
+en: Write one sentence each about what made you happy today.
+de: Schreibt jeweils einen Satz darüber, was euch heute gefreut hat.
+es: Escribid una frase por persona sobre qué os alegró hoy.
+pt: Escrevam uma frase cada sobre o que vos alegrou hoje.
+fr: Écrivez une phrase par personne sur ce qui vous a fait plaisir aujourd'hui.
+
+@challenge-0011 daily 1
+pl: Wyjdźcie na 15 minut bez telefonów.
+en: Go out for 15 minutes without phones.
+de: Geht 15 Minuten ohne Handys raus.
+es: Salid 15 minutos sin móviles.
+pt: Saiam 15 minutos sem telemóveis.
+fr: Sortez 15 minutes sans téléphone.
+
+@challenge-0012 daily 1
+pl: Zróbcie wspólne zdjęcie w nowym miejscu.
+en: Take a photo together somewhere new.
+de: Macht ein gemeinsames Foto an einem neuen Ort.
+es: Haceos una foto en un sitio nuevo.
+pt: Tirem uma foto a dois num sítio novo.
+fr: Prenez une photo à deux dans un nouvel endroit.
+
+@challenge-0013 daily 1
+pl: Ustalcie jedną wspólną rzecz do zrobienia w weekend.
+en: Agree on one thing to do together at the weekend.
+de: Legt eine gemeinsame Sache fürs Wochenende fest.
+es: Acordad una cosa para hacer el finde.
+pt: Combinem uma coisa para fazer no fim de semana.
+fr: Choisissez une chose à faire ensemble ce week-end.
+
+@challenge-0014 daily 1
+pl: Opowiedzcie sobie jedno wspomnienie z dzieciństwa.
+en: Share one childhood memory each.
+de: Erzählt euch jeweils eine Kindheitserinnerung.
+es: Contaos un recuerdo de la infancia por persona.
+pt: Contem uma memória de infância cada.
+fr: Racontez-vous un souvenir d’enfance à tour de rôle.
+
+@challenge-0015 daily 1
+pl: Posprzątajcie razem jedną szufladę.
+en: Tidy one drawer together.
+de: Räumt gemeinsam eine Schublade auf.
+es: Ordenad un cajón a dos.
+pt: Arrumem uma gaveta a dois.
+fr: Rangez un tiroir ensemble.
+
+@challenge-0016 daily 1
+pl: Zróbcie listę pięciu miejsc, które chcecie odwiedzić.
+en: Make a list of five places you want to visit.
+de: Macht eine Liste mit fünf Orten, die ihr besuchen wollt.
+es: Haced una lista de cinco sitios que queréis visitar.
+pt: Façam uma lista de cinco sítios que querem visitar.
+fr: Faites une liste de cinq endroits à visiter.

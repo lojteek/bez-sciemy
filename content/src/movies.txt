@@ -54,3 +54,163 @@ de: Ein paar Folgen einer Sitcom
 es: Unos capítulos de una comedia
 pt: Uns episódios de uma sitcom
 fr: Quelques épisodes d'une sitcom
+
+@movies-0009 daily 1
+pl: Film o podróży w czasie
+en: A time-travel film
+de: Ein Zeitreisefilm
+es: Una peli de viajes en el tiempo
+pt: Um filme de viagens no tempo
+fr: Un film de voyage dans le temps
+
+@movies-0010 daily 1
+pl: Musical
+en: A musical
+de: Ein Musical
+es: Un musical
+pt: Um musical
+fr: Une comédie musicale
+
+@movies-0011 daily 1
+pl: Film o napadzie
+en: A heist film
+de: Ein Heist-Film
+es: Una peli de atracos
+pt: Um filme de assaltos
+fr: Un film de casse
+
+@movies-0012 daily 1
+pl: Dokument kulinarny
+en: A food documentary
+de: Eine Kochdoku
+es: Un documental de cocina
+pt: Um documentário de culinária
+fr: Un documentaire culinaire
+
+@movies-0013 daily 1
+pl: Komedia z lat 90.
+en: A 90s comedy
+de: Eine Komödie aus den 90ern
+es: Una comedia de los 90
+pt: Uma comédia dos anos 90
+fr: Une comédie des années 90
+
+@movies-0014 daily 1
+pl: Film na faktach
+en: A film based on a true story
+de: Ein Film nach wahren Begebenheiten
+es: Una peli basada en hechos reales
+pt: Um filme baseado em factos reais
+fr: Un film tiré d'une histoire vraie
+
+@movies-0015 daily 1
+pl: Western
+en: A western
+de: Ein Western
+es: Un wéstern
+pt: Um western
+fr: Un western
+
+@movies-0016 daily 1
+pl: Kino skandynawskie
+en: A Scandinavian film
+de: Ein skandinavischer Film
+es: Cine escandinavo
+pt: Cinema escandinavo
+fr: Un film scandinave
+
+@movies-0017 daily 1
+pl: Film sportowy
+en: A sports film
+de: Ein Sportfilm
+es: Una peli de deporte
+pt: Um filme de desporto
+fr: Un film de sport
+
+@movies-0018 daily 1
+pl: Serial kryminalny na jeden sezon
+en: A one-season crime series
+de: Eine Krimiserie mit einer Staffel
+es: Una serie policíaca de una temporada
+pt: Uma série policial de uma temporada
+fr: Une série policière en une saison
+
+@movies-0019 daily 1
+pl: Anime
+en: An anime
+de: Ein Anime
+es: Un anime
+pt: Um anime
+fr: Un anime
+
+@movies-0020 daily 1
+pl: Film świąteczny
+en: A holiday film
+de: Ein Weihnachtsfilm
+es: Una peli navideña
+pt: Um filme de Natal
+fr: Un film de Noël
+
+@movies-0021 daily 1
+pl: Thriller psychologiczny
+en: A psychological thriller
+de: Ein Psychothriller
+es: Un thriller psicológico
+pt: Um thriller psicológico
+fr: Un thriller psychologique
+
+@movies-0022 daily 1
+pl: Film katastroficzny
+en: A disaster film
+de: Ein Katastrophenfilm
+es: Una peli de catástrofes
+pt: Um filme catástrofe
+fr: Un film catastrophe
+
+@movies-0023 daily 1
+pl: Dramat sądowy
+en: A courtroom drama
+de: Ein Gerichtsdrama
+es: Un drama judicial
+pt: Um drama de tribunal
+fr: Un drame judiciaire
+
+@movies-0024 daily 1
+pl: Film o miłości na odległość
+en: A long-distance love story
+de: Eine Fernbeziehungs-Liebesgeschichte
+es: Una historia de amor a distancia
+pt: Uma história de amor à distância
+fr: Une histoire d'amour à distance
+
+@movies-0025 daily 1
+pl: Film, który oboje już widzieliście
+en: A film you've both seen before
+de: Ein Film, den ihr beide schon kennt
+es: Una peli que ya habéis visto
+pt: Um filme que já viram
+fr: Un film que vous avez déjà vu
+
+@movies-0026 daily 1
+pl: Film niemy z muzyką na żywo
+en: A silent film with music
+de: Ein Stummfilm mit Musik
+es: Cine mudo con música
+pt: Cinema mudo com música
+fr: Un film muet en musique
+
+@movies-0027 daily 1
+pl: Film przygodowy z poszukiwaniem skarbu
+en: A treasure-hunt adventure
+de: Ein Abenteuer mit Schatzsuche
+es: Aventura de búsqueda del tesoro
+pt: Aventura de caça ao tesouro
+fr: Une aventure de chasse au trésor
+
+@movies-0028 daily 1
+pl: Stand-up
+en: A stand-up special
+de: Ein Stand-up-Special
+es: Un monólogo de humor
+pt: Um especial de stand-up
+fr: Un spectacle de stand-up

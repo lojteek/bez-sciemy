@@ -68,3 +68,59 @@ de: Was aus deinem Elternhaus möchtest du in unserem haben und was nicht?
 es: ¿Qué de tu casa familiar quieres en la nuestra y qué no?
 pt: O que da tua casa de família queres na nossa, e o que não?
 fr: Que veux-tu garder de ta famille dans notre foyer, et que ne veux-tu pas ?
+
+@honest-0011 deep 2
+pl: Po czym w moim zachowaniu czujesz miłość? || Powiedz konkretnie.
+en: What do I do that makes you feel loved? || Be specific.
+de: Was tue ich, wodurch du dich geliebt fühlst? || Sei konkret.
+es: ¿Qué hago que te hace sentir amor? || Con ejemplos concretos.
+pt: O que faço que te faz sentir amor? || Com exemplos concretos.
+fr: Qu'est-ce que je fais qui te fait sentir mon amour ? || Avec des exemples précis.
+
+@honest-0012 deep 2
+pl: Jaką rozmowę odkładamy od dawna? || Umówcie termin.
+en: Which conversation have we been putting off? || Set a time for it.
+de: Welches Gespräch schieben wir schon lange auf? || Legt einen Termin fest.
+es: ¿Qué conversación llevamos tiempo aplazando? || Poned una fecha.
+pt: Que conversa andamos a adiar? || Marquem uma data.
+fr: Quelle discussion repoussons-nous depuis longtemps ? || Fixez un moment.
+
+@honest-0013 deep 2
+pl: Kiedy czujesz, że jesteśmy drużyną? || Co to wzmacnia?
+en: When do you feel we're a team? || What strengthens that?
+de: Wann fühlst du, dass wir ein Team sind? || Was stärkt das?
+es: ¿Cuándo sientes que somos un equipo? || ¿Qué lo refuerza?
+pt: Quando sentes que somos uma equipa? || O que reforça isso?
+fr: Quand sens-tu qu'on forme une équipe ? || Qu'est-ce qui renforce ça ?
+
+@honest-0014 deep 2
+pl: Co z twojego dnia chcesz mi opowiadać, nawet bez pytania? || Jak o to pytać?
+en: What do you wish I knew about your day without asking? || How should I ask?
+de: Was soll ich über deinen Tag wissen, ohne zu fragen? || Wie soll ich fragen?
+es: ¿Qué te gustaría que supiera de tu día sin preguntar? || ¿Cómo preguntarlo?
+pt: O que gostavas que eu soubesse do teu dia sem perguntar? || Como devo perguntar?
+fr: Qu'aimerais-tu que je sache de ta journée sans demander ? || Comment devrais-je demander ?
+
+@honest-0015 deep 2
+pl: W czym mogę cię bardziej wspierać w tym miesiącu? || Jeden konkret.
+en: How can I support you more this month? || One concrete thing.
+de: Wie kann ich dich diesen Monat mehr unterstützen? || Eine konkrete Sache.
+es: ¿En qué puedo apoyarte más este mes? || Algo concreto.
+pt: Em que te posso apoiar mais este mês? || Uma coisa concreta.
+fr: Comment puis-je mieux te soutenir ce mois-ci ? || Une chose concrète.
+
+@honest-0016 deep 2
+pl: Co w naszej codzienności chcesz zmienić jako pierwsze? || Mały krok na start?
+en: What in our routine do you want to change first? || A small first step?
+de: Was in unserem Alltag willst du zuerst ändern? || Ein kleiner erster Schritt?
+es: ¿Qué de nuestra rutina quieres cambiar primero? || ¿Un primer paso pequeño?
+pt: O que na nossa rotina queres mudar primeiro? || Um pequeno primeiro passo?
+fr: Que veux-tu changer en premier dans notre quotidien ? || Un petit premier pas ?
+
+@honest-0017 deep 2
+pl: Jakie słowa w kłótni najbardziej cię ranią? || Jak ich unikać?
+en: Which words in a fight hurt you most? || How can we avoid them?
+de: Welche Worte im Streit verletzen dich am meisten? || Wie vermeiden wir sie?
+es: ¿Qué palabras en una discusión te duelen más? || ¿Cómo evitarlas?
+pt: Que palavras numa discussão te magoam mais? || Como evitá-las?
+fr: Quels mots dans une dispute te blessent le plus ? || Comment les éviter ?

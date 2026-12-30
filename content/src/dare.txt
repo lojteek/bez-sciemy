@@ -40,3 +40,99 @@ de: Spielt euer erstes Date in 20 Sekunden nach.
 es: Representad vuestra primera cita en 20 segundos.
 pt: Representem o vosso primeiro encontro em 20 segundos.
 fr: Rejouez votre premier rendez-vous en 20 secondes.
+
+@dare-0007 humor 1
+pl: Opowiedz historię waszego poznania jak bajkę dla dzieci.
+en: Tell how you met as a bedtime story.
+de: Erzähl euer Kennenlernen als Gutenachtgeschichte.
+es: Cuenta cómo os conocisteis como un cuento infantil.
+pt: Conta como se conheceram como uma história infantil.
+fr: Raconte votre rencontre comme un conte pour enfants.
+
+@dare-0008 humor 1
+pl: Przez minutę mów wyłącznie pytaniami.
+en: Speak only in questions for a minute.
+de: Sprich eine Minute lang nur in Fragen.
+es: Habla solo con preguntas durante un minuto.
+pt: Fala só com perguntas durante um minuto.
+fr: Parle uniquement en questions pendant une minute.
+
+@dare-0009 humor 1
+pl: Zrób reklamę drugiej połówki w 30 sekund.
+en: Make a 30-second advert for your other half.
+de: Mach in 30 Sekunden Werbung für deinen Schatz.
+es: Haz un anuncio de 30 segundos sobre tu pareja.
+pt: Faz um anúncio de 30 segundos à tua cara-metade.
+fr: Fais une pub de 30 secondes pour ta moitié.
+
+@dare-0010 humor 1
+pl: Zatańcz do pierwszej piosenki z losowej playlisty.
+en: Dance to the first song of a random playlist.
+de: Tanz zum ersten Song einer zufälligen Playlist.
+es: Baila la primera canción de una lista al azar.
+pt: Dança a primeira música de uma playlist aleatória.
+fr: Danse sur la première chanson d'une playlist au hasard.
+
+@dare-0011 humor 1
+pl: Narysuj portret drugiej połówki w 60 sekund z zamkniętymi oczami.
+en: Draw your other half in 60 seconds with your eyes closed.
+de: Zeichne deinen Schatz in 60 Sekunden mit geschlossenen Augen.
+es: Dibuja a tu pareja en 60 segundos con los ojos cerrados.
+pt: Desenha a tua cara-metade em 60 segundos de olhos fechados.
+fr: Dessine ta moitié en 60 secondes les yeux fermés.
+
+@dare-0012 humor 1
+pl: Wymyśl piosenkę o waszym kocie, psie albo kwiatku.
+en: Make up a song about your pet or houseplant.
+de: Denk dir ein Lied über euer Haustier oder eure Pflanze aus.
+es: Inventa una canción sobre vuestra mascota o planta.
+pt: Inventa uma música sobre o vosso animal ou planta.
+fr: Invente une chanson sur votre animal ou votre plante.
+
+@dare-0013 humor 1
+pl: Przedstaw się jak uczestnik teleturnieju.
+en: Introduce yourself like a game-show contestant.
+de: Stell dich vor wie in einer Quizshow.
+es: Preséntate como en un concurso de la tele.
+pt: Apresenta-te como num concurso de televisão.
+fr: Présente-toi comme dans un jeu télévisé.
+
+@dare-0014 humor 1
+pl: Pokaż swój najlepszy krok taneczny.
+en: Show your best dance move.
+de: Zeig deinen besten Tanzschritt.
+es: Enseña tu mejor paso de baile.
+pt: Mostra o teu melhor passo de dança.
+fr: Montre ton meilleur pas de danse.
+
+@dare-0015 humor 1
+pl: Przeczytaj ostatnią wysłaną wiadomość dramatycznym głosem.
+en: Read your last sent message in a dramatic voice.
+de: Lies deine letzte Nachricht mit dramatischer Stimme vor.
+es: Lee tu último mensaje con voz dramática.
+pt: Lê a tua última mensagem com voz dramática.
+fr: Lis ton dernier message d'une voix dramatique.
+
+@dare-0016 intimacy 1
+pl: Powiedz trzy rzeczy, które lubisz w drugiej połówce, patrząc w oczy.
+en: Say three things you love about your other half while holding eye contact.
+de: Sag deinem Schatz drei Dinge, die du liebst, und halte Blickkontakt.
+es: Di tres cosas que te encantan de tu pareja mirándole a los ojos.
+pt: Diz três coisas que adoras na tua cara-metade a olhar nos olhos.
+fr: Dis trois choses que tu aimes chez ta moitié en la regardant dans les yeux.
+
+@dare-0017 intimacy 1
+pl: Pocałuj drugą połówkę tam, gdzie wskaże.
+en: Kiss your other half wherever they point.
+de: Küss deinen Schatz dort, wohin gezeigt wird.
+es: Besa a tu pareja donde te señale.
+pt: Beija a tua cara-metade onde ela indicar.
+fr: Embrasse ta moitié là où elle le montre.
+
+@dare-0018 intimacy 1
+pl: Zrób drugiej połówce dwuminutowy masaż ramion.
+en: Give your other half a two-minute shoulder massage.
+de: Gib deinem Schatz eine zweiminütige Schultermassage.
+es: Dale a tu pareja un masaje de hombros de dos minutos.
+pt: Faz à tua cara-metade uma massagem nos ombros de dois minutos.
+fr: Offre à ta moitié un massage des épaules de deux minutes.

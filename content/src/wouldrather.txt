@@ -166,3 +166,323 @@ de: Was hörst du lieber? :: Eine schmerzhafte Wahrheit / Ein freundliches Schwe
 es: ¿Qué prefieres oír? :: Una verdad dolorosa / Un silencio amable || ¿Dónde está tu límite?
 pt: O que preferes ouvir? :: Uma verdade dolorosa / Um silêncio gentil || Onde está o teu limite?
 fr: Que préfères-tu entendre ? :: Une vérité qui fait mal / Un silence bienveillant || Où est la limite pour toi ?
+
+@wouldrather-0025 humor 1
+pl: Co wolisz? :: Czkawkę przez tydzień / Kichanie co godzinę || Kto by to lepiej zniósł?
+en: Would you rather? :: Hiccups for a week / Sneezing every hour || Who would cope better?
+de: Was wäre dir lieber? :: Eine Woche Schluckauf / Jede Stunde niesen || Wer käme besser damit klar?
+es: ¿Qué prefieres? :: Hipo durante una semana / Estornudar cada hora || ¿Quién lo llevaría mejor?
+pt: O que preferes? :: Soluços durante uma semana / Espirrar de hora a hora || Quem aguentaria melhor?
+fr: Tu préfères ? :: Le hoquet pendant une semaine / Éternuer toutes les heures || Qui le supporterait mieux ?
+
+@wouldrather-0026 humor 1
+pl: Co wolisz? :: Mówić wszystko, co myślisz / Nie móc mówić przez dzień || Co by się wydarzyło?
+en: Would you rather? :: Say everything you think / Be unable to speak for a day || What would happen?
+de: Was wäre dir lieber? :: Alles sagen, was du denkst / Einen Tag nicht sprechen können || Was würde passieren?
+es: ¿Qué prefieres? :: Decir todo lo que piensas / No poder hablar un día || ¿Qué pasaría?
+pt: O que preferes? :: Dizer tudo o que pensas / Não poder falar um dia || O que aconteceria?
+fr: Tu préfères ? :: Dire tout ce que tu penses / Ne pas pouvoir parler pendant un jour || Que se passerait-il ?
+
+@wouldrather-0027 humor 1
+pl: Co wolisz? :: Mieć głos jak lektor / Mieć śmiech jak z kreskówki || Pokażcie próbkę.
+en: Would you rather? :: Have a narrator's voice / Have a cartoon laugh || Give a sample.
+de: Was wäre dir lieber? :: Eine Sprecherstimme haben / Ein Cartoon-Lachen haben || Gebt eine Kostprobe.
+es: ¿Qué prefieres? :: Tener voz de narrador / Tener risa de dibujos animados || Haced una muestra.
+pt: O que preferes? :: Ter voz de narrador / Ter riso de desenho animado || Mostrem uma amostra.
+fr: Tu préfères ? :: Avoir une voix off / Avoir un rire de dessin animé || Faites une démo.
+
+@wouldrather-0028 humor 1
+pl: Co wolisz? :: Zawsze mieć mokre skarpetki / Zawsze mieć piasek w butach || Co gorsze na randce?
+en: Would you rather? :: Always have wet socks / Always have sand in your shoes || Which is worse on a date?
+de: Was wäre dir lieber? :: Immer nasse Socken / Immer Sand in den Schuhen || Was ist beim Date schlimmer?
+es: ¿Qué prefieres? :: Calcetines siempre mojados / Arena siempre en los zapatos || ¿Qué es peor en una cita?
+pt: O que preferes? :: Meias sempre molhadas / Areia sempre nos sapatos || O que é pior num encontro?
+fr: Tu préfères ? :: Toujours des chaussettes mouillées / Toujours du sable dans les chaussures || Quel est le pire en rendez-vous ?
+
+@wouldrather-0029 humor 1
+pl: Co wolisz? :: Mieszkać w zamku z duchem / Mieszkać na łodzi z mewami || Kto by się szybciej poddał?
+en: Would you rather? :: Live in a castle with a ghost / Live on a boat with seagulls || Who would give up first?
+de: Was wäre dir lieber? :: In einer Burg mit Gespenst wohnen / Auf einem Boot mit Möwen wohnen || Wer gäbe zuerst auf?
+es: ¿Qué prefieres? :: Vivir en un castillo con fantasma / Vivir en un barco con gaviotas || ¿Quién se rendiría antes?
+pt: O que preferes? :: Viver num castelo com fantasma / Viver num barco com gaivotas || Quem desistiria primeiro?
+fr: Tu préfères ? :: Vivre dans un château hanté / Vivre sur un bateau avec des mouettes || Qui abandonnerait en premier ?
+
+@wouldrather-0030 humor 1
+pl: Co wolisz? :: Jeść tylko na słodko / Jeść tylko na słono || Jaki byłby pierwszy posiłek?
+en: Would you rather? :: Only eat sweet food / Only eat savoury food || What would the first meal be?
+de: Was wäre dir lieber? :: Nur Süßes essen / Nur Herzhaftes essen || Was wäre die erste Mahlzeit?
+es: ¿Qué prefieres? :: Comer solo dulce / Comer solo salado || ¿Cuál sería la primera comida?
+pt: O que preferes? :: Comer só doce / Comer só salgado || Qual seria a primeira refeição?
+fr: Tu préfères ? :: Ne manger que sucré / Ne manger que salé || Quel serait le premier repas ?
+
+@wouldrather-0031 humor 1
+pl: Co wolisz? :: Mieć przycisk pauzy w życiu / Mieć przycisk przewijania || Kiedy go użyć?
+en: Would you rather? :: Have a pause button for life / Have a fast-forward button || When would you use it?
+de: Was wäre dir lieber? :: Eine Pausetaste fürs Leben / Eine Vorspultaste || Wann würdet ihr ihn nutzen?
+es: ¿Qué prefieres? :: Botón de pausa para la vida / Botón de avance rápido || ¿Cuándo lo usaríais?
+pt: O que preferes? :: Botão de pausa na vida / Botão de avançar || Quando o usariam?
+fr: Tu préfères ? :: Un bouton pause pour la vie / Un bouton avance rapide || Quand l'utiliseriez-vous ?
+
+@wouldrather-0032 humor 1
+pl: Co wolisz? :: Śpiewać w każdej rozmowie telefonicznej / Tańczyć przy każdym wejściu do pokoju || Spróbujcie dziś raz.
+en: Would you rather? :: Sing on every phone call / Dance whenever you enter a room || Try it once today.
+de: Was wäre dir lieber? :: Bei jedem Anruf singen / Beim Betreten jedes Raums tanzen || Probiert es heute einmal.
+es: ¿Qué prefieres? :: Cantar en cada llamada / Bailar al entrar en cada habitación || Probadlo hoy una vez.
+pt: O que preferes? :: Cantar em cada chamada / Dançar sempre que entras numa sala || Experimentem hoje uma vez.
+fr: Tu préfères ? :: Chanter à chaque appel / Danser en entrant dans chaque pièce || Essayez une fois aujourd'hui.
+
+@wouldrather-0033 daily 1
+pl: Co wolisz? :: Wstać wcześniej i mieć spokojny poranek / Spać dłużej i biegać || Jak wygląda wasz typowy poranek?
+en: Would you rather? :: Get up early for a calm morning / Sleep in and rush || What does your usual morning look like?
+de: Was wäre dir lieber? :: Früher aufstehen für einen ruhigen Morgen / Länger schlafen und hetzen || Wie sieht euer typischer Morgen aus?
+es: ¿Qué prefieres? :: Madrugar y tener una mañana tranquila / Dormir más y correr || ¿Cómo es vuestra mañana habitual?
+pt: O que preferes? :: Acordar cedo e ter uma manhã calma / Dormir mais e andar a correr || Como é a vossa manhã habitual?
+fr: Tu préfères ? :: Se lever tôt pour un matin calme / Dormir plus et courir || À quoi ressemble votre matin habituel ?
+
+@wouldrather-0034 daily 1
+pl: Co wolisz? :: Sprzątać po trochu codziennie / Raz w tygodniu wielkie porządki || Jak dzielicie obowiązki?
+en: Would you rather? :: Tidy a little every day / One big clean a week || How do you split chores?
+de: Was wäre dir lieber? :: Täglich ein bisschen aufräumen / Einmal pro Woche groß putzen || Wie teilt ihr die Aufgaben?
+es: ¿Qué prefieres? :: Ordenar un poco cada día / Limpieza a fondo semanal || ¿Cómo os repartís las tareas?
+pt: O que preferes? :: Arrumar um pouco todos os dias / Uma limpeza grande por semana || Como dividem as tarefas?
+fr: Tu préfères ? :: Ranger un peu chaque jour / Un grand ménage par semaine || Comment partagez-vous les tâches ?
+
+@wouldrather-0035 daily 1
+pl: Co wolisz? :: Gotować na kilka dni / Gotować codziennie świeżo || Co by się sprawdziło w tym tygodniu?
+en: Would you rather? :: Batch-cook for days / Cook fresh every day || What would work this week?
+de: Was wäre dir lieber? :: Für mehrere Tage vorkochen / Jeden Tag frisch kochen || Was würde diese Woche passen?
+es: ¿Qué prefieres? :: Cocinar para varios días / Cocinar fresco cada día || ¿Qué funcionaría esta semana?
+pt: O que preferes? :: Cozinhar para vários dias / Cozinhar fresco todos os dias || O que resultaria esta semana?
+fr: Tu préfères ? :: Cuisiner pour plusieurs jours / Cuisiner frais chaque jour || Qu'est-ce qui marcherait cette semaine ?
+
+@wouldrather-0036 daily 1
+pl: Co wolisz? :: Wspólna playlista w aucie / Cisza i rozmowa || Jaka piosenka musi się tam znaleźć?
+en: Would you rather? :: A shared car playlist / Silence and talking || Which song has to be on it?
+de: Was wäre dir lieber? :: Gemeinsame Playlist im Auto / Stille und Gespräch || Welcher Song muss drauf?
+es: ¿Qué prefieres? :: Playlist compartida en el coche / Silencio y charla || ¿Qué canción no puede faltar?
+pt: O que preferes? :: Playlist partilhada no carro / Silêncio e conversa || Que música não pode faltar?
+fr: Tu préfères ? :: Une playlist commune en voiture / Le silence et la discussion || Quelle chanson doit y être ?
+
+@wouldrather-0037 daily 1
+pl: Co wolisz? :: Zakupy z listą / Zakupy na czuja || Kto co wybrał?
+en: Would you rather? :: Shopping with a list / Shopping by instinct || Who picked what?
+de: Was wäre dir lieber? :: Einkaufen mit Liste / Einkaufen nach Gefühl || Wer hat was gewählt?
+es: ¿Qué prefieres? :: Compra con lista / Compra a ojo || ¿Quién eligió qué?
+pt: O que preferes? :: Compras com lista / Compras a olho || Quem escolheu o quê?
+fr: Tu préfères ? :: Courses avec liste / Courses à l'instinct || Qui a choisi quoi ?
+
+@wouldrather-0038 daily 1
+pl: Co wolisz? :: Wieczór z książką / Wieczór z serialem || Co teraz czytacie albo oglądacie?
+en: Would you rather? :: An evening with a book / An evening with a series || What are you reading or watching now?
+de: Was wäre dir lieber? :: Ein Abend mit Buch / Ein Abend mit Serie || Was lest oder schaut ihr gerade?
+es: ¿Qué prefieres? :: Una noche con un libro / Una noche con una serie || ¿Qué estáis leyendo o viendo?
+pt: O que preferes? :: Uma noite com um livro / Uma noite com uma série || O que estão a ler ou a ver?
+fr: Tu préfères ? :: Une soirée avec un livre / Une soirée avec une série || Que lisez-vous ou regardez-vous en ce moment ?
+
+@wouldrather-0039 dreams 1
+pl: Co wolisz? :: Zwiedzić wszystkie stolice Europy / Spędzić miesiąc w jednym miejscu || Od czego zacząć?
+en: Would you rather? :: See every European capital / Spend a month in one place || Where would you start?
+de: Was wäre dir lieber? :: Alle Hauptstädte Europas sehen / Einen Monat an einem Ort verbringen || Wo würdet ihr anfangen?
+es: ¿Qué prefieres? :: Ver todas las capitales europeas / Pasar un mes en un solo sitio || ¿Por dónde empezaríais?
+pt: O que preferes? :: Ver todas as capitais europeias / Passar um mês num só sítio || Por onde começariam?
+fr: Tu préfères ? :: Voir toutes les capitales d'Europe / Passer un mois au même endroit || Par où commenceriez-vous ?
+
+@wouldrather-0040 dreams 1
+pl: Co wolisz? :: Domek na drzewie / Domek na plaży || Jak by wyglądała w środku?
+en: Would you rather? :: A treehouse / A beach hut || What would it look like inside?
+de: Was wäre dir lieber? :: Ein Baumhaus / Eine Strandhütte || Wie sähe es drinnen aus?
+es: ¿Qué prefieres? :: Una casa en el árbol / Una casita en la playa || ¿Cómo sería por dentro?
+pt: O que preferes? :: Uma casa na árvore / Uma casinha na praia || Como seria por dentro?
+fr: Tu préfères ? :: Une cabane dans les arbres / Une cabane sur la plage || À quoi ressemblerait l'intérieur ?
+
+@wouldrather-0041 dreams 1
+pl: Co wolisz? :: Nauczyć się grać na instrumencie / Nauczyć się tańca towarzyskiego || Jaki instrument albo taniec?
+en: Would you rather? :: Learn an instrument / Learn ballroom dancing || Which instrument or dance?
+de: Was wäre dir lieber? :: Ein Instrument lernen / Gesellschaftstanz lernen || Welches Instrument oder welchen Tanz?
+es: ¿Qué prefieres? :: Aprender un instrumento / Aprender baile de salón || ¿Qué instrumento o baile?
+pt: O que preferes? :: Aprender um instrumento / Aprender dança de salão || Que instrumento ou dança?
+fr: Tu préfères ? :: Apprendre un instrument / Apprendre la danse de salon || Quel instrument ou quelle danse ?
+
+@wouldrather-0042 dreams 1
+pl: Co wolisz? :: Podróż pociągiem przez kontynent / Rejs przez ocean || Kto spakowałby się szybciej?
+en: Would you rather? :: A train across a continent / A voyage across an ocean || Who would pack faster?
+de: Was wäre dir lieber? :: Mit dem Zug über einen Kontinent / Eine Schiffsreise über den Ozean || Wer würde schneller packen?
+es: ¿Qué prefieres? :: Tren a través de un continente / Travesía por el océano || ¿Quién haría antes la maleta?
+pt: O que preferes? :: Comboio por um continente / Travessia do oceano || Quem faria a mala mais depressa?
+fr: Tu préfères ? :: Traverser un continent en train / Traverser un océan en bateau || Qui ferait sa valise plus vite ?
+
+@wouldrather-0043 dreams 1
+pl: Co wolisz? :: Własna kawiarnia / Własna księgarnia || Jak by się nazywała?
+en: Would you rather? :: Your own café / Your own bookshop || What would it be called?
+de: Was wäre dir lieber? :: Ein eigenes Café / Eine eigene Buchhandlung || Wie würde sie heißen?
+es: ¿Qué prefieres? :: Tu propia cafetería / Tu propia librería || ¿Cómo se llamaría?
+pt: O que preferes? :: O teu próprio café / A tua própria livraria || Como se chamaria?
+fr: Tu préfères ? :: Ton propre café / Ta propre librairie || Comment s'appellerait-elle ?
+
+@wouldrather-0044 future 1
+pl: Co wolisz? :: Duży dom daleko od miasta / Małe mieszkanie w centrum || Co jest ważniejsze: miejsce czy przestrzeń?
+en: Would you rather? :: A big house far from town / A small flat in the centre || What matters more: location or space?
+de: Was wäre dir lieber? :: Ein großes Haus weit draußen / Eine kleine Wohnung im Zentrum || Was zählt mehr: Lage oder Platz?
+es: ¿Qué prefieres? :: Una casa grande lejos / Un piso pequeño en el centro || ¿Qué importa más: ubicación o espacio?
+pt: O que preferes? :: Uma casa grande longe / Um apartamento pequeno no centro || O que importa mais: localização ou espaço?
+fr: Tu préfères ? :: Une grande maison loin de tout / Un petit appart en centre-ville || Qu'est-ce qui compte le plus : l'emplacement ou l'espace ?
+
+@wouldrather-0045 future 1
+pl: Co wolisz? :: Pracować cztery dni po 10 godzin / Pięć dni po 8 godzin || Co z wolnym piątkiem?
+en: Would you rather? :: Four 10-hour days / Five 8-hour days || What would you do with a free Friday?
+de: Was wäre dir lieber? :: Vier Tage à 10 Stunden / Fünf Tage à 8 Stunden || Was würdet ihr mit einem freien Freitag machen?
+es: ¿Qué prefieres? :: Cuatro días de 10 horas / Cinco días de 8 horas || ¿Qué haríais con un viernes libre?
+pt: O que preferes? :: Quatro dias de 10 horas / Cinco dias de 8 horas || O que fariam com uma sexta livre?
+fr: Tu préfères ? :: Quatre jours de 10 heures / Cinq jours de 8 heures || Que feriez-vous d'un vendredi libre ?
+
+@wouldrather-0046 future 1
+pl: Co wolisz? :: Psa ze schroniska / Kota ze schroniska || Jak by się nazywał?
+en: Would you rather? :: A rescue dog / A rescue cat || What would they be called?
+de: Was wäre dir lieber? :: Einen Hund aus dem Tierheim / Eine Katze aus dem Tierheim || Wie würde es heißen?
+es: ¿Qué prefieres? :: Un perro adoptado / Un gato adoptado || ¿Cómo se llamaría?
+pt: O que preferes? :: Um cão adotado / Um gato adotado || Como se chamaria?
+fr: Tu préfères ? :: Un chien adopté / Un chat adopté || Comment s'appellerait-il ?
+
+@wouldrather-0047 future 1
+pl: Co wolisz? :: Wesele z tańcami do rana / Kolacja dla najbliższych || Albo coś zupełnie innego?
+en: Would you rather? :: A party till dawn / Dinner for the closest few || Or something completely different?
+de: Was wäre dir lieber? :: Feier bis zum Morgen / Abendessen für die Engsten || Oder ganz etwas anderes?
+es: ¿Qué prefieres? :: Fiesta hasta el amanecer / Cena para los más cercanos || ¿O algo totalmente distinto?
+pt: O que preferes? :: Festa até de manhã / Jantar para os mais próximos || Ou algo completamente diferente?
+fr: Tu préfères ? :: Fête jusqu'à l'aube / Dîner pour les proches || Ou tout autre chose ?
+
+@wouldrather-0048 money 1
+pl: Co wolisz? :: Odłożyć na wymarzoną podróż / Kupić coś trwałego do domu || Ile miesięcy oszczędzania?
+en: Would you rather? :: Save for a dream trip / Buy something lasting for home || How many months of saving?
+de: Was wäre dir lieber? :: Für eine Traumreise sparen / Etwas Bleibendes fürs Zuhause kaufen || Wie viele Monate sparen?
+es: ¿Qué prefieres? :: Ahorrar para un viaje soñado / Comprar algo duradero para casa || ¿Cuántos meses de ahorro?
+pt: O que preferes? :: Poupar para uma viagem de sonho / Comprar algo duradouro para casa || Quantos meses a poupar?
+fr: Tu préfères ? :: Épargner pour un voyage de rêve / Acheter quelque chose de durable pour la maison || Combien de mois d'épargne ?
+
+@wouldrather-0049 money 1
+pl: Co wolisz? :: Prezenty-niespodzianki / Prezenty z listy życzeń || Jaki prezent był najlepszy?
+en: Would you rather? :: Surprise gifts / Gifts from a wish list || What was the best gift?
+de: Was wäre dir lieber? :: Überraschungsgeschenke / Geschenke von der Wunschliste || Was war das beste Geschenk?
+es: ¿Qué prefieres? :: Regalos sorpresa / Regalos de la lista || ¿Cuál fue el mejor regalo?
+pt: O que preferes? :: Prendas surpresa / Prendas da lista || Qual foi a melhor prenda?
+fr: Tu préfères ? :: Cadeaux surprise / Cadeaux de la liste || Quel a été le meilleur cadeau ?
+
+@wouldrather-0050 intimacy 2
+pl: Co wolisz? :: Masaż od ciebie / Wspólna kąpiel || Kiedy ostatnio?
+en: Would you rather? :: A massage from you / A bath together || When was the last time?
+de: Was wäre dir lieber? :: Eine Massage von dir / Ein gemeinsames Bad || Wann zuletzt?
+es: ¿Qué prefieres? :: Un masaje tuyo / Un baño a dos || ¿Cuándo fue la última vez?
+pt: O que preferes? :: Uma massagem tua / Um banho a dois || Quando foi a última vez?
+fr: Tu préfères ? :: Un massage de ta part / Un bain à deux || C'était quand, la dernière fois ?
+
+@wouldrather-0051 intimacy 2
+pl: Co wolisz? :: Czułość z samego rana / Czułość późnym wieczorem || Co by to ułatwiło?
+en: Would you rather? :: Affection first thing in the morning / Affection late at night || What would make it easier?
+de: Was wäre dir lieber? :: Zärtlichkeit gleich morgens / Zärtlichkeit spätabends || Was würde es leichter machen?
+es: ¿Qué prefieres? :: Cariño nada más despertar / Cariño a última hora || ¿Qué lo facilitaría?
+pt: O que preferes? :: Carinho logo de manhã / Carinho tarde da noite || O que facilitaria?
+fr: Tu préfères ? :: Tendresse dès le réveil / Tendresse tard le soir || Qu'est-ce qui faciliterait ça ?
+
+@wouldrather-0052 intimacy 2
+pl: Co wolisz? :: Słyszeć „kocham cię” częściej / Częściej czuć dotyk || Jak to wprowadzić w tym tygodniu?
+en: Would you rather? :: Hear 'I love you' more often / Feel touch more often || How could you bring it in this week?
+de: Was wäre dir lieber? :: Öfter „Ich liebe dich“ hören / Öfter Berührung spüren || Wie lässt sich das diese Woche einbauen?
+es: ¿Qué prefieres? :: Oír «te quiero» más a menudo / Sentir más contacto || ¿Cómo incluirlo esta semana?
+pt: O que preferes? :: Ouvir «amo-te» mais vezes / Sentir mais toque || Como incluir isso esta semana?
+fr: Tu préfères ? :: Entendre « je t'aime » plus souvent / Sentir plus de contact || Comment l'intégrer cette semaine ?
+
+@wouldrather-0053 conflict 2
+pl: Co wolisz? :: Rozmawiać przy stole / Rozmawiać na spacerze || Gdzie trudne rozmowy idą wam lepiej?
+en: Would you rather? :: Talk at the table / Talk on a walk || Where do hard talks go better for you?
+de: Was wäre dir lieber? :: Am Tisch reden / Beim Spaziergang reden || Wo laufen schwierige Gespräche besser?
+es: ¿Qué prefieres? :: Hablar en la mesa / Hablar paseando || ¿Dónde os salen mejor las charlas difíciles?
+pt: O que preferes? :: Falar à mesa / Falar a passear || Onde correm melhor as conversas difíceis?
+fr: Tu préfères ? :: Parler à table / Parler en marchant || Où les discussions difficiles se passent-elles mieux ?
+
+@wouldrather-0054 conflict 2
+pl: Co wolisz? :: Usłyszeć „masz rację” / Usłyszeć „rozumiem cię” || Co bardziej koi po kłótni?
+en: Would you rather? :: Hear 'you're right' / Hear 'I understand you' || What soothes more after a fight?
+de: Was wäre dir lieber? :: „Du hast recht“ hören / „Ich verstehe dich“ hören || Was beruhigt nach einem Streit mehr?
+es: ¿Qué prefieres? :: Oír «tienes razón» / Oír «te entiendo» || ¿Qué calma más tras discutir?
+pt: O que preferes? :: Ouvir «tens razão» / Ouvir «percebo-te» || O que acalma mais depois de discutir?
+fr: Tu préfères ? :: Entendre « tu as raison » / Entendre « je te comprends » || Qu'est-ce qui apaise le plus après une dispute ?
+
+@wouldrather-0055 family 1
+pl: Co wolisz? :: Święta w domu rodzinnym / Święta tylko we dwoje || Jak to pogodzić?
+en: Would you rather? :: Holidays at the family home / Holidays just the two of you || How could you balance it?
+de: Was wäre dir lieber? :: Feiertage im Elternhaus / Feiertage nur zu zweit || Wie lässt sich das vereinbaren?
+es: ¿Qué prefieres? :: Fiestas en casa familiar / Fiestas solo en pareja || ¿Cómo compaginarlo?
+pt: O que preferes? :: Festas em casa da família / Festas só a dois || Como conciliar?
+fr: Tu préfères ? :: Les fêtes en famille / Les fêtes juste à deux || Comment concilier ?
+
+@wouldrather-0056 family 1
+pl: Co wolisz? :: Mieszkać blisko rodziny / Mieszkać daleko i odwiedzać || Co jest dla was w porządku?
+en: Would you rather? :: Live near family / Live far away and visit || What feels right for you?
+de: Was wäre dir lieber? :: Nah bei der Familie wohnen / Weit weg wohnen und besuchen || Was fühlt sich richtig an?
+es: ¿Qué prefieres? :: Vivir cerca de la familia / Vivir lejos y visitar || ¿Qué os parece bien?
+pt: O que preferes? :: Viver perto da família / Viver longe e visitar || O que vos parece bem?
+fr: Tu préfères ? :: Vivre près de la famille / Vivre loin et rendre visite || Qu'est-ce qui vous convient ?
+
+@wouldrather-0057 memories 1
+pl: Co wolisz? :: Wrócić do miejsca pierwszej randki / Odkryć zupełnie nowe miejsce || Kiedy to zrobicie?
+en: Would you rather? :: Return to your first-date spot / Discover somewhere totally new || When will you do it?
+de: Was wäre dir lieber? :: Zum Ort des ersten Dates zurück / Einen ganz neuen Ort entdecken || Wann macht ihr das?
+es: ¿Qué prefieres? :: Volver al sitio de la primera cita / Descubrir un sitio nuevo || ¿Cuándo lo haréis?
+pt: O que preferes? :: Voltar ao sítio do primeiro encontro / Descobrir um sítio novo || Quando vão fazer isso?
+fr: Tu préfères ? :: Retourner au lieu du premier rendez-vous / Découvrir un endroit nouveau || Quand le ferez-vous ?
+
+@wouldrather-0058 memories 1
+pl: Co wolisz? :: Album ze zdjęciami / Pudełko z pamiątkami || Co by tam trafiło jako pierwsze?
+en: Would you rather? :: A photo album / A box of keepsakes || What would go in first?
+de: Was wäre dir lieber? :: Ein Fotoalbum / Eine Erinnerungskiste || Was käme als Erstes hinein?
+es: ¿Qué prefieres? :: Un álbum de fotos / Una caja de recuerdos || ¿Qué entraría primero?
+pt: O que preferes? :: Um álbum de fotos / Uma caixa de recordações || O que entraria primeiro?
+fr: Tu préfères ? :: Un album photo / Une boîte à souvenirs || Qu'y mettriez-vous en premier ?
+
+@wouldrather-0059 deep 2
+pl: Co wolisz? :: Wiedzieć, co druga osoba myśli / Wiedzieć, co czuje || Dlaczego?
+en: Would you rather? :: Know what the other thinks / Know what the other feels || Why?
+de: Was wäre dir lieber? :: Wissen, was die andere Person denkt / Wissen, was sie fühlt || Warum?
+es: ¿Qué prefieres? :: Saber qué piensa la otra persona / Saber qué siente || ¿Por qué?
+pt: O que preferes? :: Saber o que a outra pessoa pensa / Saber o que sente || Porquê?
+fr: Tu préfères ? :: Savoir ce que l'autre pense / Savoir ce que l'autre ressent || Pourquoi ?
+
+@wouldrather-0060 deep 2
+pl: Co wolisz? :: Długa szczera rozmowa / Długie milczenie we dwoje || Kiedy każde z nich jest potrzebne?
+en: Would you rather? :: A long honest talk / A long silence together || When is each one needed?
+de: Was wäre dir lieber? :: Ein langes ehrliches Gespräch / Langes gemeinsames Schweigen || Wann braucht ihr was?
+es: ¿Qué prefieres? :: Una larga charla sincera / Un largo silencio a dos || ¿Cuándo se necesita cada uno?
+pt: O que preferes? :: Uma longa conversa sincera / Um longo silêncio a dois || Quando é preciso cada um?
+fr: Tu préfères ? :: Une longue discussion sincère / Un long silence à deux || Quand a-t-on besoin de chacun ?
+
+@wouldrather-0061 trust 1
+pl: Co wolisz? :: Wspólna lokalizacja w telefonach / Pełna prywatność lokalizacji || Co daje wam spokój?
+en: Would you rather? :: Shared phone location / Full location privacy || What gives you peace of mind?
+de: Was wäre dir lieber? :: Geteilter Standort / Volle Standort-Privatsphäre || Was gibt euch Ruhe?
+es: ¿Qué prefieres? :: Ubicación compartida / Privacidad total de ubicación || ¿Qué os da tranquilidad?
+pt: O que preferes? :: Localização partilhada / Privacidade total da localização || O que vos dá tranquilidade?
+fr: Tu préfères ? :: Position partagée / Confidentialité totale de la position || Qu'est-ce qui vous rassure ?
+
+@wouldrather-0062 boundaries 1
+pl: Co wolisz? :: Wyjazd tylko ze znajomymi / Każdy wyjazd razem || Co jest dla was okej?
+en: Would you rather? :: A trip with just friends / Every trip together || What feels okay for you?
+de: Was wäre dir lieber? :: Eine Reise nur mit Freunden / Jede Reise zusammen || Was ist für euch okay?
+es: ¿Qué prefieres? :: Un viaje solo con amistades / Todos los viajes en pareja || ¿Qué os parece bien?
+pt: O que preferes? :: Uma viagem só com amigos / Todas as viagens a dois || O que é aceitável para vocês?
+fr: Tu préfères ? :: Un voyage entre amis / Tous les voyages à deux || Qu'est-ce qui vous va ?
+
+@wouldrather-0063 start 1
+pl: Co wolisz? :: Poznać się w aplikacji / Poznać się przez znajomych || Jak to było u was?
+en: Would you rather? :: Meet on an app / Meet through friends || How was it for you?
+de: Was wäre dir lieber? :: Sich über eine App kennenlernen / Sich über Freunde kennenlernen || Wie war es bei euch?
+es: ¿Qué prefieres? :: Conocerse en una app / Conocerse por amistades || ¿Cómo fue en vuestro caso?
+pt: O que preferes? :: Conhecer-se numa app / Conhecer-se por amigos || Como foi convosco?
+fr: Tu préfères ? :: Se rencontrer sur une appli / Se rencontrer par des amis || Comment ça s'est passé pour vous ?
+
+@wouldrather-0064 jealousy 2
+pl: Co wolisz? :: Usłyszeć o czyimś flircie od razu / Nie wiedzieć o niewinnym flircie || Gdzie jest wasza granica?
+en: Would you rather? :: Hear about a harmless flirt right away / Never know about it || Where's your line?
+de: Was wäre dir lieber? :: Sofort von einem harmlosen Flirt erfahren / Nie davon erfahren || Wo liegt eure Grenze?
+es: ¿Qué prefieres? :: Saber enseguida de un coqueteo inocente / No saberlo nunca || ¿Dónde está vuestro límite?
+pt: O que preferes? :: Saber logo de um namorisco inocente / Nunca saber || Onde está o vosso limite?
+fr: Tu préfères ? :: Être au courant tout de suite d'un flirt innocent / Ne jamais le savoir || Où est votre limite ?

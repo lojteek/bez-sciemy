@@ -40,3 +40,123 @@ de: Welchen Kindheitstraum möchtest du dir noch erfüllen?
 es: ¿Qué sueño de la infancia aún quieres cumplir?
 pt: Que sonho de infância ainda queres realizar?
 fr: Quel rêve d'enfance veux-tu encore réaliser ?
+
+@truth-0007 memories 1
+pl: Jaki szczegół we mnie rzucił ci się w oczy jako pierwszy?
+en: What was the first detail you noticed about me?
+de: Welches Detail ist dir an mir als Erstes aufgefallen?
+es: ¿Cuál fue el primer detalle que notaste en mí?
+pt: Qual foi o primeiro detalhe que reparaste em mim?
+fr: Quel est le premier détail que tu as remarqué chez moi ?
+
+@truth-0008 memories 1
+pl: Która nasza rozmowa najbardziej utkwiła ci w pamięci?
+en: Which of our conversations stuck with you most?
+de: Welches unserer Gespräche ist dir am meisten im Kopf geblieben?
+es: ¿Qué conversación nuestra se te quedó más grabada?
+pt: Que conversa nossa te ficou mais na memória?
+fr: Quelle conversation entre nous t'est restée le plus en tête ?
+
+@truth-0009 memories 1
+pl: Jaki prezent od kogoś bliskiego pamiętasz najbardziej?
+en: Which gift from someone close do you remember most?
+de: An welches Geschenk von einem nahestehenden Menschen erinnerst du dich am meisten?
+es: ¿Qué regalo de alguien cercano recuerdas más?
+pt: De que prenda de alguém próximo te lembras mais?
+fr: De quel cadeau d'un proche te souviens-tu le plus ?
+
+@truth-0010 memories 1
+pl: Jaka była najśmieszniejsza sytuacja z naszego wspólnego wyjazdu?
+en: What was the funniest moment from one of our trips?
+de: Was war der lustigste Moment auf einer unserer Reisen?
+es: ¿Cuál fue el momento más gracioso de un viaje nuestro?
+pt: Qual foi o momento mais engraçado de uma viagem nossa?
+fr: Quel a été le moment le plus drôle d'un de nos voyages ?
+
+@truth-0011 humor 1
+pl: Jaką piosenkę śpiewasz, gdy nikt nie słyszy?
+en: Which song do you sing when no one can hear?
+de: Welchen Song singst du, wenn niemand zuhört?
+es: ¿Qué canción cantas cuando nadie te oye?
+pt: Que música cantas quando ninguém ouve?
+fr: Quelle chanson chantes-tu quand personne n'entend ?
+
+@truth-0012 humor 1
+pl: Jakie jest twoje najdziwniejsze połączenie jedzenia?
+en: What's your weirdest food combo?
+de: Was ist deine seltsamste Essenskombination?
+es: ¿Cuál es tu combinación de comida más rara?
+pt: Qual é a tua combinação de comida mais estranha?
+fr: Quel est ton mélange alimentaire le plus bizarre ?
+
+@truth-0013 humor 1
+pl: Kiedy ostatnio słuchanie było tylko na niby i dlaczego?
+en: When did you last pretend to listen, and why?
+de: Wann hast du zuletzt nur so getan, als würdest du zuhören, und warum?
+es: ¿Cuándo fingiste escuchar por última vez y por qué?
+pt: Quando fingiste ouvir pela última vez, e porquê?
+fr: Quand as-tu fait semblant d'écouter pour la dernière fois, et pourquoi ?
+
+@truth-0014 humor 1
+pl: Jaka jest twoja najbardziej bezużyteczna umiejętność?
+en: What's your most useless skill?
+de: Was ist deine nutzloseste Fähigkeit?
+es: ¿Cuál es tu habilidad más inútil?
+pt: Qual é a tua habilidade mais inútil?
+fr: Quel est ton talent le plus inutile ?
+
+@truth-0015 humor 1
+pl: Jaki serial oglądasz w tajemnicy przed światem?
+en: Which show do you watch secretly?
+de: Welche Serie schaust du heimlich?
+es: ¿Qué serie ves en secreto?
+pt: Que série vês em segredo?
+fr: Quelle série regardes-tu en cachette ?
+
+@truth-0016 humor 1
+pl: Jaka najgłupsza rzecz wydawała ci się kiedyś prawdą?
+en: What's the silliest thing you once believed?
+de: Was ist das Albernste, woran du mal geglaubt hast?
+es: ¿Qué es lo más absurdo que llegaste a creer?
+pt: Qual é a coisa mais tonta em que já acreditaste?
+fr: Quelle est la chose la plus bête que tu as crue ?
+
+@truth-0017 deep 2
+pl: Czego mnie nauczyło bycie z tobą, choć o tym nie wiesz?
+en: What have I learned from you without you knowing?
+de: Was habe ich von dir gelernt, ohne dass du es weißt?
+es: ¿Qué he aprendido de ti sin que lo sepas?
+pt: O que aprendi contigo sem saberes?
+fr: Qu'ai-je appris de toi sans que tu le saches ?
+
+@truth-0018 deep 2
+pl: Kiedy ostatnio poczucie docenienia było naprawdę mocne?
+en: When did you last feel truly appreciated?
+de: Wann hast du dich zuletzt wirklich wertgeschätzt gefühlt?
+es: ¿Cuándo sentiste por última vez un aprecio de verdad?
+pt: Quando sentiste da última vez um reconhecimento verdadeiro?
+fr: Quand as-tu ressenti pour la dernière fois une vraie reconnaissance ?
+
+@truth-0019 deep 2
+pl: Jaka decyzja z przeszłości najbardziej cię ukształtowała?
+en: Which past decision shaped you most?
+de: Welche Entscheidung hat dich am meisten geprägt?
+es: ¿Qué decisión del pasado te ha marcado más?
+pt: Que decisão do passado te marcou mais?
+fr: Quelle décision passée a le plus compté dans ton parcours ?
+
+@truth-0020 deep 2
+pl: Co sprawia, że czujesz się bezpiecznie w naszym związku?
+en: What makes you feel safe in our relationship?
+de: Was gibt dir in unserer Beziehung Sicherheit?
+es: ¿Qué te da seguridad en nuestra relación?
+pt: O que te dá segurança na nossa relação?
+fr: Qu'est-ce qui te donne un sentiment de sécurité dans notre couple ?
+
+@truth-0021 deep 2
+pl: O czym marzysz, ale boisz się powiedzieć na głos?
+en: What do you dream of but fear saying out loud?
+de: Wovon träumst du, traust dich aber nicht, es laut zu sagen?
+es: ¿Qué sueñas pero te da miedo decir en voz alta?
+pt: Com o que sonhas mas tens medo de dizer em voz alta?
+fr: De quoi rêves-tu sans oser le dire à voix haute ?

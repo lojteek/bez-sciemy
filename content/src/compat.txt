@@ -82,3 +82,155 @@ de: Wo in 10 Jahren? :: Genau hier / In einer anderen Stadt / In einem anderen L
 es: ¿Dónde dentro de 10 años? :: Aquí mismo / En otra ciudad / En otro país / Donde nos lleve la vida
 pt: Onde daqui a 10 anos? :: Aqui mesmo / Noutra cidade / Noutro país / Onde a vida nos levar
 fr: Où dans 10 ans ? :: Ici même / Dans une autre ville / Dans un autre pays / Là où la vie nous mène
+
+@compat-0013 daily 1
+pl: Idealny piątkowy wieczór :: Kanapa i film / Wyjście ze znajomymi / Kolacja we dwoje / Wcześnie spać
+en: The ideal Friday night :: Sofa and a film / Out with friends / Dinner for two / Early night
+de: Der ideale Freitagabend :: Sofa und Film / Mit Freunden raus / Essen zu zweit / Früh ins Bett
+es: El viernes ideal :: Sofá y peli / Salir con amistades / Cena a dos / Dormir pronto
+pt: A sexta ideal :: Sofá e filme / Sair com amigos / Jantar a dois / Deitar cedo
+fr: Le vendredi soir idéal :: Canapé et film / Sortie entre amis / Dîner à deux / Se coucher tôt
+
+@compat-0014 daily 1
+pl: Kto gotuje w tygodniu? :: Na zmianę / Kto wraca pierwszy / Gotujemy razem / Zamawiamy
+en: Who cooks on weekdays? :: We take turns / Whoever's home first / We cook together / We order in
+de: Wer kocht unter der Woche? :: Abwechselnd / Wer zuerst zu Hause ist / Wir kochen zusammen / Wir bestellen
+es: ¿Quién cocina entre semana? :: Por turnos / Quien llega antes / Cocinamos a dos / Pedimos
+pt: Quem cozinha durante a semana? :: À vez / Quem chega primeiro / Cozinhamos a dois / Pedimos
+fr: Qui cuisine en semaine ? :: Chacun son tour / Qui rentre en premier / On cuisine ensemble / On commande
+
+@compat-0015 daily 1
+pl: Ile czasu dla siebie potrzebujesz w tygodniu? :: Prawie wcale / Jeden wieczór / Kilka godzin dziennie / Cały dzień
+en: How much alone time do you need weekly? :: Hardly any / One evening / A few hours a day / A whole day
+de: Wie viel Zeit für dich brauchst du pro Woche? :: Kaum welche / Einen Abend / Ein paar Stunden täglich / Einen ganzen Tag
+es: ¿Cuánto tiempo a solas necesitas por semana? :: Casi nada / Una noche / Unas horas al día / Un día entero
+pt: De quanto tempo a sós precisas por semana? :: Quase nada / Uma noite / Algumas horas por dia / Um dia inteiro
+fr: De combien de temps pour toi as-tu besoin par semaine ? :: Presque pas / Une soirée / Quelques heures par jour / Une journée entière
+
+@compat-0016 daily 1
+pl: Wakacje to przede wszystkim… :: Odpoczynek / Zwiedzanie / Przygoda / Jedzenie
+en: Holidays are mostly about… :: Rest / Sightseeing / Adventure / Food
+de: Urlaub heißt vor allem… :: Erholung / Sightseeing / Abenteuer / Essen
+es: Las vacaciones son sobre todo… :: Descanso / Turismo / Aventura / Comida
+pt: As férias são sobretudo… :: Descanso / Passear / Aventura / Comida
+fr: Les vacances, c'est surtout… :: Le repos / Les visites / L'aventure / La bouffe
+
+@compat-0017 daily 1
+pl: Telefon przy wspólnym posiłku :: Odkładamy zawsze / Tylko w ważnych sprawach / Bez reguł
+en: Phones at shared meals :: Always away / Only for important things / No rules
+de: Handy beim gemeinsamen Essen :: Immer weg / Nur bei Wichtigem / Keine Regeln
+es: Móvil en la comida :: Siempre fuera / Solo si es importante / Sin reglas
+pt: Telemóvel à refeição :: Sempre guardado / Só se for importante / Sem regras
+fr: Téléphone à table :: Toujours rangé / Seulement si c'est important / Pas de règle
+
+@compat-0018 daily 1
+pl: Jak świętować rocznicę? :: Wyjazd / Kolacja / Prezent / Coś zupełnie nowego
+en: How should we celebrate an anniversary? :: A trip / A dinner / A gift / Something totally new
+de: Wie feiern wir den Jahrestag? :: Eine Reise / Ein Essen / Ein Geschenk / Etwas ganz Neues
+es: ¿Cómo celebrar el aniversario? :: Un viaje / Una cena / Un regalo / Algo totalmente nuevo
+pt: Como celebrar o aniversário? :: Uma viagem / Um jantar / Uma prenda / Algo totalmente novo
+fr: Comment fêter un anniversaire de couple ? :: Un voyage / Un dîner / Un cadeau / Quelque chose de nouveau
+
+@compat-0019 daily 1
+pl: Muzyka w domu :: Cały czas / Przy gotowaniu / Rzadko / Tylko słuchawki
+en: Music at home :: All the time / While cooking / Rarely / Headphones only
+de: Musik zu Hause :: Ständig / Beim Kochen / Selten / Nur Kopfhörer
+es: Música en casa :: Siempre / Al cocinar / Pocas veces / Solo cascos
+pt: Música em casa :: Sempre / A cozinhar / Raramente / Só auscultadores
+fr: La musique à la maison :: Tout le temps / En cuisinant / Rarement / Seulement au casque
+
+@compat-0020 daily 1
+pl: Goście w domu :: Często i spontanicznie / Raz w miesiącu / Tylko zaplanowani / Rzadko
+en: Guests at home :: Often and spontaneously / Once a month / Only planned / Rarely
+de: Gäste zu Hause :: Oft und spontan / Einmal im Monat / Nur geplant / Selten
+es: Invitados en casa :: A menudo y de improviso / Una vez al mes / Solo planeados / Pocas veces
+pt: Visitas em casa :: Muitas vezes e de improviso / Uma vez por mês / Só planeadas / Raramente
+fr: Des invités à la maison :: Souvent, à l'improviste / Une fois par mois / Seulement prévu / Rarement
+
+@compat-0021 daily 1
+pl: Najlepszy sposób na niedzielę :: Natura / Kultura / Sport / Nic nie robić
+en: The best Sunday :: Nature / Culture / Sport / Doing nothing
+de: Der beste Sonntag :: Natur / Kultur / Sport / Nichtstun
+es: El mejor domingo :: Naturaleza / Cultura / Deporte / No hacer nada
+pt: O melhor domingo :: Natureza / Cultura / Desporto / Não fazer nada
+fr: Le meilleur dimanche :: Nature / Culture / Sport / Ne rien faire
+
+@compat-0022 daily 1
+pl: Pora snu w tygodniu :: Przed 22 / 22–23 / Po północy
+en: Weeknight bedtime :: Before 10 pm / 10–11 pm / After midnight
+de: Schlafenszeit unter der Woche :: Vor 22 Uhr / 22–23 Uhr / Nach Mitternacht
+es: Hora de dormir entre semana :: Antes de las 22 / 22–23 / Después de medianoche
+pt: Hora de deitar durante a semana :: Antes das 22h / 22h–23h / Depois da meia-noite
+fr: Heure du coucher en semaine :: Avant 22 h / 22 h–23 h / Après minuit
+
+@compat-0023 money 1
+pl: Duży zakup bez rozmowy jest okej do… :: Małej kwoty / Średniej kwoty / Zawsze rozmawiamy
+en: A big purchase without talking is fine up to… :: A small amount / A medium amount / We always talk
+de: Ein großer Kauf ohne Absprache ist okay bis… :: Zu einem kleinen Betrag / Zu einem mittleren Betrag / Wir reden immer
+es: Una compra grande sin hablarlo está bien hasta… :: Una cantidad pequeña / Una cantidad media / Siempre lo hablamos
+pt: Uma compra grande sem falar está bem até… :: Um valor pequeno / Um valor médio / Falamos sempre
+fr: Un gros achat sans en parler, c'est ok jusqu'à… :: Une petite somme / Une somme moyenne / On en parle toujours
+
+@compat-0024 money 1
+pl: Oszczędzamy na… :: Podróże / Mieszkanie / Poduszkę bezpieczeństwa / Przyjemności
+en: We save for… :: Travel / A home / An emergency fund / Treats
+de: Wir sparen für… :: Reisen / Eine Wohnung / Notgroschen / Genuss
+es: Ahorramos para… :: Viajes / Una vivienda / Un colchón de seguridad / Caprichos
+pt: Poupamos para… :: Viagens / Casa / Fundo de emergência / Mimos
+fr: On épargne pour… :: Les voyages / Un logement / Un fonds d'urgence / Les plaisirs
+
+@compat-0025 money 1
+pl: Rachunek na randce :: Na pół / Na zmianę / Kto zaprasza, ten płaci
+en: The bill on a date :: Split it / Take turns / Whoever invites pays
+de: Die Rechnung beim Date :: Teilen / Abwechselnd / Wer einlädt, zahlt
+es: La cuenta en una cita :: A medias / Por turnos / Paga quien invita
+pt: A conta num encontro :: A meias / À vez / Paga quem convida
+fr: L'addition en rendez-vous :: Moitié-moitié / Chacun son tour / Qui invite paie
+
+@compat-0027 family 1
+pl: Rodzinne tradycje :: Kontynuujemy wszystkie / Wybieramy niektóre / Tworzymy własne
+en: Family traditions :: Keep them all / Keep some / Make our own
+de: Familientraditionen :: Alle weiterführen / Einige behalten / Eigene schaffen
+es: Tradiciones familiares :: Todas / Algunas / Crear las nuestras
+pt: Tradições familiares :: Todas / Algumas / Criar as nossas
+fr: Traditions familiales :: Toutes / Certaines / Créer les nôtres
+
+@compat-0028 future 1
+pl: Dzieci w przyszłości :: Tak / Może / Raczej nie / Jeszcze nie wiem
+en: Children in the future :: Yes / Maybe / Probably not / Don't know yet
+de: Kinder in der Zukunft :: Ja / Vielleicht / Eher nicht / Weiß noch nicht
+es: Hijos en el futuro :: Sí / Quizá / Mejor no / Aún no lo sé
+pt: Filhos no futuro :: Sim / Talvez / Talvez não / Ainda não sei
+fr: Des enfants plus tard :: Oui / Peut-être / Plutôt non / Je ne sais pas encore
+
+@compat-0029 future 1
+pl: Praca zdalna czy biuro? :: Tylko zdalnie / Hybrydowo / Biuro
+en: Remote or office? :: Fully remote / Hybrid / Office
+de: Homeoffice oder Büro? :: Nur remote / Hybrid / Büro
+es: ¿Remoto u oficina? :: Solo remoto / Híbrido / Oficina
+pt: Remoto ou escritório? :: Só remoto / Híbrido / Escritório
+fr: Télétravail ou bureau ? :: Tout à distance / Hybride / Bureau
+
+@compat-0030 future 1
+pl: Ślub to dla mnie… :: Ważny / Opcjonalny / Niepotrzebny
+en: Marriage to me is… :: Important / Optional / Unnecessary
+de: Heiraten ist für mich… :: Wichtig / Optional / Unnötig
+es: El matrimonio para mí es… :: Importante / Opcional / Innecesario
+pt: O casamento para mim é… :: Importante / Opcional / Desnecessário
+fr: Le mariage, pour moi, c'est… :: Important / Facultatif / Inutile
+
+@compat-0031 intimacy 2
+pl: Najlepszy sposób na pojednanie :: Rozmowa / Przytulenie / Wspólny spacer / Żart
+en: Best way to make up :: Talking / A hug / A walk / A joke
+de: Die beste Versöhnung :: Reden / Umarmen / Spaziergang / Ein Witz
+es: La mejor reconciliación :: Hablar / Abrazo / Paseo / Una broma
+pt: A melhor reconciliação :: Conversa / Abraço / Passeio / Uma piada
+fr: La meilleure réconciliation :: Parler / Un câlin / Une balade / Une blague
+
+@compat-0032 intimacy 2
+pl: Okazywanie czułości publicznie :: Jak najwięcej / Trochę / Raczej w domu
+en: Public affection :: As much as possible / A little / Mostly at home
+de: Zärtlichkeit in der Öffentlichkeit :: So viel wie möglich / Ein bisschen / Eher zu Hause
+es: Cariño en público :: Todo lo posible / Un poco / Mejor en casa
+pt: Carinho em público :: O máximo possível / Um pouco / Mais em casa
+fr: La tendresse en public :: Le plus possible / Un peu / Plutôt à la maison
