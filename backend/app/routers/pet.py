@@ -29,7 +29,12 @@ ITEMS = {
     "plant_monstera": {"slot": "plant", "coins": 70, "level": 3},
     "frame_heart": {"slot": "wall", "coins": 35, "level": 1},
     "bed_cloud": {"slot": "bed", "coins": 90, "level": 4},
-    "hat_party": {"slot": "hat", "coins": 0, "level": 1, "seasonal": "valentines"},
+    # sezonowe: odblokowanie za monety tylko w trakcie wydarzenia (app/seasons.py), potem zostają
+    "hat_party": {"slot": "hat", "coins": 20, "level": 1, "seasonal": "valentines"},
+    "flower_crown": {"slot": "hat", "coins": 20, "level": 1, "seasonal": "spring"},
+    "sunhat": {"slot": "hat", "coins": 20, "level": 1, "seasonal": "summer"},
+    "scarf_leaf": {"slot": "neck", "coins": 20, "level": 1, "seasonal": "autumn"},
+    "hat_winter": {"slot": "hat", "coins": 20, "level": 1, "seasonal": "winter"},
     "wall_stars": {"slot": "wall", "coins": 0, "purchase_only": True},
     "hat_tophat": {"slot": "hat", "coins": 0, "purchase_only": True},
 }
@@ -61,11 +66,15 @@ async def pet_out(c: Ctx, p: Pet) -> dict:
     xp, coins = await total_xp(c.db, c.couple.id)
     spent = sum(ITEMS.get(i.item_id, {}).get("coins", 0) for i in inv if i.source == "reward")
     lvl = level_for(p.xp)
+    from ..seasons import active
+
+    live = {ev["id"] for ev in active(c.today())}
     return {"name": p.name, "species": p.species, "level": lvl, "fullness": p.fullness, "joy": p.joy, "outfit": p.outfit,
             "home": p.home, "version": p.version, "coins": coins - spent,
             "inventory": [{"id": i.item_id, "source": i.source} for i in inv],
             "shop": [{"id": k, **v, "owned": any(i.item_id == k for i in inv),
-                      "locked": lvl["level"] < v.get("level", 1)} for k, v in ITEMS.items()],
+                      "locked": lvl["level"] < v.get("level", 1)} for k, v in ITEMS.items()
+                     if not v.get("seasonal") or v["seasonal"] in live or any(i.item_id == k for i in inv)],
             "mood": "happy" if p.joy >= 70 else "calm"}
 
 
@@ -146,6 +155,11 @@ async def unlock(item_id: str, c: Ctx = Depends(ctx)):
     out = await pet_out(c, p)
     if any(i["id"] == item_id for i in out["inventory"]):
         return out
+    if meta.get("seasonal"):
+        from ..seasons import active
+
+        if meta["seasonal"] not in {ev["id"] for ev in active(c.today())}:
+            raise err(403, "season_closed")
     if level_for(p.xp)["level"] < meta.get("level", 1):
         raise err(403, "level_required")
     if out["coins"] < meta["coins"]:

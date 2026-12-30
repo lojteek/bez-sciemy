@@ -11,7 +11,7 @@ from ..config import get_settings
 from ..security import sign_media
 
 ALLOWED_IMAGE = {"image/jpeg", "image/png", "image/webp", "image/heic"}
-ALLOWED_AUDIO = {"audio/m4a", "audio/mp4", "audio/aac", "audio/mpeg", "audio/x-m4a", "audio/webm"}  
+ALLOWED_AUDIO = {"audio/m4a", "audio/mp4", "audio/aac", "audio/mpeg", "audio/x-m4a", "audio/webm"}
 MAX_BYTES = 12 * 1024 * 1024
 
 

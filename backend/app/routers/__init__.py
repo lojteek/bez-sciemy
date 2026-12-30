@@ -1,6 +1,6 @@
 import importlib
 
-EXTRA = ["today", "closeness", "pet", "widgets", "space", "dates", "premium", "privacy", "stats"]
+EXTRA = ["seasons", "today", "closeness", "pet", "widgets", "space", "dates", "premium", "privacy", "stats"]
 
 
 def register_all(app) -> None:

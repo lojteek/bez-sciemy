@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wygenerowane przez e2e/gen_native_strings.py -->
+<resources>
+    <string name="bz_cal_none" formatted="false">No events in this period.</string>
+    <string name="bz_distance_close" formatted="false">You’re close</string>
+    <string name="bz_memory_on_this_day" formatted="false">On this day</string>
+    <string name="bz_mood_angry" formatted="false">Angry</string>
+    <string name="bz_mood_anxious" formatted="false">Anxious</string>
+    <string name="bz_mood_bored" formatted="false">Bored</string>
+    <string name="bz_mood_calm" formatted="false">Calm</string>
+    <string name="bz_mood_clear" formatted="false">Clear mood</string>
+    <string name="bz_mood_excited" formatted="false">Excited</string>
+    <string name="bz_mood_grateful" formatted="false">Grateful</string>
+    <string name="bz_mood_hours" formatted="false">Show for</string>
+    <string name="bz_mood_inlove" formatted="false">In love</string>
+    <string name="bz_mood_jealous" formatted="false">Jealous</string>
+    <string name="bz_mood_joy" formatted="false">Joy</string>
+    <string name="bz_mood_longing" formatted="false">Missing you</string>
+    <string name="bz_mood_message" formatted="false">Add a word (optional)</string>
+    <string name="bz_mood_need" formatted="false">What do you need?</string>
+    <string name="bz_mood_need_closeness" formatted="false">Need closeness</string>
+    <string name="bz_mood_need_hug" formatted="false">Need a hug</string>
+    <string name="bz_mood_need_space" formatted="false">Need space</string>
+    <string name="bz_mood_playful" formatted="false">Playful</string>
+    <string name="bz_mood_proud" formatted="false">Proud</string>
+    <string name="bz_mood_sad" formatted="false">Sad</string>
+    <string name="bz_mood_save" formatted="false">Set</string>
+    <string name="bz_mood_sick" formatted="false">Unwell</string>
+    <string name="bz_mood_sleepy" formatted="false">Sleepy</string>
+    <string name="bz_mood_stressed" formatted="false">Stressed</string>
+    <string name="bz_mood_tired" formatted="false">Tired</string>
+    <string name="bz_mood_title" formatted="false">How are you feeling?</string>
+    <string name="bz_stats_streak" formatted="false">Streak</string>
+    <string name="bz_today_question_kicker" formatted="false">Question of the day</string>
+    <string name="bz_widget_apart" formatted="false">between you</string>
+    <string name="bz_widget_battery" formatted="false">Closeness battery</string>
+    <string name="bz_widget_battery_desc" formatted="false">How much energy your partner has today</string>
+    <string name="bz_widget_countdown" formatted="false">Countdown</string>
+    <string name="bz_widget_countdown_desc" formatted="false">Days to your next big day</string>
+    <string name="bz_widget_counter" formatted="false">Counter</string>
+    <string name="bz_widget_counter_desc" formatted="false">How many days you’ve been together</string>
+    <string name="bz_widget_days" formatted="false">days</string>
+    <string name="bz_widget_days_to" formatted="false">days to: {what}</string>
+    <string name="bz_widget_distance" formatted="false">Distance</string>
+    <string name="bz_widget_distance_desc" formatted="false">Approximate distance — only with both people’s consent</string>
+    <string name="bz_widget_distance_off" formatted="false">Distance off</string>
+    <string name="bz_widget_drawing" formatted="false">Drawing</string>
+    <string name="bz_widget_drawing_desc" formatted="false">Your shared drawing</string>
+    <string name="bz_widget_eyes" formatted="false">Our eyes</string>
+    <string name="bz_widget_eyes_desc" formatted="false">Your hand-drawn eyes</string>
+    <string name="bz_widget_heart" formatted="false">Love you</string>
+    <string name="bz_widget_heart_desc" formatted="false">Tap to send a heart</string>
+    <string name="bz_widget_memories" formatted="false">Memories</string>
+    <string name="bz_widget_memories_desc" formatted="false">Memories from this day in past years</string>
+    <string name="bz_widget_mood" formatted="false">Mood</string>
+    <string name="bz_widget_mood_desc" formatted="false">Your partner’s current mood</string>
+    <string name="bz_widget_names" formatted="false">{a} &amp; {b}</string>
+    <string name="bz_widget_no_drawing" formatted="false">Draw something together</string>
+    <string name="bz_widget_no_memories" formatted="false">No memories from past years today</string>
+    <string name="bz_widget_no_mood" formatted="false">No mood set</string>
+    <string name="bz_widget_no_note" formatted="false">No note</string>
+    <string name="bz_widget_no_photo" formatted="false">Add a photo to your memories</string>
+    <string name="bz_widget_note" formatted="false">Note</string>
+    <string name="bz_widget_note_desc" formatted="false">A note from your partner</string>
+    <string name="bz_widget_open_app" formatted="false">Open the app to load the widget</string>
+    <string name="bz_widget_partner_answered" formatted="false">Your partner already answered</string>
+    <string name="bz_widget_photo" formatted="false">Photo</string>
+    <string name="bz_widget_photo_desc" formatted="false">Latest photo from your memories</string>
+    <string name="bz_widget_private_hidden" formatted="false">Hidden on the lock screen</string>
+    <string name="bz_widget_question" formatted="false">Question</string>
+    <string name="bz_widget_question_desc" formatted="false">Today’s question and whether your partner answered</string>
+    <string name="bz_widget_streak" formatted="false">Streak</string>
+    <string name="bz_widget_streak_desc" formatted="false">Your day streak</string>
+    <string name="bz_widget_tap_heart" formatted="false">Tap to send</string>
+    <string name="bz_widgets_premium_kind" formatted="false">This widget is Premium</string>
+</resources>

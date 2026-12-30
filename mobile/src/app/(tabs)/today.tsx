@@ -6,8 +6,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { post, uuid } from '@/api/client';
 import { useQuery } from '@/api/query';
 import type { Mood, Today } from '@/api/types';
-import { ago, fmtDate, t, tn } from '@/i18n';
+import { ago, fmtDate, t, tn, type Key } from '@/i18n';
 import { modeName } from '@/i18n/modes';
+import { useAccent } from '@/state/accent';
 import { partnerName } from '@/state/session';
 import { Eyes, MOOD_EYES } from '@/ui/Eyes';
 import { Icon, type IconName } from '@/ui/icons';
@@ -81,7 +82,12 @@ function Body({ d }: { d: Today }) {
       {!solo ? <KissButton /> : null}
 
       {d.active_games[0] ? (
-        <Card tint="ink" onPress={() => router.push(`/game/${d.active_games[0].id}`)} a11y={t('today.resume_game', { mode: modeName(d.active_games[0].mode) })} style={{ flexDirection: 'row', alignItems: 'center', gap: S.m }}>
+        <Card
+          tint="ink"
+          onPress={() => router.push(`/game/${d.active_games[0].id}`)}
+          a11y={t('today.resume_game', { mode: modeName(d.active_games[0].mode) })}
+          style={{ flexDirection: 'row', alignItems: 'center', gap: S.m }}
+        >
           <Eyes expression="side" width={64} color={C.cream} />
           <View style={{ flex: 1 }}>
             <Txt v="title" color={C.cream}>
@@ -96,12 +102,11 @@ function Body({ d }: { d: Today }) {
       ) : null}
 
       {d.question && !solo ? <QuestionCard d={d} /> : null}
+      {!solo ? <SeasonBanner /> : null}
 
       <View style={{ gap: S.s }}>
         <Shortcut icon="dice" label={t('today.shortcut.date')} sub={d.limits ? `${d.limits.date_draws_left}/3` : undefined} onPress={() => router.push('/us/dates')} />
-        {!solo && d.challenge ? (
-          <Shortcut icon="star" label={t('today.shortcut.challenge')} sub={d.challenge.card.q} onPress={() => router.push('/daily/challenge')} done={d.challenge.state !== 'open'} />
-        ) : null}
+        {!solo && d.challenge ? <Shortcut icon="star" label={t('today.shortcut.challenge')} sub={d.challenge.card.q} onPress={() => router.push('/daily/challenge')} done={d.challenge.state !== 'open'} /> : null}
         {!solo ? <Shortcut icon="games" label={t('today.shortcut.quick')} sub={t('games.quick_sub')} onPress={() => router.push('/games/setup/quick')} /> : null}
         <Shortcut
           icon="calendar"
@@ -186,27 +191,47 @@ function KissButton() {
 function QuestionCard({ d }: { d: Today }) {
   const q = d.question!;
   const pn = partnerName(d.couple);
+  const a = useAccent();
   return (
-    <Card tint="tomato" style={{ gap: S.m, overflow: 'hidden' }} onPress={() => router.push('/daily/question')} a11y={`${t('today.question_kicker')}: ${q.card.q}`}>
-      <Txt v="kicker">{t('today.question_kicker')}</Txt>
-      <Txt v="h2" style={{ maxWidth: '80%' }}>
+    <Card tint={a.tint} style={{ gap: S.m, overflow: 'hidden' }} onPress={() => router.push('/daily/question')} a11y={`${t('today.question_kicker')}: ${q.card.q}`}>
+      <Txt v="kicker" color={a.onTint}>
+        {t('today.question_kicker')}
+      </Txt>
+      <Txt v="h2" color={a.onTint} style={{ maxWidth: '80%' }}>
         {q.card.q}
       </Txt>
       <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between' }}>
         {q.state === 'open' ? (
-          <View style={{ backgroundColor: C.ink, borderRadius: R.pill, paddingHorizontal: S.l, minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: S.s }}>
-            <Txt v="title" color={C.cream} style={{ fontFamily: F.heavy }}>
+          <View style={{ backgroundColor: a.tint === 'ink' ? C.cream : C.ink, borderRadius: R.pill, paddingHorizontal: S.l, minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: S.s }}>
+            <Txt v="title" color={a.tint === 'ink' ? C.ink : C.cream} style={{ fontFamily: F.heavy }}>
               {t('today.answer')}
             </Txt>
-            <Icon name="arrow" size={18} color={C.cream} />
+            <Icon name="arrow" size={18} color={a.tint === 'ink' ? C.ink : C.cream} />
           </View>
         ) : (
-          <Txt v="label" style={{ fontFamily: F.bodySemi, flex: 1 }}>
+          <Txt v="label" color={a.onTint} style={{ fontFamily: F.bodySemi, flex: 1 }}>
             {q.state === 'waiting' ? t('today.waiting', { name: pn }) : t('today.reveal')}
           </Txt>
         )}
-        <Eyes expression={q.state === 'reveal' ? 'excited' : q.partner_answered ? 'side' : 'open'} width={96} seed={4} />
+        <Eyes expression={q.state === 'reveal' ? 'excited' : q.partner_answered ? 'side' : 'open'} width={96} seed={4} color={a.onTint} />
       </View>
+    </Card>
+  );
+}
+
+/** Baner trwającego wydarzenia sezonowego: motyw do odebrania za darmo (tylko wizualny). */
+function SeasonBanner() {
+  const q = useQuery<{ active: { id: string; ends: string; claimed: boolean }[] }>('/seasons');
+  const ev = q.data?.active[0];
+  if (!ev) return null;
+  return (
+    <Card tint="powder" style={{ flexDirection: 'row', alignItems: 'center', gap: S.m }} onPress={() => router.push('/settings/theme')} a11y={t(`season.${ev.id}` as Key)}>
+      <Icon name="sparkle" color={C.tomato} />
+      <View style={{ flex: 1 }}>
+        <Txt v="title">{t(`season.${ev.id}` as Key)}</Txt>
+        <Txt v="small">{ev.claimed ? t('season.claimed') : t('season.claim_hint', { date: fmtDate(ev.ends, { day: 'numeric', month: 'long' }) })}</Txt>
+      </View>
+      <Icon name="chevron" />
     </Card>
   );
 }

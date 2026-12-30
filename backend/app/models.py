@@ -60,6 +60,7 @@ class User(Base):
     birthday: Mapped[date | None] = mapped_column(Date)
     eyes: Mapped[dict] = mapped_column(J, default=dict)
     notif: Mapped[dict] = mapped_column(J, default=dict)  # quiet_from, quiet_to, muted: [kategorie]
+    theme: Mapped[str] = mapped_column(String(24), default="classic", server_default="classic")  # app/seasons.py THEMES
     push_token: Mapped[str | None] = mapped_column(String(255))
     is_demo: Mapped[bool] = mapped_column(Boolean, default=False)
     adult_consent_at: Mapped[datetime | None] = ts(nullable=True, default=False)

@@ -21,6 +21,7 @@ export type User = {
   notif?: { quiet_from?: number; quiet_to?: number; muted?: string[]; hide_lock?: boolean };
   is_demo?: boolean;
   adult?: boolean;
+  theme?: string;
 };
 
 export type Tokens = { access: string; refresh: string; user: User; new_user: boolean };

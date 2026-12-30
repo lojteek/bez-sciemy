@@ -3,6 +3,7 @@ import { Pressable, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { t } from '@/i18n';
+import { useAccent } from '@/state/accent';
 import { useSession } from '@/state/session';
 import { Icon, type IconName } from '@/ui/icons';
 import { tap, Txt } from '@/ui/kit';
@@ -18,6 +19,7 @@ const TABS: { name: string; icon: IconName; key: 'tab.today' | 'tab.games' | 'ta
 export default function TabsLayout() {
   const s = useSession();
   const ins = useSafeAreaInsets();
+  const accent = useAccent();
   if (s.status === 'out') return <Redirect href="/welcome" />;
   return (
     <Tabs
@@ -28,7 +30,7 @@ export default function TabsLayout() {
             const tab = TABS.find((x) => x.name === r.name);
             if (!tab) return null;
             const on = props.state.index === i;
-            const color = on ? C.tomato : C.ink;
+            const color = on ? accent.tab : C.ink;
             return (
               <Pressable
                 key={r.key}

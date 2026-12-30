@@ -1,6 +1,6 @@
 // Konfiguracja natywnych widżetów (iOS WidgetKit + Android Glance). Szczegóły: native/README.md
 // Na etapie prebuild kopiuje źródła z native/ios-widget i native/android-widget do projektów natywnych.
-const { withDangerousMod, withEntitlementsPlist, withAndroidManifest } = require('@expo/config-plugins');
+const { withDangerousMod, withEntitlementsPlist, withAndroidManifest, withMainApplication, withAppBuildGradle, withProjectBuildGradle } = require('@expo/config-plugins');
 const fs = require('fs');
 const path = require('path');
 
@@ -25,7 +25,10 @@ module.exports = function withWidgets(config) {
   config = withDangerousMod(config, [
     'ios',
     async (c) => {
+      // źródła rozszerzenia WidgetKit (cel „BezSciemyWidget” dodaje @bacons/apple-targets — patrz docs/WIDGETS.md)
       copyDir(path.join(c.modRequest.projectRoot, 'native/ios-widget'), path.join(c.modRequest.platformProjectRoot, 'BezSciemyWidget'));
+      // moduł mostu w aplikacji głównej
+      copyDir(path.join(c.modRequest.projectRoot, 'native/ios-app'), path.join(c.modRequest.platformProjectRoot, c.modRequest.projectName));
       return c;
     },
   ]);
@@ -38,6 +41,35 @@ module.exports = function withWidgets(config) {
       return c;
     },
   ]);
+  // Glance wymaga kompilatora Compose (wersje sprawdzone w native/android-widget/compile-check)
+  config = withProjectBuildGradle(config, (c) => {
+    if (!c.modResults.contents.includes('compose-compiler-gradle-plugin')) {
+      c.modResults.contents = c.modResults.contents.replace(
+        /(classpath\(kotlinVersion \? [^\n]+\n)/,
+        "$1    classpath(kotlinVersion ? \"org.jetbrains.kotlin:compose-compiler-gradle-plugin:$kotlinVersion\" : 'org.jetbrains.kotlin:compose-compiler-gradle-plugin')\n",
+      );
+    }
+    return c;
+  });
+  config = withAppBuildGradle(config, (c) => {
+    let g = c.modResults.contents;
+    if (!g.includes('glance-appwidget')) {
+      g = g.replace('apply plugin: "org.jetbrains.kotlin.android"', 'apply plugin: "org.jetbrains.kotlin.android"\napply plugin: "org.jetbrains.kotlin.plugin.compose"');
+      g = g.replace(/\nandroid \{/, '\nandroid {\n    buildFeatures { compose true }');
+      g = g.replace(/\ndependencies \{/, '\ndependencies {\n    implementation("androidx.glance:glance-appwidget:1.1.1")\n    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")');
+      c.modResults.contents = g;
+    }
+    return c;
+  });
+  config = withMainApplication(config, (c) => {
+    const src = c.modResults.contents;
+    if (!src.includes('BezSciemyWidgetsPackage')) {
+      c.modResults.contents = src
+        .replace(/^(package [^\n]+\n)/, '$1\nimport app.bezsciemy.android.widget.BezSciemyWidgetsPackage\n')
+        .replace(/(PackageList\(this\)\.packages\.apply \{)/, '$1\n              add(BezSciemyWidgetsPackage())');
+    }
+    return c;
+  });
   config = withAndroidManifest(config, (c) => {
     const app = c.modResults.manifest.application[0];
     app.receiver = app.receiver || [];

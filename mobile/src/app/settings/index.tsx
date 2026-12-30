@@ -48,6 +48,7 @@ export default function Settings() {
           <Btn small label={t('common.save')} onPress={async () => (await saveMe({ ...(name ? { name: name.trim() } : {}), ...(bday && validDay(bday) ? { birthday: bday } : {}) })) && (setName(null), setBday(null))} />
         ) : null}
         <Row icon="eye" label={t('feat.eyes')} onPress={() => router.push('/us/eyes')} />
+        <Row icon="brush" label={t('season.title')} onPress={() => router.push('/settings/theme')} />
       </Card>
 
       <Txt v="kicker" color={C.muted}>

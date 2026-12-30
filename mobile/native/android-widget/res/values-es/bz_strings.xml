@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wygenerowane przez e2e/gen_native_strings.py -->
+<resources>
+    <string name="bz_cal_none" formatted="false">No hay eventos en este periodo.</string>
+    <string name="bz_distance_close" formatted="false">Estáis cerca</string>
+    <string name="bz_memory_on_this_day" formatted="false">Tal día como hoy</string>
+    <string name="bz_mood_angry" formatted="false">Enfado</string>
+    <string name="bz_mood_anxious" formatted="false">Inquietud</string>
+    <string name="bz_mood_bored" formatted="false">Aburrimiento</string>
+    <string name="bz_mood_calm" formatted="false">Calma</string>
+    <string name="bz_mood_clear" formatted="false">Borrar ánimo</string>
+    <string name="bz_mood_excited" formatted="false">Emoción</string>
+    <string name="bz_mood_grateful" formatted="false">Gratitud</string>
+    <string name="bz_mood_hours" formatted="false">Mostrar durante</string>
+    <string name="bz_mood_inlove" formatted="false">Enamoramiento</string>
+    <string name="bz_mood_jealous" formatted="false">Celos</string>
+    <string name="bz_mood_joy" formatted="false">Alegría</string>
+    <string name="bz_mood_longing" formatted="false">Añoranza</string>
+    <string name="bz_mood_message" formatted="false">Añade una palabra (opcional)</string>
+    <string name="bz_mood_need" formatted="false">¿Qué necesitas?</string>
+    <string name="bz_mood_need_closeness" formatted="false">Necesito cercanía</string>
+    <string name="bz_mood_need_hug" formatted="false">Necesito un abrazo</string>
+    <string name="bz_mood_need_space" formatted="false">Necesito espacio</string>
+    <string name="bz_mood_playful" formatted="false">Ganas de jugar</string>
+    <string name="bz_mood_proud" formatted="false">Orgullo</string>
+    <string name="bz_mood_sad" formatted="false">Tristeza</string>
+    <string name="bz_mood_save" formatted="false">Poner</string>
+    <string name="bz_mood_sick" formatted="false">Malestar</string>
+    <string name="bz_mood_sleepy" formatted="false">Sueño</string>
+    <string name="bz_mood_stressed" formatted="false">Estrés</string>
+    <string name="bz_mood_tired" formatted="false">Cansancio</string>
+    <string name="bz_mood_title" formatted="false">¿Cómo te sientes?</string>
+    <string name="bz_stats_streak" formatted="false">Racha</string>
+    <string name="bz_today_question_kicker" formatted="false">Pregunta del día</string>
+    <string name="bz_widget_apart" formatted="false">entre vosotros</string>
+    <string name="bz_widget_battery" formatted="false">Batería de cercanía</string>
+    <string name="bz_widget_battery_desc" formatted="false">Cuánta energía tiene hoy la otra persona</string>
+    <string name="bz_widget_countdown" formatted="false">Cuenta atrás</string>
+    <string name="bz_widget_countdown_desc" formatted="false">Días hasta el próximo gran día</string>
+    <string name="bz_widget_counter" formatted="false">Contador</string>
+    <string name="bz_widget_counter_desc" formatted="false">Cuántos días lleváis juntos</string>
+    <string name="bz_widget_days" formatted="false">días</string>
+    <string name="bz_widget_days_to" formatted="false">días para: {what}</string>
+    <string name="bz_widget_distance" formatted="false">Distancia</string>
+    <string name="bz_widget_distance_desc" formatted="false">Distancia aproximada, solo con el consentimiento de ambos</string>
+    <string name="bz_widget_distance_off" formatted="false">Distancia desactivada</string>
+    <string name="bz_widget_drawing" formatted="false">Dibujo</string>
+    <string name="bz_widget_drawing_desc" formatted="false">Vuestro dibujo compartido</string>
+    <string name="bz_widget_eyes" formatted="false">Nuestros ojos</string>
+    <string name="bz_widget_eyes_desc" formatted="false">Vuestros ojos dibujados</string>
+    <string name="bz_widget_heart" formatted="false">Te quiero</string>
+    <string name="bz_widget_heart_desc" formatted="false">Toca para enviar un corazón</string>
+    <string name="bz_widget_memories" formatted="false">Recuerdos</string>
+    <string name="bz_widget_memories_desc" formatted="false">Recuerdos de este día en años anteriores</string>
+    <string name="bz_widget_mood" formatted="false">Ánimo</string>
+    <string name="bz_widget_mood_desc" formatted="false">Estado de ánimo actual de la otra persona</string>
+    <string name="bz_widget_names" formatted="false">{a} y {b}</string>
+    <string name="bz_widget_no_drawing" formatted="false">Dibujad algo juntos</string>
+    <string name="bz_widget_no_memories" formatted="false">Hoy no hay recuerdos de años anteriores</string>
+    <string name="bz_widget_no_mood" formatted="false">Sin estado de ánimo</string>
+    <string name="bz_widget_no_note" formatted="false">Sin nota</string>
+    <string name="bz_widget_no_photo" formatted="false">Añadid una foto a vuestros recuerdos</string>
+    <string name="bz_widget_note" formatted="false">Nota</string>
+    <string name="bz_widget_note_desc" formatted="false">Una nota de la otra persona</string>
+    <string name="bz_widget_open_app" formatted="false">Abre la app para cargar el widget</string>
+    <string name="bz_widget_partner_answered" formatted="false">La otra persona ya respondió</string>
+    <string name="bz_widget_photo" formatted="false">Foto</string>
+    <string name="bz_widget_photo_desc" formatted="false">La foto más reciente de vuestros recuerdos</string>
+    <string name="bz_widget_private_hidden" formatted="false">Oculto en la pantalla de bloqueo</string>
+    <string name="bz_widget_question" formatted="false">Pregunta del día</string>
+    <string name="bz_widget_question_desc" formatted="false">La pregunta de hoy y si la otra persona respondió</string>
+    <string name="bz_widget_streak" formatted="false">Racha</string>
+    <string name="bz_widget_streak_desc" formatted="false">Vuestra racha de días</string>
+    <string name="bz_widget_tap_heart" formatted="false">Toca para enviar</string>
+    <string name="bz_widgets_premium_kind" formatted="false">Este widget es Premium</string>
+</resources>

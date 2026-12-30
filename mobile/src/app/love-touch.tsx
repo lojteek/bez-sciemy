@@ -48,7 +48,7 @@ export default function LoveTouch() {
   const [match, setMatch] = useState(false);
   const [pulse] = useState(() => new Animated.Value(0));
   const [reduce, setReduce] = useState(false);
-  const area = useRef({ w: 1, h: 1 });
+  const [area, setArea] = useState({ w: 1, h: 1 });
   const last = useRef(0);
 
   useEffect(() => {
@@ -83,12 +83,12 @@ export default function LoveTouch() {
 
   const move = (ev: GestureResponderEvent) => {
     const { locationX: x, locationY: y } = ev.nativeEvent;
-    const { w, h } = area.current;
-    setMine({ x: x / w, y: y / h });
+    const { w, h } = area;
+    setMine({ x, y });
     const now = Date.now();
     if (now - last.current < 50) return; // ~20 Hz
     last.current = now;
-    send({ t: 'touch', x, y, w, h });
+    send({ t: 'touch', x: x / w, y: y / h, w, h }); // 0–1; serwer przelicza do wspólnego kwadratu
   };
   const end = () => {
     setMine(null);
@@ -96,10 +96,12 @@ export default function LoveTouch() {
     send({ t: 'touch_end' });
   };
   const here = status === 'partner';
+  const side = Math.min(area.w, area.h);
+  const toPx = (q: { x: number; y: number }) => ({ left: (area.w - side) / 2 + q.x * side, top: (area.h - side) / 2 + q.y * side });
   const size = Math.min(width - S.page * 2, 360);
 
   return (
-    <View style={{ flex: 1, backgroundColor: C.tomato, paddingTop: ins.top, paddingBottom: ins.bottom + S.m }}>
+    <View testID="touch-screen" style={{ flex: 1, backgroundColor: C.tomato, paddingTop: ins.top, paddingBottom: ins.bottom + S.m }}>
       <View style={{ height: 56, flexDirection: 'row', alignItems: 'center', paddingHorizontal: S.s }}>
         <IconBtn name="close" label={t('common.close')} color={C.cream} onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
         <Txt v="h3" color={C.cream} center style={{ flex: 1 }}>
@@ -115,7 +117,7 @@ export default function LoveTouch() {
       </View>
       <View
         style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}
-        onLayout={(e) => (area.current = { w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}
+        onLayout={(e) => setArea({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}
         onStartShouldSetResponder={() => on && both}
         onMoveShouldSetResponder={() => on && both}
         onResponderGrant={move}
@@ -124,16 +126,18 @@ export default function LoveTouch() {
         onResponderTerminate={end}
         accessible
         accessibilityLabel={t('touch.area')}
+        testID="touch-area"
         accessibilityHint={on && both ? t('touch.area_hint') : t('touch.need_both', { name: pn })}
       >
-        <PrintHeart size={size} pulse={pulse} />
+        <View pointerEvents="none">
+          <PrintHeart size={size} pulse={pulse} />
+        </View>
         {partner ? (
           <View
             pointerEvents="none"
             style={{
               position: 'absolute',
-              left: `${partner.x * 100}%`,
-              top: `${partner.y * 100}%`,
+              ...toPx(partner),
               width: 64,
               height: 64,
               marginLeft: -32,
@@ -148,7 +152,7 @@ export default function LoveTouch() {
         {mine ? (
           <View
             pointerEvents="none"
-            style={{ position: 'absolute', left: `${mine.x * 100}%`, top: `${mine.y * 100}%`, width: 56, height: 56, marginLeft: -28, marginTop: -28, borderRadius: 28, backgroundColor: 'rgba(20,20,20,0.25)' }}
+            style={{ position: 'absolute', left: mine.x, top: mine.y, width: 56, height: 56, marginLeft: -28, marginTop: -28, borderRadius: 28, backgroundColor: 'rgba(20,20,20,0.25)' }}
           />
         ) : null}
       </View>

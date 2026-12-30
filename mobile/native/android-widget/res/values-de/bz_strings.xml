@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wygenerowane przez e2e/gen_native_strings.py -->
+<resources>
+    <string name="bz_cal_none" formatted="false">Keine Termine in diesem Zeitraum.</string>
+    <string name="bz_distance_close" formatted="false">Ihr seid nah</string>
+    <string name="bz_memory_on_this_day" formatted="false">An diesem Tag</string>
+    <string name="bz_mood_angry" formatted="false">Wütend</string>
+    <string name="bz_mood_anxious" formatted="false">Unruhig</string>
+    <string name="bz_mood_bored" formatted="false">Gelangweilt</string>
+    <string name="bz_mood_calm" formatted="false">Ruhig</string>
+    <string name="bz_mood_clear" formatted="false">Stimmung löschen</string>
+    <string name="bz_mood_excited" formatted="false">Aufgeregt</string>
+    <string name="bz_mood_grateful" formatted="false">Dankbar</string>
+    <string name="bz_mood_hours" formatted="false">Anzeigen für</string>
+    <string name="bz_mood_inlove" formatted="false">Verliebt</string>
+    <string name="bz_mood_jealous" formatted="false">Eifersüchtig</string>
+    <string name="bz_mood_joy" formatted="false">Freude</string>
+    <string name="bz_mood_longing" formatted="false">Sehnsucht</string>
+    <string name="bz_mood_message" formatted="false">Ein Wort dazu (optional)</string>
+    <string name="bz_mood_need" formatted="false">Was brauchst du?</string>
+    <string name="bz_mood_need_closeness" formatted="false">Brauche Nähe</string>
+    <string name="bz_mood_need_hug" formatted="false">Brauche eine Umarmung</string>
+    <string name="bz_mood_need_space" formatted="false">Brauche Freiraum</string>
+    <string name="bz_mood_playful" formatted="false">Verspielt</string>
+    <string name="bz_mood_proud" formatted="false">Stolz</string>
+    <string name="bz_mood_sad" formatted="false">Traurig</string>
+    <string name="bz_mood_save" formatted="false">Setzen</string>
+    <string name="bz_mood_sick" formatted="false">Krank</string>
+    <string name="bz_mood_sleepy" formatted="false">Schläfrig</string>
+    <string name="bz_mood_stressed" formatted="false">Gestresst</string>
+    <string name="bz_mood_tired" formatted="false">Müde</string>
+    <string name="bz_mood_title" formatted="false">Wie fühlst du dich?</string>
+    <string name="bz_stats_streak" formatted="false">Serie</string>
+    <string name="bz_today_question_kicker" formatted="false">Frage des Tages</string>
+    <string name="bz_widget_apart" formatted="false">zwischen euch</string>
+    <string name="bz_widget_battery" formatted="false">Nähe-Akku</string>
+    <string name="bz_widget_battery_desc" formatted="false">Wie viel Energie die andere Person heute hat</string>
+    <string name="bz_widget_countdown" formatted="false">Countdown</string>
+    <string name="bz_widget_countdown_desc" formatted="false">Tage bis zum nächsten wichtigen Tag</string>
+    <string name="bz_widget_counter" formatted="false">Zähler</string>
+    <string name="bz_widget_counter_desc" formatted="false">Wie viele Tage ihr zusammen seid</string>
+    <string name="bz_widget_days" formatted="false">Tage</string>
+    <string name="bz_widget_days_to" formatted="false">Tage bis: {what}</string>
+    <string name="bz_widget_distance" formatted="false">Entfernung</string>
+    <string name="bz_widget_distance_desc" formatted="false">Ungefähre Entfernung — nur mit Zustimmung beider</string>
+    <string name="bz_widget_distance_off" formatted="false">Entfernung aus</string>
+    <string name="bz_widget_drawing" formatted="false">Zeichnung</string>
+    <string name="bz_widget_drawing_desc" formatted="false">Eure gemeinsame Zeichnung</string>
+    <string name="bz_widget_eyes" formatted="false">Unsere Augen</string>
+    <string name="bz_widget_eyes_desc" formatted="false">Eure gezeichneten Augen</string>
+    <string name="bz_widget_heart" formatted="false">Ich liebe dich</string>
+    <string name="bz_widget_heart_desc" formatted="false">Tippen, um ein Herz zu senden</string>
+    <string name="bz_widget_memories" formatted="false">Erinnerungen</string>
+    <string name="bz_widget_memories_desc" formatted="false">Erinnerungen an diesen Tag in früheren Jahren</string>
+    <string name="bz_widget_mood" formatted="false">Stimmung</string>
+    <string name="bz_widget_mood_desc" formatted="false">Aktuelle Stimmung der anderen Person</string>
+    <string name="bz_widget_names" formatted="false">{a} &amp; {b}</string>
+    <string name="bz_widget_no_drawing" formatted="false">Zeichnet etwas zusammen</string>
+    <string name="bz_widget_no_memories" formatted="false">Heute keine Erinnerungen aus früheren Jahren</string>
+    <string name="bz_widget_no_mood" formatted="false">Keine Stimmung</string>
+    <string name="bz_widget_no_note" formatted="false">Keine Notiz</string>
+    <string name="bz_widget_no_photo" formatted="false">Fügt ein Foto zu euren Erinnerungen hinzu</string>
+    <string name="bz_widget_note" formatted="false">Notiz</string>
+    <string name="bz_widget_note_desc" formatted="false">Eine Notiz von der anderen Person</string>
+    <string name="bz_widget_open_app" formatted="false">Öffne die App, um das Widget zu laden</string>
+    <string name="bz_widget_partner_answered" formatted="false">Die andere Person hat schon geantwortet</string>
+    <string name="bz_widget_photo" formatted="false">Foto</string>
+    <string name="bz_widget_photo_desc" formatted="false">Neuestes Foto aus euren Erinnerungen</string>
+    <string name="bz_widget_private_hidden" formatted="false">Auf dem Sperrbildschirm ausgeblendet</string>
+    <string name="bz_widget_question" formatted="false">Tagesfrage</string>
+    <string name="bz_widget_question_desc" formatted="false">Die heutige Frage und ob die andere Person geantwortet hat</string>
+    <string name="bz_widget_streak" formatted="false">Serie</string>
+    <string name="bz_widget_streak_desc" formatted="false">Eure Tagesserie</string>
+    <string name="bz_widget_tap_heart" formatted="false">Tippen zum Senden</string>
+    <string name="bz_widgets_premium_kind" formatted="false">Dieses Widget ist Premium</string>
+</resources>

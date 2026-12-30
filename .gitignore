@@ -13,3 +13,10 @@ android/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
+mobile/native/android-widget/jvm-test/build/
+mobile/native/android-widget/jvm-test/.gradle/
+mobile/native/android-widget/jvm-test/.kotlin/
+mobile/native/android-widget/compile-check/build/
+mobile/native/android-widget/compile-check/.gradle/
+mobile/native/android-widget/compile-check/.kotlin/
+mobile/native/android-widget/compile-check/local.properties

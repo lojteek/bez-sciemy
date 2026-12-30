@@ -1,0 +1,181 @@
+// 13 widżetów Bez Ściemy. Dostępność rozmiarów: docs/WIDGETS.md (macierz zgodna z backend/app/routers/widgets.py KINDS).
+// Odświeżanie: aplikacja zapisuje migawkę i woła WidgetCenter.reloadAllTimelines(); oś czasu prosi o kolejną po 30 min.
+import SwiftUI
+import WidgetKit
+
+struct Entry: TimelineEntry {
+  let date: Date
+  let data: Snapshot?
+  let isLock: Bool
+}
+
+struct Provider: TimelineProvider {
+  func placeholder(in context: Context) -> Entry { Entry(date: Date(), data: nil, isLock: false) }
+  func getSnapshot(in context: Context, completion: @escaping (Entry) -> Void) { completion(entry(context)) }
+  func getTimeline(in context: Context, completion: @escaping (Timeline<Entry>) -> Void) {
+    let e = entry(context)
+    completion(Timeline(entries: [e], policy: .after(Date().addingTimeInterval(30 * 60))))
+  }
+  private func entry(_ c: Context) -> Entry {
+    let lock = [.accessoryCircular, .accessoryRectangular, .accessoryInline].contains(c.family)
+    let s = Store.load()
+    // na ekranie blokady zawsze wariant `lock` (bez prywatnych treści, gdy włączono ukrywanie)
+    return Entry(date: Date(), data: lock ? s?.lock : s?.home, isLock: lock)
+  }
+}
+
+enum Kind: String, CaseIterable {
+  case counter, mood, question, heart, countdown, streak, photo, note, battery, eyes, distance, memories, drawing
+  var free: Bool { [.counter, .mood, .question].contains(self) }
+  var families: [WidgetFamily] {
+    switch self {
+    case .counter, .mood, .countdown: return [.systemSmall, .systemMedium, .accessoryRectangular, .accessoryCircular]
+    case .question: return [.systemMedium, .systemLarge]
+    case .heart, .streak, .battery, .distance: return [.systemSmall, .accessoryCircular, .accessoryRectangular]
+    case .photo, .drawing: return [.systemSmall, .systemMedium, .systemLarge]
+    case .note, .eyes: return [.systemSmall, .systemMedium]
+    case .memories: return [.systemMedium, .systemLarge]
+    }
+  }
+  /// Głębokie linki — trasy expo-router (src/app).
+  var link: URL {
+    let path: String
+    switch self {
+    case .counter, .battery: path = "today"
+    case .mood: path = "mood"
+    case .question: path = "daily/question"
+    case .heart: path = "react"
+    case .countdown: path = "us/calendar"
+    case .streak: path = "us/stats"
+    case .photo, .memories: path = "us/timeline"
+    case .note: path = "us/letters?tab=note"
+    case .eyes: path = "us/eyes"
+    case .distance: path = "us/distance"
+    case .drawing: path = "us/canvas"
+    }
+    return URL(string: "bezsciemy:///\(path)")!
+  }
+  var title: String { NSLocalizedString("widget.\(rawValue)", comment: "") }
+}
+
+struct KindView: View {
+  let kind: Kind
+  let e: Entry
+  @Environment(\.widgetFamily) var family
+
+  var body: some View {
+    let d = Store.design(kind: kind.rawValue)
+    let fg = e.isLock ? Color.primary : BZ.fg(d.bg)
+    Group {
+      if let s = e.data {
+        if !kind.free && !s.premium {
+          Label(NSLocalizedString("widgets.premium_kind", comment: ""), systemImage: "lock.fill").font(BZ.body(13)).foregroundStyle(fg)
+        } else {
+          content(s, fg: fg, names: d.names)
+        }
+      } else {
+        Text(NSLocalizedString("widget.open_app", comment: "")).font(BZ.body(13)).foregroundStyle(fg)
+      }
+    }
+    .widgetURL(kind.link)
+    .containerBackground(for: .widget) { e.isLock ? Color.clear : BZ.bg(d.bg) }
+  }
+
+  @ViewBuilder func content(_ s: Snapshot, fg: Color, names: Bool) -> some View {
+    let small = family == .systemSmall || e.isLock
+    switch kind {
+    case .counter:
+      HStack {
+        VStack(alignment: .leading, spacing: 2) {
+          Text(daysSince(s.counter.start).map { "\($0) " + NSLocalizedString("widget.days", comment: "") } ?? "—").font(BZ.display(small ? 24 : 36)).minimumScaleFactor(0.6)
+          if names && !e.isLock { Text([s.names.me, s.names.partner].compactMap { $0 }.joined(separator: " · ")).font(BZ.body(13)) }
+        }
+        if family == .systemMedium { Spacer(); DrawnEyes(color: fg).frame(width: 110, height: 60) }
+      }.foregroundStyle(fg)
+    case .mood:
+      HStack(spacing: 8) {
+        DrawnEyes(color: fg, sleepy: !(s.mood.partner?.active ?? false)).frame(width: small ? 56 : 90, height: small ? 32 : 50)
+        VStack(alignment: .leading) {
+          if names, let p = s.names.partner, !e.isLock { Text(p).font(BZ.body(12)) }
+          Text(s.mood.partner?.active == true ? NSLocalizedString("mood.\(s.mood.partner!.expression)", comment: "") : NSLocalizedString("widget.no_mood", comment: "")).font(BZ.display(15))
+        }
+      }.foregroundStyle(fg)
+    case .question:
+      VStack(alignment: .leading, spacing: 6) {
+        Text(NSLocalizedString("today.question_kicker", comment: "").uppercased()).font(BZ.body(11)).tracking(1.5)
+        // tylko pytanie i stan — nigdy treść odpowiedzi drugiej osoby
+        Text(s.question.q ?? NSLocalizedString("widget.private_hidden", comment: "")).font(BZ.display(17)).lineLimit(family == .systemLarge ? 6 : 3)
+        if s.question.partner_answered { Text(NSLocalizedString("widget.partner_answered", comment: "")).font(BZ.body(12)) }
+      }.foregroundStyle(fg)
+    case .heart:
+      VStack { Image(systemName: "heart").font(.system(size: small ? 30 : 44, weight: .bold)).foregroundStyle(e.isLock ? fg : BZ.tomato) }
+        .accessibilityLabel(NSLocalizedString("widget.tap_heart", comment: ""))
+    case .countdown:
+      if let c = s.countdown {
+        VStack(alignment: .leading) {
+          Text("\(max(0, -(daysSince(c.day) ?? 0)))").font(BZ.display(small ? 26 : 38))
+          Text(c.title).font(BZ.body(12)).lineLimit(1)
+        }.foregroundStyle(fg)
+      } else { Text(NSLocalizedString("cal.none", comment: "")).font(BZ.body(12)).foregroundStyle(fg) }
+    case .streak:
+      HStack { Image(systemName: "flame"); Text("\(s.streak.current)").font(BZ.display(small ? 26 : 36)) }.foregroundStyle(fg)
+    case .photo:
+      if let p = s.photo, let u = p.url, let url = URL(string: u), let data = try? Data(contentsOf: url), let img = UIImage(data: data) {
+        // obraz pobierany przy budowaniu osi czasu (podpisany URL z krótką ważnością)
+        Image(uiImage: img).resizable().scaledToFill().accessibilityLabel(p.title)
+      } else { Text(NSLocalizedString("widget.no_photo", comment: "")).font(BZ.body(12)).foregroundStyle(fg) }
+    case .note:
+      Text(s.note.map { "„\($0.text)”" } ?? NSLocalizedString("widget.no_note", comment: "")).font(BZ.display(15)).lineLimit(4).foregroundStyle(fg)
+    case .battery:
+      VStack(alignment: .leading) {
+        Text(NSLocalizedString("widget.battery", comment: "")).font(BZ.body(11))
+        Gauge(value: Double(s.battery.partner?.level ?? 0), in: 0...100) { EmptyView() }.gaugeStyle(.linearCapacity).tint(e.isLock ? fg : BZ.tomato)
+        Text(s.battery.partner.map { "\($0.level)%" } ?? "—").font(BZ.display(18))
+      }.foregroundStyle(fg)
+    case .eyes:
+      HStack { DrawnEyes(color: fg, look: 0.5); if family == .systemMedium { DrawnEyes(color: fg, look: -0.5) } }
+    case .distance:
+      VStack(alignment: .leading) {
+        Text(s.distance.map { $0.km == "<2" ? NSLocalizedString("distance.close", comment: "") : "\($0.km) km" } ?? "—").font(BZ.display(small ? 22 : 32)).minimumScaleFactor(0.6)
+        if !e.isLock { Text(NSLocalizedString(s.distance == nil ? "widget.distance_off" : "widget.apart", comment: "")).font(BZ.body(12)) }
+      }.foregroundStyle(fg)
+    case .memories:
+      VStack(alignment: .leading, spacing: 4) {
+        Text(NSLocalizedString("memory.on_this_day", comment: "").uppercased()).font(BZ.body(11)).tracking(1.5)
+        if s.memories.isEmpty { Text(NSLocalizedString("widget.no_memories", comment: "")).font(BZ.body(13)) }
+        ForEach(Array(s.memories.enumerated()), id: \.offset) { _, m in Text("\(m.year) · \(m.title)").font(BZ.display(15)).lineLimit(1) }
+      }.foregroundStyle(fg)
+    case .drawing:
+      Canvas { ctx, size in
+        for st in s.drawing ?? [] {
+          var p = Path()
+          let pts = stride(from: 0, to: st.pts.count - 1, by: 2).map { CGPoint(x: st.pts[$0] * size.width, y: st.pts[$0 + 1] * size.height) }
+          guard let f = pts.first else { continue }
+          p.move(to: f); pts.dropFirst().forEach { p.addLine(to: $0) }
+          ctx.stroke(p, with: .color(st.c.map { BZ.stroke($0) } ?? fg), style: StrokeStyle(lineWidth: (st.w ?? 6) * size.width / 360, lineCap: .round, lineJoin: .round))
+        }
+      }
+    }
+  }
+}
+
+struct BZWidget: Widget {
+  let kind: Kind
+  var body: some WidgetConfiguration {
+    StaticConfiguration(kind: "bz.\(kind.rawValue)", provider: Provider()) { e in KindView(kind: kind, e: e) }
+      .configurationDisplayName(kind.title)
+      .description(NSLocalizedString("widget.\(kind.rawValue).desc", comment: ""))
+      .supportedFamilies(kind.families)
+      .contentMarginsDisabled()
+  }
+}
+
+@main
+struct BezSciemyWidgets: WidgetBundle {
+  var body: some Widget {
+    BZWidget(kind: .counter); BZWidget(kind: .mood); BZWidget(kind: .question); BZWidget(kind: .heart)
+    BZWidget(kind: .countdown); BZWidget(kind: .streak); BZWidget(kind: .photo); BZWidget(kind: .note)
+    BZWidget(kind: .battery); BZWidget(kind: .eyes); BZWidget(kind: .distance); BZWidget(kind: .memories)
+    BZWidget(kind: .drawing)
+  }
+}
