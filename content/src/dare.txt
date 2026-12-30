@@ -136,3 +136,59 @@ de: Gib deinem Schatz eine zweiminütige Schultermassage.
 es: Dale a tu pareja un masaje de hombros de dos minutos.
 pt: Faz à tua cara-metade uma massagem nos ombros de dois minutos.
 fr: Offre à ta moitié un massage des épaules de deux minutes.
+
+@dare-0019 humor 1
+pl: Opowiedz o swoim dniu głosem prezentera wiadomości.
+en: Describe your day in a newsreader's voice.
+de: Erzähl von deinem Tag im Stil der Tagesnachrichten.
+es: Cuenta tu día como si dieras las noticias.
+pt: Conta o teu dia com voz de pivô de telejornal.
+fr: Raconte ta journée façon journal télévisé.
+
+@dare-0021 humor 1
+pl: Udawaj przez minutę, że jesteś kotem domagającym się jedzenia.
+en: Act like a cat demanding food for a minute.
+de: Spiel eine Minute lang eine Katze, die Futter fordert.
+es: Haz de gato que exige comida durante un minuto.
+pt: Faz de gato a exigir comida durante um minuto.
+fr: Fais le chat qui réclame à manger pendant une minute.
+
+@dare-0022 humor 1
+pl: Zaśpiewaj listę zakupów jak operę.
+en: Sing the shopping list as an opera.
+de: Sing die Einkaufsliste als Oper.
+es: Canta la lista de la compra como una ópera.
+pt: Canta a lista de compras como uma ópera.
+fr: Chante la liste de courses comme un opéra.
+
+@dare-0023 humor 1
+pl: Mów przez dwie minuty wyłącznie pytaniami.
+en: Speak only in questions for two minutes.
+de: Sprich zwei Minuten lang nur in Fragen.
+es: Habla solo con preguntas durante dos minutos.
+pt: Fala só com perguntas durante dois minutos.
+fr: Ne parle qu'en questions pendant deux minutes.
+
+@dare-0024 humor 1
+pl: Pokaż swój najlepszy taniec z czasów szkolnych.
+en: Show your best school-disco dance move.
+de: Zeig deinen besten Tanzschritt aus der Schulzeit.
+es: Enseña tu mejor paso de baile del colegio.
+pt: Mostra o teu melhor passo de dança dos tempos da escola.
+fr: Montre ton meilleur pas de danse de l'époque du collège.
+
+@dare-0025 intimacy 2
+pl: Wyszeptaj drugiej połówce trzy rzeczy, które w niej uwielbiasz.
+en: Whisper three things you adore about your other half.
+de: Flüstere deinem Schatz drei Dinge zu, die du an deinem Schatz liebst.
+es: Susurra a tu pareja tres cosas que te encantan.
+pt: Sussurra à tua cara-metade três coisas que adoras.
+fr: Chuchote à ta moitié trois choses que tu adores chez elle.
+
+@dare-0026 intimacy 2
+pl: Daj drugiej połówce minutowy masaż dłoni.
+en: Give your other half a one-minute hand massage.
+de: Gib deinem Schatz eine einminütige Handmassage.
+es: Da a tu pareja un masaje de manos de un minuto.
+pt: Dá à tua cara-metade uma massagem de mãos de um minuto.
+fr: Offre à ta moitié un massage des mains d'une minute.

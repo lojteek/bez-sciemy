@@ -234,3 +234,195 @@ de: Zärtlichkeit in der Öffentlichkeit :: So viel wie möglich / Ein bisschen 
 es: Cariño en público :: Todo lo posible / Un poco / Mejor en casa
 pt: Carinho em público :: O máximo possível / Um pouco / Mais em casa
 fr: La tendresse en public :: Le plus possible / Un peu / Plutôt à la maison
+
+@compat-0033 daily 1
+pl: Pierwsza rzecz po przebudzeniu :: Telefon / Kawa / Prysznic / Przytulas
+en: First thing after waking up :: Phone / Coffee / Shower / A cuddle
+de: Das Erste nach dem Aufwachen :: Handy / Kaffee / Dusche / Kuscheln
+es: Lo primero al despertar :: Móvil / Café / Ducha / Mimos
+pt: A primeira coisa ao acordar :: Telemóvel / Café / Duche / Mimos
+fr: La première chose au réveil :: Téléphone / Café / Douche / Câlin
+
+@compat-0034 daily 1
+pl: Zakupy spożywcze :: Raz w tygodniu z listą / Codziennie po trochu / Online / Kto ma czas
+en: Grocery shopping :: Weekly with a list / A bit every day / Online / Whoever has time
+de: Lebensmitteleinkauf :: Wöchentlich mit Liste / Täglich ein bisschen / Online / Wer Zeit hat
+es: La compra :: Semanal con lista / Un poco cada día / Online / Quien tenga tiempo
+pt: As compras :: Semanais com lista / Um pouco todos os dias / Online / Quem tiver tempo
+fr: Les courses :: Hebdo avec liste / Un peu chaque jour / En ligne / Qui a le temps
+
+@compat-0035 daily 1
+pl: Pościel :: Jedna duża kołdra / Dwie osobne / Zależy od pory roku
+en: Bedding :: One big duvet / Two separate ones / Depends on the season
+de: Bettzeug :: Eine große Decke / Zwei getrennte / Je nach Jahreszeit
+es: La ropa de cama :: Un edredón grande / Dos separados / Según la estación
+pt: A roupa de cama :: Um edredão grande / Dois separados / Depende da estação
+fr: La literie :: Une grande couette / Deux séparées / Selon la saison
+
+@compat-0036 daily 1
+pl: Wspólny kalendarz :: Tak, wszystko w nim / Tylko ważne rzeczy / Nie potrzebujemy
+en: A shared calendar :: Yes, everything in it / Only the important stuff / We don't need one
+de: Gemeinsamer Kalender :: Ja, alles drin / Nur Wichtiges / Brauchen wir nicht
+es: Calendario compartido :: Sí, con todo / Solo lo importante / No hace falta
+pt: Calendário partilhado :: Sim, com tudo / Só o importante / Não é preciso
+fr: Agenda partagé :: Oui, tout dedans / Seulement l'important / Pas besoin
+
+@compat-0037 daily 1
+pl: Gotowanie razem :: Uwielbiam / Czasem / Wolę, gdy jedno gotuje
+en: Cooking together :: Love it / Sometimes / Prefer one cooks
+de: Zusammen kochen :: Liebe ich / Manchmal / Lieber kocht eine Person
+es: Cocinar a dos :: Me encanta / A veces / Mejor que cocine una persona
+pt: Cozinhar a dois :: Adoro / Às vezes / Prefiro que cozinhe uma pessoa
+fr: Cuisiner à deux :: J'adore / Parfois / Je préfère qu'une personne cuisine
+
+@compat-0038 daily 1
+pl: Sprzątanie :: Razem w sobotę / Każde swoje strefy / Na bieżąco / Pomoc z zewnątrz
+en: Cleaning :: Together on Saturday / Each has zones / As we go / Outside help
+de: Putzen :: Zusammen am Samstag / Jeder eigene Bereiche / Nebenbei / Hilfe von außen
+es: La limpieza :: A dos el sábado / Zonas de cada cual / Sobre la marcha / Ayuda externa
+pt: As limpezas :: A dois ao sábado / Zonas de cada um / Ao longo da semana / Ajuda externa
+fr: Le ménage :: Ensemble le samedi / Chacun ses zones / Au fur et à mesure / Aide extérieure
+
+@compat-0039 humor 1
+pl: Na bezludną wyspę bierzemy :: Nóż / Gitarę / Zapas przekąsek / Ładowarkę
+en: On a desert island we take :: A knife / A guitar / Snacks / A charger
+de: Auf die einsame Insel nehmen wir mit :: Ein Messer / Eine Gitarre / Snacks / Ein Ladegerät
+es: A una isla desierta llevamos :: Un cuchillo / Una guitarra / Picoteo / Un cargador
+pt: Para uma ilha deserta levamos :: Uma faca / Uma guitarra / Petiscos / Um carregador
+fr: Sur une île déserte, on emporte :: Un couteau / Une guitare / Des en-cas / Un chargeur
+
+@compat-0040 humor 1
+pl: Nasze wspólne zwierzę totemiczne :: Wydra / Leniwiec / Lis / Pingwin
+en: Our couple spirit animal :: Otter / Sloth / Fox / Penguin
+de: Unser Paar-Krafttier :: Otter / Faultier / Fuchs / Pinguin
+es: Nuestro animal de pareja :: Nutria / Perezoso / Zorro / Pingüino
+pt: O nosso animal de casal :: Lontra / Preguiça / Raposa / Pinguim
+fr: Notre animal totem de couple :: Loutre / Paresseux / Renard / Manchot
+
+@compat-0041 humor 1
+pl: Kto prowadzi w grze planszowej :: Strateg / Szczęściarz / Ten, kto czyta instrukcję / Nikt, kłócimy się
+en: Who wins at board games :: The strategist / The lucky one / Whoever reads the rules / Nobody, we argue
+de: Wer gewinnt bei Brettspielen :: Die Strategie / Das Glück / Wer die Regeln liest / Niemand, wir streiten
+es: Quién gana a los juegos de mesa :: La estrategia / La suerte / Quien lee las reglas / Nadie, discutimos
+pt: Quem ganha nos jogos de tabuleiro :: A estratégia / A sorte / Quem lê as regras / Ninguém, discutimos
+fr: Qui gagne aux jeux de société :: La stratégie / La chance / Qui lit les règles / Personne, on se dispute
+
+@compat-0042 intimacy 2
+pl: Najlepsza forma czułości na co dzień :: Pocałunek na powitanie / Trzymanie za rękę / Przytulenie w kuchni / Masaż ramion
+en: Best everyday affection :: Hello kiss / Holding hands / Kitchen hug / Shoulder rub
+de: Beste alltägliche Zärtlichkeit :: Begrüßungskuss / Händchenhalten / Umarmung in der Küche / Schultermassage
+es: El mejor cariño diario :: Beso al saludar / Ir de la mano / Abrazo en la cocina / Masaje de hombros
+pt: O melhor carinho diário :: Beijo ao chegar / Dar as mãos / Abraço na cozinha / Massagem nos ombros
+fr: La meilleure tendresse au quotidien :: Bisou de bonjour / Se tenir la main / Câlin dans la cuisine / Massage des épaules
+
+@compat-0043 intimacy 2
+pl: Randka raz na :: Tydzień / Dwa tygodnie / Miesiąc / Kiedy się da
+en: A date once every :: Week / Two weeks / Month / Whenever possible
+de: Ein Date alle :: Woche / zwei Wochen / Monat / wann es geht
+es: Una cita cada :: Semana / Dos semanas / Mes / Cuando se pueda
+pt: Um encontro a cada :: Semana / Duas semanas / Mês / Quando der
+fr: Un rendez-vous tous les :: Semaine / Deux semaines / Mois / Quand c'est possible
+
+@compat-0044 future 1
+pl: Przeprowadzka za granicę :: Chętnie / Na chwilę / Raczej nie
+en: Moving abroad :: Gladly / For a while / Rather not
+de: Ins Ausland ziehen :: Gern / Für eine Weile / Eher nicht
+es: Mudarse al extranjero :: Con gusto / Una temporada / Mejor no
+pt: Mudar para o estrangeiro :: Com gosto / Por um tempo / Prefiro não
+fr: Partir vivre à l'étranger :: Avec plaisir / Un temps / Plutôt pas
+
+@compat-0045 future 1
+pl: Samochód w przyszłości :: Własny / Na minuty / Rower wystarczy
+en: A car in the future :: Our own / Car-sharing / A bike is enough
+de: Ein Auto in Zukunft :: Eigenes / Carsharing / Ein Rad reicht
+es: Un coche en el futuro :: Propio / Compartido / Basta la bici
+pt: Um carro no futuro :: Próprio / Partilhado / Basta a bicicleta
+fr: Une voiture plus tard :: La nôtre / Autopartage / Un vélo suffit
+
+@compat-0046 future 1
+pl: Emerytura marzeń :: Nad morzem / W górach / W mieście / W podróży
+en: Dream retirement :: By the sea / In the mountains / In the city / Travelling
+de: Traum-Ruhestand :: Am Meer / In den Bergen / In der Stadt / Auf Reisen
+es: La jubilación soñada :: En la costa / En la montaña / En la ciudad / Viajando
+pt: A reforma de sonho :: Junto ao mar / Na montanha / Na cidade / A viajar
+fr: La retraite rêvée :: À la mer / À la montagne / En ville / En voyage
+
+@compat-0047 money 1
+pl: Prezenty na święta :: Ustalony limit / Bez limitu / Tylko robione samemu / Jedna wspólna rzecz
+en: Holiday gifts :: A set limit / No limit / Only handmade / One shared thing
+de: Weihnachtsgeschenke :: Festes Limit / Kein Limit / Nur Selbstgemachtes / Etwas Gemeinsames
+es: Regalos de fiestas :: Un límite fijo / Sin límite / Solo hechos a mano / Algo en común
+pt: Prendas de festas :: Um limite fixo / Sem limite / Só feitas à mão / Uma coisa em comum
+fr: Cadeaux de fêtes :: Une limite fixée / Sans limite / Fait main seulement / Un truc commun
+
+@compat-0048 money 1
+pl: Poduszka finansowa :: Minimum trzy miesiące / Coś odkładamy / Żyjemy chwilą
+en: Emergency savings :: At least three months / We put something aside / We live for now
+de: Notgroschen :: Mindestens drei Monate / Wir legen etwas zurück / Wir leben im Moment
+es: Colchón de ahorro :: Mínimo tres meses / Ahorramos algo / Vivimos el momento
+pt: Fundo de emergência :: Pelo menos três meses / Poupamos algo / Vivemos o momento
+fr: Épargne de précaution :: Au moins trois mois / On met un peu de côté / On vit l'instant
+
+@compat-0049 family 2
+pl: Święta spędzamy :: U jednej rodziny / Na zmianę / Sami / Ze znajomymi
+en: We spend holidays :: With one family / Alternating / Just us / With friends
+de: Feiertage verbringen wir :: Bei einer Familie / Abwechselnd / Zu zweit / Mit Freunden
+es: Pasamos las fiestas :: Con una familia / Alternando / Los dos solos / Con amistades
+pt: Passamos as festas :: Com uma família / Alternando / Só nós / Com amigos
+fr: On passe les fêtes :: Dans une famille / En alternance / Rien que nous / Entre amis
+
+@compat-0050 family 2
+pl: Rady rodziców w naszych sprawach :: Chętnie słucham / Tylko gdy pytamy / Wolę bez
+en: Parents' advice on our matters :: Happy to listen / Only when asked / Rather not
+de: Ratschläge der Eltern :: Höre gern zu / Nur wenn gefragt / Lieber nicht
+es: Consejos de los padres :: Los escucho con gusto / Solo si preguntamos / Mejor no
+pt: Conselhos dos pais :: Ouço com gosto / Só quando pedimos / Prefiro não
+fr: Les conseils des parents :: Volontiers / Seulement si on demande / Plutôt pas
+
+@compat-0051 conflict 2
+pl: Gdy coś mnie gryzie, wolę :: Powiedzieć od razu / Poczekać do wieczora / Napisać / Przespać się z tym
+en: When something bugs me, I prefer to :: Say it straight away / Wait till evening / Write it / Sleep on it
+de: Wenn mich etwas stört, will ich lieber :: Sofort sagen / Bis zum Abend warten / Schreiben / Drüber schlafen
+es: Cuando algo me molesta, prefiero :: Decirlo ya / Esperar a la noche / Escribirlo / Consultarlo con la almohada
+pt: Quando algo me incomoda, prefiro :: Dizer logo / Esperar pela noite / Escrever / Dormir sobre o assunto
+fr: Quand quelque chose me travaille, je préfère :: Le dire tout de suite / Attendre le soir / L'écrire / La nuit porte conseil
+
+@compat-0052 conflict 2
+pl: Kłótnia przy ludziach :: Nigdy / Zatrzymujemy i wracamy w domu / Zdarza się
+en: Arguing in front of others :: Never / We pause and pick it up at home / It happens
+de: Streit vor anderen :: Nie / Pausieren, zu Hause weiter / Kommt vor
+es: Discutir delante de otros :: Nunca / Paramos y seguimos en casa / Pasa
+pt: Discutir à frente de outros :: Nunca / Paramos e continuamos em casa / Acontece
+fr: Se disputer devant d'autres :: Jamais / On s'arrête et on reprend à la maison / Ça arrive
+
+@compat-0053 trust 2
+pl: Hasła do telefonów :: Znamy nawzajem / Tylko awaryjnie / Każde swoje
+en: Phone passcodes :: We know each other's / Only for emergencies / Each keeps their own
+de: Handy-Codes :: Kennen wir gegenseitig / Nur für Notfälle / Jeder für sich
+es: Códigos del móvil :: Los conocemos / Solo para emergencias / Cada cual el suyo
+pt: Códigos do telemóvel :: Conhecemos os dois / Só para emergências / Cada um o seu
+fr: Codes de téléphone :: On les connaît / En cas d'urgence seulement / Chacun le sien
+
+@compat-0054 boundaries 2
+pl: Wspólni znajomi :: Wszyscy wspólni / Część wspólna, część osobna / Głównie osobni
+en: Friends :: All shared / Some shared, some separate / Mostly separate
+de: Freundeskreis :: Alle gemeinsam / Teils gemeinsam, teils getrennt / Meist getrennt
+es: Amistades :: Todas en común / Unas en común, otras no / Sobre todo separadas
+pt: Amigos :: Todos em comum / Uns em comum, outros não / Sobretudo separados
+fr: Les amis :: Tous en commun / Certains en commun / Surtout séparés
+
+@compat-0055 dreams 1
+pl: Wymarzona podróż :: Safari / Rejs / Road trip / Miasta Azji
+en: Dream trip :: Safari / Cruise / Road trip / Asian cities
+de: Traumreise :: Safari / Kreuzfahrt / Roadtrip / Städte Asiens
+es: Viaje soñado :: Safari / Crucero / Ruta en coche / Ciudades de Asia
+pt: Viagem de sonho :: Safari / Cruzeiro / Road trip / Cidades da Ásia
+fr: Voyage de rêve :: Safari / Croisière / Road trip / Villes d'Asie
+
+@compat-0056 memories 1
+pl: Zdjęcia z wyjazdów :: Album drukowany / Tylko w telefonie / Ramki na ścianie
+en: Trip photos :: Printed album / Only on the phone / Frames on the wall
+de: Reisefotos :: Gedrucktes Album / Nur im Handy / Rahmen an der Wand
+es: Fotos de viajes :: Álbum impreso / Solo en el móvil / Marcos en la pared
+pt: Fotos de viagens :: Álbum impresso / Só no telemóvel / Molduras na parede
+fr: Photos de voyage :: Album imprimé / Seulement dans le téléphone / Cadres au mur

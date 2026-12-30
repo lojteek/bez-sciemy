@@ -120,3 +120,99 @@ de: Macht eine Liste mit fünf Orten, die ihr besuchen wollt.
 es: Haced una lista de cinco sitios que queréis visitar.
 pt: Façam uma lista de cinco sítios que querem visitar.
 fr: Faites une liste de cinq endroits à visiter.
+
+@challenge-0017 daily 1
+pl: Zróbcie razem 10 przysiadów i przybijcie piątkę.
+en: Do 10 squats together and high-five.
+de: Macht zusammen 10 Kniebeugen und klatscht ab.
+es: Haced 10 sentadillas juntos y chocad esos cinco.
+pt: Façam 10 agachamentos juntos e deem um mais cinco.
+fr: Faites 10 squats ensemble et tapez-vous dans la main.
+
+@challenge-0018 daily 1
+pl: Wymieńcie się trzema rzeczami, za które dziś jesteście wdzięczni.
+en: Swap three things you're grateful for today.
+de: Nennt euch drei Dinge, für die ihr heute dankbar seid.
+es: Contaos tres cosas que agradecéis hoy.
+pt: Partilhem três coisas pelas quais têm gratidão hoje.
+fr: Partagez trois choses pour lesquelles vous avez de la gratitude aujourd'hui.
+
+@challenge-0019 daily 1
+pl: Zaplanujcie jeden posiłek na jutro razem.
+en: Plan one meal for tomorrow together.
+de: Plant gemeinsam eine Mahlzeit für morgen.
+es: Planead juntos una comida para mañana.
+pt: Planeiem juntos uma refeição para amanhã.
+fr: Planifiez ensemble un repas pour demain.
+
+@challenge-0020 daily 1
+pl: Wyślijcie sobie piosenkę, która opisuje wasz dzień.
+en: Send each other a song that sums up your day.
+de: Schickt euch einen Song, der euren Tag beschreibt.
+es: Enviaos una canción que resuma vuestro día.
+pt: Enviem uma música que resuma o vosso dia.
+fr: Envoyez-vous une chanson qui résume votre journée.
+
+@challenge-0022 daily 1
+pl: Zróbcie sobie nawzajem herbatę albo kawę bez pytania o szczegóły.
+en: Make each other tea or coffee without asking how.
+de: Macht euch gegenseitig Tee oder Kaffee, ohne nachzufragen.
+es: Preparaos un té o café sin preguntar cómo.
+pt: Façam chá ou café um ao outro sem perguntar como.
+fr: Préparez-vous un thé ou un café sans demander comment.
+
+@challenge-0023 daily 1
+pl: Wybierzcie razem jedno zdjęcie do wydrukowania.
+en: Pick one photo together to print.
+de: Wählt zusammen ein Foto zum Ausdrucken aus.
+es: Elegid juntos una foto para imprimir.
+pt: Escolham juntos uma foto para imprimir.
+fr: Choisissez ensemble une photo à imprimer.
+
+@challenge-0024 daily 1
+pl: Przejdźcie razem 3000 kroków bez telefonu w ręku.
+en: Walk 3,000 steps together, phones away.
+de: Geht zusammen 3.000 Schritte ohne Handy in der Hand.
+es: Caminad 3000 pasos juntos sin el móvil en la mano.
+pt: Caminhem 3000 passos juntos sem o telemóvel na mão.
+fr: Marchez 3 000 pas ensemble sans téléphone en main.
+
+@challenge-0025 intimacy 2
+pl: Patrzcie sobie w oczy przez minutę bez słów.
+en: Look into each other's eyes for a minute without words.
+de: Schaut euch eine Minute lang wortlos in die Augen.
+es: Miraos a los ojos un minuto sin hablar.
+pt: Olhem-se nos olhos durante um minuto sem palavras.
+fr: Regardez-vous dans les yeux une minute sans parler.
+
+@challenge-0026 intimacy 2
+pl: Zatańczcie wolny taniec do jednej piosenki.
+en: Slow-dance to one song.
+de: Tanzt einen langsamen Tanz zu einem Lied.
+es: Bailad lento una canción.
+pt: Dancem uma música lenta.
+fr: Faites un slow sur une chanson.
+
+@challenge-0027 humor 1
+pl: Narysujcie swoje portrety lewą ręką w minutę.
+en: Draw each other's portraits left-handed in a minute.
+de: Zeichnet euch gegenseitig in einer Minute mit links.
+es: Dibujad vuestros retratos con la mano izquierda en un minuto.
+pt: Desenhem os vossos retratos com a mão esquerda num minuto.
+fr: Dessinez vos portraits de la main gauche en une minute.
+
+@challenge-0028 humor 1
+pl: Zróbcie razem zdjęcie z najdziwniejszymi minami.
+en: Take a selfie with your weirdest faces.
+de: Macht ein Selfie mit euren seltsamsten Grimassen.
+es: Haceos un selfi con las caras más raras.
+pt: Tirem uma selfie com as caras mais estranhas.
+fr: Prenez un selfie avec vos grimaces les plus bizarres.
+
+@challenge-0029 humor 1
+pl: Opowiedzcie wspólnie bajkę, dodając po jednym zdaniu.
+en: Tell a fairy tale together, one sentence each.
+de: Erzählt gemeinsam ein Märchen, jeder einen Satz.
+es: Contad un cuento a dos, una frase cada cual.
+pt: Contem uma história a dois, uma frase de cada vez.
+fr: Racontez un conte à deux, une phrase chacun.

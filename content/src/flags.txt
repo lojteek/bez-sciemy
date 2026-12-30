@@ -242,3 +242,227 @@ de: Jemand plant den ganzen Urlaub, ohne dich zu fragen.
 es: Alguien planea todas las vacaciones sin preguntarte.
 pt: Alguém planeia as férias todas sem te perguntar.
 fr: Quelqu'un organise toutes les vacances sans te demander.
+
+@flags-0033 trust 1
+pl: Ktoś dotrzymuje tajemnicy, którą mu powierzysz.
+en: Someone keeps a secret you trust them with.
+de: Jemand behält ein Geheimnis, das du anvertraust, für sich.
+es: Alguien guarda un secreto que le confías.
+pt: Alguém guarda um segredo que lhe confias.
+fr: Quelqu'un garde un secret que tu lui confies.
+
+@flags-0034 trust 1
+pl: Ktoś zmienia hasło do telefonu, gdy tylko się zbliżasz.
+en: Someone changes their phone passcode whenever you come near.
+de: Jemand ändert den Handy-Code, sobald du näherkommst.
+es: Alguien cambia el código del móvil cada vez que te acercas.
+pt: Alguém muda o código do telemóvel sempre que te aproximas.
+fr: Quelqu'un change son code de téléphone dès que tu t'approches.
+
+@flags-0035 trust 1
+pl: Ktoś mówi ci prawdę, nawet gdy jest niewygodna.
+en: Someone tells you the truth even when it's awkward.
+de: Jemand sagt dir die Wahrheit, auch wenn sie unbequem ist.
+es: Alguien te dice la verdad aunque sea incómoda.
+pt: Alguém diz-te a verdade mesmo quando é desconfortável.
+fr: Quelqu'un te dit la vérité même quand elle dérange.
+
+@flags-0036 trust 1
+pl: Ktoś zabrania ci spotykać się z przyjaciółmi.
+en: Someone forbids you from seeing your friends.
+de: Jemand verbietet dir, Freunde zu treffen.
+es: Alguien te prohíbe ver a tus amistades.
+pt: Alguém te proíbe de ver os teus amigos.
+fr: Quelqu'un t'interdit de voir tes amis.
+
+@flags-0037 trust 1
+pl: Ktoś przedstawia cię znajomym z dumą.
+en: Someone introduces you to friends with pride.
+de: Jemand stellt dich Freunden stolz vor.
+es: Alguien te presenta con orgullo a sus amistades.
+pt: Alguém te apresenta aos amigos com orgulho.
+fr: Quelqu'un te présente à ses amis avec fierté.
+
+@flags-0038 trust 1
+pl: Ktoś kłamie w drobnych sprawach „dla świętego spokoju”.
+en: Someone lies about small things "to keep the peace".
+de: Jemand lügt bei Kleinigkeiten „des lieben Friedens willen“.
+es: Alguien miente en cosas pequeñas «para evitar líos».
+pt: Alguém mente em coisas pequenas «para evitar chatices».
+fr: Quelqu'un ment sur des petites choses « pour avoir la paix ».
+
+@flags-0039 conflict 1
+pl: Ktoś podnosi głos przy każdej różnicy zdań.
+en: Someone raises their voice at every disagreement.
+de: Jemand wird bei jeder Meinungsverschiedenheit laut.
+es: Alguien levanta la voz en cada desacuerdo.
+pt: Alguém levanta a voz a cada desacordo.
+fr: Quelqu'un hausse le ton à chaque désaccord.
+
+@flags-0040 conflict 1
+pl: Ktoś mówi „rozumiem, że to cię zabolało”.
+en: Someone says "I understand that hurt you".
+de: Jemand sagt: „Ich verstehe, dass dich das verletzt hat.“
+es: Alguien dice «entiendo que te dolió».
+pt: Alguém diz «percebo que isso te magoou».
+fr: Quelqu'un dit « je comprends que ça t'ait blessé ».
+
+@flags-0041 conflict 1
+pl: Ktoś w kłótni mówi „zawsze” i „nigdy”.
+en: Someone says "always" and "never" in arguments.
+de: Jemand sagt im Streit „immer“ und „nie“.
+es: Alguien dice «siempre» y «nunca» al discutir.
+pt: Alguém diz «sempre» e «nunca» nas discussões.
+fr: Quelqu'un dit « toujours » et « jamais » pendant les disputes.
+
+@flags-0042 conflict 1
+pl: Ktoś po sprzeczce sam proponuje rozmowę przy herbacie.
+en: After a spat someone suggests talking over tea.
+de: Nach einem Streit schlägt jemand ein Gespräch bei Tee vor.
+es: Tras una discusión, alguien propone hablar con un té.
+pt: Depois de uma discussão, alguém propõe conversar com um chá.
+fr: Après une dispute, quelqu'un propose d'en parler autour d'un thé.
+
+@flags-0043 conflict 1
+pl: Ktoś w złości obraża twoją rodzinę.
+en: Someone insults your family when angry.
+de: Jemand beleidigt deine Familie, wenn Wut aufkommt.
+es: Alguien insulta a tu familia cuando se enfada.
+pt: Alguém insulta a tua família quando se irrita.
+fr: Quelqu'un insulte ta famille sous le coup de la colère.
+
+@flags-0044 humor 1
+pl: Ktoś trzyma 14 słoików bez pokrywek „na wszelki wypadek”.
+en: Someone keeps 14 lidless jars "just in case".
+de: Jemand hebt 14 Gläser ohne Deckel „für alle Fälle“ auf.
+es: Alguien guarda 14 tarros sin tapa «por si acaso».
+pt: Alguém guarda 14 frascos sem tampa «para o caso de».
+fr: Quelqu'un garde 14 bocaux sans couvercle « au cas où ».
+
+@flags-0045 humor 1
+pl: Ktoś nazywa każdą roślinę w domu imieniem.
+en: Someone names every houseplant.
+de: Jemand gibt jeder Zimmerpflanze einen Namen.
+es: Alguien pone nombre a cada planta de casa.
+pt: Alguém dá nome a cada planta da casa.
+fr: Quelqu'un donne un prénom à chaque plante.
+
+@flags-0046 humor 1
+pl: Ktoś zawsze zostawia ostatnie ciastko „dla ciebie”.
+en: Someone always saves the last biscuit "for you".
+de: Jemand lässt immer den letzten Keks „für dich“ übrig.
+es: Alguien siempre te guarda la última galleta.
+pt: Alguém guarda sempre a última bolacha «para ti».
+fr: Quelqu'un te garde toujours le dernier biscuit.
+
+@flags-0047 humor 1
+pl: Ktoś ogląda spoilery przed obejrzeniem filmu.
+en: Someone reads spoilers before watching a film.
+de: Jemand liest Spoiler, bevor ein Film geschaut wird.
+es: Alguien lee spoilers antes de ver una peli.
+pt: Alguém lê spoilers antes de ver um filme.
+fr: Quelqu'un lit les spoilers avant de voir un film.
+
+@flags-0048 humor 1
+pl: Ktoś wkłada mleko do miski przed płatkami.
+en: Someone pours the milk before the cereal.
+de: Jemand gießt die Milch vor dem Müsli in die Schüssel.
+es: Alguien echa la leche antes que los cereales.
+pt: Alguém deita o leite antes dos cereais.
+fr: Quelqu'un verse le lait avant les céréales.
+
+@flags-0049 humor 1
+pl: Ktoś ma osobny budzik na każde 5 minut od 6:00.
+en: Someone has an alarm every 5 minutes from 6:00.
+de: Jemand hat ab 6:00 alle 5 Minuten einen Wecker.
+es: Alguien tiene una alarma cada 5 minutos desde las 6:00.
+pt: Alguém tem um alarme a cada 5 minutos desde as 6:00.
+fr: Quelqu'un a un réveil toutes les 5 minutes dès 6 h.
+
+@flags-0050 boundaries 2
+pl: Ktoś szanuje, że potrzebujesz wieczoru dla siebie.
+en: Someone respects that you need an evening to yourself.
+de: Jemand respektiert, dass du einen Abend für dich brauchst.
+es: Alguien respeta que necesites una noche para ti.
+pt: Alguém respeita que precises de uma noite para ti.
+fr: Quelqu'un respecte ton besoin d'une soirée pour toi.
+
+@flags-0051 boundaries 2
+pl: Ktoś publikuje wasze zdjęcia bez pytania.
+en: Someone posts photos of you both without asking.
+de: Jemand postet Fotos von euch ohne zu fragen.
+es: Alguien publica fotos vuestras sin preguntar.
+pt: Alguém publica fotos vossas sem perguntar.
+fr: Quelqu'un publie des photos de vous sans demander.
+
+@flags-0052 boundaries 2
+pl: Ktoś pyta, zanim cię przytuli przy ludziach.
+en: Someone asks before hugging you in public.
+de: Jemand fragt, bevor es vor anderen eine Umarmung gibt.
+es: Alguien pregunta antes de abrazarte en público.
+pt: Alguém pergunta antes de te abraçar em público.
+fr: Quelqu'un demande avant de te serrer dans ses bras en public.
+
+@flags-0053 boundaries 2
+pl: Ktoś decyduje, w co się ubierzesz.
+en: Someone decides what you'll wear.
+de: Jemand bestimmt, was du anziehst.
+es: Alguien decide qué te pones.
+pt: Alguém decide o que vais vestir.
+fr: Quelqu'un décide de ce que tu portes.
+
+@flags-0054 money 1
+pl: Ktoś ukrywa duże wydatki.
+en: Someone hides big purchases.
+de: Jemand verheimlicht große Ausgaben.
+es: Alguien oculta gastos grandes.
+pt: Alguém esconde gastos grandes.
+fr: Quelqu'un cache de grosses dépenses.
+
+@flags-0055 money 1
+pl: Ktoś proponuje wspólny budżet na wspólne cele.
+en: Someone suggests a shared budget for shared goals.
+de: Jemand schlägt ein gemeinsames Budget für gemeinsame Ziele vor.
+es: Alguien propone un presupuesto común para metas comunes.
+pt: Alguém propõe um orçamento comum para objetivos comuns.
+fr: Quelqu'un propose un budget commun pour des objectifs communs.
+
+@flags-0056 money 1
+pl: Ktoś pożycza pieniądze i zapomina oddać.
+en: Someone borrows money and forgets to pay it back.
+de: Jemand leiht Geld und vergisst, es zurückzugeben.
+es: Alguien pide dinero prestado y se olvida de devolverlo.
+pt: Alguém pede dinheiro emprestado e esquece-se de devolver.
+fr: Quelqu'un emprunte de l'argent et oublie de le rendre.
+
+@flags-0057 family 1
+pl: Ktoś staje po twojej stronie przy swojej rodzinie.
+en: Someone stands up for you in front of their family.
+de: Jemand steht vor der eigenen Familie zu dir.
+es: Alguien te defiende delante de su familia.
+pt: Alguém te defende à frente da família.
+fr: Quelqu'un te défend devant sa famille.
+
+@flags-0058 family 1
+pl: Ktoś opowiada rodzicom każdą waszą sprzeczkę.
+en: Someone tells their parents about every spat you have.
+de: Jemand erzählt den Eltern von jedem eurer Streits.
+es: Alguien cuenta a sus padres cada discusión vuestra.
+pt: Alguém conta aos pais cada discussão vossa.
+fr: Quelqu'un raconte chaque dispute à ses parents.
+
+@flags-0059 jealousy 2
+pl: Ktoś cieszy się, gdy dobrze się bawisz bez jego towarzystwa.
+en: Someone is glad when you have fun without them.
+de: Jemand freut sich, wenn du auch ohne Begleitung Spaß hast.
+es: Alguien se alegra cuando te diviertes sin su compañía.
+pt: Alguém fica feliz quando te divertes sem a sua companhia.
+fr: Quelqu’un se réjouit quand tu t’amuses sans sa compagnie.
+
+@flags-0060 jealousy 2
+pl: Ktoś przegląda twoje polubienia w mediach społecznościowych.
+en: Someone goes through your social media likes.
+de: Jemand kontrolliert deine Likes in sozialen Medien.
+es: Alguien revisa tus «me gusta» en redes.
+pt: Alguém vê os teus gostos nas redes sociais.
+fr: Quelqu'un épluche tes likes sur les réseaux.

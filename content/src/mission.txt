@@ -135,3 +135,51 @@ de: Bring deinen Schatz dazu, von sich aus Tee anzubieten.
 es: Consigue que tu pareja te ofrezca un té sin pedirlo.
 pt: Faz a tua cara-metade oferecer um chá sem pedires.
 fr: Fais en sorte que ta moitié propose un thé d'elle-même.
+
+@mission-0019 humor 1
+pl: Przemyć dziś w rozmowie cytat z bajki niepostrzeżenie.
+en: Slip a cartoon quote into a conversation today without anyone noticing.
+de: Bau heute unauffällig ein Zitat aus einem Zeichentrickfilm in ein Gespräch ein.
+es: Cuela hoy una cita de dibujos animados en una conversación sin que se note.
+pt: Mete hoje uma citação de desenhos animados numa conversa sem ninguém notar.
+fr: Glisse aujourd'hui une réplique de dessin animé dans une conversation sans qu'on le remarque.
+
+@mission-0020 humor 1
+pl: Zrób dziś trzy komplementy obcym przedmiotom na głos.
+en: Compliment three objects out loud today.
+de: Mach heute laut drei Gegenständen ein Kompliment.
+es: Haz hoy tres cumplidos en voz alta a objetos.
+pt: Faz hoje três elogios em voz alta a objetos.
+fr: Fais aujourd'hui trois compliments à voix haute à des objets.
+
+@mission-0021 humor 1
+pl: Zakończ trzy wiadomości dziś słowem „bum”.
+en: End three messages today with the word "boom".
+de: Beende heute drei Nachrichten mit dem Wort „bumm“.
+es: Termina hoy tres mensajes con la palabra «bum».
+pt: Termina hoje três mensagens com a palavra «bum».
+fr: Termine aujourd'hui trois messages par le mot « boum ».
+
+@mission-0022 humor 1
+pl: Spraw, żeby druga połówka powiedziała „pomidor”, nie prosząc o to wprost.
+en: Get your other half to say "tomato" without asking directly.
+de: Bring deinen Schatz dazu, „Tomate“ zu sagen, ohne direkt danach zu fragen.
+es: Haz que tu pareja diga «tomate» sin pedírselo directamente.
+pt: Faz a tua cara-metade dizer «tomate» sem pedir diretamente.
+fr: Fais dire « tomate » à ta moitié sans le demander directement.
+
+@mission-0023 humor 1
+pl: Zostaw w domu ukrytą karteczkę z komplementem.
+en: Hide a note with a compliment somewhere at home.
+de: Versteck zu Hause einen Zettel mit einem Kompliment.
+es: Esconde en casa una nota con un cumplido.
+pt: Esconde em casa um bilhete com um elogio.
+fr: Cache à la maison un mot avec un compliment.
+
+@mission-0024 humor 1
+pl: Wymyśl dziś dla was nową ksywkę i użyj jej trzy razy.
+en: Invent a new nickname for the two of you today and use it three times.
+de: Erfinde heute einen neuen Spitznamen für euch beide und benutze ihn dreimal.
+es: Inventa hoy un nuevo apodo para los dos y úsalo tres veces.
+pt: Inventa hoje uma nova alcunha para os dois e usa-a três vezes.
+fr: Invente aujourd'hui un nouveau surnom pour vous deux et utilise-le trois fois.
