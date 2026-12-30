@@ -508,7 +508,7 @@ async def makeup_start(c: Ctx = Depends(paired)):
         m = Makeup(couple_id=c.couple.id, started_by=c.user.id, answers={}, confirmed=[])
         c.db.add(m)
         await c.db.commit()
-        await notify(c.db, c.partner_id, c.couple.id, "default", "makeup_started", "/my/makeup")
+        await notify(c.db, c.partner_id, c.couple.id, "default", "makeup_started", "/us/makeup")
     return {"session": _makeup_view(m, c)}
 
 

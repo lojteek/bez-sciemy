@@ -29,7 +29,7 @@ async def upload(file: UploadFile = File(...), kind: str = Form("photo"), u: Use
     elif kind == "audio":
         if mime not in ALLOWED_AUDIO:
             raise err(415, "unsupported_type")
-        ext = "m4a"
+        ext = "webm" if mime == "audio/webm" else "m4a"
     else:
         raise err(400, "kind_invalid")
     r = await active_couple(db, u.id)
@@ -61,5 +61,5 @@ async def raw(key: str, exp: int, sig: str):
         data = storage().get(key)
     except FileNotFoundError as e:
         raise err(404, "not_found") from e
-    mime = "audio/mp4" if key.endswith(".m4a") else "image/jpeg"
+    mime = "audio/mp4" if key.endswith(".m4a") else "audio/webm" if key.endswith(".webm") else "image/jpeg"
     return Response(data, media_type=mime, headers={"Cache-Control": "private, max-age=60"})

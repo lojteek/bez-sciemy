@@ -25,7 +25,7 @@ export function question(r: Round): string {
   return '';
 }
 
-function OptionRow({ label, on, onPress, left, testID }: { label: string; on: boolean; onPress: () => void; left?: React.ReactNode; testID?: string }) {
+export function OptionRow({ label, on, onPress, left, testID }: { label: string; on: boolean; onPress: () => void; left?: React.ReactNode; testID?: string }) {
   return (
     <Pressable
       testID={testID}
