@@ -175,3 +175,155 @@ de: Ein Picknick mit Essen zum Mitnehmen
 es: Pícnic con comida para llevar
 pt: Piquenique com comida para levar
 fr: Un pique-nique à emporter
+
+@restaurants-0024 daily 1 asian
+pl: Restauracja sushi z taśmą
+en: A conveyor-belt sushi place
+de: Ein Sushi-Laufband-Restaurant
+es: Un sushi de cinta
+pt: Um sushi de tapete rolante
+fr: Un sushi à tapis roulant
+
+@restaurants-0025 daily 1 asian
+pl: Wietnamska knajpka
+en: A Vietnamese eatery
+de: Ein vietnamesisches Lokal
+es: Un restaurante vietnamita
+pt: Um restaurante vietnamita
+fr: Un petit resto vietnamien
+
+@restaurants-0026 daily 1 asian
+pl: Koreański grill
+en: A Korean barbecue
+de: Ein koreanisches Grillrestaurant
+es: Una barbacoa coreana
+pt: Um churrasco coreano
+fr: Un barbecue coréen
+
+@restaurants-0027 daily 1 italian
+pl: Pizzeria z piecem opalanym drewnem
+en: A wood-fired pizzeria
+de: Eine Pizzeria mit Holzofen
+es: Una pizzería con horno de leña
+pt: Uma pizzaria com forno a lenha
+fr: Une pizzeria au feu de bois
+
+@restaurants-0028 daily 1 cheap
+pl: Food truck
+en: A food truck
+de: Ein Foodtruck
+es: Un food truck
+pt: Uma roulotte de comida
+fr: Un food truck
+
+@restaurants-0029 daily 1 cheap
+pl: Kebab po północy
+en: A late-night kebab
+de: Ein Döner nach Mitternacht
+es: Un kebab de madrugada
+pt: Um kebab depois da meia-noite
+fr: Un kebab après minuit
+
+@restaurants-0030 daily 1 cheap
+pl: Hala z jedzeniem z wielu kuchni
+en: A food hall with many cuisines
+de: Eine Markthalle mit vielen Küchen
+es: Un mercado gastronómico
+pt: Um mercado gastronómico
+fr: Un food court aux mille cuisines
+
+@restaurants-0031 daily 1 fancy
+pl: Restauracja z widokiem na miasto
+en: A restaurant with a city view
+de: Ein Restaurant mit Stadtblick
+es: Un restaurante con vistas a la ciudad
+pt: Um restaurante com vista para a cidade
+fr: Un restaurant avec vue sur la ville
+
+@restaurants-0032 daily 1 breakfast
+pl: Brunch z naleśnikami
+en: A pancake brunch
+de: Ein Brunch mit Pfannkuchen
+es: Un brunch de tortitas
+pt: Um brunch de panquecas
+fr: Un brunch pancakes
+
+@restaurants-0033 daily 1 breakfast
+pl: Piekarnia z kawą
+en: A bakery café
+de: Eine Bäckerei mit Café
+es: Una panadería con café
+pt: Uma padaria com café
+fr: Une boulangerie-café
+
+@restaurants-0034 daily 1 bar
+pl: Bar z grami planszowymi
+en: A board-game bar
+de: Eine Brettspielbar
+es: Un bar de juegos de mesa
+pt: Um bar de jogos de tabuleiro
+fr: Un bar à jeux
+
+@restaurants-0035 daily 1 bar
+pl: Winiarnia z przekąskami
+en: A wine bar with small plates
+de: Eine Weinbar mit kleinen Gerichten
+es: Una vinoteca con tapas
+pt: Um bar de vinhos com petiscos
+fr: Un bar à vin avec des petites assiettes
+
+@restaurants-0036 daily 1 bar
+pl: Bar z koktajlami na dachu
+en: A rooftop cocktail bar
+de: Eine Rooftop-Cocktailbar
+es: Una coctelería en la azotea
+pt: Um bar de cocktails no terraço
+fr: Un bar à cocktails sur un toit
+
+@restaurants-0037 daily 1 bar
+pl: Pub z quizem
+en: A pub quiz night
+de: Ein Pub mit Quizabend
+es: Un pub con noche de trivial
+pt: Um pub com noite de quiz
+fr: Un pub avec soirée quiz
+
+@restaurants-0038 daily 1 vegan
+pl: Wegańska burgerownia
+en: A vegan burger joint
+de: Ein veganer Burgerladen
+es: Una hamburguesería vegana
+pt: Uma hamburgueria vegana
+fr: Un burger vegan
+
+@restaurants-0039 daily 1 vegan
+pl: Bistro roślinne
+en: A plant-based bistro
+de: Ein pflanzliches Bistro
+es: Un bistró vegetal
+pt: Um bistrô vegetal
+fr: Un bistrot végétal
+
+@restaurants-0040 daily 1 polish
+pl: Karczma z regionalną kuchnią
+en: A rustic inn with regional food
+de: Ein Gasthaus mit regionaler Küche
+es: Una taberna de cocina regional
+pt: Uma taberna de cozinha regional
+fr: Une auberge à la cuisine régionale
+
+@restaurants-0041 daily 1
+pl: Restauracja z kuchnią kraju, w którym nie byliście
+en: A restaurant from a country you've never visited
+de: Ein Restaurant aus einem Land, in dem ihr noch nie wart
+es: Un restaurante de un país que no conocéis
+pt: Um restaurante de um país onde nunca estiveram
+fr: Un restaurant d'un pays où vous n'êtes jamais allés
+
+@restaurants-0042 daily 1
+pl: Kawiarnia z kotami
+en: A cat café
+de: Ein Katzencafé
+es: Un café de gatos
+pt: Um café com gatos
+fr: Un bar à chats

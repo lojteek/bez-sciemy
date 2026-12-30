@@ -29,6 +29,7 @@ def main() -> int:
         print(__doc__)
         return 2
     dry = "--dry" in sys.argv
+    skip = "--skip-existing" in sys.argv
     deck = cat = lvl = None
     tags = ""
     existing: dict[str, set] = {}
@@ -62,8 +63,8 @@ def main() -> int:
                 for m in re.finditer(r"^pl: (.*)$", path.read_text("utf-8") if path.exists() else "", re.M)
             }
         if key in existing[deck]:
-            print(f"wiersz {n}: już istnieje w talii {deck}: {parts[0][:50]}")
-            errs += 1
+            print(f"wiersz {n}: już istnieje w talii {deck}: {parts[0][:50]}" + (" — pomijam" if skip else ""))
+            errs += 0 if skip else 1
             continue
         existing[deck].add(key)
         if deck not in counters:

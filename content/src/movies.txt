@@ -214,3 +214,219 @@ de: Ein Stand-up-Special
 es: Un monólogo de humor
 pt: Um especial de stand-up
 fr: Un spectacle de stand-up
+
+@movies-0029 daily 1 comedy
+pl: Komedia o podróży, która idzie nie tak
+en: A comedy about a trip gone wrong
+de: Eine Komödie über eine schiefgelaufene Reise
+es: Una comedia sobre un viaje que sale mal
+pt: Uma comédia sobre uma viagem que corre mal
+fr: Une comédie sur un voyage qui tourne mal
+
+@movies-0030 daily 1 comedy
+pl: Komedia o zamianie ciał
+en: A body-swap comedy
+de: Eine Körpertausch-Komödie
+es: Una comedia de intercambio de cuerpos
+pt: Uma comédia de troca de corpos
+fr: Une comédie d'échange de corps
+
+@movies-0031 daily 1 comedy
+pl: Parodia filmów akcji
+en: An action-film spoof
+de: Eine Actionfilm-Parodie
+es: Una parodia de pelis de acción
+pt: Uma paródia de filmes de ação
+fr: Une parodie de films d'action
+
+@movies-0032 daily 1 romance
+pl: Melodramat na łzy
+en: A tear-jerker drama
+de: Ein Tränendrücker
+es: Un drama para llorar
+pt: Um drama de chorar
+fr: Un mélo qui fait pleurer
+
+@movies-0033 daily 1 romance
+pl: Romans kostiumowy
+en: A period romance
+de: Eine historische Romanze
+es: Un romance de época
+pt: Um romance de época
+fr: Une romance en costumes
+
+@movies-0034 daily 1 romance
+pl: Historia miłosna na odległość
+en: A long-distance love story
+de: Eine Fernbeziehungs-Liebesgeschichte
+es: Una historia de amor a distancia
+pt: Uma história de amor à distância
+fr: Une histoire d'amour à distance
+
+@movies-0035 daily 1 romance
+pl: Film o drugiej szansie w miłości
+en: A second-chance love story
+de: Ein Film über die zweite Chance in der Liebe
+es: Una peli de segundas oportunidades en el amor
+pt: Um filme sobre segundas oportunidades no amor
+fr: Un film sur une seconde chance en amour
+
+@movies-0036 daily 1 thriller
+pl: Thriller z zaskakującym zakończeniem
+en: A thriller with a twist ending
+de: Ein Thriller mit überraschendem Ende
+es: Un thriller con final sorpresa
+pt: Um thriller com final surpreendente
+fr: Un thriller au dénouement surprenant
+
+@movies-0037 daily 1 thriller
+pl: Kryminał w stylu „kto zabił?”
+en: A whodunnit mystery
+de: Ein Whodunit-Krimi
+es: Un misterio de «quién lo hizo»
+pt: Um mistério de «quem foi?»
+fr: Un polar façon « qui a tué ? »
+
+@movies-0038 daily 1 horror
+pl: Horror o nawiedzonym domu
+en: A haunted-house horror
+de: Ein Spukhaus-Horror
+es: Terror de casa encantada
+pt: Terror de casa assombrada
+fr: Un film de maison hantée
+
+@movies-0039 daily 1 horror
+pl: Horror komediowy
+en: A horror comedy
+de: Eine Horrorkomödie
+es: Una comedia de terror
+pt: Uma comédia de terror
+fr: Une comédie horrifique
+
+@movies-0040 dreams 1 scifi
+pl: Kosmiczna przygoda
+en: A space adventure
+de: Ein Weltraumabenteuer
+es: Una aventura espacial
+pt: Uma aventura espacial
+fr: Une aventure spatiale
+
+@movies-0041 dreams 1 scifi
+pl: Dystopia
+en: A dystopia
+de: Eine Dystopie
+es: Una distopía
+pt: Uma distopia
+fr: Une dystopie
+
+@movies-0042 dreams 1 scifi
+pl: Film o sztucznej inteligencji
+en: A film about artificial intelligence
+de: Ein Film über künstliche Intelligenz
+es: Una peli sobre inteligencia artificial
+pt: Um filme sobre inteligência artificial
+fr: Un film sur l'intelligence artificielle
+
+@movies-0043 dreams 1 fantasy
+pl: Fantasy z magią i smokami
+en: Fantasy with magic and dragons
+de: Fantasy mit Magie und Drachen
+es: Fantasía con magia y dragones
+pt: Fantasia com magia e dragões
+fr: De la fantasy avec magie et dragons
+
+@movies-0044 dreams 1 fantasy
+pl: Baśń dla dorosłych
+en: A fairy tale for grown-ups
+de: Ein Märchen für Erwachsene
+es: Un cuento para adultos
+pt: Um conto de fadas para adultos
+fr: Un conte pour adultes
+
+@movies-0045 daily 1 animation
+pl: Animacja studia ze łzami w oczach
+en: A heartfelt animated film
+de: Ein berührender Animationsfilm
+es: Una peli de animación emotiva
+pt: Um filme de animação comovente
+fr: Un film d'animation émouvant
+
+@movies-0046 daily 1 animation
+pl: Film poklatkowy
+en: A stop-motion film
+de: Ein Stop-Motion-Film
+es: Una peli de stop-motion
+pt: Um filme em stop-motion
+fr: Un film en stop-motion
+
+@movies-0047 deep 1 documentary
+pl: Dokument kryminalny
+en: A true-crime documentary
+de: Eine True-Crime-Doku
+es: Un documental de crímenes reales
+pt: Um documentário de crimes reais
+fr: Un documentaire true crime
+
+@movies-0048 deep 1 documentary
+pl: Dokument o jedzeniu
+en: A food documentary
+de: Eine Food-Doku
+es: Un documental de comida
+pt: Um documentário de comida
+fr: Un documentaire culinaire
+
+@movies-0049 deep 1 documentary
+pl: Dokument muzyczny
+en: A music documentary
+de: Eine Musikdoku
+es: Un documental musical
+pt: Um documentário musical
+fr: Un documentaire musical
+
+@movies-0050 humor 1 series
+pl: Sitcom do obejrzenia od początku
+en: A sitcom to binge from the start
+de: Eine Sitcom von Anfang an
+es: Una sitcom desde el principio
+pt: Uma sitcom desde o início
+fr: Une sitcom depuis le début
+
+@movies-0051 humor 1 series
+pl: Reality show o gotowaniu
+en: A cooking reality show
+de: Eine Koch-Realityshow
+es: Un reality de cocina
+pt: Um reality de culinária
+fr: Une téléréalité culinaire
+
+@movies-0052 humor 1 series
+pl: Miniserial na jeden weekend
+en: A miniseries for one weekend
+de: Eine Miniserie für ein Wochenende
+es: Una miniserie para un finde
+pt: Uma minissérie para um fim de semana
+fr: Une mini-série pour un week-end
+
+@movies-0053 humor 1 series
+pl: Serial kryminalny
+en: A crime series
+de: Eine Krimiserie
+es: Una serie policiaca
+pt: Uma série policial
+fr: Une série policière
+
+@movies-0054 memories 1 classic
+pl: Klasyk czarno-biały
+en: A black-and-white classic
+de: Ein Schwarz-Weiß-Klassiker
+es: Un clásico en blanco y negro
+pt: Um clássico a preto e branco
+fr: Un classique en noir et blanc
+
+@movies-0055 memories 1 classic
+pl: Film z waszego dzieciństwa
+en: A film from your childhood
+de: Ein Film aus eurer Kindheit
+es: Una peli de vuestra infancia
+pt: Um filme da vossa infância
+fr: Un film de votre enfance

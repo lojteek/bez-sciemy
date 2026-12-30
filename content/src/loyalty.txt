@@ -58,3 +58,67 @@ de: Auf einer Dienstreise wohnst du im selben Hotel wie eine Ex-Beziehung. :: So
 es: En un viaje de trabajo coincides en el hotel con tu ex. :: Lo cuento enseguida / Lo cuento al volver / No digo nada porque no pasa nada || ¿Qué esperáis?
 pt: Numa viagem de trabalho ficas no mesmo hotel que alguém do teu passado amoroso. :: Conto logo / Conto quando voltar / Não digo, porque nada acontece || O que esperam?
 fr: En déplacement pro, tu loges dans le même hôtel qu'une ancienne relation. :: Je le dis tout de suite / Je le dis au retour / Je ne dis rien, il ne se passe rien || Qu'attendez-vous ?
+
+@loyalty-0009 trust 2
+pl: Ktoś z twojej przeszłości pisze „tęsknię” w środku nocy. :: Mówię od razu / Odpisuję grzecznie i mówię rano / Blokuję bez słowa || Czego się po sobie spodziewacie?
+en: Someone from your past texts "I miss you" in the middle of the night. :: Tell straight away / Reply politely and tell in the morning / Block without a word || What do you expect of each other?
+de: Jemand aus deiner Vergangenheit schreibt mitten in der Nacht „Ich vermisse dich“. :: Sofort erzählen / Höflich antworten und morgens erzählen / Wortlos blockieren || Was erwartet ihr voneinander?
+es: Alguien de tu pasado te escribe «te echo de menos» de madrugada. :: Lo cuento enseguida / Respondo con educación y lo cuento por la mañana / Bloqueo sin decir nada || ¿Qué esperáis el uno del otro?
+pt: Alguém do teu passado escreve «tenho saudades» a meio da noite. :: Conto logo / Respondo com educação e conto de manhã / Bloqueio sem dizer nada || O que esperam um do outro?
+fr: Quelqu'un de ton passé t'écrit « tu me manques » en pleine nuit. :: Je le dis tout de suite / Je réponds poliment et le dis au matin / Je bloque sans un mot || Qu'attendez-vous l'un de l'autre ?
+
+@loyalty-0010 trust 2
+pl: Na imprezie ktoś nieznajomy mocno z tobą flirtuje. :: Ucinam od razu / Rozmawiam, ale stawiam granicę / Szukam drugiej połówki || Gdzie jest dla was granica?
+en: At a party a stranger flirts with you hard. :: Cut it off at once / Chat but set a limit / Go find my other half || Where's the line for you?
+de: Auf einer Party flirtet jemand Fremdes heftig mit dir. :: Sofort abbrechen / Reden, aber Grenze setzen / Meinen Schatz suchen || Wo ist eure Grenze?
+es: En una fiesta alguien desconocido coquetea mucho contigo. :: Lo corto ya / Hablo pero marco un límite / Busco a mi pareja || ¿Dónde está vuestro límite?
+pt: Numa festa alguém desconhecido namorisca muito contigo. :: Corto logo / Converso mas ponho limite / Vou ter com a minha cara-metade || Onde está o vosso limite?
+fr: En soirée, quelqu'un d'inconnu te drague lourdement. :: Je coupe court / Je discute mais je pose une limite / Je rejoins ma moitié || Où est la limite pour vous ?
+
+@loyalty-0011 trust 2
+pl: Druga połówka prosi o zachowanie waszych planów przed rodziną w sekrecie. :: Dotrzymuję / Pytam dlaczego / Mówię tylko najbliższym || Co jest tylko wasze?
+en: Your other half asks you not to tell family about your plans. :: Keep it / Ask why / Tell only the closest || What's just yours?
+de: Dein Schatz bittet dich, der Familie nichts von euren Plänen zu erzählen. :: Halte mich dran / Frage warum / Nur den Engsten erzählen || Was gehört nur euch?
+es: Tu pareja te pide que no cuentes vuestros planes a la familia. :: Lo cumplo / Pregunto por qué / Solo a los más cercanos || ¿Qué es solo vuestro?
+pt: A tua cara-metade pede que não contes os vossos planos à família. :: Cumpro / Pergunto porquê / Só aos mais próximos || O que é só vosso?
+fr: Ta moitié te demande de ne pas parler de vos projets à la famille. :: Je respecte / Je demande pourquoi / Seulement aux plus proches || Qu'est-ce qui n'appartient qu'à vous ?
+
+@loyalty-0012 trust 2
+pl: Ktoś z przyjaciół krytykuje twoją drugą połówkę za plecami. :: Bronię / Słucham i mówię swoje zdanie / Zmieniam temat || Jak chcecie być bronieni?
+en: A friend criticises your other half behind their back. :: Defend them / Listen and give my view / Change the subject || How do you want to be defended?
+de: Eine befreundete Person kritisiert deinen Schatz hinter dessen Rücken. :: Verteidigen / Zuhören und meine Meinung sagen / Thema wechseln || Wie soll man für euch einstehen?
+es: Una amistad critica a tu pareja a sus espaldas. :: Defiendo a mi pareja / Escucho y doy mi opinión / Cambio de tema || ¿Cómo queréis que os defiendan?
+pt: Alguém amigo critica a tua cara-metade nas costas. :: Defendo / Ouço e digo o que penso / Mudo de assunto || Como querem que vos defendam?
+fr: Un ami critique ta moitié dans son dos. :: Je défends ma moitié / J'écoute et je donne mon avis / Je change de sujet || Comment voulez-vous qu'on vous défende ?
+
+@loyalty-0013 trust 2
+pl: Dostajesz od kogoś z pracy prezent, który wydaje się zbyt osobisty. :: Oddaję / Mówię drugiej połówce / Przyjmuję i nic nie mówię || Co jest dla was okej?
+en: A coworker gives you a gift that feels too personal. :: Give it back / Tell my other half / Accept and say nothing || What's okay for you?
+de: Jemand von der Arbeit schenkt dir etwas, das zu persönlich wirkt. :: Zurückgeben / Meinem Schatz sagen / Annehmen und schweigen || Was ist für euch okay?
+es: Alguien del trabajo te hace un regalo que parece demasiado personal. :: Lo devuelvo / Se lo cuento a mi pareja / Lo acepto y no digo nada || ¿Qué os parece bien?
+pt: Alguém do trabalho dá-te uma prenda que parece demasiado pessoal. :: Devolvo / Conto à minha cara-metade / Aceito e não digo nada || O que é aceitável?
+fr: Quelqu'un du travail t'offre un cadeau qui semble trop personnel. :: Je le rends / Je le dis à ma moitié / J'accepte sans rien dire || Qu'est-ce qui vous va ?
+
+@loyalty-0014 trust 2
+pl: Znajomy prosi o numer twojej drugiej połówki „w sprawie niespodzianki”. :: Daję / Pytam najpierw drugą połówkę / Przekazuję wiadomości osobiście || Jak dbacie o prywatność?
+en: A friend asks for your other half's number "for a surprise". :: Give it / Ask my other half first / Pass messages myself || How do you protect privacy?
+de: Jemand fragt nach der Nummer deines Schatzes „für eine Überraschung“. :: Geben / Erst Schatz fragen / Selbst vermitteln || Wie schützt ihr eure Privatsphäre?
+es: Una amistad te pide el número de tu pareja «para una sorpresa». :: Se lo doy / Pregunto antes a mi pareja / Paso yo los mensajes || ¿Cómo cuidáis la privacidad?
+pt: Alguém pede o número da tua cara-metade «para uma surpresa». :: Dou / Pergunto primeiro / Passo eu as mensagens || Como protegem a privacidade?
+fr: Un ami demande le numéro de ta moitié « pour une surprise ». :: Je le donne / Je demande d'abord à ma moitié / Je fais l'intermédiaire || Comment protégez-vous votre vie privée ?
+
+@loyalty-0015 trust 2
+pl: Widzisz, że druga połówka zostawiła otwarty czat na twoim laptopie. :: Zamykam bez czytania / Daję znać / Zerkam || Co mówi o was ta odpowiedź?
+en: You see your other half left a chat open on your laptop. :: Close it without reading / Tell them / Take a peek || What does this answer say about you?
+de: Du siehst, dass dein Schatz einen Chat auf deinem Laptop offen gelassen hat. :: Ungelesen schließen / Bescheid sagen / Kurz reinschauen || Was sagt diese Antwort über euch?
+es: Ves que tu pareja dejó un chat abierto en tu portátil. :: Lo cierro sin leer / Se lo digo / Echo un vistazo || ¿Qué dice esto de vosotros?
+pt: Vês que a tua cara-metade deixou uma conversa aberta no teu portátil. :: Fecho sem ler / Aviso / Espreito || O que diz esta resposta sobre vocês?
+fr: Tu vois que ta moitié a laissé une conversation ouverte sur ton ordinateur. :: Je ferme sans lire / Je le lui dis / Je jette un œil || Que dit cette réponse de vous ?
+
+@loyalty-0016 trust 2
+pl: Dostajesz propozycję wspólnego projektu z kimś, z kim coś cię kiedyś łączyło. :: Biorę i mówię od razu / Odmawiam / Pytam drugą połówkę o zdanie || Jak o tym rozmawiać?
+en: You're offered a joint project with someone you once had something with. :: Accept and say so at once / Decline / Ask my other half first || How do you talk about this?
+de: Dir wird ein gemeinsames Projekt mit einer früheren Liebschaft angeboten. :: Annehmen und sofort sagen / Ablehnen / Erst Schatz fragen || Wie redet ihr darüber?
+es: Te ofrecen un proyecto con alguien con quien tuviste algo. :: Acepto y lo cuento ya / Lo rechazo / Pregunto antes a mi pareja || ¿Cómo hablarlo?
+pt: Propõem-te um projeto com alguém com quem tiveste algo. :: Aceito e conto logo / Recuso / Pergunto primeiro || Como falar disto?
+fr: On te propose un projet avec une ancienne relation. :: J'accepte et je le dis / Je refuse / Je demande d'abord à ma moitié || Comment en parler ?

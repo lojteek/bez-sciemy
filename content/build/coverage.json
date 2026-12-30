@@ -1,12 +1,12 @@
 {
  "total": {
-  "base": 1562,
-  "pl": 1562,
-  "en": 1562,
-  "de": 1562,
-  "es": 1562,
-  "pt": 1562,
-  "fr": 1562
+  "base": 1631,
+  "pl": 1631,
+  "en": 1631,
+  "de": 1631,
+  "es": 1631,
+  "pt": 1631,
+  "fr": 1631
  },
  "decks": {
   "afterdark": {
@@ -219,15 +219,15 @@
    }
   },
   "food": {
-   "base": 42,
-   "pl": 42,
-   "en": 42,
-   "de": 42,
-   "es": 42,
-   "pt": 42,
-   "fr": 42,
+   "base": 50,
+   "pl": 50,
+   "en": 50,
+   "de": 50,
+   "es": 50,
+   "pt": 50,
+   "fr": 50,
    "cats": {
-    "daily": 42
+    "daily": 50
    }
   },
   "forbidden": {
@@ -289,15 +289,15 @@
    }
   },
   "loyalty": {
-   "base": 8,
-   "pl": 8,
-   "en": 8,
-   "de": 8,
-   "es": 8,
-   "pt": 8,
-   "fr": 8,
+   "base": 16,
+   "pl": 16,
+   "en": 16,
+   "de": 16,
+   "es": 16,
+   "pt": 16,
+   "fr": 16,
    "cats": {
-    "trust": 5,
+    "trust": 13,
     "jealousy": 1,
     "boundaries": 1,
     "family": 1
@@ -345,19 +345,19 @@
    }
   },
   "movies": {
-   "base": 28,
-   "pl": 28,
-   "en": 28,
-   "de": 28,
-   "es": 28,
-   "pt": 28,
-   "fr": 28,
+   "base": 55,
+   "pl": 55,
+   "en": 55,
+   "de": 55,
+   "es": 55,
+   "pt": 55,
+   "fr": 55,
    "cats": {
-    "humor": 2,
-    "daily": 23,
-    "deep": 1,
-    "dreams": 1,
-    "memories": 1
+    "humor": 6,
+    "daily": 36,
+    "deep": 4,
+    "dreams": 6,
+    "memories": 3
    }
   },
   "ranking": {
@@ -404,15 +404,15 @@
    }
   },
   "restaurants": {
-   "base": 23,
-   "pl": 23,
-   "en": 23,
-   "de": 23,
-   "es": 23,
-   "pt": 23,
-   "fr": 23,
+   "base": 42,
+   "pl": 42,
+   "en": 42,
+   "de": 42,
+   "es": 42,
+   "pt": 42,
+   "fr": 42,
    "cats": {
-    "daily": 23
+    "daily": 42
    }
   },
   "roulette": {
@@ -540,15 +540,15 @@
    }
   },
   "whoright": {
-   "base": 8,
-   "pl": 8,
-   "en": 8,
-   "de": 8,
-   "es": 8,
-   "pt": 8,
-   "fr": 8,
+   "base": 15,
+   "pl": 15,
+   "en": 15,
+   "de": 15,
+   "es": 15,
+   "pt": 15,
+   "fr": 15,
    "cats": {
-    "daily": 1,
+    "daily": 8,
     "money": 1,
     "family": 1,
     "jealousy": 1,
@@ -584,16 +584,16 @@
  "cats": {
   "intimacy": 147,
   "boundaries": 22,
-  "daily": 627,
-  "humor": 335,
-  "deep": 82,
-  "memories": 60,
+  "daily": 674,
+  "humor": 339,
+  "deep": 85,
+  "memories": 62,
   "money": 37,
   "future": 62,
   "family": 31,
-  "dreams": 49,
+  "dreams": 54,
   "conflict": 40,
-  "trust": 40,
+  "trust": 48,
   "jealousy": 16,
   "start": 14
  },

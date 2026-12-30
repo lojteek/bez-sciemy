@@ -322,3 +322,67 @@ de: Hähnchen mit Reis
 es: Pollo con arroz
 pt: Frango com arroz
 fr: Poulet riz
+
+@food-0043 daily 1 asian
+pl: Pierożki gyoza
+en: Gyoza dumplings
+de: Gyoza
+es: Gyozas
+pt: Gyozas
+fr: Gyozas
+
+@food-0045 daily 1 asian,spicy
+pl: Curry tajskie
+en: Thai curry
+de: Thai-Curry
+es: Curry tailandés
+pt: Caril tailandês
+fr: Curry thaï
+
+@food-0046 daily 1 polish
+pl: Żurek
+en: Sour rye soup
+de: Saure Mehlsuppe
+es: Sopa agria de centeno
+pt: Sopa azeda de centeio
+fr: Soupe aigre au seigle
+
+@food-0047 daily 1 mexican,spicy
+pl: Quesadilla z jalapeño
+en: Jalapeño quesadilla
+de: Quesadilla mit Jalapeño
+es: Quesadilla con jalapeño
+pt: Quesadilla com jalapeño
+fr: Quesadilla aux jalapeños
+
+@food-0048 daily 1 vegetarian
+pl: Sałatka grecka
+en: Greek salad
+de: Griechischer Salat
+es: Ensalada griega
+pt: Salada grega
+fr: Salade grecque
+
+@food-0049 daily 1 vegetarian
+pl: Bowl z warzywami i tofu
+en: Veggie and tofu bowl
+de: Bowl mit Gemüse und Tofu
+es: Bol de verduras y tofu
+pt: Taça de legumes e tofu
+fr: Bowl légumes et tofu
+
+@food-0050 daily 1 american
+pl: Skrzydełka z grilla
+en: BBQ wings
+de: BBQ-Chicken-Wings
+es: Alitas a la barbacoa
+pt: Asas de frango no churrasco
+fr: Ailes de poulet barbecue
+
+@food-0051 daily 1 american
+pl: Hot dogi
+en: Hot dogs
+de: Hotdogs
+es: Perritos calientes
+pt: Cachorros-quentes
+fr: Hot-dogs

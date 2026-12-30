@@ -58,3 +58,59 @@ de: Nina will mit Freunden Urlaub machen, Olek findet, Urlaub ist Paarzeit. :: N
 es: Nina quiere vacaciones con amistades; Olek cree que son para la pareja. :: Nina — las amistades también necesitan tiempo / Olek — hay pocas vacaciones || ¿Cómo compaginarlo?
 pt: A Nina quer férias com amigos; o Olek acha que as férias são para o casal. :: Nina — as amizades também precisam de tempo / Olek — há poucas férias || Como conciliar?
 fr: Nina veut partir en vacances entre amis, Olek pense que les vacances sont pour le couple. :: Nina — l'amitié aussi demande du temps / Olek — les vacances sont rares || Comment concilier ?
+
+@whoright-0009 daily 1
+pl: Kasia uważa, że łóżko trzeba ścielić codziennie, Tomek — że to strata czasu. :: Kasia — porządek od rana / Tomek — i tak się pomnie || Jak jest u was?
+en: Kate thinks the bed should be made daily, Tom thinks it's a waste of time. :: Kate — tidy from the morning / Tom — it'll get messy anyway || How is it for you?
+de: Kati findet, man muss das Bett täglich machen, Tom hält es für Zeitverschwendung. :: Kati — Ordnung ab dem Morgen / Tom — wird eh wieder zerwühlt || Wie ist es bei euch?
+es: Kati cree que hay que hacer la cama a diario; Tom, que es perder el tiempo. :: Kati — orden desde la mañana / Tom — se deshará igual || ¿Cómo lo hacéis?
+pt: A Kati acha que a cama se faz todos os dias; o Tom acha perda de tempo. :: Kati — arrumação logo de manhã / Tom — vai desfazer-se na mesma || Como é convosco?
+fr: Kati pense qu'il faut faire le lit chaque jour, Tom que c'est une perte de temps. :: Kati — de l'ordre dès le matin / Tom — il sera défait de toute façon || Et chez vous ?
+
+@whoright-0010 daily 1
+pl: Ewa chce oglądać serial razem odcinek po odcinku, Kuba ogląda dalej sam. :: Ewa — serial to wspólna rzecz / Kuba — nie można czekać tydzień || Jaka jest wasza zasada?
+en: Eva wants to watch a series together episode by episode; Kuba carries on alone. :: Eva — a series is a shared thing / Kuba — you can't wait a week || What's your rule?
+de: Eva will eine Serie Folge für Folge gemeinsam schauen, Kuba schaut allein weiter. :: Eva — Serien schaut man zusammen / Kuba — eine Woche warten geht nicht || Was ist eure Regel?
+es: Eva quiere ver una serie juntos capítulo a capítulo; Kuba sigue por su cuenta. :: Eva — una serie se comparte / Kuba — no se puede esperar una semana || ¿Cuál es vuestra regla?
+pt: A Eva quer ver uma série juntos episódio a episódio; o Kuba continua sozinho. :: Eva — uma série é a dois / Kuba — não dá para esperar uma semana || Qual é a vossa regra?
+fr: Eva veut regarder une série ensemble épisode par épisode, Kuba continue seul. :: Eva — une série, ça se partage / Kuba — impossible d'attendre une semaine || Quelle est votre règle ?
+
+@whoright-0011 daily 1
+pl: Ola chce zapraszać gości co weekend, Marek woli weekendy we dwoje. :: Ola — ludzie dają energię / Marek — weekend to odpoczynek || Jak to wyważyć?
+en: Ola wants guests every weekend, Mark prefers weekends as a twosome. :: Ola — people give energy / Mark — weekends are for rest || How to balance it?
+de: Ola will jedes Wochenende Gäste, Mark mag Wochenenden zu zweit. :: Ola — Menschen geben Energie / Mark — Wochenende ist Erholung || Wie lässt sich das ausbalancieren?
+es: Ola quiere invitados cada finde; Mark prefiere findes a dos. :: Ola — la gente da energía / Mark — el finde es para descansar || ¿Cómo equilibrarlo?
+pt: A Ola quer convidados todos os fins de semana; o Mark prefere fins de semana a dois. :: Ola — as pessoas dão energia / Mark — o fim de semana é para descansar || Como equilibrar?
+fr: Ola veut recevoir chaque week-end, Mark préfère les week-ends à deux. :: Ola — les gens donnent de l'énergie / Mark — le week-end, c'est pour se reposer || Comment équilibrer ?
+
+@whoright-0012 daily 1
+pl: Zosia daje prezenty bez okazji, Piotr tylko na święta i urodziny. :: Zosia — niespodzianki cieszą najbardziej / Piotr — okazje mają sens || Co wam bardziej pasuje?
+en: Sophie gives gifts for no reason, Peter only on holidays and birthdays. :: Sophie — surprises delight most / Peter — occasions make sense || What suits you better?
+de: Sophie schenkt ohne Anlass, Peter nur zu Feiertagen und Geburtstagen. :: Sophie — Überraschungen freuen am meisten / Peter — Anlässe haben Sinn || Was passt besser zu euch?
+es: Sofía regala sin motivo; Pedro, solo en fiestas y cumpleaños. :: Sofía — las sorpresas alegran más / Pedro — las ocasiones tienen sentido || ¿Qué os va mejor?
+pt: A Sofia oferece prendas sem motivo; o Pedro só em festas e aniversários. :: Sofia — as surpresas alegram mais / Pedro — as ocasiões fazem sentido || O que vos serve melhor?
+fr: Sophie offre des cadeaux sans raison, Pierre seulement aux fêtes et anniversaires. :: Sophie — les surprises font le plus plaisir / Pierre — les occasions ont du sens || Qu'est-ce qui vous convient ?
+
+@whoright-0013 daily 1
+pl: Ania uważa, że po pracy trzeba od razu pogadać, Kamil potrzebuje pół godziny ciszy. :: Ania — rozmowa zbliża / Kamil — cisza pozwala wrócić || Jak to wygląda u was?
+en: Annie wants to talk right after work, Kamil needs half an hour of quiet. :: Annie — talking connects / Kamil — quiet helps me land || How is it for you?
+de: Anni will gleich nach der Arbeit reden, Kamil braucht eine halbe Stunde Ruhe. :: Anni — Reden verbindet / Kamil — Ruhe hilft beim Ankommen || Wie ist es bei euch?
+es: Ani quiere hablar nada más volver del trabajo; Kamil necesita media hora de silencio. :: Ani — hablar une / Kamil — el silencio ayuda a aterrizar || ¿Cómo lo vivís?
+pt: A Ani quer conversar logo depois do trabalho; o Kamil precisa de meia hora de silêncio. :: Ani — conversar aproxima / Kamil — o silêncio ajuda a aterrar || Como é convosco?
+fr: Anne veut parler dès le retour du travail, Kamil a besoin d'une demi-heure de calme. :: Anne — parler rapproche / Kamil — le silence aide à atterrir || Et chez vous ?
+
+@whoright-0014 daily 1
+pl: Julia chce wspólne konto w aplikacji muzycznej, Adam chce swoje, bo „psuje mu rekomendacje”. :: Julia — dzielmy się / Adam — algorytm jest święty || Kto ma rację?
+en: Julia wants a shared music account, Adam wants his own because it "ruins his recommendations". :: Julia — let's share / Adam — the algorithm is sacred || Who's right?
+de: Julia will ein gemeinsames Musikkonto, Adam ein eigenes, weil es „seine Empfehlungen ruiniert“. :: Julia — teilen wir / Adam — der Algorithmus ist heilig || Wer hat recht?
+es: Julia quiere una cuenta de música compartida; Adán quiere la suya porque «le estropea las recomendaciones». :: Julia — compartamos / Adán — el algoritmo es sagrado || ¿Quién tiene razón?
+pt: A Júlia quer uma conta de música partilhada; o Adão quer a dele porque «estraga as recomendações». :: Júlia — vamos partilhar / Adão — o algoritmo é sagrado || Quem tem razão?
+fr: Julia veut un compte musique commun, Adam veut le sien car ça « gâche ses recommandations ». :: Julia — partageons / Adam — l'algorithme est sacré || Qui a raison ?
+
+@whoright-0015 daily 1
+pl: Natalia chce planować urlop pół roku wcześniej, Igor tydzień przed. :: Natalia — taniej i spokojniej / Igor — spontan to przygoda || Jak to łączyć?
+en: Natalie wants to plan holidays six months ahead, Igor a week before. :: Natalie — cheaper and calmer / Igor — spontaneity is adventure || How to combine them?
+de: Natalie will den Urlaub ein halbes Jahr vorher planen, Igor eine Woche vorher. :: Natalie — günstiger und entspannter / Igor — Spontaneität ist Abenteuer || Wie verbindet man das?
+es: Natalia quiere planear las vacaciones medio año antes; Igor, una semana antes. :: Natalia — más barato y tranquilo / Igor — lo espontáneo es aventura || ¿Cómo combinarlo?
+pt: A Natália quer planear as férias com meio ano de antecedência; o Igor uma semana antes. :: Natália — mais barato e calmo / Igor — o espontâneo é aventura || Como conciliar?
+fr: Natalie veut planifier les vacances six mois avant, Igor une semaine avant. :: Natalie — moins cher et plus serein / Igor — la spontanéité, c'est l'aventure || Comment concilier ?
