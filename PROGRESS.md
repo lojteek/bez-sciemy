@@ -82,3 +82,12 @@ cd content && python3 tools/build.py --check
 - Usunąłem samouczek z 3 slajdów: aplikacja zaczyna od wyboru języka. Usunąłem też jego teksty w 6 językach.
 - Wejście bez kodu drugiej osoby jest wyraźnym przyciskiem „Nie mam kodu — wchodzę”, a pod nim jest podpowiedź, gdzie wpisać kod później. Jeśli serwer zwróci błąd, aplikacja pokazuje komunikat zamiast stać w miejscu.
 - Sprawdziłem w przeglądarce: start z mrugnięciem, nowe konto, pominięcie kodu, ekran „Dziś”, ponowne uruchomienie. Konsola nie pokazała żadnych błędów. Nie sprawdzałem tego na symulatorze iOS.
+
+## Gdzie jemy?, Myślę o Tobie, Wspólny ogródek (30.12.2026)
+- [x] Backend: modele, migracje, endpointy, WebSocket, zadania w tle, powiadomienia, kontrola dostępu (commit c6218e1).
+- [x] Aplikacja: ekrany `/eat*`, `/thought`, `/us/garden`, `/us/tree`; karty na Dziś, Gry i My; 6 języków (commit c4e8c1d).
+- [x] 5 nowych widżetów: backend, iOS, Android, podgląd w aplikacji.
+- [x] Testy: backend 129/129, mobile 14/14, Android JVM 7/7, E2E dwóch kont 23 kroki.
+- [x] Zrzuty przed/po: `design-audit/features/`.
+- [x] Koszty i dostawca: `docs/GDZIE_JEMY_KOSZTY.md`. Raport: `FUNKCJE_RAPORT.md`.
+- [ ] Do zrobienia: test na urządzeniach, kompilacja widżetów iOS, decyzja o kluczu Google i ograniczeniu kosztu zdjęć, nowe sposoby wydawania monet po roku gry.
