@@ -33,7 +33,10 @@ export default function Piggy() {
     if (mode === 'goal') r = await act(() => post('/space/piggy/goals', { title: f.title.trim(), target_minor: minor, currency: f.currency }), { refresh: '/space' });
     else {
       const split = mode === 'expense' && c?.partner && f.mySplit !== 50 ? { [c.me.id]: f.mySplit, [c.partner.id]: 100 - f.mySplit } : undefined;
-      r = await act(() => post('/space/piggy/entries', { kind: mode, amount_minor: minor, currency: f.currency, title: f.title.trim(), goal_id: mode === 'deposit' ? f.goal || null : null, split, idem }), { refresh: '/space', ok: t('common.saved') });
+      r = await act(() => post('/space/piggy/entries', { kind: mode, amount_minor: minor, currency: f.currency, title: f.title.trim(), goal_id: mode === 'deposit' ? f.goal || null : null, split, idem }), {
+        refresh: '/space',
+        ok: t('common.saved'),
+      });
     }
     setBusy(false);
     if (r) {
@@ -59,7 +62,11 @@ export default function Piggy() {
                     <Txt v="h3" style={{ flex: 1 }}>
                       {g.title}
                     </Txt>
-                    <IconBtn name="trash" label={t('common.delete')} onPress={async () => (await confirmAsk(t('piggy.delete_goal'), g.title, t('common.delete'))) && act(() => del(`/space/piggy/goals/${g.id}`), { refresh: '/space' })} />
+                    <IconBtn
+                      name="trash"
+                      label={t('common.delete')}
+                      onPress={async () => (await confirmAsk(t('piggy.delete_goal'), g.title, t('common.delete'))) && act(() => del(`/space/piggy/goals/${g.id}`), { refresh: '/space' })}
+                    />
                   </View>
                   <Progress value={g.progress / 100} color={C.tomato} h={10} />
                   <Txt>
@@ -88,7 +95,15 @@ export default function Piggy() {
             ) : null}
 
             <Card tint="cream" border style={{ gap: S.m }}>
-              <Segmented value={mode} onChange={setMode} options={[{ v: 'deposit', label: t('piggy.deposit') }, { v: 'expense', label: t('piggy.expense') }, { v: 'goal', label: t('piggy.new_goal') }]} />
+              <Segmented
+                value={mode}
+                onChange={setMode}
+                options={[
+                  { v: 'deposit', label: t('piggy.deposit') },
+                  { v: 'expense', label: t('piggy.expense') },
+                  { v: 'goal', label: t('piggy.new_goal') },
+                ]}
+              />
               {mode === 'deposit' ? (
                 d.goals.length ? (
                   <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: S.s }}>
@@ -101,7 +116,13 @@ export default function Piggy() {
                 )
               ) : null}
               <Field label={mode === 'goal' ? t('memory.title') : t('piggy.what')} value={f.title} onChangeText={(v) => setF({ ...f, title: v })} maxLength={mode === 'goal' ? 80 : 120} />
-              <Field label={mode === 'goal' ? t('piggy.target') : t('piggy.amount')} value={f.amount} onChangeText={(v) => setF({ ...f, amount: v.replace(/[^\d.,]/g, '') })} keyboardType="decimal-pad" testID="piggy-amount" />
+              <Field
+                label={mode === 'goal' ? t('piggy.target') : t('piggy.amount')}
+                value={f.amount}
+                onChangeText={(v) => setF({ ...f, amount: v.replace(/[^\d.,]/g, '') })}
+                keyboardType="decimal-pad"
+                testID="piggy-amount"
+              />
               <View style={{ flexDirection: 'row', gap: S.s }}>
                 {CUR.map((x) => (
                   <Chip key={x} label={x} on={f.currency === x} tint="lavender" onPress={() => setF({ ...f, currency: x })} />

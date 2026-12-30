@@ -8,14 +8,33 @@ import { Icon } from '@/ui/icons';
 import { Btn, Card, Chip, Empty, Header, IconBtn, QueryView, Screen, Txt } from '@/ui/kit';
 import { C, R, S } from '@/ui/theme';
 
-export type Memory = { id: string; title: string; body: string; day: string; album: string; photo: string | null; media_id: string | null; milestone: boolean; place_label: string; lat: number | null; lng: number | null; in_quiz: boolean; mine: boolean };
+export type Memory = {
+  id: string;
+  title: string;
+  body: string;
+  day: string;
+  album: string;
+  photo: string | null;
+  media_id: string | null;
+  milestone: boolean;
+  place_label: string;
+  lat: number | null;
+  lng: number | null;
+  in_quiz: boolean;
+  mine: boolean;
+};
 type TItem = (Memory & { type: 'memory' }) | { type: 'start'; day: string; title: string };
 type TL = { years: { year: string; items: TItem[] }[]; on_this_day: Memory[] };
 type Albums = { albums: { name: string; count: number; last: string; cover: string | null }[] };
 
 export function MemoryRow({ m }: { m: Memory }) {
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={`${m.title}, ${fmtDate(m.day, { day: 'numeric', month: 'long', year: 'numeric' })}`} onPress={() => router.push(`/us/memory/${m.id}`)} style={{ flexDirection: 'row', gap: S.m, alignItems: 'center', minHeight: 64 }}>
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`${m.title}, ${fmtDate(m.day, { day: 'numeric', month: 'long', year: 'numeric' })}`}
+      onPress={() => router.push(`/us/memory/${m.id}`)}
+      style={{ flexDirection: 'row', gap: S.m, alignItems: 'center', minHeight: 64 }}
+    >
       {m.photo ? (
         <Image source={{ uri: m.photo }} style={{ width: 64, height: 64, borderRadius: R.input, backgroundColor: C.line }} accessibilityIgnoresInvertColors />
       ) : (
@@ -56,7 +75,7 @@ export default function Timeline() {
       </View>
       <QueryView q={q}>
         {(d) => {
-          const filt = (i: TItem) => i.type === 'start' ? !album && !milestones : (!album || i.album === album) && (!milestones || i.milestone);
+          const filt = (i: TItem) => (i.type === 'start' ? !album && !milestones : (!album || i.album === album) && (!milestones || i.milestone));
           const years = d.years.map((y) => ({ ...y, items: y.items.filter(filt) })).filter((y) => y.items.length);
           return (
             <>

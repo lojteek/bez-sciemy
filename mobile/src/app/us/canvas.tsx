@@ -87,7 +87,16 @@ export default function Canvas() {
       </View>
       {err ? <Txt color={C.tomatoDark}>{t('err.offline')}</Txt> : null}
       <View>
-        <DrawPad size={size} strokes={visible} onChange={() => undefined} onStroke={(s) => void onStroke({ ...s, c: color, w })} onLive={(pts) => send({ t: 'stroke', pts: pts.slice(-64), color, w, canvas: NAME })} color={color} width={w} label={t('feat.canvas')} />
+        <DrawPad
+          size={size}
+          strokes={visible}
+          onChange={() => undefined}
+          onStroke={(s) => void onStroke({ ...s, c: color, w })}
+          onLive={(pts) => send({ t: 'stroke', pts: pts.slice(-64), color, w, canvas: NAME })}
+          color={color}
+          width={w}
+          label={t('feat.canvas')}
+        />
         {ghost ? (
           <Svg width={size} height={size} style={{ position: 'absolute', left: 0, top: 0 }} pointerEvents="none">
             <Path d={strokePath(ghost.pts, size, size)} stroke={ghost.c} strokeOpacity={0.5} strokeWidth={ghost.w * size} strokeLinecap="round" fill="none" />
@@ -96,19 +105,47 @@ export default function Canvas() {
       </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: S.s }}>
         {COLORS.map((c) => (
-          <Pressable key={c} accessibilityRole="radio" accessibilityState={{ selected: color === c }} accessibilityLabel={t('canvas.color')} onPress={() => setColor(c)} style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: c, borderWidth: color === c ? 4 : 1.5, borderColor: C.ink }} />
+          <Pressable
+            key={c}
+            accessibilityRole="radio"
+            accessibilityState={{ selected: color === c }}
+            accessibilityLabel={t('canvas.color')}
+            onPress={() => setColor(c)}
+            style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: c, borderWidth: color === c ? 4 : 1.5, borderColor: C.ink }}
+          />
         ))}
       </View>
       <View style={{ flexDirection: 'row', gap: S.s }}>
         {WIDTHS.map((x) => (
-          <Pressable key={x} accessibilityRole="radio" accessibilityState={{ selected: w === x }} accessibilityLabel={t('canvas.width')} onPress={() => setW(x)} style={{ flex: 1, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center', backgroundColor: w === x ? C.ink : C.white }}>
+          <Pressable
+            key={x}
+            accessibilityRole="radio"
+            accessibilityState={{ selected: w === x }}
+            accessibilityLabel={t('canvas.width')}
+            onPress={() => setW(x)}
+            style={{ flex: 1, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center', backgroundColor: w === x ? C.ink : C.white }}
+          >
             <View style={{ width: Math.max(4, x * 300), height: Math.max(4, x * 300), borderRadius: 40, backgroundColor: w === x ? C.cream : C.ink }} />
           </Pressable>
         ))}
       </View>
       <View style={{ flexDirection: 'row', gap: S.s }}>
-        <Btn style={{ flex: 1 }} kind="outline" icon="undo" label={t('canvas.undo')} onPress={() => void act(() => post(`/space/canvas/${NAME}/undo`)).then((r) => r && (r as { seq?: number }).seq && setStrokes((s) => s?.map((x) => (x.seq === (r as { seq: number }).seq ? { ...x, undone: true } : x)) ?? s))} />
-        <Btn style={{ flex: 1 }} kind="ghost" icon="trash" label={t('canvas.clear')} onPress={async () => (await confirmAsk(t('canvas.clear_q'), t('canvas.clear_body'), t('canvas.clear'))) && act(() => post(`/space/canvas/${NAME}/clear`)).then((r) => r && setStrokes([]))} />
+        <Btn
+          style={{ flex: 1 }}
+          kind="outline"
+          icon="undo"
+          label={t('canvas.undo')}
+          onPress={() =>
+            void act(() => post(`/space/canvas/${NAME}/undo`)).then((r) => r && (r as { seq?: number }).seq && setStrokes((s) => s?.map((x) => (x.seq === (r as { seq: number }).seq ? { ...x, undone: true } : x)) ?? s))
+          }
+        />
+        <Btn
+          style={{ flex: 1 }}
+          kind="ghost"
+          icon="trash"
+          label={t('canvas.clear')}
+          onPress={async () => (await confirmAsk(t('canvas.clear_q'), t('canvas.clear_body'), t('canvas.clear'))) && act(() => post(`/space/canvas/${NAME}/clear`)).then((r) => r && setStrokes([]))}
+        />
       </View>
     </Screen>
   );

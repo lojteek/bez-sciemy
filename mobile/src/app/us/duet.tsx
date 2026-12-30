@@ -42,7 +42,11 @@ export default function DuetScreen() {
                 <View style={{ flexDirection: 'row', gap: S.s }}>
                   {[c.me.id, c.partner?.id ?? ''].map((uid, i) => (
                     <View key={uid} style={{ flex: 1, gap: S.x }}>
-                      <Image source={{ uri: d.photos?.[uid] ?? undefined }} style={{ width: '100%', aspectRatio: 3 / 4, borderRadius: R.card, backgroundColor: C.line, transform: [{ rotate: i ? '2deg' : '-2deg' }] }} accessibilityLabel={i ? pn : t('common.you')} />
+                      <Image
+                        source={{ uri: d.photos?.[uid] ?? undefined }}
+                        style={{ width: '100%', aspectRatio: 3 / 4, borderRadius: R.card, backgroundColor: C.line, transform: [{ rotate: i ? '2deg' : '-2deg' }] }}
+                        accessibilityLabel={i ? pn : t('common.you')}
+                      />
                       <Txt v="small" center>
                         {i ? pn : t('common.you')}
                       </Txt>

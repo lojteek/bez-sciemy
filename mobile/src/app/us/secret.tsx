@@ -42,7 +42,11 @@ export default function Secret() {
               {d.items.map((s) => (
                 <Card key={s.id} tint={s.mine ? 'lavender' : 'powder'} style={{ gap: S.s }}>
                   <Txt v="kicker">{(s.mine ? t('secret.from_you') : t('secret.from', { name: pn })) + ' · ' + ago(s.created_at)}</Txt>
-                  <Image source={{ uri: (s.photo ?? s.preview) || undefined }} style={{ width: '100%', aspectRatio: 1, borderRadius: R.card, backgroundColor: C.line }} accessibilityLabel={s.photo ? t('secret.photo') : t('secret.blurred')} />
+                  <Image
+                    source={{ uri: (s.photo ?? s.preview) || undefined }}
+                    style={{ width: '100%', aspectRatio: 1, borderRadius: R.card, backgroundColor: C.line }}
+                    accessibilityLabel={s.photo ? t('secret.photo') : t('secret.blurred')}
+                  />
                   <Txt v="title">{t('secret.task_is', { task: s.task })}</Txt>
                   <Txt v="small">{t(`secret.status.${s.status}` as never, { name: pn })}</Txt>
                   {!s.mine && s.status === 'locked' ? <Btn small label={t('secret.claim')} onPress={() => void run(s, 'claim')} /> : null}

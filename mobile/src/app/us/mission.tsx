@@ -11,7 +11,15 @@ import { OptionRow } from '@/game/Answer';
 import { C, S } from '@/ui/theme';
 
 type Card_ = { id: string; q: string };
-type M = { my_mission: Card_; evening: boolean; my_done: boolean; my_guess: string | null; partner_guessed: boolean; guess_options?: Card_[]; reveal?: { partner_mission: Card_; partner_done: boolean; i_guessed_right: boolean; partner_guessed_right: boolean } };
+type M = {
+  my_mission: Card_;
+  evening: boolean;
+  my_done: boolean;
+  my_guess: string | null;
+  partner_guessed: boolean;
+  guess_options?: Card_[];
+  reveal?: { partner_mission: Card_; partner_done: boolean; i_guessed_right: boolean; partner_guessed_right: boolean };
+};
 
 export default function Mission() {
   const q = useQuery<M>('/mission');

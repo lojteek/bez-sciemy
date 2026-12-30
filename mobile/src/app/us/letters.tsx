@@ -94,9 +94,7 @@ export default function Letters() {
         {tab === 'capsule' ? <DateField label={t('letters.deliver')} value={deliver} onChange={setDeliver} /> : null}
         {tab === 'capsule' && validDay(deliver) && !future ? <Txt color={C.tomatoDark}>{t('letters.deliver_future')}</Txt> : null}
         <Btn label={tab === 'capsule' ? t('letters.seal') : t('today.send')} disabled={!ok} busy={busy} onPress={send} testID="letter-send" />
-        {tab === 'capsule' ? (
-          <Btn kind="ghost" small label={t('common.premium')} onPress={() => router.push('/premium')} a11y={t('letters.capsule_limit')} />
-        ) : null}
+        {tab === 'capsule' ? <Btn kind="ghost" small label={t('common.premium')} onPress={() => router.push('/premium')} a11y={t('letters.capsule_limit')} /> : null}
       </Card>
       <QueryView q={q}>
         {(d) =>
@@ -110,7 +108,13 @@ export default function Letters() {
                       <Txt v="kicker" style={{ flex: 1 }}>
                         {(l.mine ? t('common.you') : pn) + ' · ' + ago(l.created_at)}
                       </Txt>
-                      {l.mine ? <IconBtn name="trash" label={t('common.delete')} onPress={async () => (await confirmAsk(t('letters.delete_q'), l.occasion || '', t('common.delete'))) && act(() => del(`/space/letters/${l.id}`), { refresh: '/space' })} /> : null}
+                      {l.mine ? (
+                        <IconBtn
+                          name="trash"
+                          label={t('common.delete')}
+                          onPress={async () => (await confirmAsk(t('letters.delete_q'), l.occasion || '', t('common.delete'))) && act(() => del(`/space/letters/${l.id}`), { refresh: '/space' })}
+                        />
+                      ) : null}
                     </View>
                     {l.occasion ? <Txt v="title">{t('letters.open_when_x', { x: l.occasion })}</Txt> : null}
                     {l.locked ? (

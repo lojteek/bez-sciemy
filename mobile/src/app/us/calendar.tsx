@@ -44,7 +44,10 @@ export default function Calendar() {
   const save = async () => {
     if (!form) return;
     setBusy(true);
-    const r = await act(() => post('/space/calendar', { title: form.title.trim(), kind: form.kind, day: form.day, time: form.time || null, repeat: form.repeat, remind_days: remindN, note: form.note }), { refresh: '/space', ok: t('common.saved') });
+    const r = await act(() => post('/space/calendar', { title: form.title.trim(), kind: form.kind, day: form.day, time: form.time || null, repeat: form.repeat, remind_days: remindN, note: form.note }), {
+      refresh: '/space',
+      ok: t('common.saved'),
+    });
     setBusy(false);
     if (r) setForm(null);
   };
@@ -54,7 +57,14 @@ export default function Calendar() {
   };
 
   return (
-    <Screen header={<Header title={t('feat.calendar')} right={<IconBtn name="plus" label={t('cal.add')} onPress={() => setForm({ title: '', kind: 'plan', day: sel ?? isoDay(), time: '', repeat: 'none', remind: '1', note: '' })} />} />}>
+    <Screen
+      header={
+        <Header
+          title={t('feat.calendar')}
+          right={<IconBtn name="plus" label={t('cal.add')} onPress={() => setForm({ title: '', kind: 'plan', day: sel ?? isoDay(), time: '', repeat: 'none', remind: '1', note: '' })} />}
+        />
+      }
+    >
       {next ? (
         <Card tint="tomato" style={{ gap: S.x }}>
           <Txt v="kicker" color={C.cream}>
@@ -88,14 +98,24 @@ export default function Calendar() {
           const isSel = sel === day;
           const isToday = day === isoDay();
           return (
-            <Pressable key={day} accessibilityRole="button" accessibilityState={{ selected: isSel }} accessibilityLabel={`${fmtDate(day, { day: 'numeric', month: 'long' })}${evs.length ? ', ' + evs.map(title).join(', ') : ''}`} onPress={() => setSel(isSel ? null : day)} style={{ width: `${100 / 7}%`, aspectRatio: 1, padding: 2 }}>
+            <Pressable
+              key={day}
+              accessibilityRole="button"
+              accessibilityState={{ selected: isSel }}
+              accessibilityLabel={`${fmtDate(day, { day: 'numeric', month: 'long' })}${evs.length ? ', ' + evs.map(title).join(', ') : ''}`}
+              onPress={() => setSel(isSel ? null : day)}
+              style={{ width: `${100 / 7}%`, aspectRatio: 1, padding: 2 }}
+            >
               <View style={{ flex: 1, borderRadius: R.input, alignItems: 'center', justifyContent: 'center', backgroundColor: isSel ? C.ink : isToday ? C.butter : 'transparent', minHeight: 40 }}>
                 <Txt v="title" color={isSel ? C.cream : C.ink}>
                   {d}
                 </Txt>
                 <View style={{ flexDirection: 'row', gap: 2, height: 6 }}>
                   {evs.slice(0, 3).map((e) => (
-                    <View key={e.id + e.day} style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: isSel ? C.cream : KCOL[e.kind] === C.line ? C.ink : KCOL[e.kind], borderWidth: 1, borderColor: isSel ? C.cream : C.ink }} />
+                    <View
+                      key={e.id + e.day}
+                      style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: isSel ? C.cream : KCOL[e.kind] === C.line ? C.ink : KCOL[e.kind], borderWidth: 1, borderColor: isSel ? C.cream : C.ink }}
+                    />
                   ))}
                 </View>
               </View>
@@ -113,12 +133,27 @@ export default function Calendar() {
             ))}
           </View>
           <DateField label={t('memory.day')} value={form.day} onChange={(v) => setForm({ ...form, day: v })} />
-          <Field label={t('cal.time')} value={form.time} onChangeText={(v) => setForm({ ...form, time: v })} placeholder="19:30" maxLength={5} keyboardType="numbers-and-punctuation" error={timeOk ? undefined : t('err.validation')} />
+          <Field
+            label={t('cal.time')}
+            value={form.time}
+            onChangeText={(v) => setForm({ ...form, time: v })}
+            placeholder="19:30"
+            maxLength={5}
+            keyboardType="numbers-and-punctuation"
+            error={timeOk ? undefined : t('err.validation')}
+          />
           <Txt v="small" color={C.muted}>
             {t('cal.repeat')}
           </Txt>
           <Segmented value={form.repeat} onChange={(v) => setForm({ ...form, repeat: v })} options={REPEATS.map((r) => ({ v: r, label: t(`cal.repeat.${r}` as Key) }))} />
-          <Field label={t('cal.remind')} value={form.remind} onChangeText={(v) => setForm({ ...form, remind: v.replace(/\D/g, '') })} keyboardType="number-pad" maxLength={2} error={remindOk ? undefined : t('err.validation')} />
+          <Field
+            label={t('cal.remind')}
+            value={form.remind}
+            onChangeText={(v) => setForm({ ...form, remind: v.replace(/\D/g, '') })}
+            keyboardType="number-pad"
+            maxLength={2}
+            error={remindOk ? undefined : t('err.validation')}
+          />
           <Field label={t('cal.note')} value={form.note} onChangeText={(v) => setForm({ ...form, note: v })} maxLength={500} multiline />
           <Btn label={t('common.save')} busy={busy} disabled={!form.title.trim() || !validDay(form.day) || !timeOk || !remindOk} onPress={save} testID="cal-save" />
           <Btn kind="ghost" label={t('common.cancel')} onPress={() => setForm(null)} />
