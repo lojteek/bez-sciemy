@@ -43,7 +43,7 @@ export function Eye({ width, color = C.ink, fill = '#FFFFFF', stroke = 9 }: { wi
 export function Brow({ width, color = C.ink, tilt = -6, stroke = 12 }: { width: number; color?: string; tilt?: number; stroke?: number }) {
   return (
     <Svg width={width} height={width * 0.5} viewBox="0 0 100 50" style={{ overflow: 'visible' }}>
-      <G rotation={tilt} origin="50, 25">
+      <G transform={`rotate(${tilt} 50 25)`}>
         <Path d={BROW} fill="none" stroke={color} strokeWidth={stroke} strokeLinecap="round" />
       </G>
     </Svg>
