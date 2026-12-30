@@ -68,10 +68,13 @@ async def test_flags_hide_unfinished_modules_and_block_verify(pair, http, monkey
     a, _, _ = pair
     f = (await http.get("/flags")).json()["flags"]
     assert f["purchases"] and f["purchases_sandbox"] and f["demo"]  # dev/test: adaptery deweloperskie
-    # produkcja bez kluczy: zakupy (adapter sklepów otwarty), Apple/Google i demo ukryte
+    # produkcja: sandbox nigdy; 'stores' — iOS nie potrzebuje sekretu (JWS z łańcuchem Apple), Android — konta usługi
     s = get_settings().model_copy(update={"env": "prod", "purchases_backend": "stores", "demo_enabled": False})
     p = compute(s)
-    assert not p["purchases"] and not p["sign_in_apple"] and not p["sign_in_google"] and not p["demo"]
+    assert p["purchases_ios"] and not p["purchases_android"] and not p["purchases_sandbox"]
+    assert not p["sign_in_apple"] and not p["sign_in_google"] and not p["demo"]
+    assert not compute(s.model_copy(update={"purchases_backend": "sandbox"}))["purchases"]
+    assert compute(s.model_copy(update={"play_service_account_json": "{}"}))["purchases_android"]
     assert compute(s.model_copy(update={"google_client_ids": "x.apps.googleusercontent.com"}))["sign_in_google"]
     # ręczne wyłączenie działa także po stronie serwera: zakup nie przechodzi
     monkeypatch.setattr(get_settings(), "flags_off", "purchases")

@@ -8,6 +8,24 @@ Podczas audytu nie zmieniono żadnego pliku projektu. Testy audytowe, zrzuty i a
 
 ---
 
+## Status poprawek P0 (2026-12-30, po audycie)
+
+Ustalenia poniżej opisują stan z dnia audytu i zostają bez zmian. Co naprawiono od tamtej pory:
+
+| ID | Stan | Jak sprawdzono |
+|---|---|---|
+| B-01 | ✅ w kodzie: wysyłka kodów przez SMTP (`adapters/email.py`, 6 języków), limit 5 kodów/h i 10 błędnych prób/h na adres, nowe kody unieważniają stare, porównanie w stałym czasie. Bez SMTP w produkcji przycisk e-mail jest ukryty (flaga `sign_in_email`), a API zwraca 503. | `tests/test_email_login.py` (atrapa SMTP). **Prawdziwej wysyłki nie sprawdzono — brak konta dostawcy.** |
+| B-02 | ✅ w kodzie: iOS — weryfikacja JWS StoreKit 2 łańcuchem do przypiętego Apple Root CA G3, App Store Server Notifications V2; Android — Google Play Developer API (konto usługi, potwierdzanie, zmiana planu, płatności oczekujące), RTDN przez Pub/Sub z tokenem OIDC; zakup przypisany do konta (`appAccountToken` / `obfuscatedAccountId`); klient `expo-iap` (zakup, ceny ze sklepu, przywracanie, dokończenie przerwanych transakcji). | `tests/test_stores.py` (lokalny łańcuch z OID-ami Apple, atrapa HTTP Google). **Nie sprawdzono z prawdziwym sklepem ani na urządzeniu.** |
+| B-03 | ✅ Prawda/wyzwanie i Ruletka zużywają limit i dają XP. | `test_free_limit_counts_turn_modes_skips_and_parallel_sessions` |
+| B-04 | ✅ Runda liczy się przy wyświetleniu karty, więc pominięcie i timeout też zużywają limit. | jw. |
+| B-05 | ✅ Rezerwacja rundy atomowo przy otwarciu (także pierwszej); 7 równoległych sesji przy limicie 5 → 5 aktywnych. | `test_parallel_sessions_cannot_exceed_free_limit` |
+| P-01/P-02 | ✅ Domyślnie `env=prod`; serwer w produkcji nie wystartuje z sekretami deweloperskimi lub krótkimi, z `media_secret == jwt_secret`, z demo, z sandboxem zakupów ani z SMTP bez hosta. | `tests/test_config.py` |
+| P-04 | ✅ `/premium/webhook` tylko dla sandboxa poza produkcją, osobny sekret, `hmac.compare_digest`; produkcja używa podpisanych powiadomień sklepów. | `test_stores.py` |
+| P0-7 | ❌ Testy na fizycznych urządzeniach — **nie wykonano** (brak urządzeń, Xcode i kont testowych sklepów). | — |
+
+Przy okazji znalezione i naprawione: przywracanie zakupów gubiło kolejne paragony po pierwszym błędnym (rollback unieważniał
+użytkownika); szybkie wielokrotne „Kup” tworzyło dwa zakupy (blokada synchroniczna w `premium.tsx`, sprawdzone w przeglądarce).
+
 ## 0. Werdykt w jednym akapicie
 
 **Gra nie nadaje się jeszcze do publikacji w sklepach.** Rdzeń (Kto z nas?, Znasz mnie?, Bez ściemy, swipe'y, Love Touch) działa i jest przemyślany. Tajność odpowiedzi jest dobrze pilnowana, testy przechodzą, a styl graficzny ma własny charakter. Premierę blokują jednak trzy rzeczy: (1) **w buildzie produkcyjnym nie da się zalogować** (brak wysyłki kodu e-mail, a Apple/Google bez kluczy są ukryte), (2) **zakupy w sklepach nie są zaimplementowane**, (3) **limit darmowych rund da się obejść na cztery sposoby**. Do tego **tryb 18+ jest tylko z nazwy odważniejszy**. Ma 110 kart, z których spora część to zwykła czułość, a tryb Prawda/wyzwanie 18+ ma tylko 32 karty. Treść jest poprawna, ale przeciętna: średnia ocena kart to **6,36/10**, a w 533 kartach wykryto duplikat lub bliźniaka znaczeniowego.

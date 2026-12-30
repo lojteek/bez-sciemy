@@ -8,6 +8,8 @@ import { useEffect } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
+import { useFlags } from '@/api/flags';
+import { startStore } from '@/api/store';
 import { useLang } from '@/i18n';
 import { useBoot, useSession } from '@/state/session';
 import { ReactionOverlay } from '@/ui/ReactionOverlay';
@@ -29,6 +31,12 @@ export default function Root() {
   const s = useSession();
   const lang = useLang();
   const ready = loaded && s.status !== 'boot';
+  const flags = useFlags();
+  const store = flags.purchases_ios || flags.purchases_android;
+  // po zalogowaniu: nasłuch sklepu dokończy zakup przerwany zamknięciem aplikacji lub brakiem internetu
+  useEffect(() => {
+    if (s.status === 'in' && store && !flags.purchases_sandbox) startStore();
+  }, [s.status, store, flags.purchases_sandbox]);
   useEffect(() => {
     if (ready) void SplashScreen.hideAsync().catch(() => {});
   }, [ready]);

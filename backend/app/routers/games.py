@@ -167,8 +167,7 @@ async def skip(sid: uuid.UUID, b: IdxIn, c: Ctx = Depends(paired)):
 
 @router.post("/{sid}/next")
 async def next_(sid: uuid.UUID, b: IdxIn, c: Ctx = Depends(paired)):
-    prem = await couple_premium(c.db, c.couple.id)
-    return await _run(c, sid, lambda s: engine.next_round(c.db, s, b.idx, prem))
+    return await _run(c, sid, lambda s: engine.next_round(c.db, s, b.idx))
 
 
 class ActionIn(BaseModel):

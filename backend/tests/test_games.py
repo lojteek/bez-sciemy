@@ -181,6 +181,56 @@ async def test_free_limit_between_rounds(pair):
     await a.post("/games", {"mode": "who"})
 
 
+async def _left(u):
+    return (await u.get("/games/catalog"))["rounds_left"]
+
+
+async def test_free_limit_counts_turn_modes_skips_and_parallel_sessions(pair):
+    """Audyt B-03/B-04/B-05: każdy otwarty kafel to zużyta darmowa runda."""
+    a, b, _ = pair
+    # Prawda/wyzwanie: wykonane rundy zużywają limit i dają XP
+    td = await start(a, b, "truthdare", 6)
+    sid = td["id"]
+    for i in range(2):
+        snap = await a.get(f"/games/{sid}")
+        u = a if snap["rounds"][i]["public"]["active"] == a.id else b
+        await u.post(f"/games/{sid}/action", {"idx": i, "act": "choose", "data": {"kind": "truth"}, "idem": idem()})
+        await u.post(f"/games/{sid}/action", {"idx": i, "act": "done", "idem": idem()})
+        await a.post(f"/games/{sid}/next", {"idx": i})
+    assert await _left(a) == 2  # rundy 0, 1 i otwarta 2
+    xp = (await a.get("/today"))["level"]["xp"]
+    assert xp >= 10
+    await a.post(f"/games/{sid}/cancel")
+    # pominięcie też zużywa rundę (karta była widoczna)
+    s = await start(a, b, "who", 5)
+    sid = s["id"]
+    await a.post(f"/games/{sid}/skip", {"idx": 0})
+    await a.post(f"/games/{sid}/next", {"idx": 0})
+    assert await _left(a) == 0
+    fin = await a.get(f"/games/{sid}")
+    await a.post(f"/games/{sid}/skip", {"idx": fin["current"]})
+    await a.post(f"/games/{sid}/next", {"idx": fin["current"]})
+    fin = await a.get(f"/games/{sid}")
+    assert fin["status"] == "finished" and fin["summary"]["limit_reached"] is True
+    await a.post("/games", {"mode": "roulette"}, expect=402)
+
+
+async def test_parallel_sessions_cannot_exceed_free_limit(pair):
+    a, b, _ = pair
+    lobbies = [await a.post("/games", {"mode": "who", "length": 5}) for _ in range(7)]
+    opened = 0
+    for x in lobbies:
+        await b.post(f"/games/{x['id']}/join")
+        snap = await a.get(f"/games/{x['id']}")
+        opened += snap["status"] == "active"
+        if snap["status"] == "finished":
+            assert snap["summary"]["limit_reached"] is True and snap["summary"]["played"] == 0
+    assert opened == 5 and await _left(a) == 0
+    await make_premium(a)
+    x = await start(a, b, "who", 5)
+    assert x["status"] == "active"
+
+
 async def test_desire_reveals_only_mutual_yes(pair):
     a, b, _ = pair
     await a.post("/games", {"mode": "desire"}, expect=402)

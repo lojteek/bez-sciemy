@@ -12,8 +12,14 @@
       "bundleIdentifier": "app.bezsciemy.ios",
       "supportsTablet": false,
       "usesAppleSignIn": true,
-      "associatedDomains": ["applinks:bezsciemy.app"],
-      "entitlements": { "com.apple.security.application-groups": ["group.app.bezsciemy.shared"] },
+      "associatedDomains": [
+        "applinks:bezsciemy.app"
+      ],
+      "entitlements": {
+        "com.apple.security.application-groups": [
+          "group.app.bezsciemy.shared"
+        ]
+      },
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "CFBundleDevelopmentRegion": "pl",
@@ -27,43 +33,152 @@
         "NSPrivacyTracking": false,
         "NSPrivacyTrackingDomains": [],
         "NSPrivacyCollectedDataTypes": [
-          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeName", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] },
-          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeEmailAddress", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] },
-          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypePhotosorVideos", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] },
-          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeCoarseLocation", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] },
-          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherUserContent", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] },
-          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypePurchaseHistory", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] }
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeName",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+            ]
+          },
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeEmailAddress",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+            ]
+          },
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypePhotosorVideos",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+            ]
+          },
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeCoarseLocation",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+            ]
+          },
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherUserContent",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+            ]
+          },
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypePurchaseHistory",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+            ]
+          }
         ]
       }
     },
     "android": {
       "package": "app.bezsciemy.android",
-      "adaptiveIcon": { "backgroundColor": "#FAF7ED" },
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF7ED"
+      },
       "edgeToEdgeEnabled": true,
-      "permissions": ["CAMERA", "RECORD_AUDIO", "ACCESS_COARSE_LOCATION", "VIBRATE", "POST_NOTIFICATIONS"],
-      "blockedPermissions": ["ACCESS_FINE_LOCATION", "ACCESS_BACKGROUND_LOCATION"],
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "ACCESS_COARSE_LOCATION",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ],
+      "blockedPermissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ],
       "intentFilters": [
-        { "action": "VIEW", "autoVerify": true, "data": [{ "scheme": "https", "host": "bezsciemy.app", "pathPrefix": "/p/" }], "category": ["BROWSABLE", "DEFAULT"] }
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "bezsciemy.app",
+              "pathPrefix": "/p/"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
       ]
     },
-    "web": { "bundler": "metro", "output": "single" },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
     "plugins": [
       "expo-router",
       "expo-status-bar",
-      ["expo-font", {}],
+      [
+        "expo-font",
+        {}
+      ],
       "expo-secure-store",
       "expo-localization",
-      ["expo-splash-screen", { "backgroundColor": "#FAF7ED" }],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FAF7ED"
+        }
+      ],
       "expo-sharing",
-      ["expo-audio", { "microphonePermission": "Mikrofon służy wyłącznie do nagrywania głosówek w Prywatnym radiu." }],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Mikrofon służy wyłącznie do nagrywania głosówek w Prywatnym radiu."
+        }
+      ],
       "expo-apple-authentication",
-      ["expo-notifications", { "color": "#FF402D" }],
-      ["expo-image-picker", { "photosPermission": "Dostęp do zdjęć pozwala dodać wspomnienie lub zdjęcie profilowe." }],
-      ["expo-camera", { "cameraPermission": "Aparat służy do duetu zdjęć i skanowania kodu QR partnera." }],
-      ["expo-location", { "locationWhenInUsePermission": "Przybliżona lokalizacja tylko do odległości od partnera, po zgodzie obojga." }],
-      "./plugins/withWidgets"
+      [
+        "expo-notifications",
+        {
+          "color": "#FF402D"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Dostęp do zdjęć pozwala dodać wspomnienie lub zdjęcie profilowe."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Aparat służy do duetu zdjęć i skanowania kodu QR partnera."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Przybliżona lokalizacja tylko do odległości od partnera, po zgodzie obojga."
+        }
+      ],
+      "./plugins/withWidgets",
+      "expo-iap"
     ],
-    "experiments": { "typedRoutes": false },
-    "extra": { "apiUrl": "http://localhost:8000", "appGroup": "group.app.bezsciemy.shared" }
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "apiUrl": "http://localhost:8000",
+      "appGroup": "group.app.bezsciemy.shared"
+    }
   }
 }

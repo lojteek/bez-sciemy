@@ -7,7 +7,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_prefix="BZ_", extra="ignore")
 
-    env: str = "dev"  # dev | test | prod
+    # Domyślnie PRODUKCJA: brak BZ_ENV nigdy nie włącza adapterów deweloperskich (kod OTP w odpowiedzi,
+    # tokeny dev:, paragony sandbox, CORS *). Lokalnie ustaw BZ_ENV=dev (backend/.env.example).
+    env: str = "prod"  # dev | test | prod
     database_url: str = "postgresql+asyncpg://bez:bez@localhost:5432/bezsciemy"
     redis_url: str = ""  # pusty => szyna w pamięci procesu
     jwt_secret: str = "dev-only-change-me-0123456789abcdef"
@@ -25,10 +27,25 @@ class Settings(BaseSettings):
     invite_ttl_s: int = 60 * 60 * 24
     apple_client_id: str = ""
     google_client_ids: str = ""
+    email_backend: str = "log"  # log | smtp
+    smtp_host: str = ""
+    smtp_port: int = 587
+    smtp_user: str = ""
+    smtp_password: str = ""
+    smtp_from: str = ""  # np. "Bez Ściemy <kod@bezsciemy.app>"
+    smtp_tls: str = "starttls"  # starttls | ssl
+    email_codes_per_hour: int = 5  # na adres
+    email_failed_per_hour: int = 10  # błędne kody na adres (łącznie z wszystkich kodów)
     push_backend: str = "log"  # log | expo
     purchases_backend: str = "sandbox"  # sandbox | stores
-    appstore_issuer_id: str = ""
-    play_service_account_json: str = ""
+    appstore_bundle_id: str = "app.bezsciemy.ios"
+    # App Review i TestFlight kupują w środowisku Sandbox — produkcja musi je akceptować
+    appstore_environments: str = "Production,Sandbox"
+    play_package: str = "app.bezsciemy.android"
+    play_service_account_json: str = ""  # treść JSON albo ścieżka do pliku klucza konta usługi
+    play_pubsub_audience: str = ""  # audience tokenu OIDC subskrypcji push Pub/Sub (RTDN)
+    play_pubsub_email: str = ""  # konto usługi, którym Pub/Sub podpisuje push
+    store_webhook_secret: str = ""  # tylko dev/test: POST /premium/webhook (symulacja zdarzeń sklepu)
     demo_enabled: bool = True
     reaction_limit_per_hour: int = 60
     flags_off: str = ""  # lista flag do ręcznego wyłączenia, np. "purchases,sign_in_google"
@@ -38,11 +55,28 @@ class Settings(BaseSettings):
         return self.env == "prod"
 
 
+DEV_SECRETS = {"dev-only-change-me-0123456789abcdef", "dev-media-secret", ""}
+
+
+def validate(s: Settings) -> Settings:
+    if s.env not in ("dev", "test", "prod"):
+        raise RuntimeError(f"BZ_ENV={s.env!r}: dozwolone dev | test | prod")
+    if s.is_prod:
+        problems = [msg for bad, msg in (
+            (s.jwt_secret in DEV_SECRETS or len(s.jwt_secret) < 32, "BZ_JWT_SECRET (min. 32 znaki, nie wartość deweloperska)"),
+            (s.media_secret in DEV_SECRETS or len(s.media_secret) < 32, "BZ_MEDIA_SECRET (min. 32 znaki, nie wartość deweloperska)"),
+            (s.media_secret == s.jwt_secret, "BZ_MEDIA_SECRET musi różnić się od BZ_JWT_SECRET"),
+            (s.demo_enabled, "BZ_DEMO_ENABLED=false (konta demo wyłączone w produkcji)"),
+            (s.purchases_backend == "sandbox", "BZ_PURCHASES_BACKEND=stores (sandbox niedozwolony w produkcji)"),
+            (s.purchases_backend == "stores" and not s.play_pubsub_audience and bool(s.play_service_account_json),
+             "BZ_PLAY_PUBSUB_AUDIENCE (powiadomienia Play o zwrotach i odnowieniach)"),
+            (s.email_backend == "smtp" and not (s.smtp_host and s.smtp_from), "BZ_SMTP_HOST i BZ_SMTP_FROM dla BZ_EMAIL_BACKEND=smtp"),
+        ) if bad]
+        if problems:
+            raise RuntimeError("Konfiguracja produkcyjna niekompletna: " + "; ".join(problems))
+    return s
+
+
 @lru_cache
 def get_settings() -> Settings:
-    s = Settings()
-    if s.is_prod:
-        assert s.jwt_secret != "dev-only-change-me-0123456789abcdef", "BZ_JWT_SECRET wymagany w produkcji"
-        assert not s.demo_enabled, "Konta demo wyłączone w produkcji"
-        assert s.purchases_backend != "sandbox", "Sandbox zakupów niedozwolony w produkcji"
-    return s
+    return validate(Settings())

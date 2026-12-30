@@ -1,3 +1,4 @@
+import hmac
 import secrets
 import uuid
 from datetime import date, timedelta
@@ -9,9 +10,11 @@ from sqlalchemy import select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from ..adapters.auth_providers import ProviderError, verify_apple, verify_google
+from ..adapters.email import EmailError, send_code
 from ..config import get_settings
 from ..db import get_db
 from ..deps import active_couple, current_user, err
+from ..flags import compute
 from ..models import EmailCode, RefreshToken, User
 from ..security import access_token, new_token, now, sha
 from ..serial import user_out
@@ -38,20 +41,45 @@ async def issue(db: AsyncSession, u: User, new_user: bool = False) -> Tokens:
     return Tokens(access=access_token(u.id), refresh=raw, user=user_out(u, me=True), new_user=new_user)
 
 
+CODE_TTL = timedelta(minutes=10)
+
+
 class EmailStart(BaseModel):
     email: EmailStr
+    locale: str = "pl"
+
+
+async def _recent_codes(db: AsyncSession, email: str) -> list[EmailCode]:
+    # created_at = expires_at - CODE_TTL; okno: ostatnia godzina
+    since = now() - timedelta(hours=1) + CODE_TTL
+    return list((await db.execute(select(EmailCode).where(EmailCode.email == email, EmailCode.expires_at > since))).scalars().all())
 
 
 @router.post("/email/start")
 async def email_start(b: EmailStart, db: AsyncSession = Depends(get_db)):
+    s = get_settings()
+    if not compute(s)["sign_in_email"]:
+        raise err(503, "feature_off")
+    email = b.email.lower()
+    if len(await _recent_codes(db, email)) >= s.email_codes_per_hour:
+        raise err(429, "too_many_codes")  # chroni przed zgadywaniem przez wiele kodów i przed spamem
     code = f"{secrets.randbelow(1_000_000):06d}"
-    db.add(EmailCode(email=b.email.lower(), code_hash=sha(code), expires_at=now() + timedelta(minutes=10)))
+    # nowy kod unieważnia poprzednie
+    await db.execute(update(EmailCode).where(EmailCode.email == email, EmailCode.used_at.is_(None)).values(used_at=now()))
+    db.add(EmailCode(email=email, code_hash=sha(code), expires_at=now() + CODE_TTL))
+    if s.email_backend == "smtp":
+        try:
+            await send_code(email, code, b.locale if b.locale in LOCALES else "en")
+        except EmailError as e:
+            await db.rollback()
+            raise err(502, "email_failed") from e
+        await db.commit()
+        return {"sent": True}
     await db.commit()
-    if not get_settings().is_prod:
-        dev_outbox[b.email.lower()] = code  # adapter dev: zamiast wysyłki e-mail
-        return {"sent": True, "dev_code": code}  # tylko poza produkcją, do testów lokalnych
-    # TODO(prod): wysyłka przez dostawcę e-mail (wymaga klucza)
-    return {"sent": True}
+    if s.is_prod:  # nieosiągalne przy poprawnej fladze — nigdy nie ujawniaj kodu w produkcji
+        raise err(503, "feature_off")
+    dev_outbox[email] = code  # adapter dev: zamiast wysyłki e-mail
+    return {"sent": True, "dev_code": code}  # tylko poza produkcją, do testów lokalnych
 
 
 class EmailVerify(BaseModel):
@@ -67,9 +95,9 @@ async def email_verify(b: EmailVerify, db: AsyncSession = Depends(get_db)):
                             .order_by(EmailCode.expires_at.desc()).limit(1))).scalar_one_or_none()
     if not row or row.expires_at < now():
         raise err(400, "code_expired")
-    if row.attempts >= 5:
+    if row.attempts >= 5 or sum(c.attempts for c in await _recent_codes(db, email)) >= get_settings().email_failed_per_hour:
         raise err(429, "too_many_attempts")
-    if row.code_hash != sha(b.code):
+    if not hmac.compare_digest(row.code_hash, sha(b.code)):
         row.attempts += 1
         await db.commit()
         raise err(400, "code_invalid")

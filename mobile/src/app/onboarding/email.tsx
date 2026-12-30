@@ -2,7 +2,7 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 
 import { type ApiError, post } from '@/api/client';
-import { t } from '@/i18n';
+import { lang, t } from '@/i18n';
 import { Btn, errText, Field } from '@/ui/kit';
 import { Shell } from '@/ui/Shell';
 
@@ -15,7 +15,7 @@ export default function Email() {
     setBusy(true);
     setErr(null);
     try {
-      const r = await post<{ sent: boolean; dev_code?: string }>('/auth/email/start', { email: email.trim() });
+      const r = await post<{ sent: boolean; dev_code?: string }>('/auth/email/start', { email: email.trim(), locale: lang() });
       router.push({ pathname: '/onboarding/code', params: { email: email.trim(), dev: r.dev_code ?? '' } });
     } catch (e) {
       setErr(e as ApiError);

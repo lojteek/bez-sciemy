@@ -1,5 +1,16 @@
 # PROGRESS — Bez Ściemy
 
+## Poprawki P0 z audytu (2026-12-30)
+
+Szczegóły i sposób sprawdzenia: `AUDYT_BEZ_SCIEMY.md` → „Status poprawek P0”.
+
+- **Limit rund (B-03/04/05):** runda rezerwowana atomowo przy otwarciu (`progress.take_round`), także dla prawdy/wyzwania, ruletki, pominięć i równoległych sesji.
+- **Konfiguracja (P-01/02/04):** domyślnie produkcja, walidacja przy starcie (`config.validate`), webhook sandboxa tylko w dev/test.
+- **Logowanie e-mail (B-01):** SMTP, limity kodów i prób, flaga `sign_in_email`, komunikaty błędów w 6 językach.
+- **Zakupy (B-02):** `BZ_PURCHASES_BACKEND=stores` — App Store (JWS + Server Notifications V2) i Google Play (Developer API + RTDN), klient `expo-iap` (`mobile/src/api/store.ts`). Konfiguracja: `docs/STORE.md`.
+- **Wyniki:** backend 92 testy ✅ (było 73), ruff ✅; mobile tsc ✅, lint ✅, testy 13/13 ✅, eksport web ✅; e2e web: zakup sandbox z potrójnym kliknięciem (1 uprawnienie), who/knowme/food we dwoje ✅.
+- **Nie sprawdzono:** prawdziwa wysyłka e-mail, prawdziwe zakupy w sklepach, build natywny z `expo-iap`, jakiekolwiek urządzenie fizyczne.
+
 ## Stan na 2026-12-30 (noc)
 
 **Backend:** 73 testy zielone (`cd backend && uv run pytest -q`), ruff czysto, migracje Alembic `55923420cb17` → `063383879b27` (sprawdzone up/down/up na czystej bazie).
@@ -23,14 +34,14 @@ Routery: auth, me, couple, games (30+ trybów), media, today, closeness, pet, wi
 
 ## Ryzyko terminu 14.02.2027
 
-Średnio-wysokie. Kod funkcji jest kompletny w trybie deweloperskim; pozostały: treść ponad próg 2000 (do 5000–10 000), prawdziwe zakupy (StoreKit/Play Billing + weryfikacja serwerowa — wymagają kluczy), build i testy iOS na Macu, testy na fizycznych urządzeniach, recenzja sklepów (wysyłka najpóźniej na początku lutego).
+Średnio-wysokie. Kod funkcji jest kompletny w trybie deweloperskim; pozostały: treść ponad próg 2000 (do 5000–10 000), prawdziwe zakupy (kod gotowy, wymaga produktów w sklepach, kont testowych i testu na urządzeniu), build i testy iOS na Macu, testy na fizycznych urządzeniach, recenzja sklepów (wysyłka najpóźniej na początku lutego).
 
 ## Blokady
 
 - Brak Dockera — `docker-compose.yml` nieuruchomiony; Postgres i Redis jako usługi systemowe.
 - Brak Xcode i urządzeń — iOS (aplikacja + widżety) niekompilowany; żadnych testów na fizycznym urządzeniu nie wykonano.
 - Pełny `assembleDebug` Androida: Maven Central zwracał 429 (limit); kompilacja Kotlin przeszła przez mirror.
-- Brak kluczy Apple/Google/App Store/Play/Expo push — działają adaptery deweloperskie (sandbox, log push, dev OTP).
+- Brak kluczy Apple/Google/Play/SMTP/Expo push i kont testowych sklepów — działają adaptery deweloperskie (sandbox, log push, dev OTP); kod produkcyjny sprawdzony tylko atrapami.
 
 ## Jak wznowić
 
@@ -46,5 +57,5 @@ cd content && python3 tools/build.py --check
 
 1. Na Macu z Xcode: `cd mobile && npx expo prebuild -p ios && xed ios` — kompilacja aplikacji i widżetów iOS, potem test na fizycznym iPhonie (zakładki, gra we dwoje, widżety, Love Touch).
 2. Na fizycznym Androidzie: `npx expo run:android` (pełny `assembleDebug`, gdy Maven Central przestanie zwracać 429).
-3. Po uzyskaniu kluczy: adapter `stores` (App Store Server API, Play Developer API), `react-native-iap` w `premium.tsx`, Expo push (`BZ_PUSH=expo`).
+3. Sklepy: utworzyć produkty `premium_month`, `premium_year` (jedna grupa subskrypcji), `premium_life` w App Store Connect i Play Console, ustawić URL powiadomień (`/premium/notifications/apple`, push Pub/Sub na `/premium/notifications/google`), konto usługi Play, `BZ_PURCHASES_BACKEND=stores`; przetestować kontem Sandbox Apple ID i licencjonowanym testerem Play na urządzeniu. Dostawca SMTP (`BZ_SMTP_*`). Expo push (`BZ_PUSH_BACKEND=expo`).
 4. Treść ponad próg: kolejne partie `add_batch.py --skip-existing` (najmniej nasycone: honest, whoright, loyalty, ranking, makeup, auction, twotruths, whatwould), po każdej `build.py --check` i commit.

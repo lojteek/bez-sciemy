@@ -283,8 +283,20 @@ def _deadline(s: GameSession, mode: Mode, sm: Mode) -> datetime:
     return utcnow() + timedelta(seconds=LIVE_ROUND_S)
 
 
+async def _take_round(db: AsyncSession, s: GameSession) -> bool:
+    """Limit darmowy liczy rundy w chwili OTWARCIA (karta widoczna = runda zużyta) — także pominięte,
+    przeterminowane i rundy trybów turowych. Premium nie zużywa licznika."""
+    from ..premium import couple_premium
+    from ..progress import take_round
+
+    return await couple_premium(db, s.couple_id) or await take_round(db, s.couple_id)
+
+
 async def _start(db: AsyncSession, s: GameSession) -> None:
     s.status = "active"
+    if not await _take_round(db, s):
+        await _finish(db, s, limit=True)  # np. kilka sesji równolegle: pierwsza runda też podlega limitowi
+        return
     r = await _round(db, s, 0)
     await _open_round(db, s, r)
 
@@ -384,10 +396,9 @@ async def _reveal(db: AsyncSession, s: GameSession, r: GameRound, members: list[
     r.revealed_at = utcnow()
     await _event(db, s, "revealed", {"idx": r.idx, "status": r.status})
     if r.status == "revealed":
-        from ..progress import award, count_round
+        from ..progress import award
 
         await award(db, s.couple_id, "round", str(r.id), 5)
-        await count_round(db, s.couple_id)
 
 
 async def skip(db: AsyncSession, s: GameSession, uid: uuid.UUID, members: list[uuid.UUID], idx: int) -> None:
@@ -402,7 +413,7 @@ async def skip(db: AsyncSession, s: GameSession, uid: uuid.UUID, members: list[u
     await _flush_emits(s)
 
 
-async def next_round(db: AsyncSession, s: GameSession, idx: int, premium: bool) -> None:
+async def next_round(db: AsyncSession, s: GameSession, idx: int) -> None:
     """Przejście dalej. idx = numer rundy, z której przechodzimy (idempotentnie: podwójne kliknięcie nic nie psuje)."""
     if s.status == "finished" and idx == s.current:
         return  # druga osoba kliknęła „dalej” na ostatniej rundzie równocześnie — sesja już zakończona
@@ -413,11 +424,9 @@ async def next_round(db: AsyncSession, s: GameSession, idx: int, premium: bool) 
     r = await _round(db, s)
     if r.status == "answering":
         raise GameError("round_open")
-    from ..progress import rounds_left
-
     if s.current + 1 >= s.length:
         await _finish(db, s)
-    elif not premium and await rounds_left(db, s.couple_id) <= 0:
+    elif not await _take_round(db, s):
         await _finish(db, s, limit=True)  # nigdy w trakcie rundy — dopiero między rundami
     else:
         s.current += 1
@@ -547,6 +556,10 @@ async def action(db: AsyncSession, s: GameSession, uid: uuid.UUID, members: list
             r.public = pub
             r.status, r.result, r.revealed_at = ("revealed" if act == "done" else "skipped"), {"done": act == "done", "skipped": act == "skip"}, utcnow()
             await _event(db, s, "revealed", {"idx": r.idx, "status": r.status})
+            if act == "done":
+                from ..progress import award
+
+                await award(db, s.couple_id, "round", str(r.id), 5)
         else:
             raise GameError("action_invalid", 400)
     elif mode.id == "roulette":
@@ -558,6 +571,10 @@ async def action(db: AsyncSession, s: GameSession, uid: uuid.UUID, members: list
             pub["state"] = act
             r.public = pub
             await _event(db, s, "revealed", {"idx": r.idx, "status": r.status})
+            if act == "done":
+                from ..progress import award
+
+                await award(db, s.couple_id, "round", str(r.id), 5)
         else:
             raise GameError("action_invalid", 400)
     elif mode.id == "auction":

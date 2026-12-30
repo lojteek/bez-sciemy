@@ -104,8 +104,14 @@ async def _get(db: AsyncSession, couple_id: uuid.UUID, key: str) -> int:
     return v or 0
 
 
-async def count_round(db: AsyncSession, couple_id: uuid.UUID) -> None:
-    await _bump(db, couple_id, f"rounds:{await _couple_day(db, couple_id)}")
+async def take_round(db: AsyncSession, couple_id: uuid.UUID) -> bool:
+    """Atomowo rezerwuje jedną darmową rundę (upsert blokuje wiersz licznika do commitu).
+    False = limit wyczerpany; licznik zostaje bez zmian."""
+    key = f"rounds:{await _couple_day(db, couple_id)}"
+    if await _bump(db, couple_id, key) > FREE_ROUNDS_PER_DAY:
+        await _bump(db, couple_id, key, -1)
+        return False
+    return True
 
 
 async def rounds_left(db: AsyncSession, couple_id: uuid.UUID) -> int:

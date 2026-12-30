@@ -59,7 +59,14 @@ export default function Auth() {
           ) : null}
           {apple ? <Btn label={t('ob.auth.apple')} icon="lock" busy={busy === 'apple'} onPress={signApple} /> : null}
           {flags.sign_in_google ? <Btn label={t('ob.auth.google')} kind="outline" busy={busy === 'google'} onPress={() => router.push('/onboarding/google')} /> : null}
-          <Btn label={t('ob.auth.email')} kind={apple ? 'outline' : 'ink'} icon="mail" onPress={() => router.push('/onboarding/email')} testID="auth-email" />
+          {flags.sign_in_email ? (
+            <Btn label={t('ob.auth.email')} kind={apple ? 'outline' : 'ink'} icon="mail" onPress={() => router.push('/onboarding/email')} testID="auth-email" />
+          ) : null}
+          {!apple && !flags.sign_in_google && !flags.sign_in_email && flags.loaded ? (
+            <Txt color={C.muted} center testID="auth-none">
+              {t('ob.auth.none')}
+            </Txt>
+          ) : null}
         </>
       }
     >

@@ -22,7 +22,7 @@ Identyfikatory są nowe i nie mają związku z innymi aplikacjami. Nie współdz
 | `premium_month` | subskrypcja automatycznie odnawiana, 1 miesiąc | 19,99 zł |
 | `premium_year` | subskrypcja automatycznie odnawiana, 1 rok | 89,99 zł |
 | `premium_life` | zakup jednorazowy (non-consumable) | 179,99 zł |
-| `cosmetic:<id>` | zakup jednorazowy kosmetyku (np. `cosmetic:wall_stars`) | wg sklepu |
+| `cosmetic_<id>` | zakup jednorazowy kosmetyku (np. `cosmetic_wall_stars`; w bazie `cosmetic:wall_stars`) | wg sklepu |
 
 Cenę w aplikacji zawsze pokazujemy ze sklepu (StoreKit / Play Billing), a nie z tej tabeli.
 App Store Connect: obie subskrypcje w jednej grupie, żeby zmiana planu działała jako upgrade/downgrade.
@@ -33,20 +33,41 @@ Paragon przypisany do jednej osoby nie zadziała na innym koncie (`409 receipt_o
 
 ## Weryfikacja zakupów po stronie serwera
 
-Stan obecny: działa adapter `sandbox` (paragony `sandbox:<produkt>:<tx>[:expired]`), z testami zakupu, anulowania,
-zwrotu, wygaśnięcia, przywrócenia i rozłączenia (`backend/tests/test_premium.py`). Adapter `stores` zwraca
-`503 store_not_configured`, dopóki nie zostanie dopisany i nie dostanie kluczy:
+Uprawnienie przyznaje wyłącznie serwer. Adapter wybiera `BZ_PURCHASES_BACKEND`:
 
-1. **App Store Server API**: klucz In-App Purchase (`.p8`), Key ID, Issuer ID (`BZ_APPSTORE_ISSUER_ID`).
-   Weryfikacja `signedTransactionInfo` (JWS z łańcuchem certyfikatów Apple) i App Store Server Notifications V2
-   na `POST /premium/webhook` (zdarzenia: DID_RENEW, DID_CHANGE_RENEWAL_STATUS, REFUND, EXPIRED, REVOKE).
-2. **Google Play Developer API**: konto usługi z uprawnieniem do finansów (`BZ_PLAY_SERVICE_ACCOUNT_JSON`),
-   `purchases.subscriptionsv2.get` i `purchases.products.get`, Real-time Developer Notifications (Pub/Sub) przekazywane na webhook.
-3. W aplikacji: zamienić paragon sandbox w `mobile/src/app/premium.tsx` na StoreKit 2 / Play Billing
-   (np. `react-native-iap`) i ustawić `extra.purchases = "store"` w `app.json`, żeby ukryć oznaczenie sandbox.
+- `sandbox` — tylko dev/test (paragony `sandbox:<produkt>:<tx>[:expired]`); w produkcji serwer nie wystartuje z tym ustawieniem.
+- `stores` — produkcja (`backend/app/adapters/purchases.py`, `appstore.py`, `play.py`).
 
-Testy w sandboxach sklepów: konto testowe App Store (Sandbox Apple ID) i licencjonowani testerzy w Play Console.
-Bez nich nie da się potwierdzić zakupów na urządzeniu.
+**iOS (StoreKit 2).** Aplikacja (`mobile/src/api/store.ts`, expo-iap) wysyła `Purchase.purchaseToken`, czyli podpisany JWS
+transakcji. Serwer sprawdza łańcuch `x5c`: liść → pośredni → zaszyty **Apple Root CA - G3**
+(`backend/app/adapters/certs/AppleRootCA-G3.cer`, SHA-256 `63:34:3A:BF:…:3E:91:79`, sprawdzany przy wczytaniu),
+ważność certyfikatów, znaczniki OID Apple (`1.2.840.113635.100.6.11.1` i `…6.2.1`) i podpis ES256, potem `bundleId`
+(`BZ_APPSTORE_BUNDLE_ID`), środowisko (`BZ_APPSTORE_ENVIRONMENTS`, domyślnie `Production,Sandbox` — recenzja Apple i
+TestFlight kupują w Sandbox) oraz `appAccountToken` = id konta, które kupiło. Nie jest potrzebny klucz `.p8`.
+Powiadomienia: **App Store Server Notifications V2** → `POST /premium/notifications/apple` (URL w App Store Connect,
+produkcja i sandbox). Stan liczony z podpisanej transakcji i informacji o odnowieniu: `revocationDate` → zwrot,
+`autoRenewStatus=0` → anulowane do końca okresu, `expiresDate` (z okresem łaski) → wygaśnięcie.
+
+**Android (Play Billing).** Aplikacja wysyła `purchaseToken` i `product_id`, a przy zakupie przekazuje
+`obfuscatedAccountId` = id konta. Serwer pyta Google Play Developer API (`purchases.subscriptionsv2.get`,
+`purchases.products.get`) kontem usługi (`BZ_PLAY_SERVICE_ACCOUNT_JSON`: treść JSON lub ścieżka; w Play Console
+uprawnienia „Wyświetlanie danych finansowych” i „Zarządzanie zamówieniami”), potwierdza zakup (`:acknowledge`, inaczej
+Google zwraca pieniądze po 3 dniach), obsługuje zmianę planu (`linkedPurchaseToken`) i płatności oczekujące (odrzucone do czasu
+zapłaty). Powiadomienia: **Real-time Developer Notifications** → temat Pub/Sub → subskrypcja **push** na
+`POST /premium/notifications/google` z uwierzytelnianiem OIDC; serwer sprawdza podpis Google, `aud`
+(`BZ_PLAY_PUBSUB_AUDIENCE`) i konto usługi (`BZ_PLAY_PUBSUB_EMAIL`). Treść powiadomienia to tylko sygnał — stan zawsze
+pobieramy z API.
+
+Przywracanie: `getAvailablePurchases()` w aplikacji → `POST /premium/restore` (do 50 zakupów, każdy weryfikowany osobno).
+Transakcję kończymy (`finishTransaction`) dopiero po odpowiedzi serwera, więc zakup przerwany zamknięciem aplikacji lub brakiem
+internetu sklep dostarczy ponownie przy następnym starcie (nasłuch startuje po zalogowaniu w `_layout.tsx`).
+`POST /premium/webhook` (symulacja zdarzeń) działa tylko z adapterem sandbox poza produkcją.
+
+Testy: `backend/tests/test_stores.py` — lokalnie wygenerowany łańcuch z tymi samymi rozszerzeniami co Apple (root podmieniony
+w teście; z prawdziwym rootem ten łańcuch jest odrzucany), podrobione i zmienione JWS, atrapa HTTP Google Play (konto usługi,
+potwierdzanie, oczekujące płatności, zmiana planu, zwrot), token OIDC Pub/Sub.
+**Nie sprawdzono z prawdziwym sklepem** — wymaga kont testowych (Sandbox Apple ID, licencjonowani testerzy Play), produktów
+utworzonych w App Store Connect / Play Console i buildu natywnego na urządzeniu.
 
 ## Push
 

@@ -72,7 +72,7 @@ cd mobile && npx expo run:android
 ## Konta demo
 
 Dane demo są oddzielone od produkcji: konta mają `is_demo=true`, adresy w domenie `.invalid`, a `BZ_ENV=prod`
-wyłącza demo i sandbox zakupów. Logowanie demo (Wojtek i Ola to sparowana para, Tester jest sam):
+wyłącza demo i sandbox zakupów (bez `BZ_ENV` serwer działa jako produkcja i nie wystartuje z sekretami deweloperskimi). Logowanie demo (Wojtek i Ola to sparowana para, Tester jest sam):
 
 ```bash
 curl -s -X POST localhost:8000/auth/demo -H 'content-type: application/json' -d '{"who":"wojtek"}'
@@ -86,10 +86,10 @@ Bez kluczy wszystko działa na lokalnych adapterach. Nic nie jest wysyłane na z
 
 | Usługa | Bez klucza (dev) | Z kluczem (produkcja) |
 |---|---|---|
-| Logowanie e-mail | kod OTP w odpowiedzi API (`dev_code`) | dostawca e-mail (do podpięcia) |
+| Logowanie e-mail | kod OTP w odpowiedzi API (`dev_code`) | SMTP (`BZ_EMAIL_BACKEND=smtp`, `BZ_SMTP_*`); bez niego przycisk e-mail jest ukryty |
 | Apple / Google | token `dev:<sub>:<email>` | `BZ_APPLE_CLIENT_ID`, `BZ_GOOGLE_CLIENT_IDS` |
 | Push | log bez treści (`BZ_PUSH_BACKEND=log`) | Expo Push (`BZ_PUSH_BACKEND=expo`), APNs/FCM w EAS |
-| Zakupy | paragony `sandbox:<produkt>:<tx>[:expired]` | App Store Server API / Play Developer API (`docs/STORE.md`) |
+| Zakupy | paragony `sandbox:<produkt>:<tx>[:expired]` | `BZ_PURCHASES_BACKEND=stores`: JWS StoreKit 2 + Google Play Developer API, powiadomienia sklepów (`docs/STORE.md`) |
 | Pliki | lokalny katalog i podpisane URL-e HMAC | prywatny bucket S3 (`BZ_STORAGE_BACKEND=s3`) |
 
 ## Testy
