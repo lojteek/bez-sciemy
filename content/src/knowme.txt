@@ -302,3 +302,179 @@ de: Am wichtigsten in einer Beziehung… :: Vertrauen / Lachen / Nähe / Gemeins
 es: Lo más importante en una relación… :: Confianza / Risas / Cercanía / Metas comunes
 pt: O mais importante numa relação… :: Confiança / Riso / Proximidade / Objetivos comuns
 fr: Le plus important dans un couple… :: La confiance / Le rire / La proximité / Des objectifs communs
+
+@knowme-0039 daily 1
+pl: Mój idealny dzień wolny zaczyna się od… :: Kawy / Treningu / Długiego snu / Śniadania na mieście
+en: My ideal day off starts with… :: Coffee / A workout / A long lie-in / Breakfast out
+de: Mein idealer freier Tag beginnt mit… :: Kaffee / Training / Ausschlafen / Frühstück auswärts
+es: Mi día libre ideal empieza con… :: Café / Entreno / Dormir mucho / Desayuno fuera
+pt: O meu dia livre ideal começa com… :: Café / Treino / Dormir muito / Pequeno-almoço fora
+fr: Mon jour de repos idéal commence par… :: Un café / Du sport / Une grasse mat' / Un petit-déj dehors
+
+@knowme-0040 daily 1
+pl: Najbardziej irytuje mnie w domu… :: Bałagan / Hałas / Pusta lodówka / Zimno
+en: What annoys me most at home… :: Mess / Noise / An empty fridge / Cold
+de: Am meisten nervt mich zu Hause… :: Unordnung / Lärm / Leerer Kühlschrank / Kälte
+es: Lo que más me molesta en casa… :: Desorden / Ruido / Nevera vacía / Frío
+pt: O que mais me irrita em casa… :: Desarrumação / Barulho / Frigorífico vazio / Frio
+fr: Ce qui m'agace le plus à la maison… :: Le désordre / Le bruit / Un frigo vide / Le froid
+
+@knowme-0041 daily 1
+pl: W kinie biorę… :: Popcorn słony / Popcorn słodki / Nachosy / Nic
+en: At the cinema I get… :: Salted popcorn / Sweet popcorn / Nachos / Nothing
+de: Im Kino nehme ich… :: Salziges Popcorn / Süßes Popcorn / Nachos / Nichts
+es: En el cine pido… :: Palomitas saladas / Palomitas dulces / Nachos / Nada
+pt: No cinema peço… :: Pipocas salgadas / Pipocas doces / Nachos / Nada
+fr: Au cinéma je prends… :: Pop-corn salé / Pop-corn sucré / Nachos / Rien
+
+@knowme-0042 daily 1
+pl: Mój sposób na nudę to… :: Telefon / Sprzątanie / Wyjście z domu / Gotowanie
+en: My cure for boredom is… :: My phone / Tidying / Going out / Cooking
+de: Mein Mittel gegen Langeweile ist… :: Handy / Aufräumen / Rausgehen / Kochen
+es: Mi remedio contra el aburrimiento es… :: El móvil / Ordenar / Salir / Cocinar
+pt: O meu remédio para o tédio é… :: O telemóvel / Arrumar / Sair / Cozinhar
+fr: Mon remède contre l'ennui, c'est… :: Le téléphone / Ranger / Sortir / Cuisiner
+
+@knowme-0043 daily 1
+pl: Moja ulubiona kuchnia świata to… :: Włoska / Japońska / Meksykańska / Indyjska / Polska
+en: My favourite world cuisine is… :: Italian / Japanese / Mexican / Indian / Polish
+de: Meine liebste Küche der Welt ist… :: Italienisch / Japanisch / Mexikanisch / Indisch / Polnisch
+es: Mi cocina favorita del mundo es… :: Italiana / Japonesa / Mexicana / India / Polaca
+pt: A minha cozinha preferida do mundo é… :: Italiana / Japonesa / Mexicana / Indiana / Polaca
+fr: Ma cuisine du monde préférée, c'est… :: Italienne / Japonaise / Mexicaine / Indienne / Polonaise
+
+@knowme-0044 daily 1
+pl: W weekend najchętniej… :: Wyjechać / Spotkać ludzi / Zostać w domu / Nadrobić sprawy
+en: At the weekend I'd most like to… :: Go away / See people / Stay home / Catch up on things
+de: Am Wochenende am liebsten… :: Wegfahren / Leute treffen / Zu Hause bleiben / Dinge erledigen
+es: El finde prefiero… :: Salir de viaje / Ver gente / Quedarme en casa / Ponerme al día
+pt: Ao fim de semana prefiro… :: Viajar / Ver pessoas / Ficar em casa / Pôr coisas em dia
+fr: Le week-end, je préfère… :: Partir / Voir du monde / Rester à la maison / Rattraper des trucs
+
+@knowme-0045 daily 1
+pl: Najlepiej pracuje mi się… :: Rano / Po południu / Wieczorem / W nocy
+en: I work best… :: In the morning / In the afternoon / In the evening / At night
+de: Am besten arbeite ich… :: Morgens / Nachmittags / Abends / Nachts
+es: Trabajo mejor… :: Por la mañana / Por la tarde / Al anochecer / De madrugada
+pt: Trabalho melhor… :: De manhã / À tarde / Ao fim do dia / De madrugada
+fr: Je travaille le mieux… :: Le matin / L'après-midi / Le soir / La nuit
+
+@knowme-0046 daily 1
+pl: Mój ulubiony środek transportu… :: Rower / Pociąg / Samochód / Pieszo
+en: My favourite way to travel… :: Bike / Train / Car / On foot
+de: Mein liebstes Verkehrsmittel… :: Fahrrad / Zug / Auto / Zu Fuß
+es: Mi transporte favorito… :: Bici / Tren / Coche / A pie
+pt: O meu meio de transporte preferido… :: Bicicleta / Comboio / Carro / A pé
+fr: Mon moyen de transport préféré… :: Vélo / Train / Voiture / À pied
+
+@knowme-0047 humor 1
+pl: Moja rola w apokalipsie zombie… :: Strategia / Kuchnia / Pierwsza ofiara / Przywództwo
+en: In a zombie apocalypse my role is… :: The strategist / The cook / The first to go / The group leader
+de: In einer Zombie-Apokalypse bin ich… :: Die Strategie / Die Küche / Das erste Opfer / Die Leitung
+es: En un apocalipsis zombi mi papel es… :: La estrategia / La cocina / La primera víctima / El liderazgo
+pt: Num apocalipse zombie o meu papel é… :: A estratégia / A cozinha / A primeira vítima / A liderança
+fr: Dans une apocalypse zombie, mon rôle, c'est… :: La stratégie / La cuisine / La première victime / Le leadership
+
+@knowme-0048 humor 1
+pl: Moja przekąskowa wersja to… :: Chipsy / Czekolada / Orzechy / Owoc
+en: If I were a snack, I'd be… :: Crisps / Chocolate / Nuts / Fruit
+de: Wenn ich ein Snack wäre, dann… :: Chips / Schokolade / Nüsse / Obst
+es: Si fuera un picoteo, sería… :: Patatas fritas / Chocolate / Frutos secos / Fruta
+pt: Se fosse um petisco, seria… :: Batatas fritas / Chocolate / Frutos secos / Fruta
+fr: Si j'étais un en-cas, je serais… :: Des chips / Du chocolat / Des noix / Un fruit
+
+@knowme-0049 humor 1
+pl: Mój talent na teleturniej to… :: Ciekawostki / Szybkość / Blef / Szczęście
+en: My game-show talent is… :: Trivia / Speed / Bluffing / Luck
+de: Mein Quizshow-Talent ist… :: Wissen / Tempo / Bluffen / Glück
+es: Mi talento para concursos es… :: Cultura general / Rapidez / Farol / Suerte
+pt: O meu talento para concursos é… :: Cultura geral / Rapidez / Bluff / Sorte
+fr: Mon talent pour un jeu télé, c'est… :: Culture générale / Rapidité / Bluff / Chance
+
+@knowme-0050 humor 1
+pl: Moja piosenka na karaoke to… :: Ballada / Hit z lat 80. / Rap / Disco
+en: My karaoke song is… :: A ballad / An 80s hit / Rap / Disco
+de: Mein Karaoke-Song ist… :: Eine Ballade / Ein 80er-Hit / Rap / Disco
+es: Mi canción de karaoke es… :: Una balada / Un éxito de los 80 / Rap / Disco
+pt: A minha música de karaoke é… :: Uma balada / Um êxito dos anos 80 / Rap / Disco
+fr: Ma chanson de karaoké, c'est… :: Une ballade / Un tube des années 80 / Du rap / Du disco
+
+@knowme-0051 intimacy 2
+pl: Najbardziej lubię, gdy okazujesz mi czułość przez… :: Słowa / Dotyk / Gesty / Czas
+en: I love it most when you show affection through… :: Words / Touch / Gestures / Time
+de: Am liebsten zeigst du mir Zärtlichkeit durch… :: Worte / Berührung / Gesten / Zeit
+es: Lo que más me gusta es que me muestres cariño con… :: Palabras / Contacto / Gestos / Tiempo
+pt: Gosto mais quando mostras carinho com… :: Palavras / Toque / Gestos / Tempo
+fr: J'aime surtout quand tu me montres ta tendresse par… :: Les mots / Le toucher / Les gestes / Le temps
+
+@knowme-0052 intimacy 2
+pl: Najlepszy moment na przytulenie to… :: Po pracy / Rano w kuchni / Przed snem / Bez okazji
+en: The best moment for a hug is… :: After work / Morning in the kitchen / Before sleep / For no reason
+de: Der beste Moment für eine Umarmung ist… :: Nach der Arbeit / Morgens in der Küche / Vor dem Schlafen / Einfach so
+es: El mejor momento para un abrazo es… :: Al volver del trabajo / Por la mañana en la cocina / Antes de dormir / Sin motivo
+pt: O melhor momento para um abraço é… :: Depois do trabalho / De manhã na cozinha / Antes de dormir / Sem motivo
+fr: Le meilleur moment pour un câlin, c'est… :: Après le travail / Le matin dans la cuisine / Avant de dormir / Sans raison
+
+@knowme-0053 future 1
+pl: Za dziesięć lat chcę mieszkać… :: Tu, gdzie teraz / W większym mieście / Na wsi / Za granicą
+en: In ten years I want to live… :: Where I am now / In a bigger city / In the countryside / Abroad
+de: In zehn Jahren will ich wohnen… :: Wo ich jetzt bin / In einer größeren Stadt / Auf dem Land / Im Ausland
+es: Dentro de diez años quiero vivir… :: Donde estoy ahora / En una ciudad más grande / En el campo / En el extranjero
+pt: Daqui a dez anos quero viver… :: Onde estou agora / Numa cidade maior / No campo / No estrangeiro
+fr: Dans dix ans, je veux vivre… :: Là où je suis / Dans une plus grande ville / À la campagne / À l'étranger
+
+@knowme-0054 future 1
+pl: Moje następne wielkie marzenie to… :: Podróż / Dom / Nowa praca / Nowa pasja
+en: My next big dream is… :: A trip / A home / A new job / A new passion
+de: Mein nächster großer Traum ist… :: Eine Reise / Ein Zuhause / Ein neuer Job / Eine neue Leidenschaft
+es: Mi próximo gran sueño es… :: Un viaje / Una casa / Un trabajo nuevo / Una nueva pasión
+pt: O meu próximo grande sonho é… :: Uma viagem / Uma casa / Um novo emprego / Uma nova paixão
+fr: Mon prochain grand rêve, c'est… :: Un voyage / Un logement / Un nouveau job / Une nouvelle passion
+
+@knowme-0055 money 1
+pl: Gdy mam gorszy dzień, kupuję sobie… :: Coś słodkiego / Ubranie / Książkę albo grę / Nic
+en: On a bad day I treat myself to… :: Something sweet / Clothes / A book or game / Nothing
+de: An schlechten Tagen gönne ich mir… :: Etwas Süßes / Kleidung / Ein Buch oder Spiel / Nichts
+es: En un mal día me regalo… :: Algo dulce / Ropa / Un libro o juego / Nada
+pt: Num dia mau ofereço-me… :: Algo doce / Roupa / Um livro ou jogo / Nada
+fr: Un mauvais jour, je m'offre… :: Un truc sucré / Des vêtements / Un livre ou un jeu / Rien
+
+@knowme-0056 memories 1
+pl: Najlepsze wakacje w dzieciństwie to były… :: Nad morzem / W górach / U rodziny / Na obozie
+en: My best childhood holidays were… :: By the sea / In the mountains / With family / At camp
+de: Meine schönsten Kindheitsferien waren… :: Am Meer / In den Bergen / Bei Verwandten / Im Ferienlager
+es: Mis mejores vacaciones de infancia fueron… :: En la playa / En la montaña / Con la familia / De campamento
+pt: As minhas melhores férias de infância foram… :: Na praia / Na montanha / Com a família / Num campo de férias
+fr: Mes meilleures vacances d'enfance, c'était… :: À la mer / À la montagne / En famille / En colonie
+
+@knowme-0057 memories 1
+pl: Mój ulubiony przedmiot w szkole to… :: Matematykę / Język / Wf / Plastykę / Przerwy
+en: At school my favourite subject was… :: Maths / Languages / PE / Art / Breaks
+de: In der Schule mochte ich am liebsten… :: Mathe / Sprachen / Sport / Kunst / Pausen
+es: En el colegio mi asignatura favorita era… :: Mates / Lengua / Educación física / Plástica / El recreo
+pt: Na escola a minha disciplina preferida era… :: Matemática / Línguas / Educação física / Artes / O intervalo
+fr: À l'école, ma matière préférée était… :: Les maths / Les langues / Le sport / Les arts plastiques / La récré
+
+@knowme-0058 deep 2
+pl: Najbardziej motywuje mnie… :: Uznanie / Pieniądze / Ciekawość / Ludzie
+en: What motivates me most… :: Recognition / Money / Curiosity / People
+de: Am meisten motiviert mich… :: Anerkennung / Geld / Neugier / Menschen
+es: Lo que más me motiva… :: El reconocimiento / El dinero / La curiosidad / La gente
+pt: O que mais me motiva… :: Reconhecimento / Dinheiro / Curiosidade / Pessoas
+fr: Ce qui me motive le plus… :: La reconnaissance / L'argent / La curiosité / Les gens
+
+@knowme-0059 deep 2
+pl: Gdy muszę podjąć trudną decyzję… :: Robię listę za i przeciw / Słucham intuicji / Pytam bliskich / Odkładam ją
+en: When I face a hard decision… :: I list pros and cons / I trust my gut / I ask people close to me / I put it off
+de: Wenn ich schwer entscheiden muss… :: Pro und Contra / Bauchgefühl / Nahestehende fragen / Aufschieben
+es: Ante una decisión difícil… :: Lista de pros y contras / Intuición / Pregunto a gente cercana / Lo aplazo
+pt: Perante uma decisão difícil… :: Lista de prós e contras / Intuição / Pergunto a pessoas próximas / Adio
+fr: Face à une décision difficile… :: Je fais une liste pour/contre / J'écoute mon instinct / Je demande à mes proches / Je repousse
+
+@knowme-0060 trust 1
+pl: Sekret zdradzam najszybciej… :: Tobie / Przyjaciołom / Rodzinie / Nikomu
+en: I'd share a secret first with… :: You / Friends / Family / No one
+de: Ein Geheimnis erzähle ich zuerst… :: Dir / Freunden / Familie / Niemandem
+es: Un secreto se lo cuento antes a… :: Ti / Mis amistades / Mi familia / Nadie
+pt: Um segredo conto primeiro a… :: Ti / Amigos / Família / Ninguém
+fr: Un secret, je le confie d'abord à… :: Toi / Mes amis / Ma famille / Personne

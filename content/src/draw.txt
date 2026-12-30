@@ -534,3 +534,403 @@ de: Ein Paar auf einem Tandem
 es: Una pareja en tándem
 pt: Um casal num tandem
 fr: Un couple en tandem
+
+@draw-0069 humor 1
+pl: Krowa na księżycu
+en: A cow on the moon
+de: Eine Kuh auf dem Mond
+es: Una vaca en la luna
+pt: Uma vaca na lua
+fr: Une vache sur la lune
+
+@draw-0070 humor 1
+pl: Pies w kaloszach
+en: A dog in wellies
+de: Ein Hund in Gummistiefeln
+es: Un perro con botas de agua
+pt: Um cão de galochas
+fr: Un chien en bottes de pluie
+
+@draw-0071 humor 1
+pl: Dinozaur na rowerze
+en: A dinosaur on a bike
+de: Ein Dinosaurier auf dem Fahrrad
+es: Un dinosaurio en bici
+pt: Um dinossauro de bicicleta
+fr: Un dinosaure à vélo
+
+@draw-0072 humor 1
+pl: Kot w koronie
+en: A cat wearing a crown
+de: Eine Katze mit Krone
+es: Un gato con corona
+pt: Um gato de coroa
+fr: Un chat couronné
+
+@draw-0073 humor 1
+pl: Żyrafa w szaliku
+en: A giraffe in a scarf
+de: Eine Giraffe mit Schal
+es: Una jirafa con bufanda
+pt: Uma girafa de cachecol
+fr: Une girafe avec une écharpe
+
+@draw-0074 humor 1
+pl: Pingwin na plaży
+en: A penguin on a beach
+de: Ein Pinguin am Strand
+es: Un pingüino en la playa
+pt: Um pinguim na praia
+fr: Un manchot à la plage
+
+@draw-0075 humor 1
+pl: Rakieta z kwiatów
+en: A rocket made of flowers
+de: Eine Rakete aus Blumen
+es: Un cohete de flores
+pt: Um foguetão de flores
+fr: Une fusée en fleurs
+
+@draw-0076 humor 1
+pl: Robot pijący kawę
+en: A robot drinking coffee
+de: Ein Roboter, der Kaffee trinkt
+es: Un robot tomando café
+pt: Um robô a beber café
+fr: Un robot qui boit un café
+
+@draw-0077 humor 1
+pl: Ślimak-wyścigowiec
+en: A racing snail
+de: Eine Rennschnecke
+es: Un caracol de carreras
+pt: Um caracol de corrida
+fr: Un escargot de course
+
+@draw-0078 humor 1
+pl: Smok piekący ciasto
+en: A dragon baking a cake
+de: Ein Drache, der Kuchen backt
+es: Un dragón horneando una tarta
+pt: Um dragão a fazer um bolo
+fr: Un dragon qui fait un gâteau
+
+@draw-0079 humor 1
+pl: Ryba w okularach
+en: A fish in glasses
+de: Ein Fisch mit Brille
+es: Un pez con gafas
+pt: Um peixe de óculos
+fr: Un poisson à lunettes
+
+@draw-0080 humor 1
+pl: Chmura z parasolem
+en: A cloud with an umbrella
+de: Eine Wolke mit Regenschirm
+es: Una nube con paraguas
+pt: Uma nuvem de guarda-chuva
+fr: Un nuage avec un parapluie
+
+@draw-0081 humor 1
+pl: Wielbłąd na nartach
+en: A camel on skis
+de: Ein Kamel auf Skiern
+es: Un camello esquiando
+pt: Um camelo de esquis
+fr: Un chameau à skis
+
+@draw-0082 humor 1
+pl: Miś na hulajnodze
+en: A teddy on a scooter
+de: Ein Teddy auf dem Roller
+es: Un osito en patinete
+pt: Um ursinho de trotinete
+fr: Un nounours en trottinette
+
+@draw-0083 humor 1
+pl: Banan-superbohater
+en: A superhero banana
+de: Eine Superhelden-Banane
+es: Un plátano superhéroe
+pt: Uma banana super-herói
+fr: Une banane super-héros
+
+@draw-0084 humor 1
+pl: Ośmiornica grająca na perkusji
+en: An octopus playing drums
+de: Ein Krake am Schlagzeug
+es: Un pulpo tocando la batería
+pt: Um polvo a tocar bateria
+fr: Une pieuvre à la batterie
+
+@draw-0085 humor 1
+pl: Sowa czytająca książkę
+en: An owl reading a book
+de: Eine Eule, die ein Buch liest
+es: Un búho leyendo
+pt: Uma coruja a ler
+fr: Un hibou qui lit
+
+@draw-0086 humor 1
+pl: Jeż z balonem
+en: A hedgehog with a balloon
+de: Ein Igel mit Ballon
+es: Un erizo con globo
+pt: Um ouriço com balão
+fr: Un hérisson avec un ballon
+
+@draw-0087 humor 1
+pl: Lody na kaloryferze
+en: Ice cream on a radiator
+de: Eis auf der Heizung
+es: Helado en el radiador
+pt: Gelado no aquecedor
+fr: Une glace sur un radiateur
+
+@draw-0088 humor 1
+pl: Krokodyl u dentysty
+en: A crocodile at the dentist
+de: Ein Krokodil beim Zahnarzt
+es: Un cocodrilo en el dentista
+pt: Um crocodilo no dentista
+fr: Un crocodile chez le dentiste
+
+@draw-0089 daily 1
+pl: Czajnik
+en: Kettle
+de: Wasserkocher
+es: Hervidor
+pt: Chaleira
+fr: Bouilloire
+
+@draw-0090 daily 1
+pl: Plecak
+en: Backpack
+de: Rucksack
+es: Mochila
+pt: Mochila
+fr: Sac à dos
+
+@draw-0091 daily 1
+pl: Kanapa z kotem
+en: A sofa with a cat
+de: Ein Sofa mit Katze
+es: Un sofá con gato
+pt: Um sofá com gato
+fr: Un canapé avec un chat
+
+@draw-0092 daily 1
+pl: Taksówka
+en: Taxi
+de: Taxi
+es: Taxi
+pt: Táxi
+fr: Taxi
+
+@draw-0093 daily 1
+pl: Muszla
+en: Shell
+de: Muschel
+es: Concha
+pt: Concha
+fr: Coquillage
+
+@draw-0094 daily 1
+pl: Świeca
+en: Candle
+de: Kerze
+es: Vela
+pt: Vela
+fr: Bougie
+
+@draw-0095 daily 1
+pl: Budzik
+en: Alarm clock
+de: Wecker
+es: Despertador
+pt: Despertador
+fr: Réveil
+
+@draw-0096 daily 1
+pl: Hulajnoga
+en: Scooter
+de: Roller
+es: Patinete
+pt: Trotinete
+fr: Trottinette
+
+@draw-0097 daily 1
+pl: Toster
+en: Toaster
+de: Toaster
+es: Tostadora
+pt: Torradeira
+fr: Grille-pain
+
+@draw-0098 daily 1
+pl: Trampolina
+en: Trampoline
+de: Trampolin
+es: Cama elástica
+pt: Trampolim
+fr: Trampoline
+
+@draw-0099 daily 1
+pl: Kierownica
+en: Steering wheel
+de: Lenkrad
+es: Volante
+pt: Volante
+fr: Volant
+
+@draw-0100 daily 1
+pl: Okulary do pływania
+en: Swimming goggles
+de: Schwimmbrille
+es: Gafas de natación
+pt: Óculos de natação
+fr: Lunettes de natation
+
+@draw-0101 daily 1
+pl: Ognisko
+en: Campfire
+de: Lagerfeuer
+es: Hoguera
+pt: Fogueira
+fr: Feu de camp
+
+@draw-0102 daily 1
+pl: Karuzela
+en: Merry-go-round
+de: Karussell
+es: Tiovivo
+pt: Carrossel
+fr: Manège
+
+@draw-0103 daily 1
+pl: Spadochron
+en: Parachute
+de: Fallschirm
+es: Paracaídas
+pt: Paraquedas
+fr: Parachute
+
+@draw-0104 daily 1
+pl: Kamera
+en: Camera
+de: Kamera
+es: Cámara
+pt: Câmara
+fr: Caméra
+
+@draw-0105 daily 1
+pl: Akwarium
+en: Aquarium
+de: Aquarium
+es: Acuario
+pt: Aquário
+fr: Aquarium
+
+@draw-0106 daily 1
+pl: Huśtawka
+en: Swing
+de: Schaukel
+es: Columpio
+pt: Baloiço
+fr: Balançoire
+
+@draw-0107 daily 1
+pl: Iglo
+en: Igloo
+de: Iglu
+es: Iglú
+pt: Iglu
+fr: Igloo
+
+@draw-0108 daily 1
+pl: Słuchawki
+en: Headphones
+de: Kopfhörer
+es: Auriculares
+pt: Auscultadores
+fr: Casque audio
+
+@draw-0109 daily 1
+pl: Kompas
+en: Compass
+de: Kompass
+es: Brújula
+pt: Bússola
+fr: Boussole
+
+@draw-0110 daily 1
+pl: Piramida
+en: Pyramid
+de: Pyramide
+es: Pirámide
+pt: Pirâmide
+fr: Pyramide
+
+@draw-0111 daily 1
+pl: Skrzynia skarbów
+en: Treasure chest
+de: Schatztruhe
+es: Cofre del tesoro
+pt: Baú do tesouro
+fr: Coffre au trésor
+
+@draw-0112 daily 1
+pl: Ananas
+en: Pineapple
+de: Ananas
+es: Piña
+pt: Ananás
+fr: Ananas
+
+@draw-0113 daily 1
+pl: Gofr
+en: Waffle
+de: Waffel
+es: Gofre
+pt: Waffle
+fr: Gaufre
+
+@draw-0114 daily 1
+pl: Mrówka
+en: Ant
+de: Ameise
+es: Hormiga
+pt: Formiga
+fr: Fourmi
+
+@draw-0115 daily 1
+pl: Skrzypce
+en: Violin
+de: Geige
+es: Violín
+pt: Violino
+fr: Violon
+
+@draw-0116 daily 1
+pl: Łódź podwodna
+en: Submarine
+de: U-Boot
+es: Submarino
+pt: Submarino
+fr: Sous-marin
+
+@draw-0117 daily 1
+pl: Tukan
+en: Toucan
+de: Tukan
+es: Tucán
+pt: Tucano
+fr: Toucan
+
+@draw-0118 daily 1
+pl: Sanki
+en: Sledge
+de: Schlitten
+es: Trineo
+pt: Trenó
+fr: Luge

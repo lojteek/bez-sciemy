@@ -1,12 +1,12 @@
 {
  "total": {
-  "base": 1095,
-  "pl": 1095,
-  "en": 1095,
-  "de": 1095,
-  "es": 1095,
-  "pt": 1095,
-  "fr": 1095
+  "base": 1227,
+  "pl": 1227,
+  "en": 1227,
+  "de": 1227,
+  "es": 1227,
+  "pt": 1227,
+  "fr": 1227
  },
  "decks": {
   "afterdark": {
@@ -150,16 +150,16 @@
    }
   },
   "draw": {
-   "base": 68,
-   "pl": 68,
-   "en": 68,
-   "de": 68,
-   "es": 68,
-   "pt": 68,
-   "fr": 68,
+   "base": 118,
+   "pl": 118,
+   "en": 118,
+   "de": 118,
+   "es": 118,
+   "pt": 118,
+   "fr": 118,
    "cats": {
-    "daily": 4,
-    "humor": 62,
+    "daily": 34,
+    "humor": 82,
     "dreams": 2
    }
   },
@@ -249,24 +249,24 @@
    }
   },
   "knowme": {
-   "base": 38,
-   "pl": 38,
-   "en": 38,
-   "de": 38,
-   "es": 38,
-   "pt": 38,
-   "fr": 38,
+   "base": 60,
+   "pl": 60,
+   "en": 60,
+   "de": 60,
+   "es": 60,
+   "pt": 60,
+   "fr": 60,
    "cats": {
-    "daily": 18,
+    "daily": 26,
     "conflict": 1,
-    "intimacy": 1,
+    "intimacy": 3,
     "dreams": 2,
-    "money": 1,
-    "memories": 2,
-    "deep": 6,
-    "humor": 2,
-    "future": 1,
-    "trust": 1,
+    "money": 2,
+    "memories": 4,
+    "deep": 8,
+    "humor": 6,
+    "future": 3,
+    "trust": 2,
     "family": 1,
     "boundaries": 1,
     "start": 1
@@ -414,18 +414,18 @@
    }
   },
   "telepathy": {
-   "base": 90,
-   "pl": 90,
-   "en": 90,
-   "de": 90,
-   "es": 90,
-   "pt": 90,
-   "fr": 90,
+   "base": 150,
+   "pl": 150,
+   "en": 150,
+   "de": 150,
+   "es": 150,
+   "pt": 150,
+   "fr": 150,
    "cats": {
-    "daily": 66,
+    "daily": 116,
     "memories": 1,
     "dreams": 1,
-    "humor": 21,
+    "humor": 31,
     "intimacy": 1
    }
   },
@@ -547,18 +547,18 @@
   }
  },
  "cats": {
-  "intimacy": 54,
+  "intimacy": 56,
   "boundaries": 14,
-  "daily": 453,
-  "humor": 254,
-  "deep": 59,
-  "memories": 47,
-  "money": 25,
-  "future": 43,
+  "daily": 541,
+  "humor": 288,
+  "deep": 61,
+  "memories": 49,
+  "money": 26,
+  "future": 45,
   "family": 22,
   "dreams": 41,
   "conflict": 32,
-  "trust": 27,
+  "trust": 28,
   "jealousy": 13,
   "start": 11
  },

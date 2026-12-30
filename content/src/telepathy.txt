@@ -708,3 +708,483 @@ de: Toast
 es: Tostada
 pt: Torrada
 fr: Toast
+
+@telepathy-0091 daily 1
+pl: Poniedziałek
+en: Monday
+de: Montag
+es: Lunes
+pt: Segunda-feira
+fr: Lundi
+
+@telepathy-0092 daily 1
+pl: Śniadanie w łóżku
+en: Breakfast in bed
+de: Frühstück im Bett
+es: Desayuno en la cama
+pt: Pequeno-almoço na cama
+fr: Petit-déj au lit
+
+@telepathy-0093 daily 1
+pl: Lotnisko
+en: Airport
+de: Flughafen
+es: Aeropuerto
+pt: Aeroporto
+fr: Aéroport
+
+@telepathy-0094 daily 1
+pl: Plecak
+en: Backpack
+de: Rucksack
+es: Mochila
+pt: Mochila
+fr: Sac à dos
+
+@telepathy-0095 daily 1
+pl: Kominek
+en: Fireplace
+de: Kamin
+es: Chimenea
+pt: Lareira
+fr: Cheminée
+
+@telepathy-0096 daily 1
+pl: Truskawki
+en: Strawberries
+de: Erdbeeren
+es: Fresas
+pt: Morangos
+fr: Fraises
+
+@telepathy-0097 daily 1
+pl: Rower wodny
+en: Pedalo
+de: Tretboot
+es: Hidropedal
+pt: Gaivota
+fr: Pédalo
+
+@telepathy-0098 daily 1
+pl: Kolacja przy świecach
+en: Candlelit dinner
+de: Abendessen bei Kerzenschein
+es: Cena con velas
+pt: Jantar à luz das velas
+fr: Dîner aux chandelles
+
+@telepathy-0099 daily 1
+pl: Biblioteka
+en: Library
+de: Bibliothek
+es: Biblioteca
+pt: Biblioteca
+fr: Bibliothèque
+
+@telepathy-0100 daily 1
+pl: Ognisko
+en: Bonfire
+de: Lagerfeuer
+es: Hoguera
+pt: Fogueira
+fr: Feu de camp
+
+@telepathy-0101 daily 1
+pl: Fotel
+en: Armchair
+de: Sessel
+es: Sillón
+pt: Poltrona
+fr: Fauteuil
+
+@telepathy-0102 daily 1
+pl: Kanapka
+en: Sandwich
+de: Sandwich
+es: Bocadillo
+pt: Sande
+fr: Sandwich
+
+@telepathy-0103 daily 1
+pl: Jezioro
+en: Lake
+de: See
+es: Lago
+pt: Lago
+fr: Lac
+
+@telepathy-0104 daily 1
+pl: Rynek
+en: Market square
+de: Marktplatz
+es: Plaza mayor
+pt: Praça
+fr: Place du marché
+
+@telepathy-0105 daily 1
+pl: Sylwester
+en: New Year's Eve
+de: Silvester
+es: Nochevieja
+pt: Passagem de ano
+fr: Réveillon
+
+@telepathy-0106 daily 1
+pl: Zachód słońca
+en: Sunset
+de: Sonnenuntergang
+es: Atardecer
+pt: Pôr do sol
+fr: Coucher de soleil
+
+@telepathy-0107 daily 1
+pl: Piżama
+en: Pyjamas
+de: Schlafanzug
+es: Pijama
+pt: Pijama
+fr: Pyjama
+
+@telepathy-0108 daily 1
+pl: Kubek
+en: Mug
+de: Becher
+es: Taza
+pt: Caneca
+fr: Mug
+
+@telepathy-0109 daily 1
+pl: Lodówka
+en: Fridge
+de: Kühlschrank
+es: Nevera
+pt: Frigorífico
+fr: Frigo
+
+@telepathy-0110 daily 1
+pl: Ciasteczka
+en: Cookies
+de: Kekse
+es: Galletas
+pt: Bolachas
+fr: Biscuits
+
+@telepathy-0111 daily 1
+pl: Spacer
+en: Walk
+de: Spaziergang
+es: Paseo
+pt: Passeio
+fr: Balade
+
+@telepathy-0112 daily 1
+pl: Mgła
+en: Fog
+de: Nebel
+es: Niebla
+pt: Nevoeiro
+fr: Brouillard
+
+@telepathy-0113 daily 1
+pl: Pociąg nocny
+en: Night train
+de: Nachtzug
+es: Tren nocturno
+pt: Comboio noturno
+fr: Train de nuit
+
+@telepathy-0114 daily 1
+pl: Gry planszowe
+en: Board games
+de: Brettspiele
+es: Juegos de mesa
+pt: Jogos de tabuleiro
+fr: Jeux de société
+
+@telepathy-0115 daily 1
+pl: Wanna
+en: Bathtub
+de: Badewanne
+es: Bañera
+pt: Banheira
+fr: Baignoire
+
+@telepathy-0116 daily 1
+pl: Bałwan
+en: Snowman
+de: Schneemann
+es: Muñeco de nieve
+pt: Boneco de neve
+fr: Bonhomme de neige
+
+@telepathy-0117 daily 1
+pl: Hamak
+en: Hammock
+de: Hängematte
+es: Hamaca
+pt: Rede
+fr: Hamac
+
+@telepathy-0118 daily 1
+pl: Kawiarnia
+en: Café
+de: Café
+es: Cafetería
+pt: Café
+fr: Café
+
+@telepathy-0119 daily 1
+pl: Las sosnowy
+en: Pine forest
+de: Kiefernwald
+es: Pinar
+pt: Pinhal
+fr: Pinède
+
+@telepathy-0120 daily 1
+pl: Kemping
+en: Camping
+de: Camping
+es: Acampada
+pt: Campismo
+fr: Camping
+
+@telepathy-0121 daily 1
+pl: Latarnia
+en: Lighthouse
+de: Leuchtturm
+es: Faro
+pt: Farol
+fr: Phare
+
+@telepathy-0122 daily 1
+pl: Zupa
+en: Soup
+de: Suppe
+es: Sopa
+pt: Sopa
+fr: Soupe
+
+@telepathy-0123 daily 1
+pl: Teatr
+en: Theatre
+de: Theater
+es: Teatro
+pt: Teatro
+fr: Théâtre
+
+@telepathy-0124 daily 1
+pl: Balkon
+en: Balcony
+de: Balkon
+es: Balcón
+pt: Varanda
+fr: Balcon
+
+@telepathy-0125 daily 1
+pl: Port
+en: Harbour
+de: Hafen
+es: Puerto
+pt: Porto
+fr: Port
+
+@telepathy-0126 daily 1
+pl: Przyprawy
+en: Spices
+de: Gewürze
+es: Especias
+pt: Especiarias
+fr: Épices
+
+@telepathy-0127 daily 1
+pl: Kartka pocztowa
+en: Postcard
+de: Postkarte
+es: Postal
+pt: Postal
+fr: Carte postale
+
+@telepathy-0128 daily 1
+pl: Szalik
+en: Scarf
+de: Schal
+es: Bufanda
+pt: Cachecol
+fr: Écharpe
+
+@telepathy-0129 daily 1
+pl: Rogal
+en: Croissant
+de: Croissant
+es: Cruasán
+pt: Croissant
+fr: Croissant
+
+@telepathy-0130 daily 1
+pl: Ogórek
+en: Cucumber
+de: Gurke
+es: Pepino
+pt: Pepino
+fr: Concombre
+
+@telepathy-0131 daily 1
+pl: Arbuz
+en: Watermelon
+de: Wassermelone
+es: Sandía
+pt: Melancia
+fr: Pastèque
+
+@telepathy-0132 daily 1
+pl: Grill
+en: Barbecue
+de: Grillen
+es: Barbacoa
+pt: Churrasco
+fr: Barbecue
+
+@telepathy-0133 daily 1
+pl: Jesienne liście
+en: Autumn leaves
+de: Herbstlaub
+es: Hojas de otoño
+pt: Folhas de outono
+fr: Feuilles d'automne
+
+@telepathy-0134 daily 1
+pl: Wodospad
+en: Waterfall
+de: Wasserfall
+es: Cascada
+pt: Cascata
+fr: Cascade
+
+@telepathy-0135 daily 1
+pl: Muszelka
+en: Seashell
+de: Muschel
+es: Concha
+pt: Concha
+fr: Coquillage
+
+@telepathy-0136 daily 1
+pl: Słonecznik
+en: Sunflower
+de: Sonnenblume
+es: Girasol
+pt: Girassol
+fr: Tournesol
+
+@telepathy-0137 daily 1
+pl: Wędrówka
+en: Hike
+de: Wanderung
+es: Excursión
+pt: Caminhada
+fr: Randonnée
+
+@telepathy-0138 daily 1
+pl: Piknik
+en: Picnic
+de: Picknick
+es: Pícnic
+pt: Piquenique
+fr: Pique-nique
+
+@telepathy-0139 daily 1
+pl: Kwiaciarnia
+en: Florist
+de: Blumenladen
+es: Floristería
+pt: Florista
+fr: Fleuriste
+
+@telepathy-0140 daily 1
+pl: Toast
+en: Toast (cheers)
+de: Trinkspruch
+es: Brindis
+pt: Brinde
+fr: Toast
+
+@telepathy-0141 humor 1
+pl: Kangur
+en: Kangaroo
+de: Känguru
+es: Canguro
+pt: Canguru
+fr: Kangourou
+
+@telepathy-0142 humor 1
+pl: Wampir
+en: Vampire
+de: Vampir
+es: Vampiro
+pt: Vampiro
+fr: Vampire
+
+@telepathy-0143 humor 1
+pl: Gumowa kaczka
+en: Rubber duck
+de: Quietscheente
+es: Patito de goma
+pt: Patinho de borracha
+fr: Canard en plastique
+
+@telepathy-0144 humor 1
+pl: Lama
+en: Llama
+de: Lama
+es: Llama
+pt: Lama
+fr: Lama
+
+@telepathy-0145 humor 1
+pl: Jeżozwierz
+en: Porcupine
+de: Stachelschwein
+es: Puercoespín
+pt: Porco-espinho
+fr: Porc-épic
+
+@telepathy-0146 humor 1
+pl: Ninja
+en: Ninja
+de: Ninja
+es: Ninja
+pt: Ninja
+fr: Ninja
+
+@telepathy-0147 humor 1
+pl: Mumia
+en: Mummy
+de: Mumie
+es: Momia
+pt: Múmia
+fr: Momie
+
+@telepathy-0148 humor 1
+pl: Wróżka
+en: Fairy
+de: Fee
+es: Hada
+pt: Fada
+fr: Fée
+
+@telepathy-0149 humor 1
+pl: Taco
+en: Taco
+de: Taco
+es: Taco
+pt: Taco
+fr: Taco
+
+@telepathy-0150 humor 1
+pl: Kapibara
+en: Capybara
+de: Wasserschwein
+es: Capibara
+pt: Capivara
+fr: Capybara
