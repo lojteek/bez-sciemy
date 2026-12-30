@@ -185,3 +185,83 @@ de: Wie sähe unser perfekter fauler Morgen aus?
 es: ¿Cómo sería nuestra mañana perezosa perfecta?
 pt: Como seria a nossa manhã preguiçosa perfeita?
 fr: À quoi ressemblerait notre matinée paresseuse idéale ?
+
+@afterdark-0025 intimacy 2
+pl: Jakie słowo ode mnie najbardziej cię rozgrzewa?
+en: Which word from me warms you up the most?
+de: Welches Wort von mir macht dich am meisten an?
+es: ¿Qué palabra mía te enciende más?
+pt: Que palavra minha mais te aquece?
+fr: Quel mot de ma part te fait le plus d'effet ?
+
+@afterdark-0026 intimacy 2
+pl: Gdzie najbardziej lubisz pocałunki?
+en: Where do you most like being kissed?
+de: Wo wirst du am liebsten geküsst?
+es: ¿Dónde te gusta más que te besen?
+pt: Onde mais gostas que te beijem?
+fr: Où aimes-tu le plus qu'on t'embrasse ?
+
+@afterdark-0027 intimacy 2
+pl: Jaka muzyka pasuje do naszego wieczoru we dwoje?
+en: What music suits our evening for two?
+de: Welche Musik passt zu unserem Abend zu zweit?
+es: ¿Qué música va con nuestra noche a solas?
+pt: Que música combina com a nossa noite a dois?
+fr: Quelle musique va avec notre soirée à deux ?
+
+@afterdark-0028 intimacy 2
+pl: Co sprawia, że czujesz się przy mnie najbardziej atrakcyjnie?
+en: What makes you feel most attractive with me?
+de: Wodurch fühlst du dich bei mir am attraktivsten?
+es: ¿Qué te hace sentir con más atractivo a mi lado?
+pt: O que te faz sentir com mais charme ao meu lado?
+fr: Qu'est-ce qui te donne le plus confiance en ton charme avec moi ?
+
+@afterdark-0029 intimacy 2
+pl: O czym lubisz słyszeć szeptem?
+en: What do you like hearing in a whisper?
+de: Was hörst du gern geflüstert?
+es: ¿Qué te gusta oír en un susurro?
+pt: O que gostas de ouvir num sussurro?
+fr: Qu'aimes-tu entendre en chuchotant ?
+
+@afterdark-0030 intimacy 2
+pl: Jaki zapach kojarzy ci się z naszą bliskością?
+en: Which scent reminds you of our closeness?
+de: Welcher Duft erinnert dich an unsere Nähe?
+es: ¿Qué olor te recuerda a nuestra intimidad?
+pt: Que cheiro te lembra a nossa intimidade?
+fr: Quelle odeur t'évoque notre intimité ?
+
+@afterdark-0031 intimacy 2
+pl: Co lubisz, kiedy dzieje się wolniej?
+en: What would you like me to do more slowly?
+de: Was soll ich langsamer machen?
+es: ¿Qué te gustaría que hiciera más despacio?
+pt: O que gostavas que eu fizesse mais devagar?
+fr: Qu'aimerais-tu que je fasse plus lentement ?
+
+@afterdark-0032 intimacy 2
+pl: Jak dajesz mi znać, że masz ochotę na bliskość?
+en: How do you let me know you're in the mood?
+de: Wie zeigst du mir, dass du Lust auf Nähe hast?
+es: ¿Cómo me haces saber que te apetece?
+pt: Como me dás a entender que te apetece?
+fr: Comment me fais-tu comprendre que tu en as envie ?
+
+@afterdark-0033 intimacy 2
+pl: Jakie pytanie o ochotę brzmi dla ciebie najlepiej?
+en: How would you like me to ask if you're in the mood?
+de: Wie soll ich fragen, ob du Lust hast?
+es: ¿Cómo quieres que te pregunte si te apetece?
+pt: Como queres que te pergunte se te apetece?
+fr: Comment veux-tu que je te demande si tu en as envie ?
+
+@afterdark-0034 intimacy 2
+pl: Jakie słowo-stop chcesz mieć na każdą okazję?
+en: What stop word would you like to have for any situation?
+de: Welches Stoppwort möchtest du für jede Situation haben?
+es: ¿Qué palabra de parada quieres tener para cualquier momento?
+pt: Que palavra de paragem queres ter para qualquer momento?
+fr: Quel mot d'arrêt veux-tu avoir pour toute situation ?

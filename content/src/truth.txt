@@ -488,3 +488,139 @@ de: Wenn du ein Jahr frei hättest, was würdest du tun?
 es: Si tuvieras un año libre, ¿qué harías?
 pt: Se tivesses um ano livre, o que farias?
 fr: Si tu avais un an de pause, que ferais-tu ?
+
+@truth-0063 deep 2
+pl: Jaka decyzja najbardziej zmieniła twoje życie?
+en: Which decision changed your life the most?
+de: Welche Entscheidung hat dein Leben am meisten verändert?
+es: ¿Qué decisión cambió más tu vida?
+pt: Que decisão mais mudou a tua vida?
+fr: Quelle décision a le plus changé ta vie ?
+
+@truth-0064 deep 2
+pl: Co jest dla ciebie trudne do przyjęcia jako komplement?
+en: Which compliment is hard for you to accept?
+de: Welches Kompliment fällt dir schwer anzunehmen?
+es: ¿Qué cumplido te cuesta aceptar?
+pt: Que elogio te custa aceitar?
+fr: Quel compliment as-tu du mal à accepter ?
+
+@truth-0065 deep 2
+pl: Co robisz, gdy nikt nie patrzy?
+en: What do you do when no one's watching?
+de: Was machst du, wenn niemand hinschaut?
+es: ¿Qué haces cuando nadie te ve?
+pt: O que fazes quando ninguém está a ver?
+fr: Que fais-tu quand personne ne regarde ?
+
+@truth-0066 deep 2
+pl: Jakie przekonanie zmieniło się u ciebie w ostatnich latach?
+en: Which belief of yours has changed in recent years?
+de: Welche Überzeugung hat sich bei dir in den letzten Jahren geändert?
+es: ¿Qué creencia tuya ha cambiado en los últimos años?
+pt: Que convicção tua mudou nos últimos anos?
+fr: Quelle conviction a changé chez toi ces dernières années ?
+
+@truth-0067 deep 2
+pl: O czym myślisz tuż przed zaśnięciem?
+en: What do you think about just before falling asleep?
+de: Woran denkst du kurz vor dem Einschlafen?
+es: ¿En qué piensas justo antes de dormirte?
+pt: Em que pensas mesmo antes de adormecer?
+fr: À quoi penses-tu juste avant de t'endormir ?
+
+@truth-0069 humor 1
+pl: Jaką piosenkę znasz na pamięć, choć się tego wstydzisz?
+en: Which song do you know by heart but are embarrassed about?
+de: Welches Lied kannst du auswendig, obwohl es dir peinlich ist?
+es: ¿Qué canción te sabes de memoria aunque te dé vergüenza?
+pt: Que música sabes de cor, mesmo com vergonha?
+fr: Quelle chanson connais-tu par cœur, même si ça te gêne ?
+
+@truth-0070 humor 1
+pl: Kim byłaby twoja postać w serialu o naszym życiu?
+en: Who would your character be in a series about our life?
+de: Welche Rolle hättest du in einer Serie über unser Leben?
+es: ¿Qué papel tendrías en una serie sobre nuestra vida?
+pt: Que papel terias numa série sobre a nossa vida?
+fr: Quel rôle aurais-tu dans une série sur notre vie ?
+
+@truth-0071 humor 1
+pl: Jaka jest najdziwniejsza rzecz w twojej galerii zdjęć?
+en: What's the weirdest thing in your photo gallery?
+de: Was ist das Seltsamste in deiner Fotogalerie?
+es: ¿Qué es lo más raro de tu galería?
+pt: Qual é a coisa mais estranha na tua galeria?
+fr: Quelle est la chose la plus bizarre dans ta galerie photo ?
+
+@truth-0072 intimacy 2
+pl: Co we mnie zauważasz, czego inni nie widzą?
+en: What do you notice in me that others don't?
+de: Was siehst du an mir, was andere nicht sehen?
+es: ¿Qué ves en mí que los demás no ven?
+pt: O que vês em mim que os outros não veem?
+fr: Que remarques-tu chez moi que les autres ne voient pas ?
+
+@truth-0073 intimacy 2
+pl: Kiedy ostatnio pojawiła się w tobie myśl „mam szczęście”?
+en: When did you last think "I'm lucky"?
+de: Wann hast du zuletzt gedacht: „Ich habe Glück“?
+es: ¿Cuándo pensaste por última vez «qué suerte tengo»?
+pt: Quando pensaste pela última vez «tenho sorte»?
+fr: Quand t'es-tu dit pour la dernière fois « j'ai de la chance » ?
+
+@truth-0074 intimacy 2
+pl: Jaki nasz rytuał jest dla ciebie najważniejszy?
+en: Which of our rituals matters most to you?
+de: Welches unserer Rituale ist dir am wichtigsten?
+es: ¿Qué ritual nuestro te importa más?
+pt: Que ritual nosso é mais importante para ti?
+fr: Quel rituel à nous compte le plus pour toi ?
+
+@truth-0075 future 1
+pl: Gdzie widzisz nas za dwa lata?
+en: Where do you see us in two years?
+de: Wo siehst du uns in zwei Jahren?
+es: ¿Dónde nos ves dentro de dos años?
+pt: Onde nos vês daqui a dois anos?
+fr: Où nous vois-tu dans deux ans ?
+
+@truth-0076 future 1
+pl: Czego chcesz spróbować pierwszy raz w tym roku?
+en: What do you want to try for the first time this year?
+de: Was willst du dieses Jahr zum ersten Mal ausprobieren?
+es: ¿Qué quieres probar por primera vez este año?
+pt: O que queres experimentar pela primeira vez este ano?
+fr: Que veux-tu essayer pour la première fois cette année ?
+
+@truth-0077 trust 2
+pl: Jaką rzecz łatwiej ci napisać niż powiedzieć?
+en: What's easier for you to write than say?
+de: Was fällt dir leichter zu schreiben als zu sagen?
+es: ¿Qué te resulta más fácil escribir que decir?
+pt: O que te é mais fácil escrever do que dizer?
+fr: Qu'est-ce qui est plus facile à écrire qu'à dire pour toi ?
+
+@truth-0078 trust 2
+pl: Co sprawia, że wiesz, że możesz na mnie liczyć?
+en: What tells you that you can count on me?
+de: Woran merkst du, dass du dich auf mich verlassen kannst?
+es: ¿Qué te hace saber que puedes contar conmigo?
+pt: O que te faz saber que podes contar comigo?
+fr: Qu'est-ce qui te montre que tu peux compter sur moi ?
+
+@truth-0079 money 1
+pl: Jaki zakup sprawił ci najwięcej radości w tym roku?
+en: Which purchase brought you the most joy this year?
+de: Welcher Kauf hat dir dieses Jahr am meisten Freude gemacht?
+es: ¿Qué compra te dio más alegría este año?
+pt: Que compra te deu mais alegria este ano?
+fr: Quel achat t'a fait le plus plaisir cette année ?
+
+@truth-0080 family 2
+pl: Jaką wartość z domu rodzinnego cenisz najbardziej?
+en: Which value from your family home do you treasure most?
+de: Welchen Wert aus deinem Elternhaus schätzt du am meisten?
+es: ¿Qué valor de tu familia aprecias más?
+pt: Que valor da tua família mais valorizas?
+fr: Quelle valeur de ta famille chéris-tu le plus ?

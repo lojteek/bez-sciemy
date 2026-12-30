@@ -31,6 +31,7 @@ class Settings(BaseSettings):
     play_service_account_json: str = ""
     demo_enabled: bool = True
     reaction_limit_per_hour: int = 60
+    flags_off: str = ""  # lista flag do ręcznego wyłączenia, np. "purchases,sign_in_google"
 
     @property
     def is_prod(self) -> bool:

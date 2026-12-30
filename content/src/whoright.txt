@@ -114,3 +114,35 @@ de: Natalie will den Urlaub ein halbes Jahr vorher planen, Igor eine Woche vorhe
 es: Natalia quiere planear las vacaciones medio año antes; Igor, una semana antes. :: Natalia — más barato y tranquilo / Igor — lo espontáneo es aventura || ¿Cómo combinarlo?
 pt: A Natália quer planear as férias com meio ano de antecedência; o Igor uma semana antes. :: Natália — mais barato e calmo / Igor — o espontâneo é aventura || Como conciliar?
 fr: Natalie veut planifier les vacances six mois avant, Igor une semaine avant. :: Natalie — moins cher et plus serein / Igor — la spontanéité, c'est l'aventure || Comment concilier ?
+
+@whoright-0016 daily 1
+pl: Ola zostawia naczynia „do namoczenia” na noc, Kasia zmywa od razu. :: Ola — namaczanie to metoda / Kasia — rano nikt nie chce tego widzieć || Jak jest u was?
+en: Ola leaves dishes "to soak" overnight, Kasia washes up straight away. :: Ola — soaking is a method / Kasia — nobody wants to see that in the morning || How is it for you?
+de: Ola lässt Geschirr über Nacht „einweichen“, Kasia spült sofort. :: Ola — Einweichen ist eine Methode / Kasia — morgens will das keiner sehen || Wie ist es bei euch?
+es: Ola deja los platos «en remojo» toda la noche, Kasia friega enseguida. :: Ola — el remojo es un método / Kasia — por la mañana nadie quiere verlo || ¿Cómo es en vuestra casa?
+pt: A Ola deixa a loiça «de molho» durante a noite, a Kasia lava logo. :: Ola — o molho é um método / Kasia — de manhã ninguém quer ver aquilo || Como é aí em casa?
+fr: Ola laisse la vaisselle « tremper » toute la nuit, Kasia la fait tout de suite. :: Ola — le trempage est une méthode / Kasia — le matin personne ne veut voir ça || Et chez vous ?
+
+@whoright-0017 daily 1
+pl: Marek chce psa, Tomek mówi, że najpierw kwiatek, żeby sprawdzić, czy przeżyje. :: Marek — pies to radość / Tomek — test kwiatka ma sens || A u was?
+en: Marek wants a dog, Tomek says a houseplant first to see if it survives. :: Marek — a dog is joy / Tomek — the plant test makes sense || What would you choose?
+de: Marek will einen Hund, Tomek sagt: erst eine Pflanze, mal sehen, ob sie überlebt. :: Marek — ein Hund ist Freude / Tomek — der Pflanzentest ist sinnvoll || Was würdet ihr wählen?
+es: Marek quiere un perro, Tomek dice que primero una planta, a ver si sobrevive. :: Marek — un perro es alegría / Tomek — la prueba de la planta tiene sentido || ¿Qué elegiríais?
+pt: O Marek quer um cão, o Tomek diz primeiro uma planta, para ver se sobrevive. :: Marek — um cão é alegria / Tomek — o teste da planta faz sentido || O que escolheriam?
+fr: Marek veut un chien, Tomek dit d'abord une plante, pour voir si elle survit. :: Marek — un chien, c'est la joie / Tomek — le test de la plante a du sens || Que choisiriez-vous ?
+
+@whoright-0018 daily 1
+pl: Ewa liczy kalorie na randce, Michał uważa, że na randce się nie liczy. :: Ewa — cel to cel / Michał — randka to wyjątek || Jak to u was działa?
+en: Ewa counts calories on dates, Michał thinks dates don't count. :: Ewa — a goal is a goal / Michał — a date is an exception || How does it work for you?
+de: Ewa zählt beim Date Kalorien, Michał findet, beim Date zählt das nicht. :: Ewa — Ziel ist Ziel / Michał — ein Date ist eine Ausnahme || Wie läuft das bei euch?
+es: Ewa cuenta calorías en las citas, Michał cree que en una cita no cuenta. :: Ewa — un objetivo es un objetivo / Michał — una cita es una excepción || ¿Cómo lo hacéis?
+pt: A Ewa conta calorias nos encontros, o Michał acha que num encontro não conta. :: Ewa — objetivo é objetivo / Michał — um encontro é exceção || Como fazem vocês?
+fr: Ewa compte les calories en rendez-vous, Michał pense qu'en rendez-vous ça ne compte pas. :: Ewa — un objectif est un objectif / Michał — un rendez-vous est une exception || Et vous, comment ça marche ?
+
+@whoright-0019 daily 1
+pl: Magda czyta zakończenie książki na początku, Ula uważa to za zbrodnię. :: Magda — wolę wiedzieć / Ula — spoilery są zakazane || Kto ma rację?
+en: Magda reads a book's ending first, Ula thinks that's a crime. :: Magda — I prefer to know / Ula — spoilers are banned || Who's right?
+de: Magda liest zuerst das Ende eines Buches, Ula hält das für ein Verbrechen. :: Magda — ich will es wissen / Ula — Spoiler sind verboten || Wer hat recht?
+es: Magda lee el final del libro al principio, Ula lo considera un crimen. :: Magda — prefiero saberlo / Ula — los spoilers están prohibidos || ¿Quién tiene razón?
+pt: A Magda lê o fim do livro primeiro, a Ula acha isso um crime. :: Magda — prefiro saber / Ula — spoilers são proibidos || Quem tem razão?
+fr: Magda lit la fin du livre en premier, Ula trouve ça criminel. :: Magda — je préfère savoir / Ula — les spoilers sont interdits || Qui a raison ?

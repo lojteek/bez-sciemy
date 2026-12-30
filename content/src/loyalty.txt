@@ -122,3 +122,27 @@ de: Dir wird ein gemeinsames Projekt mit einer früheren Liebschaft angeboten. :
 es: Te ofrecen un proyecto con alguien con quien tuviste algo. :: Acepto y lo cuento ya / Lo rechazo / Pregunto antes a mi pareja || ¿Cómo hablarlo?
 pt: Propõem-te um projeto com alguém com quem tiveste algo. :: Aceito e conto logo / Recuso / Pergunto primeiro || Como falar disto?
 fr: On te propose un projet avec une ancienne relation. :: J'accepte et je le dis / Je refuse / Je demande d'abord à ma moitié || Comment en parler ?
+
+@loyalty-0017 trust 2
+pl: Ktoś z przeszłości pisze „tęsknię za naszymi rozmowami”. :: Odpisuję neutralnie / Pokazuję drugiej połówce / Nie odpisuję || Co byłoby dla was w porządku?
+en: Someone from your past texts "I miss our talks". :: I reply neutrally / I show my other half / I don't reply || What would be okay for you?
+de: Jemand von früher schreibt: „Ich vermisse unsere Gespräche“. :: Ich antworte neutral / Ich zeige es meinem Schatz / Ich antworte nicht || Was wäre für euch okay?
+es: Alguien del pasado te escribe «echo de menos nuestras charlas». :: Respondo neutral / Se lo enseño a mi pareja / No respondo || ¿Qué os parecería bien?
+pt: Alguém do passado escreve «tenho saudades das nossas conversas». :: Respondo de forma neutra / Mostro à minha cara-metade / Não respondo || O que seria aceitável para vocês?
+fr: Quelqu'un de ton passé t'écrit « nos discussions me manquent ». :: Je réponds de façon neutre / Je montre à ma moitié / Je ne réponds pas || Qu'est-ce qui serait ok pour vous ?
+
+@loyalty-0018 trust 2
+pl: Znajomi planują wyjazd bez par. :: Jadę / Pytam drugą połówkę / Odmawiam || Jakie macie zasady?
+en: Friends plan a trip without their other halves. :: I go / I ask my other half / I decline || What are your rules?
+de: Freunde planen eine Reise ohne ihre Liebsten. :: Ich fahre mit / Ich frage meinen Schatz / Ich sage ab || Welche Regeln habt ihr?
+es: Tus amistades planean un viaje sin parejas. :: Voy / Lo hablo con mi pareja / Digo que no || ¿Qué normas tenéis?
+pt: Os amigos planeiam uma viagem sem os pares. :: Vou / Falo com a minha cara-metade / Recuso || Que regras têm?
+fr: Tes amis prévoient un voyage sans les couples. :: J'y vais / J'en parle à ma moitié / Je refuse || Quelles sont vos règles ?
+
+@loyalty-0019 trust 2
+pl: Ktoś na imprezie wyraźnie z tobą flirtuje. :: Ucinam od razu / Mówię, że mam drugą połówkę / Rozmawiam dalej, bez flirtu || Gdzie jest wasza granica?
+en: Someone at a party is clearly flirting with you. :: I cut it off / I mention my other half / I keep chatting, no flirting || Where's your line?
+de: Jemand flirtet auf einer Party deutlich mit dir. :: Ich beende es sofort / Ich erwähne meinen Schatz / Ich rede weiter, ohne Flirt || Wo ist eure Grenze?
+es: Alguien en una fiesta está claramente ligando contigo. :: Lo corto ya / Digo que tengo pareja / Sigo hablando, sin ligar || ¿Dónde está vuestro límite?
+pt: Alguém numa festa está claramente a fazer-te olhinhos. :: Corto logo / Digo que tenho cara-metade / Continuo a conversar, sem flirt || Onde está o vosso limite?
+fr: Quelqu'un te drague clairement à une soirée. :: Je coupe court / Je parle de ma moitié / Je discute, sans flirter || Où est votre limite ?

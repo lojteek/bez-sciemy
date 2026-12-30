@@ -30,6 +30,14 @@ async def health():
     return {"ok": True}
 
 
+@app.get("/flags")
+async def feature_flags():
+    from .config import get_settings
+    from .flags import compute
+
+    return {"flags": compute(get_settings())}
+
+
 for r in (auth.router, auth.me_router, couple.router, games.router, media.router, ws.router):
     app.include_router(r)
 

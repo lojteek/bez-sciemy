@@ -231,3 +231,115 @@ de: Ein Strip-Kartenspiel
 es: Un juego de cartas con prendas
 pt: Um jogo de cartas com peças de roupa
 fr: Un jeu de cartes déshabillé
+
+@desire-0032 intimacy 2
+pl: Wieczór masażu na zmianę
+en: Taking turns with massages for an evening
+de: Ein Abend mit abwechselnden Massagen
+es: Una noche de masajes por turnos
+pt: Uma noite de massagens à vez
+fr: Une soirée de massages à tour de rôle
+
+@desire-0033 intimacy 2
+pl: Pocałunki w windzie
+en: Kissing in the lift
+de: Küssen im Aufzug
+es: Besos en el ascensor
+pt: Beijos no elevador
+fr: S'embrasser dans l'ascenseur
+
+@desire-0034 intimacy 2
+pl: Wspólna drzemka w środku dnia
+en: A midday nap together
+de: Ein gemeinsames Mittagsschläfchen
+es: Una siesta juntos a mediodía
+pt: Uma sesta a dois a meio do dia
+fr: Une sieste à deux en pleine journée
+
+@desire-0035 intimacy 2
+pl: Liścik z zaproszeniem na wspólny wieczór
+en: A note inviting me to the evening
+de: Ein Zettel mit Einladung für den Abend
+es: Una nota invitándome a la noche
+pt: Um bilhete com convite para a noite
+fr: Un mot d'invitation pour la soirée
+
+@desire-0036 intimacy 2
+pl: Wspólna sauna
+en: A sauna together
+de: Gemeinsam in die Sauna
+es: Una sauna juntos
+pt: Uma sauna a dois
+fr: Un sauna à deux
+
+@desire-0037 intimacy 2
+pl: Śniadanie do łóżka i nigdzie nie wychodzimy
+en: Breakfast in bed and going nowhere
+de: Frühstück im Bett und nirgendwo hingehen
+es: Desayuno en la cama sin salir
+pt: Pequeno-almoço na cama sem sair
+fr: Petit-déj au lit sans sortir
+
+@desire-0038 intimacy 2
+pl: Kąpiel nocą w jeziorze
+en: A night swim in a lake
+de: Nachts im See baden
+es: Un baño nocturno en un lago
+pt: Um banho noturno num lago
+fr: Une baignade nocturne dans un lac
+
+@desire-0039 intimacy 2
+pl: Wspólne pisanie zmysłowego opowiadania
+en: Writing a sensual story together
+de: Gemeinsam eine sinnliche Geschichte schreiben
+es: Escribir juntos un relato sensual
+pt: Escrever juntos um conto sensual
+fr: Écrire ensemble une histoire sensuelle
+
+@desire-0040 intimacy 2
+pl: Spanie bez piżamy
+en: Sleeping without pyjamas
+de: Ohne Schlafanzug schlafen
+es: Dormir sin pijama
+pt: Dormir sem pijama
+fr: Dormir sans pyjama
+
+@desire-0041 intimacy 2
+pl: Kolacja w samej bieliźnie
+en: Dinner in just underwear
+de: Abendessen nur in Unterwäsche
+es: Cenar en ropa interior
+pt: Jantar só em roupa interior
+fr: Dîner en sous-vêtements
+
+@desire-0042 intimacy 2
+pl: Pocałunki pod kocem w kinie domowym
+en: Kisses under a blanket during a home movie
+de: Küsse unter der Decke beim Heimkino
+es: Besos bajo la manta viendo una peli
+pt: Beijos debaixo da manta a ver um filme
+fr: Des baisers sous le plaid devant un film
+
+@desire-0043 intimacy 2
+pl: Wieczór bez słów, tylko dotyk
+en: An evening without words, only touch
+de: Ein Abend ohne Worte, nur Berührung
+es: Una noche sin palabras, solo caricias
+pt: Uma noite sem palavras, só toque
+fr: Une soirée sans mots, juste le toucher
+
+@desire-0044 intimacy 2
+pl: Weekend w domku w lesie
+en: A weekend in a forest cabin
+de: Ein Wochenende in einer Waldhütte
+es: Un finde en una cabaña en el bosque
+pt: Um fim de semana numa cabana na floresta
+fr: Un week-end dans une cabane en forêt
+
+@desire-0045 intimacy 2
+pl: Wspólne zdjęcia przy świecach
+en: Candlelit photos together
+de: Gemeinsame Fotos bei Kerzenlicht
+es: Fotos juntos a la luz de las velas
+pt: Fotos a dois à luz das velas
+fr: Des photos à deux aux chandelles

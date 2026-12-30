@@ -426,3 +426,43 @@ de: Reisefotos :: Gedrucktes Album / Nur im Handy / Rahmen an der Wand
 es: Fotos de viajes :: Álbum impreso / Solo en el móvil / Marcos en la pared
 pt: Fotos de viagens :: Álbum impresso / Só no telemóvel / Molduras na parede
 fr: Photos de voyage :: Album imprimé / Seulement dans le téléphone / Cadres au mur
+
+@compat-0057 daily 1
+pl: Ulubiony sposób na podróż :: Samolot / Pociąg / Samochód / Rower
+en: Favourite way to travel :: Plane / Train / Car / Bike
+de: Liebste Art zu reisen :: Flugzeug / Zug / Auto / Fahrrad
+es: Forma favorita de viajar :: Avión / Tren / Coche / Bici
+pt: Forma preferida de viajar :: Avião / Comboio / Carro / Bicicleta
+fr: Façon préférée de voyager :: Avion / Train / Voiture / Vélo
+
+@compat-0058 daily 1
+pl: Zwierzę w domu :: Kot / Pies / Rybki / Żadne
+en: A pet at home :: Cat / Dog / Fish / None
+de: Haustier :: Katze / Hund / Fische / Keins
+es: Mascota en casa :: Gato / Perro / Peces / Ninguna
+pt: Animal em casa :: Gato / Cão / Peixes / Nenhum
+fr: Un animal à la maison :: Chat / Chien / Poissons / Aucun
+
+@compat-0059 daily 1
+pl: Idealna liczba dni urlopu w jednym kawałku :: 3 / 7 / 14 / Miesiąc
+en: Ideal length of one holiday :: 3 days / 7 days / 14 days / A month
+de: Ideale Urlaubslänge am Stück :: 3 Tage / 7 Tage / 14 Tage / Ein Monat
+es: Duración ideal de unas vacaciones :: 3 días / 7 días / 14 días / Un mes
+pt: Duração ideal de umas férias :: 3 dias / 7 dias / 14 dias / Um mês
+fr: Durée idéale des vacances :: 3 jours / 7 jours / 14 jours / Un mois
+
+@compat-0060 daily 1
+pl: Prezent na rocznicę :: Przeżycie / Rzecz / List / Nic, liczy się czas
+en: Anniversary gift :: An experience / An object / A letter / Nothing, time is what counts
+de: Jahrestagsgeschenk :: Ein Erlebnis / Ein Gegenstand / Ein Brief / Nichts, Zeit zählt
+es: Regalo de aniversario :: Una experiencia / Un objeto / Una carta / Nada, cuenta el tiempo
+pt: Prenda de aniversário :: Uma experiência / Um objeto / Uma carta / Nada, conta o tempo
+fr: Cadeau d'anniversaire de couple :: Une expérience / Un objet / Une lettre / Rien, seul le temps compte
+
+@compat-0061 daily 1
+pl: Najlepszy sposób na zły dzień drugiej osoby :: Rozmowa / Przytulenie / Jedzenie / Danie przestrzeni
+en: Best way to help on the other's bad day :: Talk / A hug / Food / Giving space
+de: Beste Hilfe am schlechten Tag der anderen Person :: Reden / Umarmung / Essen / Raum geben
+es: Mejor forma de ayudar en un mal día de la otra persona :: Hablar / Abrazar / Comida / Dar espacio
+pt: Melhor forma de ajudar num mau dia da outra pessoa :: Conversar / Abraçar / Comida / Dar espaço
+fr: Meilleure aide un mauvais jour de l'autre :: Parler / Un câlin / À manger / Laisser de l'espace

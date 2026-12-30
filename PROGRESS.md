@@ -1,27 +1,27 @@
 # PROGRESS — Bez Ściemy
 
-## Stan na 2026-12-30 (wieczór)
+## Stan na 2026-12-30 (noc)
 
-**Backend:** 71 testów zielonych (`cd backend && uv run pytest -q`), ruff czysto, migracje Alembic `55923420cb17` → `063383879b27` (sprawdzone up/down/up na czystej bazie).
+**Backend:** 72 testy zielone (`cd backend && uv run pytest -q`), ruff czysto, migracje Alembic `55923420cb17` → `063383879b27` (sprawdzone up/down/up na czystej bazie).
 Routery: auth, me, couple, games (30+ trybów), media, today, closeness, pet, widgets, space (My), dates (+plan), premium, privacy, stats, seasons, ws; worker kolejki (`python -m app.worker`: kapsuły, przypomnienia, czyszczenie).
 
-**Symulacja 1000 sesji** (`BZ_SIM=1000 uv run pytest -q tests/test_simulation.py -s`): 1000 sesji, 6250 rund, 50 par, 1906 powtórzonych żądań (idempotencja), 3130 kontroli tajności przed odkryciem — 0 wycieków, 0 powtórek kart w sesji i między sesjami do wyczerpania talii. Znaleziony i naprawiony błąd: równoczesne „dalej” na ostatniej rundzie dawało 409 (`engine.next_round`, test regresyjny w `test_games.py`).
+**Symulacja 1000 sesji** (`BZ_SIM=1000 uv run pytest -q tests/test_simulation.py -s`): 1000 sesji, 6250 rund, 50 par, 1850 powtórzonych żądań (idempotencja), 3077 kontroli tajności przed odkryciem (ostatni przebieg po rozbudowie treści do 2007 kart, 9 min 24 s) — 0 wycieków, 0 powtórek kart w sesji i między sesjami do wyczerpania talii. Znaleziony i naprawiony błąd: równoczesne „dalej” na ostatniej rundzie dawało 409 (`engine.next_round`, test regresyjny w `test_games.py`).
 
-**Mobile:** `npx tsc --noEmit` ✅, `npx expo lint` ✅, `npm test` 11/11 ✅, eksport web ✅. Wszystkie 4 zakładki (Dziś, Gry, Widżety, My) i podstrony My (oś czasu, wspomnienia, kalendarz, listy, skarbonka, instrukcja, listy/kapsuła, płótno, sekretne zdjęcie, duet, mapa, dystans, Pogódźmy się, wyzwanie 30 dni, statystyki, podsumowanie, zwierzak, edytor oczu, generator randek i planu), ustawienia (profil, para, prywatność, motyw/sezony), Premium (sandbox), Love Touch.
+**Mobile:** `npx tsc --noEmit` ✅, `npx expo lint` ✅, `npm test` 13/13 ✅ (w tym test neutralnych form PL w tekstach UI i opisach trybów), eksport web ✅. Wszystkie 4 zakładki (Dziś, Gry, Widżety, My) i podstrony My (oś czasu, wspomnienia, kalendarz, listy, skarbonka, instrukcja, listy/kapsuła, płótno, sekretne zdjęcie, duet, mapa, dystans, Pogódźmy się, wyzwanie 30 dni, statystyki, podsumowanie, zwierzak, edytor oczu, generator randek i planu), ustawienia (profil, para, prywatność, motyw/sezony), Premium (sandbox), Love Touch.
 
 **E2E (web, Playwright, dwa konteksty):** `duo.cjs` (who, knowme, food), `touch.cjs` (Love Touch: obecność, jednostronna zgoda = czekanie, dopasowanie u obu) — przechodzą.
 
 **Widżety natywne:** 13 rodzajów, SwiftUI/WidgetKit + Kotlin/Glance, plugin Expo `withWidgets.js`. Android: `jvm-test` 6/6 ✅, `compile-check` (kompilacja Kotlin/Glance) ✅, `expo prebuild` zweryfikowany. iOS: niekompilowany (brak Xcode). Szczegóły: `docs/WIDGETS.md`.
 
-**Treść:** 1017 unikalnych kart bazowych, wszystkie w PL/EN/DE/ES/PT/FR (100%). Walidator (`content/tools/build.py --check`): kopie, parafrazy (Jaccard), formy rodzajowe PL (skośniki, „partner”, przymiotniki) oraz ES/PT/FR. Partie dopisywane `content/tools/add_batch.py`. Próg 2000 — **w toku**.
+**Treść:** **2007 unikalnych kart bazowych** w 33 taliach, wszystkie w PL/EN/DE/ES/PT/FR (100%, 0 braków, 0 błędów walidatora). Pierwszy próg 2000 — **osiągnięty**; pełny zakres 5000–10 000 — otwarty. Walidator (`content/tools/build.py --check`): kopie, parafrazy (Jaccard ≥ 0,75), formy rodzajowe PL (skośniki, „partner”, przymiotniki, męskoosobowe -liśmy/-liście/-libyśmy, „oboje/obojga”) oraz ES/PT/FR. Partie dopisywane `content/tools/add_batch.py --skip-existing` (pomija pomysły już obecne w talii). Każda talia ma ≥ 2× najdłuższą sesję swojego trybu (ourstory, guessphoto, reflex, guessdate, quick są generowane bez talii). Talie 18+: afterdark 34, truth18 18, dare18 14, desire 44 — używane tylko po zgodzie obu osób (naprawione: prawda/wyzwanie 18+ po zmianie karty brało talię bez 18+; `pick` odrzucał karty 18+; test regresyjny).
 
-**Formy neutralne:** usunięto męskoosobowe „partner” z kart PL, tekstów aplikacji i pushy (zastąpione „druga osoba” / „druga połówka”).
+**Formy neutralne:** usunięto męskoosobowe „partner”, formy „-liśmy/-liście”, „oboje” i formy rodzajowe 2. os. z kart PL, tekstów aplikacji i pushy (zastąpione „druga osoba” / „druga połówka” / konstrukcje bezosobowe). Pilnują tego walidator treści i test i18n.
 
 **Dokumentacja:** README (dokładne komendy), `docs/STORE.md` (podpisywanie, push, produkty, weryfikacja zakupów, lista przed publikacją), `docs/WIDGETS.md`, `mobile/eas.json`.
 
 ## Ryzyko terminu 14.02.2027
 
-Średnio-wysokie. Kod funkcji jest kompletny w trybie deweloperskim; pozostały: treść do 2000+ (w toku), prawdziwe zakupy (StoreKit/Play Billing + weryfikacja serwerowa — wymagają kluczy), build i testy iOS na Macu, testy na fizycznych urządzeniach, recenzja sklepów (wysyłka najpóźniej na początku lutego).
+Średnio-wysokie. Kod funkcji jest kompletny w trybie deweloperskim; pozostały: treść ponad próg 2000 (do 5000–10 000), prawdziwe zakupy (StoreKit/Play Billing + weryfikacja serwerowa — wymagają kluczy), build i testy iOS na Macu, testy na fizycznych urządzeniach, recenzja sklepów (wysyłka najpóźniej na początku lutego).
 
 ## Blokady
 
@@ -42,6 +42,7 @@ cd content && python3 tools/build.py --check
 
 ## Dokładny kolejny krok
 
-1. Treść: kolejne partie (`add_batch.py`) do ≥2000 kart — priorytet: who, daily, knowme, wouldrather, truth, whatwould, ranking, memorytest; po każdej partii `build.py --check` i commit.
-2. Zaktualizować PLAN.md (statusy) i raport końcowy (działa / przetestowane / wymaga urządzeń lub kluczy / pozostało).
-3. Po uzyskaniu kluczy: adapter `stores` (App Store Server API, Play Developer API), `react-native-iap` w `premium.tsx`.
+1. Na Macu z Xcode: `cd mobile && npx expo prebuild -p ios && xed ios` — kompilacja aplikacji i widżetów iOS, potem test na fizycznym iPhonie (zakładki, gra we dwoje, widżety, Love Touch).
+2. Na fizycznym Androidzie: `npx expo run:android` (pełny `assembleDebug`, gdy Maven Central przestanie zwracać 429).
+3. Po uzyskaniu kluczy: adapter `stores` (App Store Server API, Play Developer API), `react-native-iap` w `premium.tsx`, Expo push (`BZ_PUSH=expo`).
+4. Treść ponad próg: kolejne partie `add_batch.py --skip-existing` (najmniej nasycone: honest, whoright, loyalty, ranking, makeup, auction, twotruths, whatwould), po każdej `build.py --check` i commit.

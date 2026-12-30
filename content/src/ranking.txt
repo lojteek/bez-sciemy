@@ -112,3 +112,51 @@ de: Ordne die nervigsten Geräusche :: Schmatzen / Quietschende Tür / Wecker / 
 es: Ordena los sonidos más molestos :: Masticar fuerte / Puertas que chirrían / Despertador / Grifo que gotea / Clic del boli
 pt: Ordena os sons mais irritantes :: Mastigar alto / Portas a ranger / Despertador / Torneira a pingar / Clicar a caneta
 fr: Classe les bruits les plus agaçants :: Mâcher bruyamment / Porte qui grince / Réveil / Robinet qui goutte / Stylo qui clique
+
+@ranking-0016 daily 1
+pl: Uszereguj idealny leniwy dzień :: Spanie do południa / Serial / Spacer / Gotowanie / Gry
+en: Rank the perfect lazy day :: Sleeping till noon / A series / A walk / Cooking / Games
+de: Ordne den perfekten faulen Tag :: Ausschlafen / Serie / Spaziergang / Kochen / Spiele
+es: Ordena el día vago perfecto :: Dormir hasta mediodía / Serie / Paseo / Cocinar / Juegos
+pt: Ordena o dia preguiçoso perfeito :: Dormir até ao meio-dia / Série / Passeio / Cozinhar / Jogos
+fr: Classe la journée flemme idéale :: Grasse mat / Série / Balade / Cuisine / Jeux
+
+@ranking-0017 daily 1
+pl: Uszereguj przekąski na wieczór filmowy :: Popcorn / Chipsy / Czekolada / Owoce / Nachos
+en: Rank movie-night snacks :: Popcorn / Crisps / Chocolate / Fruit / Nachos
+de: Ordne Snacks für den Filmabend :: Popcorn / Chips / Schokolade / Obst / Nachos
+es: Ordena los snacks de noche de pelis :: Palomitas / Patatas / Chocolate / Fruta / Nachos
+pt: Ordena os snacks da noite de filmes :: Pipocas / Batatas fritas / Chocolate / Fruta / Nachos
+fr: Classe les snacks de soirée film :: Pop-corn / Chips / Chocolat / Fruits / Nachos
+
+@ranking-0018 daily 1
+pl: Uszereguj sposoby na podróż :: Samolot / Pociąg / Samochód / Autokar / Prom
+en: Rank ways to travel :: Plane / Train / Car / Coach / Ferry
+de: Ordne Reisearten :: Flugzeug / Zug / Auto / Fernbus / Fähre
+es: Ordena formas de viajar :: Avión / Tren / Coche / Autobús / Ferry
+pt: Ordena formas de viajar :: Avião / Comboio / Carro / Autocarro / Ferry
+fr: Classe les façons de voyager :: Avion / Train / Voiture / Car / Ferry
+
+@ranking-0019 intimacy 2
+pl: Uszereguj gesty czułości :: Pocałunek w czoło / Trzymanie za rękę / Przytulenie od tyłu / Głaskanie po włosach / Masaż
+en: Rank tender gestures :: Forehead kiss / Holding hands / Hug from behind / Stroking hair / Massage
+de: Ordne zärtliche Gesten :: Stirnkuss / Händchenhalten / Umarmung von hinten / Haare streicheln / Massage
+es: Ordena gestos de cariño :: Beso en la frente / Ir de la mano / Abrazo por detrás / Caricias en el pelo / Masaje
+pt: Ordena gestos de carinho :: Beijo na testa / Dar as mãos / Abraço por trás / Festas no cabelo / Massagem
+fr: Classe les gestes tendres :: Bisou sur le front / Se tenir la main / Câlin par derrière / Caresser les cheveux / Massage
+
+@ranking-0020 intimacy 2
+pl: Uszereguj języki miłości :: Słowa / Czas / Dotyk / Pomoc / Prezenty
+en: Rank love languages :: Words / Time / Touch / Help / Gifts
+de: Ordne Liebessprachen :: Worte / Zeit / Berührung / Hilfe / Geschenke
+es: Ordena lenguajes del amor :: Palabras / Tiempo / Contacto / Ayuda / Regalos
+pt: Ordena linguagens do amor :: Palavras / Tempo / Toque / Ajuda / Presentes
+fr: Classe les langages de l'amour :: Mots / Temps / Toucher / Aide / Cadeaux
+
+@ranking-0021 humor 1
+pl: Uszereguj najgorsze miejsca na randkę :: Poczekalnia u dentysty / Pralnia / Parking / Kolejka w urzędzie / Winda
+en: Rank the worst date spots :: Dentist's waiting room / Launderette / Car park / Queue at the council office / Lift
+de: Ordne die schlimmsten Date-Orte :: Wartezimmer beim Zahnarzt / Waschsalon / Parkplatz / Behördenschlange / Aufzug
+es: Ordena los peores sitios para una cita :: Sala de espera del dentista / Lavandería / Aparcamiento / Cola en un trámite / Ascensor
+pt: Ordena os piores sítios para um encontro :: Sala de espera do dentista / Lavandaria / Parque de estacionamento / Fila nas finanças / Elevador
+fr: Classe les pires lieux de rendez-vous :: Salle d'attente du dentiste / Laverie / Parking / File à la mairie / Ascenseur

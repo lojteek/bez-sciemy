@@ -1686,3 +1686,51 @@ de: Wer braucht öfter Zeit allein?
 es: ¿Quién necesita más tiempo a solas?
 pt: Quem precisa mais de tempo a sós?
 fr: Qui a le plus souvent besoin de temps pour soi ?
+
+@who-0214 daily 1
+pl: Kto robi lepszą jajecznicę? || Jaki jest sekret?
+en: Who makes better scrambled eggs? || What's the secret?
+de: Wer macht das bessere Rührei? || Was ist das Geheimnis?
+es: ¿Quién hace mejores huevos revueltos? || ¿Cuál es el secreto?
+pt: Quem faz melhores ovos mexidos? || Qual é o segredo?
+fr: Qui fait les meilleurs œufs brouillés ? || Quel est le secret ?
+
+@who-0216 humor 1
+pl: Kto częściej rozmawia ze zwierzętami jak z ludźmi? || Jakie było ostatnie takie zdanie?
+en: Who talks to animals like people more often? || What did they last say to one?
+de: Wer redet öfter mit Tieren wie mit Menschen? || Was wurde zuletzt gesagt?
+es: ¿Quién habla más con los animales como si fueran personas? || ¿Qué les dijo la última vez?
+pt: Quem fala mais com animais como se fossem pessoas? || O que lhes disse da última vez?
+fr: Qui parle le plus aux animaux comme à des gens ? || Pour leur dire quoi, la dernière fois ?
+
+@who-0217 humor 1
+pl: Kto wygrałby w teleturnieju? || W jakiej kategorii?
+en: Who would win a quiz show? || In which category?
+de: Wer würde eine Quizshow gewinnen? || In welcher Kategorie?
+es: ¿Quién ganaría un concurso de la tele? || ¿En qué categoría?
+pt: Quem ganharia um concurso de televisão? || Em que categoria?
+fr: Qui gagnerait un jeu télévisé ? || Dans quelle catégorie ?
+
+@who-0218 intimacy 2
+pl: Kto pierwszy napisał po pierwszej randce? || Co było w tej wiadomości?
+en: Who texted first after the first date? || What did it say?
+de: Wer hat nach dem ersten Date zuerst geschrieben? || Was stand drin?
+es: ¿Quién escribió primero después de la primera cita? || ¿Qué decía el mensaje?
+pt: Quem escreveu primeiro depois do primeiro encontro? || O que dizia a mensagem?
+fr: Qui a écrit en premier après le premier rendez-vous ? || Que disait le message ?
+
+@who-0219 future 1
+pl: Kto bardziej chce kiedyś zamieszkać za granicą? || Gdzie?
+en: Who's keener to live abroad one day? || Where?
+de: Wer möchte eher mal im Ausland leben? || Wo?
+es: ¿Quién tiene más ganas de vivir fuera algún día? || ¿Dónde?
+pt: Quem tem mais vontade de viver no estrangeiro um dia? || Onde?
+fr: Qui a le plus envie de vivre à l'étranger un jour ? || Où ?
+
+@who-0220 future 1
+pl: Kto pierwszy zaplanuje następny urlop? || Dokąd?
+en: Who will plan the next holiday first? || Where to?
+de: Wer plant zuerst den nächsten Urlaub? || Wohin?
+es: ¿Quién planeará antes las próximas vacaciones? || ¿Adónde?
+pt: Quem vai planear primeiro as próximas férias? || Para onde?
+fr: Qui organisera en premier les prochaines vacances ? || Où ça ?

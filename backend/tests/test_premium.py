@@ -60,3 +60,21 @@ async def test_adult_requires_both_consents_and_premium(pair):
     await b.post("/me/adult-consent", {"withdraw": True})
     cat = {m["id"]: m for m in (await a.get("/games/catalog"))["modes"]}
     assert cat["afterdark"]["locked"]
+
+
+async def test_flags_hide_unfinished_modules_and_block_verify(pair, http, monkeypatch):
+    from app.flags import compute
+
+    a, _, _ = pair
+    f = (await http.get("/flags")).json()["flags"]
+    assert f["purchases"] and f["purchases_sandbox"] and f["demo"]  # dev/test: adaptery deweloperskie
+    # produkcja bez kluczy: zakupy (adapter sklepów otwarty), Apple/Google i demo ukryte
+    s = get_settings().model_copy(update={"env": "prod", "purchases_backend": "stores", "demo_enabled": False})
+    p = compute(s)
+    assert not p["purchases"] and not p["sign_in_apple"] and not p["sign_in_google"] and not p["demo"]
+    assert compute(s.model_copy(update={"google_client_ids": "x.apps.googleusercontent.com"}))["sign_in_google"]
+    # ręczne wyłączenie działa także po stronie serwera: zakup nie przechodzi
+    monkeypatch.setattr(get_settings(), "flags_off", "purchases")
+    assert (await http.get("/flags")).json()["flags"]["purchases"] is False
+    await a.post("/premium/verify", {"platform": "ios", "receipt": "sandbox:premium_month:txf"}, expect=503)
+    assert (await a.get("/premium/status"))["premium"] is False

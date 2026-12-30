@@ -1324,3 +1324,27 @@ de: Nachthimmel
 es: Cielo nocturno
 pt: Céu noturno
 fr: Ciel nocturne
+
+@telepathy-0168 daily 1
+pl: Kompas
+en: Compass
+de: Kompass
+es: Brújula
+pt: Bússola
+fr: Boussole
+
+@telepathy-0169 daily 1
+pl: Karuzela
+en: Carousel
+de: Karussell
+es: Tiovivo
+pt: Carrossel
+fr: Manège
+
+@telepathy-0170 daily 1
+pl: Puzzle
+en: Jigsaw
+de: Puzzle
+es: Puzle
+pt: Puzzle
+fr: Puzzle

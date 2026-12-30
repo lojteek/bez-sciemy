@@ -114,3 +114,43 @@ de: Wie viele Tage Bettenmachen übernimmst du?
 es: ¿Cuántos días de hacer la cama asumes?
 pt: Quantos dias de fazer a cama assumes?
 fr: Combien de jours de lit à faire prends-tu ?
+
+@auction-0016 daily 1
+pl: Ile porannych kaw zrobisz drugiej połówce w tym tygodniu?
+en: How many morning coffees will you make your other half this week?
+de: Wie viele Morgenkaffees machst du deinem Schatz diese Woche?
+es: ¿Cuántos cafés de mañana harás a tu pareja esta semana?
+pt: Quantos cafés de manhã vais fazer à tua cara-metade esta semana?
+fr: Combien de cafés du matin feras-tu à ta moitié cette semaine ?
+
+@auction-0017 daily 1
+pl: Ile minut masażu stóp oferujesz dziś wieczorem?
+en: How many minutes of foot massage will you offer tonight?
+de: Wie viele Minuten Fußmassage bietest du heute Abend?
+es: ¿Cuántos minutos de masaje de pies ofreces esta noche?
+pt: Quantos minutos de massagem nos pés ofereces esta noite?
+fr: Combien de minutes de massage des pieds offres-tu ce soir ?
+
+@auction-0018 daily 1
+pl: Ile wieczorów bez telefonu wytrzymasz w tym miesiącu?
+en: How many phone-free evenings can you manage this month?
+de: Wie viele handyfreie Abende schaffst du diesen Monat?
+es: ¿Cuántas noches sin móvil aguantas este mes?
+pt: Quantas noites sem telemóvel aguentas este mês?
+fr: Combien de soirées sans téléphone tiendras-tu ce mois-ci ?
+
+@auction-0019 daily 1
+pl: Ile razy w tym tygodniu wyniesiesz śmieci bez przypominania?
+en: How many times this week will you take the bins out unprompted?
+de: Wie oft bringst du diese Woche ungefragt den Müll raus?
+es: ¿Cuántas veces sacarás la basura esta semana sin que te lo pidan?
+pt: Quantas vezes vais levar o lixo esta semana sem te pedirem?
+fr: Combien de fois sortiras-tu les poubelles cette semaine sans qu'on te le demande ?
+
+@auction-0020 daily 1
+pl: Ile nowych przepisów wypróbujesz w tym miesiącu?
+en: How many new recipes will you try this month?
+de: Wie viele neue Rezepte probierst du diesen Monat aus?
+es: ¿Cuántas recetas nuevas probarás este mes?
+pt: Quantas receitas novas vais experimentar este mês?
+fr: Combien de nouvelles recettes testeras-tu ce mois-ci ?

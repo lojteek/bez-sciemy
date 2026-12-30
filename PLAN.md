@@ -63,7 +63,7 @@ Puste repo → stos z SPEC: Expo SDK 58 (RN 0.88, React 19.3) + development buil
 | E3-04 | Minigry: rysowanie, telepatia, 2 prawdy, zdjęcie (kafelki), refleks, data, licytacja, ruletka, pamięć, zakazane słowo | ✅ API / 🟡 UI (zbudowane, E2E tylko część) | engine, `Answer.tsx`, `DrawPad.tsx` | `test_games.py` |
 | E3-05 | Wspólny wybór (jedzenie, filmy, restauracje, randki), dogrywka, własne karty | ✅ | `like` + `custom-cards` | E2E `food` |
 | E3-06 | Generator randek: czas, dom/wyjście, pogoda (deklaracja), budżety 0–50/50–150/150–300/bez limitu/własny, godziny, koszty, zamiana, plan na deszcz | ✅ API / ⬜ ekran | `routers/dates.py`, `content/dateplan.json` | `test_date_plan_budget_rain_and_swap` |
-| E3-07 | Treść: 2000 unikalnych kart (próg), 5000–10000 (pełny) | 🟡 **322** bazowe (PL/EN 322, DE/ES/PT/FR 84) | `content/src/*.txt`, `tools/build.py` | `build.py --check`, `build/COVERAGE.md` |
+| E3-07 | Treść: 2000 unikalnych kart (próg), 5000–10000 (pełny) | ✅ próg: **2007** bazowe, 100% w 6 językach; 🟡 pełny zakres 5000–10 000 otwarty | `content/src/*.txt`, `tools/build.py` | `build.py --check`, `build/COVERAGE.md` |
 | E3-08 | Walidator braków tłumaczeń, import CSV, raport pokrycia, wykrywanie kopii/parafraz | ✅ | `content/tools/build.py` | `build.py --check` |
 
 ## Etap 4 — widżety natywne

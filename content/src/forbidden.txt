@@ -325,3 +325,11 @@ de: auch
 es: también
 pt: também
 fr: aussi
+
+@forbidden-0051 daily 1
+pl: chyba
+en: probably
+de: wahrscheinlich
+es: seguramente
+pt: se calhar
+fr: sûrement

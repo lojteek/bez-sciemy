@@ -51,3 +51,67 @@ de: Welche Regel legen wir für das nächste Mal fest?
 es: ¿Qué regla acordamos para la próxima vez?
 pt: Que regra combinamos para a próxima vez?
 fr: Quelle règle fixons-nous pour la prochaine fois ?
+
+@makeup-0008 conflict 2
+pl: Które twoje słowa dotarły do mnie inaczej, niż miały?
+en: What did I hear differently from what you meant?
+de: Was habe ich anders verstanden, als du es gemeint hast?
+es: ¿Qué entendí distinto de lo que querías decir?
+pt: O que percebi de forma diferente do que querias dizer?
+fr: Qu'ai-je compris autrement que ce que tu voulais dire ?
+
+@makeup-0009 conflict 2
+pl: Czego potrzebujesz teraz: rozmowy, przytulenia czy chwili ciszy?
+en: What do you need now: a talk, a hug or a moment of quiet?
+de: Was brauchst du jetzt: Reden, eine Umarmung oder Ruhe?
+es: ¿Qué necesitas ahora: hablar, un abrazo o un rato de calma?
+pt: De que precisas agora: conversar, um abraço ou um momento de calma?
+fr: De quoi as-tu besoin maintenant : parler, un câlin ou un moment de calme ?
+
+@makeup-0010 conflict 2
+pl: Jaką jedną rzecz możemy zrobić jutro inaczej?
+en: What one thing can we do differently tomorrow?
+de: Was können wir morgen anders machen?
+es: ¿Qué cosa podemos hacer distinto mañana?
+pt: Que coisa podemos fazer de forma diferente amanhã?
+fr: Quelle chose pourrait-on faire autrement demain ?
+
+@makeup-0011 conflict 2
+pl: Co w tej kłótni było naprawdę o czymś innym?
+en: What was this argument really about?
+de: Worum ging es in diesem Streit eigentlich?
+es: ¿De qué iba realmente esta discusión?
+pt: Sobre o que era realmente esta discussão?
+fr: De quoi parlait vraiment cette dispute ?
+
+@makeup-0012 conflict 2
+pl: Które moje zdanie zabolało najbardziej?
+en: Which thing I said hurt the most?
+de: Welcher Satz von mir hat am meisten wehgetan?
+es: ¿Qué frase mía dolió más?
+pt: Que frase minha doeu mais?
+fr: Quelle phrase de ma part a fait le plus mal ?
+
+@makeup-0013 conflict 2
+pl: Co doceniasz w tym, jak próbujemy to naprawić?
+en: What do you appreciate in how we're trying to fix this?
+de: Was schätzt du daran, wie wir es zu lösen versuchen?
+es: ¿Qué valoras de cómo intentamos arreglarlo?
+pt: O que valorizas na forma como tentamos resolver isto?
+fr: Qu'apprécies-tu dans notre façon d'essayer d'arranger ça ?
+
+@makeup-0014 conflict 2
+pl: Jaki sygnał da znać, że potrzebujemy przerwy w rozmowie?
+en: What signal will tell us we need a break from talking?
+de: Welches Zeichen sagt uns, dass wir eine Gesprächspause brauchen?
+es: ¿Qué señal nos dirá que necesitamos una pausa?
+pt: Que sinal nos dirá que precisamos de uma pausa?
+fr: Quel signal nous dira qu'on a besoin d'une pause ?
+
+@makeup-0015 conflict 2
+pl: Co z tej rozmowy jest dla ciebie najważniejsze do zapamiętania?
+en: What do you want me to remember from this talk?
+de: Was soll ich mir aus diesem Gespräch merken?
+es: ¿Qué quieres que recuerde de esta charla?
+pt: O que queres que eu guarde desta conversa?
+fr: Que veux-tu que je retienne de cette discussion ?

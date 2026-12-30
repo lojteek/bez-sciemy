@@ -11,6 +11,7 @@ from ..bus import emit
 from ..config import get_settings
 from ..db import get_db
 from ..deps import active_couple, current_user, err
+from ..flags import compute
 from ..models import Entitlement, InventoryItem, User
 from ..premium import couple_premium, user_premium
 from ..progress import FREE_CAPSULES_ACTIVE, FREE_DATES_PER_MONTH, FREE_ROUNDS_PER_DAY
@@ -40,6 +41,8 @@ class VerifyIn(BaseModel):
 
 
 async def _apply(db, u: User, platform: str, receipt: str) -> Entitlement:
+    if not compute(get_settings())["purchases"]:
+        raise err(503, "feature_off")
     try:
         v = verify(platform, receipt)
     except NotConfigured as e:

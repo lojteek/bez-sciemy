@@ -154,3 +154,43 @@ de: Thema: schlimmste Frisuren
 es: Tema: peores cortes de pelo
 pt: Tema: piores cortes de cabelo
 fr: Thème : pires coupes de cheveux
+
+@twotruths-0021 daily 1
+pl: Temat: moje szkolne lata
+en: Topic: my school years
+de: Thema: meine Schulzeit
+es: Tema: mis años de colegio
+pt: Tema: os meus anos de escola
+fr: Thème : mes années d'école
+
+@twotruths-0022 daily 1
+pl: Temat: wakacje z dzieciństwa
+en: Topic: childhood holidays
+de: Thema: Urlaube in der Kindheit
+es: Tema: vacaciones de la infancia
+pt: Tema: férias de infância
+fr: Thème : vacances d'enfance
+
+@twotruths-0023 daily 1
+pl: Temat: jedzenie, którego nie znoszę
+en: Topic: food I can't stand
+de: Thema: Essen, das ich nicht ausstehen kann
+es: Tema: comida que no soporto
+pt: Tema: comida que não suporto
+fr: Thème : la nourriture que je déteste
+
+@twotruths-0024 daily 1
+pl: Temat: moje ukryte talenty
+en: Topic: my hidden talents
+de: Thema: meine versteckten Talente
+es: Tema: mis talentos ocultos
+pt: Tema: os meus talentos escondidos
+fr: Thème : mes talents cachés
+
+@twotruths-0025 daily 1
+pl: Temat: spotkania ze znanymi osobami
+en: Topic: run-ins with famous people
+de: Thema: Begegnungen mit Promis
+es: Tema: encuentros con famosos
+pt: Tema: encontros com famosos
+fr: Thème : rencontres avec des célébrités

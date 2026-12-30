@@ -466,3 +466,51 @@ de: Jemand kontrolliert deine Likes in sozialen Medien.
 es: Alguien revisa tus «me gusta» en redes.
 pt: Alguém vê os teus gostos nas redes sociais.
 fr: Quelqu'un épluche tes likes sur les réseaux.
+
+@flags-0061 daily 1
+pl: Ktoś zawsze zostawia ci ostatni kawałek ciasta.
+en: Someone always saves you the last slice of cake.
+de: Jemand lässt dir immer das letzte Stück Kuchen.
+es: Alguien siempre te guarda el último trozo de tarta.
+pt: Alguém guarda-te sempre a última fatia de bolo.
+fr: Quelqu'un te garde toujours la dernière part de gâteau.
+
+@flags-0062 daily 1
+pl: Ktoś odpisuje „k” na długą wiadomość.
+en: Someone replies "k" to a long message.
+de: Jemand antwortet auf eine lange Nachricht mit „k“.
+es: Alguien responde «vale» a un mensaje largo.
+pt: Alguém responde «ok» a uma mensagem longa.
+fr: Quelqu'un répond « ok » à un long message.
+
+@flags-0063 daily 1
+pl: Ktoś pamięta o twoich ważnych terminach.
+en: Someone remembers your important deadlines.
+de: Jemand denkt an deine wichtigen Termine.
+es: Alguien recuerda tus fechas importantes.
+pt: Alguém lembra-se dos teus prazos importantes.
+fr: Quelqu'un se souvient de tes échéances importantes.
+
+@flags-0064 daily 1
+pl: Ktoś nigdy nie pyta, jak minął twój dzień.
+en: Someone never asks how your day went.
+de: Jemand fragt nie, wie dein Tag war.
+es: Alguien nunca pregunta qué tal tu día.
+pt: Alguém nunca pergunta como foi o teu dia.
+fr: Quelqu'un ne demande jamais comment s'est passée ta journée.
+
+@flags-0065 daily 1
+pl: Ktoś zaprasza cię do swoich planów z przyjaciółmi.
+en: Someone includes you in plans with friends.
+de: Jemand bezieht dich in Pläne mit Freunden ein.
+es: Alguien te incluye en sus planes con amistades.
+pt: Alguém te inclui nos planos com amigos.
+fr: Quelqu'un t'inclut dans ses plans entre amis.
+
+@flags-0066 daily 1
+pl: Ktoś żartuje z twoich słabości przy innych.
+en: Someone jokes about your weaknesses in front of others.
+de: Jemand macht vor anderen Witze über deine Schwächen.
+es: Alguien bromea sobre tus debilidades delante de otros.
+pt: Alguém goza com as tuas fraquezas à frente dos outros.
+fr: Quelqu'un plaisante sur tes faiblesses devant les autres.
