@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { type ApiError, post } from '@/api/client';
 import { invalidate, useQuery } from '@/api/query';
 import type { CatalogMode } from '@/api/types';
-import { fmtDate, t } from '@/i18n';
+import { t } from '@/i18n';
 import { modeName, modeRules } from '@/i18n/modes';
 import { useCouple } from '@/state/session';
 import { COVER_EYES } from '@/ui/covers';
@@ -55,9 +55,12 @@ export default function Setup() {
           <Txt v="h1" style={{ fontSize: 48, lineHeight: 52 }} accessibilityRole="header">
             {modeName(mode ?? '')}
           </Txt>
-          <Txt v="kicker" color={C.muted}>
-            {t('tab.today')} • {fmtDate(new Date(), { day: 'numeric', month: 'long' })}
-          </Txt>
+          {m ? (
+            <Txt v="label" color={C.muted}>
+              {t('common.min', { n: m.minutes })}
+              {m.live && !m.async ? ` · ${t('setup.live')}` : ''}
+            </Txt>
+          ) : null}
         </View>
         <Eyes expression={e.ex} heart={e.heart ?? true} rays={e.rays} width={220} track style={{ alignSelf: 'center' }} />
         {m ? (
@@ -97,7 +100,7 @@ export default function Setup() {
           </View>
         ) : null}
       </ScrollView>
-      <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, padding: S.page, paddingBottom: ins.bottom + S.m, gap: S.s, backgroundColor: C.cream }}>
+      <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, padding: S.page, paddingBottom: ins.bottom + S.m, gap: S.s, backgroundColor: C.cream, borderTopWidth: 1, borderTopColor: C.line }}>
         {q.data?.rounds_left === 0 && !err ? (
           <Txt color={C.ink} center>
             {t('play.limit')}

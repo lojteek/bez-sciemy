@@ -65,3 +65,9 @@ cd content && python3 tools/build.py --check
 2. Na fizycznym Androidzie: `npx expo run:android` (pełny `assembleDebug`, gdy Maven Central przestanie zwracać 429).
 3. Sklepy: utworzyć produkty `premium_month`, `premium_year` (jedna grupa subskrypcji), `premium_life` w App Store Connect i Play Console, ustawić URL powiadomień (`/premium/notifications/apple`, push Pub/Sub na `/premium/notifications/google`), konto usługi Play, `BZ_PURCHASES_BACKEND=stores`; przetestować kontem Sandbox Apple ID i licencjonowanym testerem Play na urządzeniu. Dostawca SMTP (`BZ_SMTP_*`). Expo push (`BZ_PUSH_BACKEND=expo`).
 4. Treść ponad próg: kolejne partie `add_batch.py --skip-existing` (najmniej nasycone: honest, whoright, loyalty, ranking, makeup, auction, twotruths, whatwould), po każdej `build.py --check` i commit.
+
+## Dopracowanie UI/UX (30.12.2026)
+- Audyt przed i po na prawdziwych zrzutach (51 ekranów, wersja web): `design-audit/RAPORT.md`, zrzuty w `design-audit/before|after|compare`.
+- Systemowo: neutralne chipy (kolor znaczy tylko „zaznaczone”), przyciski bez łamania etykiet na 3 linie, spokojniejszy kicker, tint `white` dla kart z listą.
+- Ekrany: ustawienia gry, nastrój, pytanie i wyzwanie dnia, podsumowanie gry, płótno, skarbonka, zwierzak, My, parowanie, kod z e-maila, Dziś na małym ekranie.
+- Testy: tsc, lint i `npm test` 13/13 przechodzą; gra we dwoje (who, knowme, food) bez błędów konsoli. Bez testu na urządzeniu.

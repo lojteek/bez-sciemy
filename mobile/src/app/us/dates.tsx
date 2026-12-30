@@ -120,7 +120,7 @@ export default function Dates() {
           </Txt>
           <View style={{ flexDirection: 'row', gap: S.s }}>
             {(['any', 'low', 'free'] as const).map((x) => (
-              <Chip key={x} label={t(`dates.bi.${x}` as Key)} on={budgetI === x} tint="butter" onPress={() => setBudgetI(x)} />
+              <Chip key={x} label={t(`dates.bi.${x}` as Key)} on={budgetI === x} onPress={() => setBudgetI(x)} />
             ))}
           </View>
           {idea ? (
@@ -175,7 +175,7 @@ export default function Dates() {
           </Txt>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: S.s }}>
             {BUDGETS.map((x) => (
-              <Chip key={x} label={x === 'none' ? t('dates.no_limit') : x === 'custom' ? t('dates.custom') : `${x} zł`} on={p.budget === x} tint="butter" onPress={() => setP({ ...p, budget: x })} />
+              <Chip key={x} label={x === 'none' ? t('dates.no_limit') : x === 'custom' ? t('dates.custom') : `${x} zł`} on={p.budget === x} onPress={() => setP({ ...p, budget: x })} />
             ))}
           </View>
           {p.budget === 'custom' ? <Field label={t('dates.budget_max')} value={p.budget_max} onChangeText={(v) => setP({ ...p, budget_max: v.replace(/\D/g, '') })} keyboardType="number-pad" maxLength={6} /> : null}

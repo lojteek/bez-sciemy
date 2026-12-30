@@ -9,7 +9,7 @@ import type { Mood, Today } from '@/api/types';
 import { t } from '@/i18n';
 import { Eyes, MOOD_EYES } from '@/ui/Eyes';
 import { Btn, Chip, errText, Field, Header, Segmented, Txt, tap, toast } from '@/ui/kit';
-import { C, S } from '@/ui/theme';
+import { C, R, S } from '@/ui/theme';
 
 const NEEDS = ['talk', 'space', 'hug', 'closeness', 'food', 'rest', 'fun'] as const;
 
@@ -75,10 +75,10 @@ export default function MoodScreen() {
                   tap();
                   setEx(k);
                 }}
-                style={{ width: '23%', minHeight: 84, borderRadius: 18, backgroundColor: on ? C.ink : C.white, alignItems: 'center', justifyContent: 'center', padding: 4 }}
+                style={{ width: '23%', minHeight: 96, borderRadius: R.input, backgroundColor: on ? C.ink : C.white, alignItems: 'center', justifyContent: 'center', gap: S.x, paddingHorizontal: S.x, paddingVertical: S.s }}
               >
                 <Eyes expression={me.ex} heart={me.heart} rays={me.rays} width={60} color={on ? C.cream : C.ink} blink={false} />
-                <Txt v="small" color={on ? C.cream : C.ink} numberOfLines={1} style={{ fontSize: 11 }}>
+                <Txt v="small" center color={on ? C.cream : C.ink} numberOfLines={2} style={{ fontSize: 11, lineHeight: 14 }}>
                   {t(`mood.${k}` as 'mood.joy')}
                 </Txt>
               </Pressable>

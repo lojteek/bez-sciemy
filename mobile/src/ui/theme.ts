@@ -14,7 +14,7 @@ export const C = {
   tomatoDark: '#D92D1B',
 } as const;
 
-export type Tint = 'tomato' | 'powder' | 'butter' | 'lavender' | 'ink' | 'cream';
+export type Tint = 'tomato' | 'powder' | 'butter' | 'lavender' | 'ink' | 'cream' | 'white';
 export const TINT_BG: Record<Tint, string> = {
   tomato: C.tomato,
   powder: C.powder,
@@ -22,6 +22,7 @@ export const TINT_BG: Record<Tint, string> = {
   lavender: C.lavender,
   ink: C.ink,
   cream: C.cream,
+  white: C.white,
 };
 export const TINT_FG: Record<Tint, string> = {
   tomato: C.ink,
@@ -30,6 +31,7 @@ export const TINT_FG: Record<Tint, string> = {
   lavender: C.ink,
   ink: C.cream,
   cream: C.ink,
+  white: C.ink,
 };
 
 export const S = { x: 4, s: 8, m: 16, l: 24, xl: 32, xxl: 48, page: 20 } as const;
@@ -54,6 +56,6 @@ export const T = {
   body: { fontFamily: F.body, fontSize: 16, lineHeight: 23 },
   label: { fontFamily: F.bodyMed, fontSize: 15, lineHeight: 20 },
   small: { fontFamily: F.body, fontSize: 13, lineHeight: 18 },
-  kicker: { fontFamily: F.bodySemi, fontSize: 12, letterSpacing: 2.4, lineHeight: 16, textTransform: 'uppercase' as const },
+  kicker: { fontFamily: F.bodySemi, fontSize: 12, letterSpacing: 1.2, lineHeight: 16, textTransform: 'uppercase' as const },
   game: { fontFamily: F.display, fontSize: 44, letterSpacing: -1.4, lineHeight: 46 },
 } as const;

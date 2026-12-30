@@ -112,7 +112,7 @@ export default function Piggy() {
                     ))}
                   </View>
                 ) : (
-                  <Txt color={C.muted}>{t('piggy.no_goals')}</Txt>
+                  <Btn small kind="outline" icon="plus" label={t('piggy.new_goal')} onPress={() => setMode('goal')} style={{ alignSelf: 'flex-start' }} />
                 )
               ) : null}
               <Field label={mode === 'goal' ? t('memory.title') : t('piggy.what')} value={f.title} onChangeText={(v) => setF({ ...f, title: v })} maxLength={mode === 'goal' ? 80 : 120} />
@@ -125,7 +125,7 @@ export default function Piggy() {
               />
               <View style={{ flexDirection: 'row', gap: S.s }}>
                 {CUR.map((x) => (
-                  <Chip key={x} label={x} on={f.currency === x} tint="lavender" onPress={() => setF({ ...f, currency: x })} />
+                  <Chip key={x} label={x} on={f.currency === x} onPress={() => setF({ ...f, currency: x })} />
                 ))}
               </View>
               {curMismatch ? <Txt color={C.tomatoDark}>{t('piggy.currency_mismatch')}</Txt> : null}

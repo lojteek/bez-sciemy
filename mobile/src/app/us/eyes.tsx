@@ -46,7 +46,7 @@ export default function EyesEditor() {
         <Eyes expression={ex} width={220} config={cfg as EyeConfig} blink track label={t('eyes.preview')} />
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: S.s }}>
           {EXPR.map((e) => (
-            <Chip key={e} label={t(`eyes.ex.${e}` as Key)} on={ex === e} tint="butter" onPress={() => setEx(e)} />
+            <Chip key={e} label={t(`eyes.ex.${e}` as Key)} on={ex === e} onPress={() => setEx(e)} />
           ))}
         </View>
       </Card>

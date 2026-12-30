@@ -77,7 +77,7 @@ export default function Auth() {
           </Txt>
           <View style={{ flexDirection: 'row', gap: S.s, flexWrap: 'wrap' }}>
             {(['wojtek', 'ola', 'tester'] as const).map((who) => (
-              <Chip key={who} label={who === 'tester' ? 'Tester (solo)' : who[0].toUpperCase() + who.slice(1)} tint="butter" onPress={() => go(who, () => post<Tokens>('/auth/demo', { who }))} />
+              <Chip key={who} label={who === 'tester' ? 'Tester (solo)' : who[0].toUpperCase() + who.slice(1)} onPress={() => go(who, () => post<Tokens>('/auth/demo', { who }))} />
             ))}
           </View>
         </View>

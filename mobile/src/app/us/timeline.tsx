@@ -65,11 +65,11 @@ export default function Timeline() {
     <Screen header={<Header title={t('feat.memories')} right={<IconBtn name="plus" label={t('memory.add')} onPress={() => router.push('/us/memory/new')} />} />}>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: S.s }}>
         <Chip label={t('memory.all')} on={!album && !milestones} onPress={() => (setAlbum(null), setMilestones(false))} />
-        <Chip label={t('memory.milestones')} on={milestones} tint="butter" onPress={() => setMilestones((v) => !v)} />
+        <Chip label={t('memory.milestones')} on={milestones} onPress={() => setMilestones((v) => !v)} />
         {(al.data?.albums ?? [])
           .filter((a) => a.name)
           .map((a) => (
-            <Chip key={a.name} label={`${a.name} · ${a.count}`} on={album === a.name} tint="lavender" onPress={() => setAlbum(album === a.name ? null : a.name)} />
+            <Chip key={a.name} label={`${a.name} · ${a.count}`} on={album === a.name} onPress={() => setAlbum(album === a.name ? null : a.name)} />
           ))}
         <Chip label={t('feat.map')} onPress={() => router.push('/us/map')} />
       </View>

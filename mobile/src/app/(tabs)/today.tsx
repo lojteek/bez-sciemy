@@ -136,7 +136,7 @@ function MoodHalf({ who, name, mood, onPress, mine }: { who: string; name: strin
       <Txt v="small" color={C.muted}>
         {who}
       </Txt>
-      <Txt v="h3" numberOfLines={1}>
+      <Txt v="h3" numberOfLines={2}>
         {mood?.active ? label : t('today.mood_none')}
       </Txt>
       {mood?.active && mood.message ? (

@@ -27,7 +27,7 @@ export default function Code() {
     }
   };
   return (
-    <Shell title={t('ob.code.title')} body={t('ob.code.body', { email: email ?? '' })} eyes="wide" footer={<Btn label={t('common.continue')} busy={busy} disabled={code.length !== 6} onPress={() => verify()} testID="code-ok" />}>
+    <Shell title={t('ob.code.title')} body={email ? t('ob.code.body', { email }) : t('ob.code.body_noemail')} eyes="wide" footer={<Btn label={t('common.continue')} busy={busy} disabled={code.length !== 6} onPress={() => verify()} testID="code-ok" />}>
       <Field
         testID="code-input"
         value={code}

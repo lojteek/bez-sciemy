@@ -46,14 +46,14 @@ export default function Games() {
                 </Txt>
               ) : null}
               <Field value={search} onChangeText={setSearch} placeholder={t('games.search')} accessibilityLabel={t('games.search')} returnKeyType="search" />
-              <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: S.s }}>
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -S.page }} contentContainerStyle={{ gap: S.s, paddingHorizontal: S.page }}>
                 {FILTERS.map((x) => (
-                  <Chip key={x} label={t(`games.filter.${x}`)} on={f === x} onPress={() => setF(x)} tint="butter" />
+                  <Chip key={x} label={t(`games.filter.${x}`)} on={f === x} onPress={() => setF(x)} />
                 ))}
               </ScrollView>
-              <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: S.s }}>
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -S.page }} contentContainerStyle={{ gap: S.s, paddingHorizontal: S.page }}>
                 {TOPICS.map((x) => (
-                  <Chip key={x} label={t(`games.topic.${x}`)} on={topic === x} onPress={() => setTopic(topic === x ? null : x)} tint="lavender" />
+                  <Chip key={x} label={t(`games.topic.${x}`)} on={topic === x} onPress={() => setTopic(topic === x ? null : x)} />
                 ))}
               </ScrollView>
               <Txt v="h3" style={{ marginTop: S.s }}>

@@ -103,15 +103,16 @@ export default function Canvas() {
           </Svg>
         ) : null}
       </View>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: S.s }}>
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
         {COLORS.map((c) => (
           <Pressable
             key={c}
             accessibilityRole="radio"
             accessibilityState={{ selected: color === c }}
             accessibilityLabel={t('canvas.color')}
+            hitSlop={4}
             onPress={() => setColor(c)}
-            style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: c, borderWidth: color === c ? 4 : 1.5, borderColor: C.ink }}
+            style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: c, borderWidth: color === c ? 4 : 1.5, borderColor: C.ink }}
           />
         ))}
       </View>
@@ -131,6 +132,7 @@ export default function Canvas() {
       </View>
       <View style={{ flexDirection: 'row', gap: S.s }}>
         <Btn
+          small
           style={{ flex: 1 }}
           kind="outline"
           icon="undo"
@@ -140,7 +142,7 @@ export default function Canvas() {
           }
         />
         <Btn
-          style={{ flex: 1 }}
+          small
           kind="ghost"
           icon="trash"
           label={t('canvas.clear')}

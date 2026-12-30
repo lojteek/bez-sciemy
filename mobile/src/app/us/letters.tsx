@@ -84,7 +84,7 @@ export default function Letters() {
           <>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: S.s }}>
               {OCCASIONS.map((o) => (
-                <Chip key={o} label={t(o)} tint="lavender" on={occasion === t(o)} onPress={() => setOccasion(t(o))} />
+                <Chip key={o} label={t(o)} on={occasion === t(o)} onPress={() => setOccasion(t(o))} />
               ))}
             </View>
             <Field label={t('letters.occasion')} value={occasion} onChangeText={setOccasion} maxLength={80} />

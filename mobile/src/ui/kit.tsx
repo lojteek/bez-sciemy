@@ -80,6 +80,7 @@ export function Btn({
         {
           minHeight: small ? 44 : 56,
           paddingHorizontal: small ? S.m : S.l,
+          paddingVertical: S.s,
           borderRadius: R.pill,
           backgroundColor: bg,
           flexDirection: 'row',
@@ -98,7 +99,7 @@ export function Btn({
       ) : (
         <>
           {icon ? <Icon name={icon} size={20} color={fg} /> : null}
-          <Text style={[small ? T.label : T.title, { color: fg, fontFamily: F.heavy }]} maxFontSizeMultiplier={1.5}>
+          <Text numberOfLines={2} style={[small ? T.label : T.title, { color: fg, fontFamily: F.heavy, textAlign: 'center', flexShrink: 1 }]} maxFontSizeMultiplier={1.5}>
             {label}
           </Text>
           {arrow ? <Icon name="arrow" size={20} color={fg} /> : null}
@@ -152,7 +153,6 @@ export function Screen({
   bg = C.cream,
   pad = true,
   header,
-  refresh,
   bottom = true,
 }: {
   children: ReactNode;
@@ -160,7 +160,6 @@ export function Screen({
   bg?: string;
   pad?: boolean;
   header?: ReactNode;
-  refresh?: () => void;
   bottom?: boolean;
 }) {
   const ins = useSafeAreaInsets();
@@ -175,7 +174,6 @@ export function Screen({
       ) : (
         <View style={[{ flex: 1 }, inner]}>{children}</View>
       )}
-      {refresh ? null : null}
     </View>
   );
 }
@@ -372,7 +370,7 @@ export function Field(p: TextInputProps & { label?: string; error?: string }) {
   );
 }
 
-export function Chip({ label, on, onPress, tint = 'powder' }: { label: string; on?: boolean; onPress?: () => void; tint?: Tint }) {
+export function Chip({ label, on, onPress }: { label: string; on?: boolean; onPress?: () => void }) {
   return (
     <Pressable
       accessibilityRole="button"
@@ -382,7 +380,7 @@ export function Chip({ label, on, onPress, tint = 'powder' }: { label: string; o
         tap();
         onPress?.();
       }}
-      style={{ minHeight: 40, paddingHorizontal: S.m, borderRadius: R.pill, justifyContent: 'center', backgroundColor: on ? C.ink : TINT_BG[tint] }}
+      style={({ pressed }) => ({ minHeight: 40, paddingHorizontal: S.m, borderRadius: R.pill, justifyContent: 'center', backgroundColor: on ? C.ink : C.white, opacity: pressed ? 0.7 : 1 })}
     >
       <Txt v="label" color={on ? C.cream : C.ink} style={{ fontFamily: F.bodySemi }}>
         {label}

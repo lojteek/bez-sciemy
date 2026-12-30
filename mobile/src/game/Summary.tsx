@@ -33,11 +33,15 @@ export function SummaryBody({ s, couple }: { s: Session; couple: Couple }) {
     <View style={{ gap: S.l }}>
       <Underlined text={t('play.summary')} />
       <Eyes expression={sm.limit_reached ? 'sleepy' : 'happy'} rays={!sm.limit_reached} width={180} style={{ alignSelf: 'center' }} />
-      {lines.map((l) => (
-        <Txt key={l} v="h3">
-          {l}
-        </Txt>
-      ))}
+      {lines.length ? (
+        <Card tint="white" style={{ paddingVertical: S.s }}>
+          {lines.map((l, i) => (
+            <View key={l} style={{ paddingVertical: S.m, borderTopWidth: i ? 1 : 0, borderTopColor: C.line }}>
+              <Txt v="title">{l}</Txt>
+            </View>
+          ))}
+        </Card>
+      ) : null}
       {s.mode === 'desire' ? (
         <Card tint="lavender" style={{ gap: S.s }}>
           <Txt v="title">{t('play.mutual', { n: mutual.length })}</Txt>
@@ -60,7 +64,7 @@ export function SummaryBody({ s, couple }: { s: Session; couple: Couple }) {
           <Txt>{t('play.limit')}</Txt>
         </Card>
       ) : null}
-      <Txt v="small" color={C.muted}>
+      <Txt v="small" color={C.muted} center>
         {sm.played ?? 0}/{sm.total ?? s.length} · {t('common.skip')}: {sm.skipped ?? 0}
       </Txt>
     </View>

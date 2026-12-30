@@ -5,7 +5,7 @@ import { ApiError, patch, post, uuid } from '@/api/client';
 import { setData, useQuery } from '@/api/query';
 import { fmtNum, t, type Key } from '@/i18n';
 import { act } from '@/ui/forms';
-import { Btn, Card, Chip, errText, Field, Header, Progress, QueryView, Screen, Txt, toast } from '@/ui/kit';
+import { Btn, Card, errText, Field, Header, Progress, QueryView, Screen, Txt, toast } from '@/ui/kit';
 import { PetView } from '@/ui/Pet';
 import { C, R, S } from '@/ui/theme';
 
@@ -61,9 +61,9 @@ export default function PetScreen() {
               {t('pet.no_penalty')}
             </Txt>
             <View style={{ flexDirection: 'row', gap: S.s }}>
-              <Btn style={{ flex: 1 }} small label={t('pet.feed')} onPress={() => void doAct('feed', 'cookie')} testID="pet-feed" />
-              <Btn style={{ flex: 1 }} small kind="tomato" label={t('pet.play')} onPress={() => void doAct('play')} />
-              <Btn style={{ flex: 1 }} small kind="outline" label={t('pet.pet')} onPress={() => void doAct('pet')} />
+              <Btn style={{ flex: 1 }} small kind="white" label={t('pet.feed')} onPress={() => void doAct('feed', 'cookie')} testID="pet-feed" />
+              <Btn style={{ flex: 1 }} small kind="white" label={t('pet.play')} onPress={() => void doAct('play')} />
+              <Btn style={{ flex: 1 }} small kind="white" label={t('pet.pet')} onPress={() => void doAct('pet')} />
             </View>
             <Field label={t('pet.name')} value={name ?? p.name} onChangeText={setName} maxLength={24} />
             {name !== null && name.trim() && name !== p.name ? (
@@ -86,9 +86,9 @@ export default function PetScreen() {
                       {it.purchase_only ? t('pet.store_only') : it.seasonal ? t('pet.seasonal') : it.owned ? t('pet.owned') : it.locked ? t('pet.level_req', { n: it.level ?? 1 }) : t('pet.price', { n: it.coins })}
                     </Txt>
                     {it.owned ? (
-                      <Chip label={worn ? t('pet.take_off') : t('pet.wear')} on={worn} onPress={() => void dress(p, it.slot, it.id)} />
+                      <Btn small kind={worn ? 'ink' : 'outline'} label={worn ? t('pet.take_off') : t('pet.wear')} onPress={() => void dress(p, it.slot, it.id)} />
                     ) : !it.purchase_only && !it.locked ? (
-                      <Chip label={t('pet.unlock')} tint="butter" onPress={async () => put(await act(() => post<Pet>(`/pet/unlock/${it.id}`)))} />
+                      <Btn small kind="outline" label={t('pet.unlock')} onPress={async () => put(await act(() => post<Pet>(`/pet/unlock/${it.id}`)))} />
                     ) : null}
                   </View>
                 );

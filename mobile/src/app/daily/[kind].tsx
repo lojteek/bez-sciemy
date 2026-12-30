@@ -39,7 +39,6 @@ export default function DailyScreen() {
         {(d) => (
           <>
             <Card tint={isQ ? 'tomato' : 'butter'} style={{ gap: S.m }}>
-              <Txt v="kicker">{isQ ? t('today.question_kicker') : t('today.shortcut.challenge')}</Txt>
               <Txt v="h2">{d.card.q}</Txt>
               <Eyes expression={d.state === 'reveal' ? 'excited' : 'open'} width={110} style={{ alignSelf: 'flex-end' }} />
             </Card>
@@ -47,7 +46,7 @@ export default function DailyScreen() {
               <View style={{ gap: S.m }}>
                 <Field testID="daily-input" value={text} onChangeText={setText} placeholder={t('today.answer_placeholder')} multiline maxLength={1000} />
                 <Txt v="small" color={C.muted}>
-                  {t('play.secret', { name: pn })}
+                  {t(isQ ? 'today.secret_q' : 'today.secret_c', { name: pn })}
                 </Txt>
                 <Btn label={isQ ? t('today.send') : t('play.did_it')} busy={busy} disabled={isQ && !text.trim()} onPress={submit} testID="daily-send" />
               </View>

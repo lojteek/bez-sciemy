@@ -32,7 +32,7 @@ export const SECTIONS: { key: Key; items: Feature[] }[] = [
     key: 'us.section.memories',
     items: [
       { id: 'timeline', key: 'feat.memories', icon: 'photo', to: '/us/timeline' },
-      { id: 'map', key: 'feat.map', icon: 'pin', to: '/us/map' },
+      { id: 'map', key: 'feat.map', icon: 'map', to: '/us/map' },
       { id: 'duet', key: 'feat.duet', icon: 'photo', to: '/us/duet' },
       { id: 'secret', key: 'feat.secret_photo', icon: 'eye', to: '/us/secret' },
       { id: 'canvas', key: 'feat.canvas', icon: 'brush', to: '/us/canvas' },
@@ -173,7 +173,7 @@ export default function Us() {
                     .map((id) => ALL.find((f) => f.id === id))
                     .filter((f): f is Feature => !!f)
                     .map((f) => (
-                      <Chip key={f.id} label={t(f.key)} tint="butter" onPress={() => router.push(f.to as never)} />
+                      <Chip key={f.id} label={t(f.key)} onPress={() => router.push(f.to as never)} />
                     ))}
                 </View>
               </View>
