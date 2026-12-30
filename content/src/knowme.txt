@@ -478,3 +478,163 @@ de: Ein Geheimnis erzähle ich zuerst… :: Dir / Freunden / Familie / Niemandem
 es: Un secreto se lo cuento antes a… :: Ti / Mis amistades / Mi familia / Nadie
 pt: Um segredo conto primeiro a… :: Ti / Amigos / Família / Ninguém
 fr: Un secret, je le confie d'abord à… :: Toi / Mes amis / Ma famille / Personne
+
+@knowme-0061 daily 1
+pl: Mój ulubiony deser to… :: Sernik / Lody / Tiramisu / Szarlotka
+en: My favourite dessert is… :: Cheesecake / Ice cream / Tiramisu / Apple pie
+de: Mein Lieblingsdessert ist… :: Käsekuchen / Eis / Tiramisu / Apfelkuchen
+es: Mi postre favorito es… :: Tarta de queso / Helado / Tiramisú / Tarta de manzana
+pt: A minha sobremesa preferida é… :: Cheesecake / Gelado / Tiramisu / Tarte de maçã
+fr: Mon dessert préféré, c'est… :: Cheesecake / Glace / Tiramisu / Tarte aux pommes
+
+@knowme-0062 daily 1
+pl: Głód zmienia mnie w… :: Marudę / Cichą myszkę / Gadułę / Nic się nie zmienia
+en: When I'm hungry I get… :: Grumpy / Quiet / Chatty / No different
+de: Wenn ich Hunger habe, werde ich… :: Grantig / Still / Gesprächig / Unverändert
+es: Cuando tengo hambre me pongo… :: De mal humor / Sin palabras / Con ganas de charla / Igual
+pt: Quando tenho fome fico… :: Com mau feitio / Sem palavras / Com vontade de conversar / Igual
+fr: Quand j'ai faim, je deviens… :: De mauvaise humeur / Sans un mot / D'humeur bavarde / Pareil
+
+@knowme-0063 daily 1
+pl: Mój ulubiony dzień tygodnia to… :: Piątek / Sobota / Niedziela / Środa
+en: My favourite day of the week is… :: Friday / Saturday / Sunday / Wednesday
+de: Mein Lieblingswochentag ist… :: Freitag / Samstag / Sonntag / Mittwoch
+es: Mi día favorito de la semana es… :: Viernes / Sábado / Domingo / Miércoles
+pt: O meu dia preferido da semana é… :: Sexta / Sábado / Domingo / Quarta
+fr: Mon jour préféré de la semaine, c'est… :: Vendredi / Samedi / Dimanche / Mercredi
+
+@knowme-0064 daily 1
+pl: Najlepiej odpoczywam przy… :: Muzyce / Serialu / Książce / Ruchu
+en: I relax best with… :: Music / A series / A book / Exercise
+de: Am besten entspanne ich bei… :: Musik / Einer Serie / Einem Buch / Bewegung
+es: Me relajo mejor con… :: Música / Una serie / Un libro / Ejercicio
+pt: Relaxo melhor com… :: Música / Uma série / Um livro / Exercício
+fr: Je me détends le mieux avec… :: De la musique / Une série / Un livre / Du sport
+
+@knowme-0065 daily 1
+pl: W restauracji zawsze zamawiam… :: To samo co zwykle / Coś nowego / To, co poleca kelner / Najtańsze danie
+en: At a restaurant I always order… :: My usual / Something new / The waiter's tip / The cheapest dish
+de: Im Restaurant bestelle ich immer… :: Das Übliche / Etwas Neues / Die Empfehlung / Das günstigste Gericht
+es: En un restaurante siempre pido… :: Lo de siempre / Algo nuevo / Lo recomendado / El plato más barato
+pt: Num restaurante peço sempre… :: O habitual / Algo novo / A sugestão da casa / O prato mais barato
+fr: Au resto, je commande toujours… :: Comme d'habitude / Un truc nouveau / La suggestion / Le plat le moins cher
+
+@knowme-0066 daily 1
+pl: Moje miejsce na kanapie to… :: Lewy róg / Prawy róg / Środek / Leżąc w poprzek
+en: My spot on the sofa is… :: Left corner / Right corner / Middle / Lying across
+de: Mein Platz auf dem Sofa ist… :: Linke Ecke / Rechte Ecke / Mitte / Quer liegend
+es: Mi sitio en el sofá es… :: Esquina izquierda / Esquina derecha / El centro / A lo ancho
+pt: O meu lugar no sofá é… :: Canto esquerdo / Canto direito / Meio / Atravessado
+fr: Ma place sur le canapé, c'est… :: Coin gauche / Coin droit / Milieu / En travers
+
+@knowme-0067 humor 1
+pl: Mój najgorszy nawyk przy stole to… :: Telefon / Mlaskanie / Jedzenie z cudzego talerza / Za szybkie jedzenie
+en: My worst table habit is… :: Phone / Loud chewing / Eating off others' plates / Eating too fast
+de: Meine schlimmste Angewohnheit am Tisch ist… :: Handy / Schmatzen / Von fremden Tellern essen / Zu schnell essen
+es: Mi peor manía en la mesa es… :: El móvil / Masticar fuerte / Comer del plato ajeno / Comer muy rápido
+pt: O meu pior hábito à mesa é… :: Telemóvel / Mastigar alto / Comer do prato alheio / Comer muito depressa
+fr: Ma pire habitude à table, c'est… :: Le téléphone / Mâcher fort / Piquer dans l'assiette des autres / Manger trop vite
+
+@knowme-0068 humor 1
+pl: W horrorze ginę jako… :: Pierwsza osoba / W połowie / Na samym końcu / Przeżywam
+en: In a horror film I die… :: First / Halfway / At the very end / I survive
+de: Im Horrorfilm sterbe ich… :: Als Erstes / In der Mitte / Ganz am Ende / Ich überlebe
+es: En una peli de terror muero… :: La primera / A mitad / Al final / Sobrevivo
+pt: Num filme de terror morro… :: Primeiro / A meio / No fim / Sobrevivo
+fr: Dans un film d'horreur, je meurs… :: En premier / Au milieu / Tout à la fin / Je survis
+
+@knowme-0069 humor 1
+pl: Mój talent bezużyteczny to… :: Ruszanie uszami / Pamięć do tekstów reklam / Gwizdanie / Zgadywanie godziny
+en: My useless talent is… :: Wiggling ears / Remembering ad jingles / Whistling / Guessing the time
+de: Mein nutzloses Talent ist… :: Mit den Ohren wackeln / Werbejingles merken / Pfeifen / Uhrzeit raten
+es: Mi talento inútil es… :: Mover las orejas / Recordar anuncios / Silbar / Adivinar la hora
+pt: O meu talento inútil é… :: Mexer as orelhas / Lembrar anúncios / Assobiar / Adivinhar as horas
+fr: Mon talent inutile, c'est… :: Bouger les oreilles / Retenir les pubs / Siffler / Deviner l'heure
+
+@knowme-0070 humor 1
+pl: Moje imię w wersji superbohatera to… :: Kapitan Drzemka / Błyskawica / Cień / Pan Kanapka
+en: My superhero name is… :: Captain Nap / Lightning / Shadow / Sandwich Hero
+de: Mein Superheldenname ist… :: Kapitän Nickerchen / Blitz / Schatten / Sandwich-Held
+es: Mi nombre de superhéroe es… :: Capitán Siesta / Relámpago / Sombra / Héroe Bocadillo
+pt: O meu nome de super-herói é… :: Capitão Sesta / Relâmpago / Sombra / Herói Sande
+fr: Mon nom de super-héros, c'est… :: Capitaine Sieste / Éclair / Ombre / Héros Sandwich
+
+@knowme-0071 deep 2
+pl: Najbardziej cenię w ludziach… :: Szczerość / Humor / Lojalność / Ciekawość świata
+en: What I value most in people is… :: Honesty / Humour / Loyalty / Curiosity
+de: Am meisten schätze ich an Menschen… :: Ehrlichkeit / Humor / Loyalität / Neugier
+es: Lo que más valoro de la gente es… :: Sinceridad / Humor / Lealtad / Curiosidad
+pt: O que mais valorizo nas pessoas é… :: Sinceridade / Humor / Lealdade / Curiosidade
+fr: Ce que j'apprécie le plus chez les gens, c'est… :: L'honnêteté / L'humour / La loyauté / La curiosité
+
+@knowme-0072 deep 2
+pl: Gdy coś mnie martwi, najpierw… :: Mówię o tym / Zamykam się w sobie / Szukam rozwiązań / Odwracam uwagę
+en: When something worries me, I first… :: Talk about it / Withdraw / Look for solutions / Distract myself
+de: Wenn mich etwas beschäftigt, dann zuerst… :: Rede ich / Ziehe mich zurück / Suche Lösungen / Lenke mich ab
+es: Cuando algo me preocupa, primero… :: Lo hablo / Me encierro / Busco soluciones / Me distraigo
+pt: Quando algo me preocupa, primeiro… :: Falo / Fecho-me / Procuro soluções / Distraio-me
+fr: Quand j'ai un souci, d'abord… :: J'en parle / Je garde ça pour moi / Je cherche des solutions / Je me distrais
+
+@knowme-0073 deep 2
+pl: Moim największym źródłem energii są… :: Ludzie / Natura / Sen / Sukcesy
+en: My biggest source of energy is… :: People / Nature / Sleep / Achievements
+de: Meine größte Energiequelle ist… :: Menschen / Natur / Schlaf / Erfolge
+es: Mi mayor fuente de energía es… :: La gente / La naturaleza / Dormir / Los logros
+pt: A minha maior fonte de energia é… :: Pessoas / Natureza / Dormir / Conquistas
+fr: Ma plus grande source d'énergie, c'est… :: Les gens / La nature / Le sommeil / Les réussites
+
+@knowme-0074 intimacy 2
+pl: Najbardziej romantyczny gest to dla mnie… :: List / Kwiaty / Wspólny wyjazd / Kolacja zrobiona w domu
+en: The most romantic gesture to me is… :: A letter / Flowers / A trip together / A home-cooked dinner
+de: Die romantischste Geste ist für mich… :: Ein Brief / Blumen / Ein Ausflug / Selbst gekochtes Essen
+es: El gesto más romántico para mí es… :: Una carta / Flores / Un viaje juntos / Una cena casera
+pt: O gesto mais romântico para mim é… :: Uma carta / Flores / Uma viagem a dois / Um jantar caseiro
+fr: Le geste le plus romantique pour moi, c'est… :: Une lettre / Des fleurs / Un voyage à deux / Un dîner maison
+
+@knowme-0075 intimacy 2
+pl: Najbardziej lubię, gdy mówisz mi… :: Że się liczę / Że we mnie wierzysz / Że tęsknisz / Że ci się podobam
+en: I love it most when you tell me… :: That I matter / That you believe in me / That you miss me / That you fancy me
+de: Am liebsten höre ich von dir… :: Dass ich wichtig bin / Dass du an mich glaubst / Dass du mich vermisst / Dass ich dir gefalle
+es: Lo que más me gusta es que me digas… :: Que importo / Que crees en mí / Que me echas de menos / Que te gusto
+pt: Gosto mais quando me dizes… :: Que sou importante / Que acreditas em mim / Que tens saudades / Que te agrado
+fr: J'aime surtout quand tu me dis… :: Que je compte / Que tu crois en moi / Que je te manque / Que je te plais
+
+@knowme-0076 future 1
+pl: Moja wymarzona praca za 10 lat to… :: To, co teraz / Coś kreatywnego / Własna firma / Mniej pracy, więcej życia
+en: My dream job in 10 years is… :: What I do now / Something creative / My own business / Less work, more life
+de: Mein Traumjob in 10 Jahren ist… :: Was ich jetzt mache / Etwas Kreatives / Eigene Firma / Weniger Arbeit, mehr Leben
+es: Mi trabajo soñado en 10 años es… :: Lo de ahora / Algo creativo / Negocio propio / Menos trabajo, más vida
+pt: O meu emprego de sonho daqui a 10 anos é… :: O que faço agora / Algo criativo / Negócio próprio / Menos trabalho, mais vida
+fr: Mon job de rêve dans 10 ans, c'est… :: Ce que je fais / Un truc créatif / Ma propre boîte / Moins de boulot, plus de vie
+
+@knowme-0077 money 1
+pl: Największy wydatek, na który odkładam, to… :: Mieszkanie / Podróż / Samochód / Nic konkretnego
+en: The biggest thing I'm saving for is… :: A home / A trip / A car / Nothing in particular
+de: Das Größte, wofür ich spare, ist… :: Eine Wohnung / Eine Reise / Ein Auto / Nichts Bestimmtes
+es: Lo más grande para lo que ahorro es… :: Una casa / Un viaje / Un coche / Nada en concreto
+pt: A maior coisa para a qual poupo é… :: Uma casa / Uma viagem / Um carro / Nada em concreto
+fr: Le plus gros projet pour lequel j'épargne, c'est… :: Un logement / Un voyage / Une voiture / Rien de précis
+
+@knowme-0078 memories 1
+pl: Moja pierwsza praca to było… :: Sklep / Gastronomia / Biuro / Praca sezonowa
+en: My first job was… :: A shop / Hospitality / An office / Seasonal work
+de: Mein erster Job war… :: Ein Laden / Gastronomie / Ein Büro / Saisonarbeit
+es: Mi primer trabajo fue… :: Una tienda / Hostelería / Una oficina / Trabajo de temporada
+pt: O meu primeiro trabalho foi… :: Uma loja / Restauração / Um escritório / Trabalho sazonal
+fr: Mon premier job, c'était… :: Une boutique / La restauration / Un bureau / Un job saisonnier
+
+@knowme-0079 family 1
+pl: W mojej rodzinie najważniejsze święto to… :: Boże Narodzenie / Wielkanoc / Urodziny / Żadne konkretne
+en: The most important holiday in my family is… :: Christmas / Easter / Birthdays / None in particular
+de: Das wichtigste Fest in meiner Familie ist… :: Weihnachten / Ostern / Geburtstage / Keines besonders
+es: La fiesta más importante en mi familia es… :: Navidad / Pascua / Cumpleaños / Ninguna en especial
+pt: A festa mais importante na minha família é… :: Natal / Páscoa / Aniversários / Nenhuma em especial
+fr: La fête la plus importante dans ma famille, c'est… :: Noël / Pâques / Les anniversaires / Aucune en particulier
+
+@knowme-0080 trust 1
+pl: Gdy ktoś mnie zawiedzie, potrzebuję… :: Przeprosin / Czasu / Wyjaśnienia / Zmiany zachowania
+en: When someone lets me down, I need… :: An apology / Time / An explanation / Changed behaviour
+de: Wenn mich jemand enttäuscht, brauche ich… :: Einer Entschuldigung / Zeit / Einer Erklärung / Verändertem Verhalten
+es: Cuando alguien me falla, necesito… :: Una disculpa / Tiempo / Una explicación / Un cambio de actitud
+pt: Quando alguém me desilude, preciso de… :: Um pedido de desculpa / Tempo / Uma explicação / Mudança de atitude
+fr: Quand quelqu'un me déçoit, j'ai besoin de… :: Des excuses / Du temps / Une explication / Un changement

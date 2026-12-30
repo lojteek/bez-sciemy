@@ -1066,3 +1066,235 @@ de: Schnell! :: Liebe auf den ersten Blick / Liebe aus Freundschaft
 es: ¡Rápido! :: Amor a primera vista / Amor desde la amistad
 pt: Rápido! :: Amor à primeira vista / Amor nascido da amizade
 fr: Vite ! :: Coup de foudre / Amour né d'une amitié
+
+@rapid-0137 daily 1
+pl: Szybko! :: Pierogi ruskie / Pierogi z mięsem
+en: Quick! :: Potato-cheese dumplings / Meat dumplings
+de: Schnell! :: Teigtaschen mit Kartoffel / Teigtaschen mit Fleisch
+es: ¡Rápido! :: Empanadillas de patata / Empanadillas de carne
+pt: Rápido! :: Pastéis de batata / Pastéis de carne
+fr: Vite ! :: Raviolis pomme de terre / Raviolis viande
+
+@rapid-0138 daily 1
+pl: Szybko! :: Ketchup / Musztarda
+en: Quick! :: Ketchup / Mustard
+de: Schnell! :: Ketchup / Senf
+es: ¡Rápido! :: Kétchup / Mostaza
+pt: Rápido! :: Ketchup / Mostarda
+fr: Vite ! :: Ketchup / Moutarde
+
+@rapid-0139 daily 1
+pl: Szybko! :: Frytki / Ziemniaki z wody
+en: Quick! :: Chips / Boiled potatoes
+de: Schnell! :: Pommes / Salzkartoffeln
+es: ¡Rápido! :: Patatas fritas / Patatas cocidas
+pt: Rápido! :: Batatas fritas / Batatas cozidas
+fr: Vite ! :: Frites / Pommes vapeur
+
+@rapid-0140 daily 1
+pl: Szybko! :: Poranna kawa w łóżku / Poranna kawa przy oknie
+en: Quick! :: Morning coffee in bed / Morning coffee by the window
+de: Schnell! :: Morgenkaffee im Bett / Morgenkaffee am Fenster
+es: ¡Rápido! :: Café en la cama / Café junto a la ventana
+pt: Rápido! :: Café na cama / Café à janela
+fr: Vite ! :: Café au lit / Café à la fenêtre
+
+@rapid-0141 daily 1
+pl: Szybko! :: Spacer w deszczu / Herbata pod kocem
+en: Quick! :: Walk in the rain / Tea under a blanket
+de: Schnell! :: Spaziergang im Regen / Tee unter der Decke
+es: ¡Rápido! :: Paseo bajo la lluvia / Té bajo la manta
+pt: Rápido! :: Passeio à chuva / Chá debaixo da manta
+fr: Vite ! :: Balade sous la pluie / Thé sous le plaid
+
+@rapid-0142 daily 1
+pl: Szybko! :: Zmywarka / Zmywanie ręczne
+en: Quick! :: Dishwasher / Washing by hand
+de: Schnell! :: Spülmaschine / Von Hand spülen
+es: ¡Rápido! :: Lavavajillas / Fregar a mano
+pt: Rápido! :: Máquina da loiça / Lavar à mão
+fr: Vite ! :: Lave-vaisselle / Vaisselle à la main
+
+@rapid-0144 daily 1
+pl: Szybko! :: Sobota / Niedziela
+en: Quick! :: Saturday / Sunday
+de: Schnell! :: Samstag / Sonntag
+es: ¡Rápido! :: Sábado / Domingo
+pt: Rápido! :: Sábado / Domingo
+fr: Vite ! :: Samedi / Dimanche
+
+@rapid-0146 daily 1
+pl: Szybko! :: Pomarańczowy sok / Jabłkowy sok
+en: Quick! :: Orange juice / Apple juice
+de: Schnell! :: Orangensaft / Apfelsaft
+es: ¡Rápido! :: Zumo de naranja / Zumo de manzana
+pt: Rápido! :: Sumo de laranja / Sumo de maçã
+fr: Vite ! :: Jus d'orange / Jus de pomme
+
+@rapid-0147 daily 1
+pl: Szybko! :: Wiadomość tekstowa / Emoji
+en: Quick! :: A text message / An emoji
+de: Schnell! :: Textnachricht / Emoji
+es: ¡Rápido! :: Mensaje de texto / Emoji
+pt: Rápido! :: Mensagem de texto / Emoji
+fr: Vite ! :: Message texte / Emoji
+
+@rapid-0148 daily 1
+pl: Szybko! :: Ciepła herbata / Zimna lemoniada
+en: Quick! :: Hot tea / Cold lemonade
+de: Schnell! :: Heißer Tee / Kalte Limonade
+es: ¡Rápido! :: Té caliente / Limonada fría
+pt: Rápido! :: Chá quente / Limonada fresca
+fr: Vite ! :: Thé chaud / Limonade fraîche
+
+@rapid-0149 daily 1
+pl: Szybko! :: Tramwaj / Autobus
+en: Quick! :: Tram / Bus
+de: Schnell! :: Straßenbahn / Bus
+es: ¡Rápido! :: Tranvía / Autobús
+pt: Rápido! :: Elétrico / Autocarro
+fr: Vite ! :: Tram / Bus
+
+@rapid-0150 daily 1
+pl: Szybko! :: Długie włosy / Krótkie włosy
+en: Quick! :: Long hair / Short hair
+de: Schnell! :: Lange Haare / Kurze Haare
+es: ¡Rápido! :: Pelo largo / Pelo corto
+pt: Rápido! :: Cabelo comprido / Cabelo curto
+fr: Vite ! :: Cheveux longs / Cheveux courts
+
+@rapid-0151 daily 1
+pl: Szybko! :: Wschód słońca / Zachód słońca
+en: Quick! :: Sunrise / Sunset
+de: Schnell! :: Sonnenaufgang / Sonnenuntergang
+es: ¡Rápido! :: Amanecer / Atardecer
+pt: Rápido! :: Nascer do sol / Pôr do sol
+fr: Vite ! :: Lever de soleil / Coucher de soleil
+
+@rapid-0152 daily 1
+pl: Szybko! :: Koncert / Festiwal
+en: Quick! :: Gig / Festival
+de: Schnell! :: Konzert / Festival
+es: ¡Rápido! :: Concierto / Festival
+pt: Rápido! :: Concerto / Festival
+fr: Vite ! :: Concert / Festival
+
+@rapid-0153 humor 1
+pl: Szybko! :: Piraci / Kosmici
+en: Quick! :: Pirates / Aliens
+de: Schnell! :: Piraten / Aliens
+es: ¡Rápido! :: Piratas / Alienígenas
+pt: Rápido! :: Piratas / Extraterrestres
+fr: Vite ! :: Pirates / Extraterrestres
+
+@rapid-0154 humor 1
+pl: Szybko! :: Smok / Jednorożec
+en: Quick! :: Dragon / Unicorn
+de: Schnell! :: Drache / Einhorn
+es: ¡Rápido! :: Dragón / Unicornio
+pt: Rápido! :: Dragão / Unicórnio
+fr: Vite ! :: Dragon / Licorne
+
+@rapid-0155 humor 1
+pl: Szybko! :: Mówić tylko szeptem / Mówić tylko krzykiem
+en: Quick! :: Only whisper / Only shout
+de: Schnell! :: Nur flüstern / Nur schreien
+es: ¡Rápido! :: Solo susurrar / Solo gritar
+pt: Rápido! :: Só sussurrar / Só gritar
+fr: Vite ! :: Seulement chuchoter / Seulement crier
+
+@rapid-0156 humor 1
+pl: Szybko! :: Ogon / Skrzydła
+en: Quick! :: A tail / Wings
+de: Schnell! :: Schwanz / Flügel
+es: ¡Rápido! :: Cola / Alas
+pt: Rápido! :: Cauda / Asas
+fr: Vite ! :: Une queue / Des ailes
+
+@rapid-0157 humor 1
+pl: Szybko! :: Taniec / Śpiew
+en: Quick! :: Dance / Sing
+de: Schnell! :: Tanzen / Singen
+es: ¡Rápido! :: Bailar / Cantar
+pt: Rápido! :: Dançar / Cantar
+fr: Vite ! :: Danser / Chanter
+
+@rapid-0158 humor 1
+pl: Szybko! :: Rozmawiać ze zwierzętami / Znać wszystkie języki
+en: Quick! :: Talk to animals / Speak every language
+de: Schnell! :: Mit Tieren reden / Alle Sprachen sprechen
+es: ¡Rápido! :: Hablar con animales / Hablar todos los idiomas
+pt: Rápido! :: Falar com animais / Falar todas as línguas
+fr: Vite ! :: Parler aux animaux / Parler toutes les langues
+
+@rapid-0159 intimacy 1
+pl: Szybko! :: Przytulanie na łyżeczkę / Spanie twarzą w twarz
+en: Quick! :: Spooning / Face to face
+de: Schnell! :: Löffelchen / Gesicht zu Gesicht
+es: ¡Rápido! :: Cucharita / Cara a cara
+pt: Rápido! :: Conchinha / Frente a frente
+fr: Vite ! :: En cuillère / Face à face
+
+@rapid-0160 intimacy 1
+pl: Szybko! :: Randka niespodzianka / Randka zaplanowana razem
+en: Quick! :: Surprise date / Date planned together
+de: Schnell! :: Überraschungsdate / Gemeinsam geplantes Date
+es: ¡Rápido! :: Cita sorpresa / Cita planeada a dos
+pt: Rápido! :: Encontro surpresa / Encontro planeado a dois
+fr: Vite ! :: Rendez-vous surprise / Rendez-vous planifié ensemble
+
+@rapid-0161 future 1
+pl: Szybko! :: Dom z ogrodem / Mieszkanie z tarasem
+en: Quick! :: House with a garden / Flat with a terrace
+de: Schnell! :: Haus mit Garten / Wohnung mit Terrasse
+es: ¡Rápido! :: Casa con jardín / Piso con terraza
+pt: Rápido! :: Casa com jardim / Apartamento com terraço
+fr: Vite ! :: Maison avec jardin / Appart avec terrasse
+
+@rapid-0162 future 1
+pl: Szybko! :: Kamper / Żaglówka
+en: Quick! :: Camper van / Sailboat
+de: Schnell! :: Wohnmobil / Segelboot
+es: ¡Rápido! :: Autocaravana / Velero
+pt: Rápido! :: Autocaravana / Veleiro
+fr: Vite ! :: Camping-car / Voilier
+
+@rapid-0163 future 1
+pl: Szybko! :: Praca na etacie / Własna firma
+en: Quick! :: A steady job / Own business
+de: Schnell! :: Festanstellung / Eigene Firma
+es: ¡Rápido! :: Trabajo fijo / Negocio propio
+pt: Rápido! :: Emprego fixo / Negócio próprio
+fr: Vite ! :: Emploi salarié / Sa propre boîte
+
+@rapid-0164 memories 1
+pl: Szybko! :: Stare listy / Stare zdjęcia
+en: Quick! :: Old letters / Old photos
+de: Schnell! :: Alte Briefe / Alte Fotos
+es: ¡Rápido! :: Cartas antiguas / Fotos antiguas
+pt: Rápido! :: Cartas antigas / Fotos antigas
+fr: Vite ! :: Vieilles lettres / Vieilles photos
+
+@rapid-0165 dreams 1
+pl: Szybko! :: Safari w Afryce / Zorza polarna
+en: Quick! :: African safari / Northern lights
+de: Schnell! :: Safari in Afrika / Polarlichter
+es: ¡Rápido! :: Safari en África / Auroras boreales
+pt: Rápido! :: Safari em África / Auroras boreais
+fr: Vite ! :: Safari en Afrique / Aurores boréales
+
+@rapid-0166 dreams 1
+pl: Szybko! :: Podróż pociągiem przez kontynent / Rejs dookoła świata
+en: Quick! :: Train across a continent / Round-the-world cruise
+de: Schnell! :: Zugreise über einen Kontinent / Kreuzfahrt um die Welt
+es: ¡Rápido! :: Tren por un continente / Crucero alrededor del mundo
+pt: Rápido! :: Comboio por um continente / Cruzeiro à volta do mundo
+fr: Vite ! :: Train à travers un continent / Croisière autour du monde
+
+@rapid-0167 conflict 1
+pl: Szybko! :: Przeprosić od razu / Przeprosić po namyśle
+en: Quick! :: Apologise at once / Apologise after thinking
+de: Schnell! :: Sofort entschuldigen / Nach Nachdenken entschuldigen
+es: ¡Rápido! :: Disculparse ya / Disculparse tras pensarlo
+pt: Rápido! :: Pedir desculpa logo / Pedir desculpa depois de pensar
+fr: Vite ! :: S'excuser tout de suite / S'excuser après réflexion
