@@ -958,6 +958,8 @@ const en: Dict = {
   'pet.take_off': "Take off",
   'pet.wear': "Wear",
   'pet.unlock': "Unlock",
+  'pet.touch_hint': "Stroke with your finger, tap, or tickle with quick taps",
+  'pet.touch_a11y': "Your pet — you can touch it",
   'pet.item.hat_beret': "Beret",
   'pet.item.hat_crown': "Crown",
   'pet.item.scarf_red': "Red scarf",

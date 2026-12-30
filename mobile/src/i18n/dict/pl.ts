@@ -957,6 +957,8 @@ const pl = {
   'pet.take_off': "Zdejmij",
   'pet.wear': "Załóż",
   'pet.unlock': "Odblokuj",
+  'pet.touch_hint': "Pogłaszcz palcem, stuknij albo połaskocz szybkimi stuknięciami",
+  'pet.touch_a11y': "Zwierzak — można go dotykać",
   'pet.item.hat_beret': "Beret",
   'pet.item.hat_crown': "Korona",
   'pet.item.scarf_red': "Czerwony szalik",

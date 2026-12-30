@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { View } from 'react-native';
 
 import { ApiError, patch, post, uuid } from '@/api/client';
@@ -6,7 +6,7 @@ import { setData, useQuery } from '@/api/query';
 import { fmtNum, t, type Key } from '@/i18n';
 import { act } from '@/ui/forms';
 import { Btn, Card, errText, Field, Header, Progress, QueryView, Screen, Txt, toast } from '@/ui/kit';
-import { PetView } from '@/ui/Pet';
+import { PetLive, type PetLiveHandle } from '@/ui/PetLive';
 import { C, R, S } from '@/ui/theme';
 
 type ShopItem = { id: string; slot: string; coins: number; level?: number; owned: boolean; locked: boolean; seasonal?: string; purchase_only?: boolean };
@@ -28,7 +28,13 @@ export default function PetScreen() {
   const q = useQuery<Pet>('/pet');
   const [name, setName] = useState<string | null>(null);
   const put = (p?: Pet) => p && setData('/pet', () => p);
-  const doAct = async (a: 'feed' | 'play' | 'pet', food?: string) => put(await act(() => post<Pet>('/pet/action', { act: a, food, idem: uuid() })));
+  const live = useRef<PetLiveHandle>(null);
+  const doAct = async (a: 'feed' | 'play' | 'pet', food?: string) => {
+    live.current?.cue(a);
+    put(await act(() => post<Pet>('/pet/action', { act: a, food, idem: uuid() })));
+  };
+  // głaskanie palcem liczy się jak „Pogłaszcz”, ale bez komunikatów (serwer sam ogranicza XP)
+  const pettedByHand = () => void post<Pet>('/pet/action', { act: 'pet', idem: uuid() }).then(put, () => {});
   const dress = async (p: Pet, slot: string, item: string | null) => {
     const field = WEAR.includes(slot) ? 'outfit' : 'home';
     const cur = { ...p[field] } as Record<string, string | null>;
@@ -47,8 +53,11 @@ export default function PetScreen() {
         {(p) => (
           <>
             <Card tint="powder" style={{ alignItems: 'center', gap: S.s }}>
-              <PetView size={200} mood={p.mood} outfit={p.outfit} heart={p.joy >= 80} />
+              <PetLive ref={live} size={210} mood={p.mood} outfit={p.outfit} heart={p.joy >= 80} onPetted={pettedByHand} />
               <Txt v="h2">{p.name}</Txt>
+              <Txt v="small" color={C.muted} center>
+                {t('pet.touch_hint')}
+              </Txt>
               <Txt>{t('us.level', { n: p.level.level })}</Txt>
               <View style={{ alignSelf: 'stretch', gap: S.s }}>
                 <Txt v="small">{t('pet.fullness')}</Txt>

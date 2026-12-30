@@ -958,6 +958,8 @@ const de: Dict = {
   'pet.take_off': "Ablegen",
   'pet.wear': "Anziehen",
   'pet.unlock': "Freischalten",
+  'pet.touch_hint': "Streichle mit dem Finger, tippe oder kitzle mit schnellem Tippen",
+  'pet.touch_a11y': "Euer Haustier — du kannst es berühren",
   'pet.item.hat_beret': "Baskenmütze",
   'pet.item.hat_crown': "Krone",
   'pet.item.scarf_red': "Roter Schal",
