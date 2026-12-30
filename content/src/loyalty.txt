@@ -34,3 +34,27 @@ de: Deine Familie bittet dich, deinem Schatz etwas nicht zu erzählen. :: Ich er
 es: Tu familia te pide que no le cuentes algo a tu pareja. :: Se lo cuento igualmente / Respeto el deseo de mi familia / Primero convenzo a mi familia || ¿A quién va primero tu lealtad?
 pt: A tua família pede-te para não contares uma coisa à tua cara-metade. :: Conto na mesma / Respeito o pedido da família / Primeiro convenço a família || A quem vai primeiro a tua lealdade?
 fr: Ta famille te demande de ne pas parler de quelque chose à ta moitié. :: Je le dis quand même / Je respecte le souhait de ma famille / Je convaincs d'abord ma famille || À qui va d'abord ta loyauté ?
+
+@loyalty-0006 trust 2
+pl: Ktoś ze znajomych prosi o krycie przed swoją drugą połówką. :: Odmawiam / Kryję raz / Mówię, że to nie moja sprawa || Gdzie jest granica przyjaźni?
+en: A friend asks you to cover for them with their partner. :: Refuse / Cover once / Say it's not my business || Where's the line for friendship?
+de: Eine befreundete Person bittet dich, sie vor ihrem Schatz zu decken. :: Ablehnen / Einmal decken / Sagen, es geht mich nichts an || Wo endet Freundschaft?
+es: Una amistad te pide que la cubras ante su pareja. :: Me niego / La cubro una vez / Digo que no es asunto mío || ¿Dónde está el límite de la amistad?
+pt: Alguém amigo pede cobertura perante a pessoa com quem namora. :: Recuso / Cubro uma vez / Digo que não é assunto meu || Onde fica o limite da amizade?
+fr: Un proche te demande de le couvrir auprès de sa moitié. :: Je refuse / Je couvre une fois / Je dis que ça ne me regarde pas || Où est la limite de l'amitié ?
+
+@loyalty-0007 trust 2
+pl: Ktoś w pracy regularnie pisze do ciebie wieczorami prywatnie. :: Mówię drugiej połówce / Stawiam granicę / Ignoruję || Co jest dla was okej?
+en: A coworker regularly messages you privately in the evenings. :: Tell my other half / Set a boundary / Ignore it || What's okay for you?
+de: Jemand von der Arbeit schreibt dir abends regelmäßig privat. :: Meinem Schatz sagen / Grenze setzen / Ignorieren || Was ist für euch okay?
+es: Alguien del trabajo te escribe en privado por las noches. :: Se lo cuento a mi pareja / Pongo un límite / Lo ignoro || ¿Qué os parece bien?
+pt: Alguém do trabalho escreve-te em privado à noite. :: Conto à minha cara-metade / Ponho um limite / Ignoro || O que é aceitável?
+fr: Quelqu'un du travail t'écrit régulièrement en privé le soir. :: Je le dis à ma moitié / Je pose une limite / J'ignore || Qu'est-ce qui vous va ?
+
+@loyalty-0008 trust 2
+pl: Na wyjeździe służbowym nocujecie w tym samym hotelu z kimś z twojej przeszłości uczuciowej. :: Mówię od razu / Mówię po powrocie / Nie mówię, bo nic się nie dzieje || Czego oczekujecie?
+en: On a work trip you're in the same hotel as an ex. :: Tell right away / Tell when I'm back / Say nothing since nothing happens || What do you expect?
+de: Auf einer Dienstreise wohnst du im selben Hotel wie eine Ex-Beziehung. :: Sofort erzählen / Nach der Rückkehr erzählen / Nichts sagen, es passiert ja nichts || Was erwartet ihr?
+es: En un viaje de trabajo coincides en el hotel con tu ex. :: Lo cuento enseguida / Lo cuento al volver / No digo nada porque no pasa nada || ¿Qué esperáis?
+pt: Numa viagem de trabalho ficas no mesmo hotel que alguém do teu passado amoroso. :: Conto logo / Conto quando voltar / Não digo, porque nada acontece || O que esperam?
+fr: En déplacement pro, tu loges dans le même hôtel qu'une ancienne relation. :: Je le dis tout de suite / Je le dis au retour / Je ne dis rien, il ne se passe rien || Qu'attendez-vous ?

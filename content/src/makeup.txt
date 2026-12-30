@@ -19,3 +19,35 @@ de: Was kann ich besser machen?
 es: ¿Qué puedo hacer mejor?
 pt: O que posso fazer melhor?
 fr: Que puis-je faire mieux ?
+
+@makeup-0004 conflict 2
+pl: Co mogę zrobić, żeby było lepiej dzisiaj?
+en: What can I do to make today better?
+de: Was kann ich tun, damit es heute besser wird?
+es: ¿Qué puedo hacer para que hoy esté mejor?
+pt: O que posso fazer para que hoje fique melhor?
+fr: Que puis-je faire pour que ça aille mieux aujourd'hui ?
+
+@makeup-0005 conflict 2
+pl: Co jest dla mnie ważne, żeby do ciebie dotarło?
+en: What do I want you to understand?
+de: Was möchte ich, dass du verstehst?
+es: ¿Qué quiero que entiendas?
+pt: O que quero que percebas?
+fr: Qu'est-ce que je veux que tu comprennes ?
+
+@makeup-0006 conflict 2
+pl: Za co dziękuję ci mimo kłótni?
+en: What am I grateful for despite the fight?
+de: Wofür bin ich trotz des Streits dankbar?
+es: ¿Qué agradezco a pesar de la discusión?
+pt: Pelo que tenho gratidão apesar da discussão?
+fr: Pour quoi ai-je de la gratitude malgré la dispute ?
+
+@makeup-0007 conflict 2
+pl: Jaką zasadę ustalimy na następny raz?
+en: What rule shall we agree for next time?
+de: Welche Regel legen wir für das nächste Mal fest?
+es: ¿Qué regla acordamos para la próxima vez?
+pt: Que regra combinamos para a próxima vez?
+fr: Quelle règle fixons-nous pour la prochaine fois ?

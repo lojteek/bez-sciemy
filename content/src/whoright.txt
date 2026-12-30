@@ -34,3 +34,27 @@ de: Mitten im Streit verlässt Eva den Raum. Pat fühlt sich im Stich gelassen. 
 es: En plena discusión, Eva sale de la habitación. Pat siente abandono. :: Eva — necesita una pausa para mantener la calma / Pat — irse sin decir nada duele || ¿Cómo puede una pausa no doler?
 pt: A meio de uma discussão, Eva sai da sala. Pat sente abandono. :: Eva — precisa de uma pausa para manter a calma / Pat — sair sem dizer nada magoa || Como pode uma pausa não magoar?
 fr: En pleine dispute, Eva quitte la pièce. Pat vit ça comme un abandon. :: Eva — a besoin d'une pause pour rester calme / Pat — partir sans un mot fait mal || Comment une pause peut-elle ne pas blesser ?
+
+@whoright-0006 conflict 2
+pl: Ala chce dzielić rachunki po równo, Bartek proporcjonalnie do zarobków. :: Ala — równo to sprawiedliwie / Bartek — proporcjonalnie to uczciwie || Jak to jest u was?
+en: Ali wants to split bills equally, Ben in proportion to income. :: Ali — equal is fair / Ben — proportional is fairer || How is it for you?
+de: Ali will Rechnungen gleich teilen, Ben nach Einkommen. :: Ali — gleich ist gerecht / Ben — anteilig ist fairer || Wie ist es bei euch?
+es: Ali quiere pagar a partes iguales; Ben, según ingresos. :: Ali — igual es justo / Ben — proporcional es más justo || ¿Cómo lo hacéis?
+pt: Ali quer dividir as contas por igual; Ben, proporcionalmente aos rendimentos. :: Ali — igual é justo / Ben — proporcional é mais justo || Como fazem?
+fr: Ali veut partager les factures à parts égales, Ben selon les revenus. :: Ali — à égalité, c'est juste / Ben — au prorata, c'est plus équitable || Et chez vous ?
+
+@whoright-0007 conflict 2
+pl: Mia chce mówić o problemach od razu, Leo potrzebuje dnia na przemyślenie. :: Mia — odkładanie zżera / Leo — na chłodno rozmowa jest lepsza || Jak się spotkać w połowie?
+en: Mia wants to talk about problems at once, Leo needs a day to think. :: Mia — waiting eats at you / Leo — a cool head talks better || How can you meet halfway?
+de: Mia will Probleme sofort besprechen, Leo braucht einen Tag zum Nachdenken. :: Mia — Aufschieben zermürbt / Leo — mit kühlem Kopf redet es sich besser || Wie trefft ihr euch in der Mitte?
+es: Mia quiere hablar los problemas ya; Leo necesita un día para pensar. :: Mia — esperar desgasta / Leo — en frío se habla mejor || ¿Cómo encontrar un punto medio?
+pt: Mia quer falar dos problemas logo; Leo precisa de um dia para pensar. :: Mia — esperar desgasta / Leo — a frio fala-se melhor || Como encontrar um meio-termo?
+fr: Mia veut parler des problèmes tout de suite, Leo a besoin d'un jour pour réfléchir. :: Mia — attendre ronge / Leo — à froid, on parle mieux || Comment trouver un juste milieu ?
+
+@whoright-0008 conflict 2
+pl: Nina chce urlop z przyjaciółmi, Olek uważa, że urlop to czas dla pary. :: Nina — przyjaźnie też potrzebują czasu / Olek — urlopów jest mało || Jak to pogodzić?
+en: Nina wants a holiday with friends; Olek thinks holidays are couple time. :: Nina — friendships need time too / Olek — holidays are scarce || How can you balance it?
+de: Nina will mit Freunden Urlaub machen, Olek findet, Urlaub ist Paarzeit. :: Nina — Freundschaften brauchen auch Zeit / Olek — Urlaub ist knapp || Wie lässt sich das vereinbaren?
+es: Nina quiere vacaciones con amistades; Olek cree que son para la pareja. :: Nina — las amistades también necesitan tiempo / Olek — hay pocas vacaciones || ¿Cómo compaginarlo?
+pt: A Nina quer férias com amigos; o Olek acha que as férias são para o casal. :: Nina — as amizades também precisam de tempo / Olek — há poucas férias || Como conciliar?
+fr: Nina veut partir en vacances entre amis, Olek pense que les vacances sont pour le couple. :: Nina — l'amitié aussi demande du temps / Olek — les vacances sont rares || Comment concilier ?

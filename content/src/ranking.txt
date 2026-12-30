@@ -40,3 +40,75 @@ de: Ordne, wofür du am liebsten Geld ausgibst :: Essen gehen / Reisen / Kleidun
 es: Ordena en qué te gusta más gastar :: Comer fuera / Viajar / Ropa / Tecnología / Aficiones
 pt: Ordena em que mais gostas de gastar :: Comer fora / Viagens / Roupa / Tecnologia / Passatempos
 fr: Classe ce pour quoi tu aimes le plus dépenser :: Les restos / Les voyages / Les vêtements / La tech / Les loisirs
+
+@ranking-0007 daily 1
+pl: Uszereguj obowiązki od najmniej lubianego :: Zmywanie / Pranie / Odkurzanie / Zakupy / Wynoszenie śmieci
+en: Rank chores from least liked :: Dishes / Laundry / Hoovering / Shopping / Bins
+de: Ordne Haushaltsaufgaben von der unbeliebtesten :: Abwasch / Wäsche / Staubsaugen / Einkaufen / Müll
+es: Ordena las tareas de la que menos te gusta :: Fregar / Colada / Aspirar / Compra / Basura
+pt: Ordena as tarefas da menos querida :: Loiça / Roupa / Aspirar / Compras / Lixo
+fr: Classe les corvées de la moins aimée :: Vaisselle / Lessive / Aspirateur / Courses / Poubelles
+
+@ranking-0008 daily 1
+pl: Uszereguj idealne śniadania :: Jajecznica / Owsianka / Naleśniki / Kanapki / Jogurt z owocami
+en: Rank the ideal breakfasts :: Scrambled eggs / Porridge / Pancakes / Sandwiches / Yoghurt with fruit
+de: Ordne die idealen Frühstücke :: Rührei / Haferbrei / Pfannkuchen / Brote / Joghurt mit Obst
+es: Ordena los desayunos ideales :: Huevos revueltos / Gachas / Tortitas / Tostadas / Yogur con fruta
+pt: Ordena os pequenos-almoços ideais :: Ovos mexidos / Papas de aveia / Panquecas / Sandes / Iogurte com fruta
+fr: Classe les petits-déjeuners idéaux :: Œufs brouillés / Porridge / Pancakes / Tartines / Yaourt aux fruits
+
+@ranking-0009 daily 1
+pl: Uszereguj pory roku :: Wiosna / Lato / Jesień / Zima
+en: Rank the seasons :: Spring / Summer / Autumn / Winter
+de: Ordne die Jahreszeiten :: Frühling / Sommer / Herbst / Winter
+es: Ordena las estaciones :: Primavera / Verano / Otoño / Invierno
+pt: Ordena as estações :: Primavera / Verão / Outono / Inverno
+fr: Classe les saisons :: Printemps / Été / Automne / Hiver
+
+@ranking-0010 daily 1
+pl: Uszereguj sposoby na leniwą niedzielę :: Serial / Spacer / Gotowanie / Drzemka / Gry
+en: Rank lazy-Sunday options :: A series / A walk / Cooking / A nap / Games
+de: Ordne Faulenzer-Sonntag-Optionen :: Serie / Spaziergang / Kochen / Nickerchen / Spiele
+es: Ordena planes de domingo perezoso :: Serie / Paseo / Cocinar / Siesta / Juegos
+pt: Ordena opções de domingo preguiçoso :: Série / Passeio / Cozinhar / Sesta / Jogos
+fr: Classe les options du dimanche paresseux :: Série / Balade / Cuisine / Sieste / Jeux
+
+@ranking-0011 deep 2
+pl: Uszereguj, co najbardziej buduje zaufanie :: Szczerość / Dotrzymywanie słowa / Obecność w trudnych chwilach / Przejrzystość / Szacunek dla granic
+en: Rank what builds trust most :: Honesty / Keeping your word / Being there in hard times / Transparency / Respecting boundaries
+de: Ordne, was am meisten Vertrauen schafft :: Ehrlichkeit / Wort halten / Da sein in schweren Zeiten / Transparenz / Grenzen respektieren
+es: Ordena lo que más genera confianza :: Sinceridad / Cumplir la palabra / Estar en los malos momentos / Transparencia / Respetar límites
+pt: Ordena o que mais cria confiança :: Sinceridade / Cumprir a palavra / Estar presente nos maus momentos / Transparência / Respeitar limites
+fr: Classe ce qui crée le plus la confiance :: L'honnêteté / Tenir parole / Être là dans les moments durs / La transparence / Respecter les limites
+
+@ranking-0012 deep 2
+pl: Uszereguj, co najbardziej pomaga po kłótni :: Przeprosiny / Przytulenie / Rozmowa / Czas osobno / Żart
+en: Rank what helps most after a fight :: An apology / A hug / A talk / Time apart / A joke
+de: Ordne, was nach einem Streit am meisten hilft :: Entschuldigung / Umarmung / Gespräch / Zeit für sich / Ein Witz
+es: Ordena lo que más ayuda tras discutir :: Una disculpa / Un abrazo / Una charla / Tiempo a solas / Una broma
+pt: Ordena o que mais ajuda depois de discutir :: Um pedido de desculpa / Um abraço / Uma conversa / Tempo a sós / Uma piada
+fr: Classe ce qui aide le plus après une dispute :: Des excuses / Un câlin / Une discussion / Du temps seul / Une blague
+
+@ranking-0013 deep 2
+pl: Uszereguj wartości na przyszłość :: Zdrowie / Wolność / Bezpieczeństwo / Przygoda / Rodzina
+en: Rank values for the future :: Health / Freedom / Security / Adventure / Family
+de: Ordne Werte für die Zukunft :: Gesundheit / Freiheit / Sicherheit / Abenteuer / Familie
+es: Ordena valores para el futuro :: Salud / Libertad / Seguridad / Aventura / Familia
+pt: Ordena valores para o futuro :: Saúde / Liberdade / Segurança / Aventura / Família
+fr: Classe les valeurs pour l'avenir :: La santé / La liberté / La sécurité / L'aventure / La famille
+
+@ranking-0014 humor 1
+pl: Uszereguj najgorsze supermoce :: Kichanie konfetti / Czytanie myśli gołębi / Teleport tylko do łazienki / Niewidzialność tylko łokci
+en: Rank the worst superpowers :: Sneezing confetti / Reading pigeons' minds / Teleporting only to the bathroom / Invisible elbows only
+de: Ordne die schlechtesten Superkräfte :: Konfetti niesen / Gedanken von Tauben lesen / Teleport nur ins Bad / Nur unsichtbare Ellbogen
+es: Ordena los peores superpoderes :: Estornudar confeti / Leer la mente de las palomas / Teletransporte solo al baño / Solo codos invisibles
+pt: Ordena os piores superpoderes :: Espirrar confetes / Ler a mente dos pombos / Teletransporte só para a casa de banho / Só cotovelos invisíveis
+fr: Classe les pires super-pouvoirs :: Éternuer des confettis / Lire dans les pensées des pigeons / Se téléporter seulement aux toilettes / Coudes invisibles seulement
+
+@ranking-0015 humor 1
+pl: Uszereguj najbardziej irytujące dźwięki :: Mlaskanie / Skrzypienie drzwi / Budzik / Kapanie kranu / Klikanie długopisem
+en: Rank the most annoying sounds :: Loud chewing / Creaky doors / Alarm clock / Dripping tap / Pen clicking
+de: Ordne die nervigsten Geräusche :: Schmatzen / Quietschende Tür / Wecker / Tropfender Hahn / Kugelschreiberklicken
+es: Ordena los sonidos más molestos :: Masticar fuerte / Puertas que chirrían / Despertador / Grifo que gotea / Clic del boli
+pt: Ordena os sons mais irritantes :: Mastigar alto / Portas a ranger / Despertador / Torneira a pingar / Clicar a caneta
+fr: Classe les bruits les plus agaçants :: Mâcher bruyamment / Porte qui grince / Réveil / Robinet qui goutte / Stylo qui clique

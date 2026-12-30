@@ -40,3 +40,99 @@ de: Was bestellt dein Schatz im Café?
 es: ¿Qué pide tu pareja en una cafetería?
 pt: O que pede a tua cara-metade num café?
 fr: Que commande ta moitié au café ?
+
+@memorytest-0007 daily 1
+pl: Jaki jest ulubiony napój drugiej połówki latem?
+en: What's your other half's favourite summer drink?
+de: Was ist das liebste Sommergetränk deines Schatzes?
+es: ¿Cuál es la bebida de verano favorita de tu pareja?
+pt: Qual é a bebida de verão preferida da tua cara-metade?
+fr: Quelle est la boisson d'été préférée de ta moitié ?
+
+@memorytest-0008 daily 1
+pl: Jaka piosenka zawsze poprawia humor drugiej połówce?
+en: Which song always lifts your other half's mood?
+de: Welcher Song hebt bei deinem Schatz immer die Laune?
+es: ¿Qué canción siempre anima a tu pareja?
+pt: Que música anima sempre a tua cara-metade?
+fr: Quelle chanson remonte toujours le moral de ta moitié ?
+
+@memorytest-0009 daily 1
+pl: Czego druga połówka boi się najbardziej?
+en: What is your other half most afraid of?
+de: Wovor hat dein Schatz am meisten Angst?
+es: ¿Qué le da más miedo a tu pareja?
+pt: Do que tem a tua cara-metade mais medo?
+fr: De quoi ta moitié a-t-elle le plus peur ?
+
+@memorytest-0010 daily 1
+pl: Jak druga połówka lubi spędzać urodziny?
+en: How does your other half like to spend birthdays?
+de: Wie verbringt dein Schatz am liebsten Geburtstage?
+es: ¿Cómo le gusta a tu pareja pasar su cumpleaños?
+pt: Como gosta a tua cara-metade de passar o aniversário?
+fr: Comment ta moitié aime-t-elle passer son anniversaire ?
+
+@memorytest-0011 daily 1
+pl: Jaki jest wymarzony kierunek podróży drugiej połówki?
+en: What's your other half's dream destination?
+de: Was ist das Traumreiseziel deines Schatzes?
+es: ¿Cuál es el destino soñado de tu pareja?
+pt: Qual é o destino de sonho da tua cara-metade?
+fr: Quelle est la destination de rêve de ta moitié ?
+
+@memorytest-0012 daily 1
+pl: Jaką książkę albo serial druga połówka poleca wszystkim?
+en: Which book or series does your other half recommend to everyone?
+de: Welches Buch oder welche Serie empfiehlt dein Schatz allen?
+es: ¿Qué libro o serie recomienda tu pareja a todo el mundo?
+pt: Que livro ou série recomenda a tua cara-metade a toda a gente?
+fr: Quel livre ou quelle série ta moitié recommande-t-elle à tout le monde ?
+
+@memorytest-0013 daily 1
+pl: Jakiego jedzenia druga połówka nie znosi?
+en: Which food can your other half not stand?
+de: Welches Essen mag dein Schatz überhaupt nicht?
+es: ¿Qué comida no soporta tu pareja?
+pt: Que comida a tua cara-metade não suporta?
+fr: Quel aliment ta moitié ne supporte-t-elle pas ?
+
+@memorytest-0014 daily 1
+pl: Jak nazywa się najbliższa przyjaciółka albo przyjaciel drugiej połówki?
+en: What's the name of your other half's best friend?
+de: Wie heißt die beste befreundete Person deines Schatzes?
+es: ¿Cómo se llama la mejor amistad de tu pareja?
+pt: Como se chama a melhor amizade da tua cara-metade?
+fr: Comment s'appelle le meilleur ami ou la meilleure amie de ta moitié ?
+
+@memorytest-0015 daily 1
+pl: O której druga połówka najchętniej chodzi spać?
+en: What time does your other half like to go to bed?
+de: Wann geht dein Schatz am liebsten schlafen?
+es: ¿A qué hora prefiere acostarse tu pareja?
+pt: A que horas prefere a tua cara-metade deitar-se?
+fr: À quelle heure ta moitié préfère-t-elle se coucher ?
+
+@memorytest-0016 daily 1
+pl: Jaki zapach druga połówka lubi najbardziej?
+en: Which scent does your other half love most?
+de: Welchen Duft mag dein Schatz am liebsten?
+es: ¿Qué olor le gusta más a tu pareja?
+pt: De que cheiro gosta mais a tua cara-metade?
+fr: Quelle odeur ta moitié préfère-t-elle ?
+
+@memorytest-0017 daily 1
+pl: Jak druga połówka pije kawę albo herbatę?
+en: How does your other half take coffee or tea?
+de: Wie trinkt dein Schatz Kaffee oder Tee?
+es: ¿Cómo toma tu pareja el café o el té?
+pt: Como bebe a tua cara-metade o café ou o chá?
+fr: Comment ta moitié prend-elle son café ou son thé ?
+
+@memorytest-0018 daily 1
+pl: Jaki był pierwszy koncert drugiej połówki?
+en: What was your other half's first concert?
+de: Was war das erste Konzert deines Schatzes?
+es: ¿Cuál fue el primer concierto de tu pareja?
+pt: Qual foi o primeiro concerto da tua cara-metade?
+fr: Quel a été le premier concert de ta moitié ?

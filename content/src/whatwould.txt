@@ -54,3 +54,67 @@ de: Du kochst für deinen Schatz und alles brennt an. Was tust du? :: Stolz serv
 es: Cocinas para tu pareja y se quema todo. ¿Qué haces? :: Lo sirvo con orgullo / Pido pizza / Hago bocadillos / Anuncio un pícnic en el suelo
 pt: Estás a cozinhar para a tua cara-metade e queima-se tudo. O que fazes? :: Sirvo com orgulho / Peço piza / Faço sandes / Anuncio um piquenique no chão
 fr: Tu cuisines pour ta moitié et tout brûle. Que fais-tu ? :: Je sers fièrement / Je commande une pizza / Je fais des sandwichs / J'annonce un pique-nique par terre
+
+@whatwould-0009 daily 1
+pl: Pociąg odwołany, jesteście w obcym mieście do rana. Co robisz? :: Szukam hotelu / Zwiedzamy nocą / Czekam na dworcu / Dzwonię po znajomych || Co by was rozbawiło?
+en: Your train is cancelled and you're stuck in a strange city till morning. What do you do? :: Find a hotel / Explore at night / Wait at the station / Call friends || What would make you laugh?
+de: Der Zug fällt aus, ihr steckt bis morgen in einer fremden Stadt fest. Was tust du? :: Hotel suchen / Nachts erkunden / Am Bahnhof warten / Freunde anrufen || Was würde euch zum Lachen bringen?
+es: Cancelan el tren y os quedáis en una ciudad desconocida hasta mañana. ¿Qué haces? :: Busco hotel / Exploramos de noche / Espero en la estación / Llamo a amistades || ¿Qué os haría reír?
+pt: O comboio é cancelado e ficam numa cidade desconhecida até de manhã. O que fazes? :: Procuro hotel / Exploramos à noite / Espero na estação / Ligo a amigos || O que vos faria rir?
+fr: Le train est annulé, vous êtes coincés dans une ville inconnue jusqu'au matin. Que fais-tu ? :: Je cherche un hôtel / On explore la nuit / J'attends à la gare / J'appelle des amis || Qu'est-ce qui vous ferait rire ?
+
+@whatwould-0010 daily 1
+pl: Druga połówka chce adoptować psa, ty masz wątpliwości. Co robisz? :: Mówię o obawach / Proponuję próbę z wolontariatem / Zgadzam się / Proszę o czas || Jak podjąć decyzję razem?
+en: Your other half wants a dog, you have doubts. What do you do? :: Share my worries / Suggest trying volunteering first / Agree / Ask for time || How do you decide together?
+de: Dein Schatz will einen Hund, du hast Zweifel. Was tust du? :: Bedenken äußern / Erst Ehrenamt im Tierheim vorschlagen / Zustimmen / Um Zeit bitten || Wie entscheidet ihr gemeinsam?
+es: Tu pareja quiere un perro y tú tienes dudas. ¿Qué haces? :: Cuento mis dudas / Propongo probar como voluntariado / Acepto / Pido tiempo || ¿Cómo decidir en pareja?
+pt: A tua cara-metade quer um cão e tu tens dúvidas. O que fazes? :: Falo das dúvidas / Proponho experimentar voluntariado / Aceito / Peço tempo || Como decidir a dois?
+fr: Ta moitié veut un chien, tu as des doutes. Que fais-tu ? :: Je parle de mes doutes / Je propose d'essayer le bénévolat / J'accepte / Je demande du temps || Comment décider ensemble ?
+
+@whatwould-0011 daily 1
+pl: Wygrywasz weekend dla dwojga, ale termin koliduje z urodzinami przyjaciela. Co robisz? :: Zmieniam termin / Jedziemy mimo to / Oddaję komuś / Świętuję z przyjacielem wcześniej || Co jest dla was ważniejsze?
+en: You win a weekend for two, but it clashes with a friend's birthday. What do you do? :: Change the date / Go anyway / Give it away / Celebrate with the friend early || What matters more to you?
+de: Du gewinnst ein Wochenende zu zweit, aber es kollidiert mit dem Geburtstag einer befreundeten Person. Was tust du? :: Termin ändern / Trotzdem fahren / Verschenken / Vorher feiern || Was ist euch wichtiger?
+es: Ganas un finde para dos, pero coincide con el cumpleaños de una amistad. ¿Qué haces? :: Cambio la fecha / Vamos igual / Lo regalo / Celebro antes || ¿Qué os importa más?
+pt: Ganhas um fim de semana a dois, mas coincide com o aniversário de alguém amigo. O que fazes? :: Mudo a data / Vamos na mesma / Ofereço / Celebro antes || O que é mais importante?
+fr: Tu gagnes un week-end à deux, mais il tombe le jour de l'anniversaire d'un proche. Que fais-tu ? :: Je change la date / On y va quand même / Je l'offre / Je fête l'anniversaire avant || Qu'est-ce qui compte le plus ?
+
+@whatwould-0012 daily 1
+pl: Ktoś bliski prosi o pożyczkę na większą kwotę. Co robisz? :: Najpierw rozmawiam w parze / Pożyczam od razu / Odmawiam / Daję mniej || Jakie macie zasady?
+en: Someone close asks to borrow a large sum. What do you do? :: Talk as a couple first / Lend right away / Say no / Give less || What are your rules?
+de: Ein nahestehender Mensch bittet um einen größeren Kredit. Was tust du? :: Erst als Paar reden / Sofort leihen / Ablehnen / Weniger geben || Welche Regeln habt ihr?
+es: Alguien cercano te pide un préstamo grande. ¿Qué haces? :: Lo hablamos primero / Presto ya / Me niego / Doy menos || ¿Qué reglas tenéis?
+pt: Alguém próximo pede um empréstimo grande. O que fazes? :: Falamos primeiro a dois / Empresto logo / Recuso / Dou menos || Que regras têm?
+fr: Un proche demande à emprunter une grosse somme. Que fais-tu ? :: On en parle d'abord à deux / Je prête tout de suite / Je refuse / Je donne moins || Quelles sont vos règles ?
+
+@whatwould-0013 daily 1
+pl: Masz bardzo zły dzień, a druga połówka chce wyjść na imprezę. Co robisz? :: Mówię, że potrzebuję wsparcia / Idę mimo to / Zostaję, druga połówka idzie / Proponuję krótkie wyjście || Jak dbać o siebie nawzajem?
+en: You've had an awful day and your other half wants to go to a party. What do you do? :: Say I need support / Go anyway / Stay in while they go / Suggest a short visit || How can you look after each other?
+de: Du hattest einen schlimmen Tag, dein Schatz will auf eine Party. Was tust du? :: Sagen, dass ich Unterstützung brauche / Trotzdem mitgehen / Zu Hause bleiben, Schatz geht / Kurz hingehen || Wie sorgt ihr füreinander?
+es: Has tenido un día horrible y tu pareja quiere ir de fiesta. ¿Qué haces? :: Digo que necesito apoyo / Voy igual / Me quedo y va sola la otra persona / Propongo ir un rato || ¿Cómo cuidaros?
+pt: Tiveste um dia horrível e a tua cara-metade quer ir a uma festa. O que fazes? :: Digo que preciso de apoio / Vou na mesma / Fico e a outra pessoa vai / Proponho ir um bocadinho || Como cuidar um do outro?
+fr: Tu as eu une journée horrible et ta moitié veut aller à une soirée. Que fais-tu ? :: Je dis que j'ai besoin de soutien / J'y vais quand même / Je reste, ma moitié y va / Je propose d'y passer un peu || Comment prendre soin l'un de l'autre ?
+
+@whatwould-0014 daily 1
+pl: Na wakacjach jedno chce zwiedzać, drugie leżeć na plaży. Co robisz? :: Dzielimy dni / Każde robi swoje rano / Kompromis: pół na pół / Ustępuję || Jak to wygląda u was?
+en: On holiday one of you wants sightseeing, the other the beach. What do you do? :: Split the days / Each does their thing in the morning / Half and half / I give in || How does it work for you?
+de: Im Urlaub will eine Person besichtigen, die andere an den Strand. Was tust du? :: Tage aufteilen / Morgens jeder für sich / Halbe-halbe / Ich gebe nach || Wie ist es bei euch?
+es: En vacaciones una persona quiere turismo y la otra playa. ¿Qué haces? :: Repartimos días / Mañanas por separado / Mitad y mitad / Cedo yo || ¿Cómo es en vuestro caso?
+pt: Nas férias uma pessoa quer passear e a outra praia. O que fazes? :: Dividimos os dias / Manhãs separadas / Metade-metade / Cedo eu || Como é convosco?
+fr: En vacances, l'un veut visiter, l'autre bronzer. Que fais-tu ? :: On partage les jours / Chacun son programme le matin / Moitié-moitié / Je cède || Et chez vous ?
+
+@whatwould-0015 daily 1
+pl: Znajduje się zdjęcie z twojej starej imprezy, na którym wyglądasz absurdalnie. Co robisz? :: Śmieję się i pokazuję / Kasuję / Ustawiam jako tapetę / Proszę, żeby nikt nie widział || Jakie zdjęcia są u was zakazane?
+en: An old party photo of you looking absurd turns up. What do you do? :: Laugh and show it / Delete it / Make it my wallpaper / Beg nobody sees it || Which photos are off-limits for you?
+de: Ein altes Partyfoto taucht auf, auf dem du absurd aussiehst. Was tust du? :: Lachen und zeigen / Löschen / Als Hintergrundbild nehmen / Bitten, dass es niemand sieht || Welche Fotos sind tabu?
+es: Aparece una foto antigua de fiesta en la que sales fatal. ¿Qué haces? :: Me río y la enseño / La borro / La pongo de fondo / Pido que nadie la vea || ¿Qué fotos están prohibidas?
+pt: Aparece uma foto antiga de uma festa em que tens um ar ridículo. O que fazes? :: Rio e mostro / Apago / Ponho de fundo de ecrã / Peço que ninguém veja || Que fotos são proibidas?
+fr: Une vieille photo de soirée où tu as l'air absurde refait surface. Que fais-tu ? :: J'en ris et je la montre / Je la supprime / J'en fais mon fond d'écran / Je supplie que personne ne la voie || Quelles photos sont interdites chez vous ?
+
+@whatwould-0016 daily 1
+pl: Druga połówka dostaje awans i musi pracować więcej. Co robisz? :: Cieszę się i planujemy na nowo / Mówię o obawach / Biorę więcej obowiązków / Proponuję stały wieczór dla nas || Jak zadbać o czas razem?
+en: Your other half gets promoted and must work more. What do you do? :: Celebrate and re-plan / Share my worries / Take on more chores / Suggest a fixed date night || How do you protect time together?
+de: Dein Schatz wird befördert und muss mehr arbeiten. Was tust du? :: Freuen und neu planen / Bedenken äußern / Mehr Aufgaben übernehmen / Festen Paarabend vorschlagen || Wie schützt ihr gemeinsame Zeit?
+es: Tu pareja consigue un ascenso y tendrá que trabajar más. ¿Qué haces? :: Me alegro y replanificamos / Cuento mis dudas / Asumo más tareas / Propongo una noche fija en pareja || ¿Cómo cuidar el tiempo a dos?
+pt: A tua cara-metade é promovida e vai trabalhar mais. O que fazes? :: Fico feliz e replaneamos / Falo das dúvidas / Assumo mais tarefas / Proponho uma noite fixa a dois || Como proteger o tempo a dois?
+fr: Ta moitié est promue et va travailler plus. Que fais-tu ? :: Je m'en réjouis et on réorganise / Je parle de mes craintes / Je prends plus de tâches / Je propose une soirée fixe à deux || Comment protéger votre temps à deux ?
