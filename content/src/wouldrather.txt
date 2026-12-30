@@ -486,3 +486,131 @@ de: Was wäre dir lieber? :: Sofort von einem harmlosen Flirt erfahren / Nie dav
 es: ¿Qué prefieres? :: Saber enseguida de un coqueteo inocente / No saberlo nunca || ¿Dónde está vuestro límite?
 pt: O que preferes? :: Saber logo de um namorisco inocente / Nunca saber || Onde está o vosso limite?
 fr: Tu préfères ? :: Être au courant tout de suite d'un flirt innocent / Ne jamais le savoir || Où est votre limite ?
+
+@wouldrather-0065 daily 1
+pl: Co wolisz? :: Zawsze za wcześnie / Zawsze na ostatnią chwilę || Kto z was jest którym typem?
+en: Would you rather? :: Always too early / Always last minute || Which type is each of you?
+de: Was wäre dir lieber? :: Immer zu früh / Immer auf den letzten Drücker || Wer von euch ist welcher Typ?
+es: ¿Qué prefieres? :: Siempre demasiado pronto / Siempre a última hora || ¿Qué tipo es cada cual?
+pt: O que preferes? :: Sempre cedo demais / Sempre à última hora || Que tipo é cada um?
+fr: Tu préfères ? :: Toujours trop tôt / Toujours à la dernière minute || Qui est quel type ?
+
+@wouldrather-0066 daily 1
+pl: Co wolisz? :: Kolacja w domu przy świecach / Street food na festiwalu || Kiedy następnym razem?
+en: Would you rather? :: Candlelit dinner at home / Street food at a festival || When's the next time?
+de: Was wäre dir lieber? :: Abendessen bei Kerzenlicht zu Hause / Streetfood auf einem Festival || Wann das nächste Mal?
+es: ¿Qué prefieres? :: Cena con velas en casa / Comida callejera en un festival || ¿Cuándo la próxima?
+pt: O que preferes? :: Jantar à luz das velas em casa / Comida de rua num festival || Quando é a próxima?
+fr: Tu préfères ? :: Dîner aux chandelles à la maison / Street food en festival || C'est quand, la prochaine fois ?
+
+@wouldrather-0067 daily 1
+pl: Co wolisz? :: Ciepły deszcz / Mroźne słońce || Jaka pogoda jest najlepsza na randkę?
+en: Would you rather? :: Warm rain / Frosty sunshine || What's the best date weather?
+de: Was wäre dir lieber? :: Warmer Regen / Frostiger Sonnenschein || Was ist das beste Date-Wetter?
+es: ¿Qué prefieres? :: Lluvia templada / Sol helado || ¿Qué tiempo es mejor para una cita?
+pt: O que preferes? :: Chuva morna / Sol gelado || Qual é o melhor tempo para um encontro?
+fr: Tu préfères ? :: Pluie tiède / Soleil glacial || Quel temps pour un rendez-vous idéal ?
+
+@wouldrather-0068 daily 1
+pl: Co wolisz? :: Jeden ogromny prezent / Wiele małych niespodzianek || Co bardziej cieszy?
+en: Would you rather? :: One huge gift / Lots of small surprises || What brings more joy?
+de: Was wäre dir lieber? :: Ein riesiges Geschenk / Viele kleine Überraschungen || Was freut mehr?
+es: ¿Qué prefieres? :: Un regalo enorme / Muchas sorpresas pequeñas || ¿Qué alegra más?
+pt: O que preferes? :: Uma prenda enorme / Muitas pequenas surpresas || O que dá mais alegria?
+fr: Tu préfères ? :: Un énorme cadeau / Plein de petites surprises || Qu'est-ce qui fait le plus plaisir ?
+
+@wouldrather-0069 daily 1
+pl: Co wolisz? :: Mieszkanie w centrum / Dom z ogrodem daleko || A za dziesięć lat?
+en: Would you rather? :: A flat in the centre / A house with a garden far out || And in ten years?
+de: Was wäre dir lieber? :: Wohnung im Zentrum / Haus mit Garten weit draußen || Und in zehn Jahren?
+es: ¿Qué prefieres? :: Piso en el centro / Casa con jardín lejos || ¿Y dentro de diez años?
+pt: O que preferes? :: Casa no centro / Moradia com jardim longe || E daqui a dez anos?
+fr: Tu préfères ? :: Un appart en centre-ville / Une maison avec jardin loin || Et dans dix ans ?
+
+@wouldrather-0070 daily 1
+pl: Co wolisz? :: Rozmowa telefoniczna / Wiadomość głosowa || Co jest bardziej wasze?
+en: Would you rather? :: A phone call / A voice note || Which is more you two?
+de: Was wäre dir lieber? :: Ein Anruf / Eine Sprachnachricht || Was passt mehr zu euch?
+es: ¿Qué prefieres? :: Una llamada / Un audio || ¿Qué va más con vosotros?
+pt: O que preferes? :: Uma chamada / Uma mensagem de voz || O que é mais vosso?
+fr: Tu préfères ? :: Un appel / Un vocal || Qu'est-ce qui vous ressemble le plus ?
+
+@wouldrather-0071 daily 1
+pl: Co wolisz? :: Wcześnie spać i wcześnie wstać / Późno spać i późno wstać || Jak się dogadujecie?
+en: Would you rather? :: Early to bed, early to rise / Late to bed, late to rise || How do you make it work?
+de: Was wäre dir lieber? :: Früh ins Bett, früh aufstehen / Spät ins Bett, spät aufstehen || Wie klappt das bei euch?
+es: ¿Qué prefieres? :: Acostarse y levantarse pronto / Acostarse y levantarse tarde || ¿Cómo lo lleváis?
+pt: O que preferes? :: Deitar e acordar cedo / Deitar e acordar tarde || Como se entendem?
+fr: Tu préfères ? :: Coucher et lever tôt / Coucher et lever tard || Comment vous accordez-vous ?
+
+@wouldrather-0072 daily 1
+pl: Co wolisz? :: Wakacje w tym samym miejscu co rok / Co rok nowe miejsce || Gdzie w tym roku?
+en: Would you rather? :: Same holiday spot every year / A new place every year || Where this year?
+de: Was wäre dir lieber? :: Jedes Jahr derselbe Urlaubsort / Jedes Jahr ein neuer Ort || Wohin dieses Jahr?
+es: ¿Qué prefieres? :: El mismo sitio cada año / Un sitio nuevo cada año || ¿Adónde este año?
+pt: O que preferes? :: O mesmo sítio todos os anos / Um sítio novo todos os anos || Para onde este ano?
+fr: Tu préfères ? :: Le même endroit chaque année / Un nouvel endroit chaque année || Où cette année ?
+
+@wouldrather-0073 humor 1
+pl: Co wolisz? :: Mówić tylko rymami przez dzień / Śpiewać każde zdanie przez godzinę || Spróbujcie przez minutę.
+en: Would you rather? :: Speak only in rhymes for a day / Sing every sentence for an hour || Try it for a minute.
+de: Was wäre dir lieber? :: Einen Tag nur in Reimen sprechen / Eine Stunde jeden Satz singen || Probiert es eine Minute.
+es: ¿Qué prefieres? :: Hablar solo en rima un día / Cantar cada frase una hora || Probad un minuto.
+pt: O que preferes? :: Falar só em rima um dia / Cantar cada frase uma hora || Experimentem um minuto.
+fr: Tu préfères ? :: Parler en rimes toute une journée / Chanter chaque phrase pendant une heure || Essayez une minute.
+
+@wouldrather-0074 humor 1
+pl: Co wolisz? :: Mieć ogon / Mieć skrzydła wielkości dłoni || Do czego by się przydały?
+en: Would you rather? :: Have a tail / Have palm-sized wings || What would they be good for?
+de: Was wäre dir lieber? :: Einen Schwanz haben / Handgroße Flügel haben || Wofür wären sie gut?
+es: ¿Qué prefieres? :: Tener cola / Tener alas del tamaño de una mano || ¿Para qué servirían?
+pt: O que preferes? :: Ter cauda / Ter asas do tamanho de uma mão || Para que serviriam?
+fr: Tu préfères ? :: Avoir une queue / Avoir des ailes grandes comme la main || À quoi serviraient-elles ?
+
+@wouldrather-0075 humor 1
+pl: Co wolisz? :: Zawsze mieć czkawkę na randce / Zawsze kichać przy zdjęciu || Co gorsze?
+en: Would you rather? :: Always have hiccups on dates / Always sneeze in photos || Which is worse?
+de: Was wäre dir lieber? :: Bei Dates immer Schluckauf / Bei Fotos immer niesen || Was ist schlimmer?
+es: ¿Qué prefieres? :: Tener siempre hipo en las citas / Estornudar siempre en las fotos || ¿Qué es peor?
+pt: O que preferes? :: Ter sempre soluços nos encontros / Espirrar sempre nas fotos || O que é pior?
+fr: Tu préfères ? :: Toujours avoir le hoquet en rendez-vous / Toujours éternuer sur les photos || C'est quoi le pire ?
+
+@wouldrather-0076 humor 1
+pl: Co wolisz? :: Rozumieć koty / Rozumieć dzieci w wieku dwóch lat || Jakie byłyby pierwsze słowa?
+en: Would you rather? :: Understand cats / Understand two-year-olds || What would you hear?
+de: Was wäre dir lieber? :: Katzen verstehen / Zweijährige verstehen || Was würdest du hören?
+es: ¿Qué prefieres? :: Entender a los gatos / Entender a peques de dos años || ¿Qué oirías?
+pt: O que preferes? :: Perceber gatos / Perceber crianças de dois anos || O que ouvirias?
+fr: Tu préfères ? :: Comprendre les chats / Comprendre les enfants de deux ans || Qu'entendrais-tu ?
+
+@wouldrather-0078 intimacy 2
+pl: Co wolisz? :: Liścik pod poduszką / Wiadomość w środku dnia || Kiedy następny?
+en: Would you rather? :: A note under the pillow / A message mid-day || When's the next one?
+de: Was wäre dir lieber? :: Ein Zettel unterm Kissen / Eine Nachricht am Mittag || Wann der nächste?
+es: ¿Qué prefieres? :: Una nota bajo la almohada / Un mensaje a media jornada || ¿Cuándo el próximo?
+pt: O que preferes? :: Um bilhete debaixo da almofada / Uma mensagem a meio do dia || Quando é o próximo?
+fr: Tu préfères ? :: Un mot sous l'oreiller / Un message en pleine journée || Le prochain, c'est quand ?
+
+@wouldrather-0079 future 1
+pl: Co wolisz? :: Ślub w małym gronie / Wielkie wesele || Co jest dla was ważne?
+en: Would you rather? :: A small wedding / A big party || What matters to you?
+de: Was wäre dir lieber? :: Kleine Hochzeit / Große Feier || Was ist euch wichtig?
+es: ¿Qué prefieres? :: Boda íntima / Gran fiesta || ¿Qué os importa?
+pt: O que preferes? :: Casamento íntimo / Grande festa || O que é importante?
+fr: Tu préfères ? :: Mariage intime / Grande fête || Qu'est-ce qui compte pour vous ?
+
+@wouldrather-0080 future 1
+pl: Co wolisz? :: Pracować z domu / Pracować w biurze || Jak to wpływa na wasz czas?
+en: Would you rather? :: Work from home / Work in an office || How does it affect your time together?
+de: Was wäre dir lieber? :: Homeoffice / Im Büro arbeiten || Wie beeinflusst das eure Zeit?
+es: ¿Qué prefieres? :: Teletrabajo / Oficina || ¿Cómo afecta a vuestro tiempo?
+pt: O que preferes? :: Teletrabalho / Escritório || Como afeta o vosso tempo?
+fr: Tu préfères ? :: Télétravail / Bureau || Comment ça influence votre temps à deux ?
+
+@wouldrather-0081 money 1
+pl: Co wolisz? :: Oszczędzać na dom / Wydawać na podróże || Jaki macie plan?
+en: Would you rather? :: Save for a home / Spend on travel || What's your plan?
+de: Was wäre dir lieber? :: Für ein Zuhause sparen / Für Reisen ausgeben || Was ist euer Plan?
+es: ¿Qué prefieres? :: Ahorrar para una casa / Gastar en viajes || ¿Cuál es vuestro plan?
+pt: O que preferes? :: Poupar para uma casa / Gastar em viagens || Qual é o vosso plano?
+fr: Tu préfères ? :: Économiser pour un logement / Dépenser en voyages || Quel est votre plan ?

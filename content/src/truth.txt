@@ -160,3 +160,331 @@ de: Wovon träumst du, traust dich aber nicht, es laut zu sagen?
 es: ¿Qué sueñas pero te da miedo decir en voz alta?
 pt: Com o que sonhas mas tens medo de dizer em voz alta?
 fr: De quoi rêves-tu sans oser le dire à voix haute ?
+
+@truth-0022 deep 2
+pl: Czego nowego ostatnio o sobie wiesz?
+en: What have you recently learned about yourself?
+de: Was hast du kürzlich über dich selbst gelernt?
+es: ¿Qué has descubierto de ti hace poco?
+pt: O que descobriste sobre ti recentemente?
+fr: Qu'as-tu appris sur toi récemment ?
+
+@truth-0023 deep 2
+pl: Kiedy ostatnio była w tobie prawdziwa duma?
+en: When did you last feel truly proud?
+de: Wann warst du zuletzt richtig stolz?
+es: ¿Cuándo sentiste orgullo de verdad por última vez?
+pt: Quando sentiste orgulho a sério pela última vez?
+fr: Quand as-tu ressenti une vraie fierté pour la dernière fois ?
+
+@truth-0024 deep 2
+pl: Co sprawia, że czujesz się przy mnie bezpiecznie?
+en: What makes you feel safe with me?
+de: Was gibt dir bei mir Sicherheit?
+es: ¿Qué te hace sentir seguridad conmigo?
+pt: O que te faz sentir segurança comigo?
+fr: Qu'est-ce qui te fait sentir en sécurité avec moi ?
+
+@truth-0025 deep 2
+pl: Jaką lekcję z poprzednich lat chcesz zabrać w przyszłość?
+en: Which lesson from past years do you want to carry forward?
+de: Welche Lektion der letzten Jahre willst du mitnehmen?
+es: ¿Qué lección de años pasados quieres llevarte al futuro?
+pt: Que lição dos últimos anos queres levar para o futuro?
+fr: Quelle leçon des années passées veux-tu garder pour l'avenir ?
+
+@truth-0026 deep 2
+pl: Czego najbardziej potrzebujesz, gdy jest ci smutno?
+en: What do you need most when you're sad?
+de: Was brauchst du am meisten, wenn du traurig bist?
+es: ¿Qué necesitas más cuando estás triste?
+pt: Do que precisas mais quando estás triste?
+fr: De quoi as-tu le plus besoin quand tu es triste ?
+
+@truth-0027 deep 2
+pl: Która twoja cecha jest najczęściej źle rozumiana?
+en: Which of your traits is most often misunderstood?
+de: Welche deiner Eigenschaften wird am häufigsten missverstanden?
+es: ¿Qué rasgo tuyo se malinterpreta más?
+pt: Que traço teu é mais mal interpretado?
+fr: Quel trait de ta personnalité est le plus souvent mal compris ?
+
+@truth-0028 deep 2
+pl: Za czym tęsknisz z dzieciństwa?
+en: What do you miss from childhood?
+de: Was vermisst du aus deiner Kindheit?
+es: ¿Qué echas de menos de tu infancia?
+pt: Do que tens saudades da infância?
+fr: Qu'est-ce qui te manque de ton enfance ?
+
+@truth-0029 deep 2
+pl: Co chcesz, żeby zawsze było dla mnie jasne na twój temat?
+en: What do you want me to always remember about you?
+de: Was soll ich immer über dich wissen?
+es: ¿Qué quieres que siempre recuerde de ti?
+pt: O que queres que eu lembre sempre sobre ti?
+fr: Que veux-tu que je retienne toujours de toi ?
+
+@truth-0030 trust 2
+pl: W którym momencie pojawiło się w tobie zaufanie do mnie?
+en: When did you first feel you could trust me?
+de: Wann hast du zum ersten Mal gespürt, dass du mir vertrauen kannst?
+es: ¿Cuándo sentiste por primera vez que podías confiar en mí?
+pt: Quando sentiste pela primeira vez que podias confiar em mim?
+fr: Quand as-tu senti pour la première fois que tu pouvais me faire confiance ?
+
+@truth-0031 trust 2
+pl: Co mogę robić, żeby trudne rzeczy łatwiej do mnie trafiały?
+en: What can I do to make hard things easier to tell me?
+de: Was kann ich tun, damit du mir Schwieriges leichter sagen kannst?
+es: ¿Qué puedo hacer para que te cueste menos contarme cosas difíciles?
+pt: O que posso fazer para que te custe menos contar-me coisas difíceis?
+fr: Que puis-je faire pour que ce soit plus facile de me dire des choses difficiles ?
+
+@truth-0032 trust 2
+pl: Czy jest coś, o co boisz się mnie zapytać?
+en: Is there anything you're afraid to ask me?
+de: Gibt es etwas, das du mich nicht zu fragen traust?
+es: ¿Hay algo que te dé miedo preguntarme?
+pt: Há alguma coisa que tenhas medo de me perguntar?
+fr: Y a-t-il quelque chose que tu as peur de me demander ?
+
+@truth-0033 trust 2
+pl: Jaka obietnica między nami jest dla ciebie najważniejsza?
+en: Which promise between us matters most to you?
+de: Welches Versprechen zwischen uns ist dir am wichtigsten?
+es: ¿Qué promesa entre nosotros te importa más?
+pt: Que promessa entre nós é mais importante para ti?
+fr: Quelle promesse entre nous compte le plus pour toi ?
+
+@truth-0034 future 1
+pl: Jak wyobrażasz sobie nasz zwykły wtorek za pięć lat?
+en: How do you picture an ordinary Tuesday for us in five years?
+de: Wie stellst du dir einen ganz normalen Dienstag von uns in fünf Jahren vor?
+es: ¿Cómo imaginas un martes normal nuestro dentro de cinco años?
+pt: Como imaginas uma terça-feira normal nossa daqui a cinco anos?
+fr: Comment imagines-tu un mardi ordinaire pour nous dans cinq ans ?
+
+@truth-0035 future 1
+pl: Jakiej umiejętności chcesz się nauczyć w tym roku?
+en: Which skill do you want to learn this year?
+de: Welche Fähigkeit willst du dieses Jahr lernen?
+es: ¿Qué habilidad quieres aprender este año?
+pt: Que competência queres aprender este ano?
+fr: Quelle compétence veux-tu apprendre cette année ?
+
+@truth-0036 future 1
+pl: Gdzie chcesz spędzić swoje 50. urodziny?
+en: Where do you want to spend your 50th birthday?
+de: Wo willst du deinen 50. Geburtstag verbringen?
+es: ¿Dónde quieres pasar tu 50 cumpleaños?
+pt: Onde queres passar os teus 50 anos?
+fr: Où veux-tu passer tes 50 ans ?
+
+@truth-0037 future 1
+pl: Jaką tradycję chcesz, żebyśmy razem stworzyli?
+en: What tradition would you like us to create together?
+de: Welche Tradition sollen wir gemeinsam schaffen?
+es: ¿Qué tradición te gustaría crear en pareja?
+pt: Que tradição gostavas de criar a dois?
+fr: Quelle tradition aimerais-tu qu'on crée ensemble ?
+
+@truth-0038 family 2
+pl: Jaką rzecz z domu rodzinnego chcesz powtórzyć u nas?
+en: What from your family home would you like to repeat in ours?
+de: Was aus deinem Elternhaus möchtest du bei uns wiederholen?
+es: ¿Qué de tu casa familiar te gustaría repetir en la nuestra?
+pt: O que da tua casa de família gostavas de repetir na nossa?
+fr: Qu'est-ce de ta famille aimerais-tu reproduire chez nous ?
+
+@truth-0039 family 2
+pl: A czego zdecydowanie nie chcesz powtarzać?
+en: And what would you definitely not repeat?
+de: Und was willst du auf keinen Fall wiederholen?
+es: ¿Y qué no quieres repetir de ninguna manera?
+pt: E o que não queres repetir de forma nenhuma?
+fr: Et que ne veux-tu surtout pas reproduire ?
+
+@truth-0040 family 2
+pl: Kto z rodziny najbardziej cię ukształtował?
+en: Who in your family shaped you most?
+de: Wer in deiner Familie hat dich am meisten geprägt?
+es: ¿Quién de tu familia te ha marcado más?
+pt: Quem da tua família mais te marcou?
+fr: Quelle personne de ta famille a le plus compté dans ton parcours ?
+
+@truth-0041 family 2
+pl: Jak chcesz, żebyśmy spędzali święta za kilka lat?
+en: How would you like us to spend the holidays in a few years?
+de: Wie sollen wir in ein paar Jahren die Feiertage verbringen?
+es: ¿Cómo te gustaría pasar las fiestas dentro de unos años?
+pt: Como gostavas de passar as festas daqui a uns anos?
+fr: Comment aimerais-tu qu'on passe les fêtes dans quelques années ?
+
+@truth-0042 money 1
+pl: Na co wydajesz pieniądze bez żalu?
+en: What do you spend money on without regret?
+de: Wofür gibst du ohne Reue Geld aus?
+es: ¿En qué gastas dinero sin remordimientos?
+pt: Em que gastas dinheiro sem remorsos?
+fr: Pour quoi dépenses-tu sans regret ?
+
+@truth-0043 money 1
+pl: Jaki był twój najgłupszy zakup?
+en: What was your silliest purchase?
+de: Was war dein albernster Kauf?
+es: ¿Cuál fue tu compra más absurda?
+pt: Qual foi a tua compra mais absurda?
+fr: Quel a été ton achat le plus absurde ?
+
+@truth-0044 money 1
+pl: Co znaczy dla ciebie „mieć wystarczająco”?
+en: What does "having enough" mean to you?
+de: Was bedeutet „genug haben“ für dich?
+es: ¿Qué significa para ti «tener suficiente»?
+pt: O que significa para ti «ter o suficiente»?
+fr: Que signifie « avoir assez » pour toi ?
+
+@truth-0045 memories 1
+pl: Jaki nasz wspólny dzień chcesz przeżyć jeszcze raz?
+en: Which day together would you like to relive?
+de: Welchen gemeinsamen Tag würdest du gern noch einmal erleben?
+es: ¿Qué día juntos te gustaría revivir?
+pt: Que dia a dois gostavas de reviver?
+fr: Quelle journée à deux aimerais-tu revivre ?
+
+@truth-0046 memories 1
+pl: Który prezent ode mnie najmocniej został ci w pamięci?
+en: Which gift from me do you remember most?
+de: An welches Geschenk von mir erinnerst du dich am meisten?
+es: ¿Qué regalo mío recuerdas más?
+pt: De que prenda minha te lembras mais?
+fr: De quel cadeau de ma part te souviens-tu le plus ?
+
+@truth-0047 memories 1
+pl: Kiedy najbardziej się razem śmialiśmy?
+en: When did we laugh together the hardest?
+de: Wann haben wir zusammen am meisten gelacht?
+es: ¿Cuándo nos reímos más en pareja?
+pt: Quando é que rimos mais a dois?
+fr: Quand a-t-on le plus ri ensemble ?
+
+@truth-0048 memories 1
+pl: Jaka piosenka kojarzy ci się z nami?
+en: Which song reminds you of us?
+de: Welches Lied erinnert dich an uns?
+es: ¿Qué canción te recuerda a nosotros?
+pt: Que música te lembra de nós?
+fr: Quelle chanson te fait penser à nous ?
+
+@truth-0049 humor 1
+pl: Jaki jest twój najdziwniejszy nawyk, o którym nie wiem?
+en: What's your weirdest habit I don't know about?
+de: Was ist deine seltsamste Angewohnheit, die ich nicht kenne?
+es: ¿Cuál es tu manía más rara que no conozco?
+pt: Qual é a tua mania mais estranha que eu não conheço?
+fr: Quelle est ta manie la plus bizarre que je ne connais pas ?
+
+@truth-0050 humor 1
+pl: Jaka głupota z twojej przeszłości miała komuś zaimponować?
+en: What silly thing have you done to impress someone?
+de: Welche Dummheit hast du gemacht, um jemanden zu beeindrucken?
+es: ¿Qué tontería has hecho para impresionar a alguien?
+pt: Que disparate fizeste para impressionar alguém?
+fr: Quelle bêtise as-tu faite pour impressionner quelqu'un ?
+
+@truth-0051 humor 1
+pl: Jaka jest twoja najbardziej nietrafiona opinia z przeszłości?
+en: What's your most wrong opinion from the past?
+de: Was war deine größte Fehleinschätzung früher?
+es: ¿Cuál fue tu opinión más equivocada del pasado?
+pt: Qual foi a tua opinião mais errada do passado?
+fr: Quelle a été ton opinion la plus à côté de la plaque ?
+
+@truth-0052 humor 1
+pl: W jakiej piosence źle słyszysz słowa?
+en: Which song's lyrics do you always mishear?
+de: Bei welchem Lied verstehst du den Text immer falsch?
+es: ¿Qué canción cantas siempre con la letra mal?
+pt: Em que música ouves sempre mal a letra?
+fr: De quelle chanson entends-tu toujours mal les paroles ?
+
+@truth-0053 intimacy 2
+pl: Jaki drobny gest daje ci poczucie, że jest miłość?
+en: Which small gesture makes you feel loved?
+de: Welche kleine Geste lässt dich geliebt fühlen?
+es: ¿Qué pequeño gesto te hace sentir amor?
+pt: Que pequeno gesto te faz sentir amor?
+fr: Quel petit geste te fait sentir de l'amour ?
+
+@truth-0054 intimacy 2
+pl: Który komplement ode mnie został ci w pamięci?
+en: Which compliment from me has stayed with you?
+de: Welches Kompliment von mir ist dir im Gedächtnis geblieben?
+es: ¿Qué cumplido mío se te ha quedado?
+pt: Que elogio meu te ficou na memória?
+fr: Quel compliment de ma part t'est resté ?
+
+@truth-0055 intimacy 2
+pl: Kiedy czujesz się przy mnie najbardziej sobą?
+en: When do you feel most yourself with me?
+de: Wann fühlst du dich bei mir am meisten du selbst?
+es: ¿Cuándo te sientes más tú conmigo?
+pt: Quando te sentes mais tu comigo?
+fr: Quand te sens-tu le plus toi-même avec moi ?
+
+@truth-0056 boundaries 2
+pl: Czego potrzebujesz tylko dla siebie w tygodniu?
+en: What do you need just for yourself each week?
+de: Was brauchst du jede Woche nur für dich?
+es: ¿Qué necesitas solo para ti cada semana?
+pt: Do que precisas só para ti todas as semanas?
+fr: De quoi as-tu besoin rien que pour toi chaque semaine ?
+
+@truth-0057 boundaries 2
+pl: Jakiego tematu wolisz przy znajomych nie poruszać?
+en: Which topic would you rather not raise around friends?
+de: Welches Thema sprichst du vor Freunden lieber nicht an?
+es: ¿Qué tema prefieres no sacar delante de amistades?
+pt: Que tema preferes não abordar à frente dos amigos?
+fr: Quel sujet préfères-tu éviter devant les amis ?
+
+@truth-0058 jealousy 2
+pl: Co pomaga ci, gdy czujesz zazdrość?
+en: What helps you when you feel jealous?
+de: Was hilft dir, wenn du Eifersucht spürst?
+es: ¿Qué te ayuda cuando sientes celos?
+pt: O que te ajuda quando sentes ciúmes?
+fr: Qu'est-ce qui t'aide quand tu ressens de la jalousie ?
+
+@truth-0059 start 1
+pl: Co cię we mnie zaskoczyło w pierwszym miesiącu?
+en: What surprised you about me in the first month?
+de: Was hat dich im ersten Monat an mir überrascht?
+es: ¿Qué te sorprendió de mí el primer mes?
+pt: O que te surpreendeu em mim no primeiro mês?
+fr: Quelle surprise t'ai-je faite le premier mois ?
+
+@truth-0060 start 1
+pl: Jaką wiadomość ode mnie pamiętasz z początków?
+en: Which early message from me do you remember?
+de: An welche Nachricht von mir aus der Anfangszeit erinnerst du dich?
+es: ¿Qué mensaje mío de los inicios recuerdas?
+pt: De que mensagem minha do início te lembras?
+fr: De quel message du début te souviens-tu ?
+
+@truth-0061 dreams 1
+pl: Jakie marzenie czeka u ciebie na później?
+en: Which dream have you put on hold?
+de: Welchen Traum hast du auf später verschoben?
+es: ¿Qué sueño has dejado para más adelante?
+pt: Que sonho deixaste para mais tarde?
+fr: Quel rêve as-tu mis de côté pour plus tard ?
+
+@truth-0062 dreams 1
+pl: Rok przerwy od wszystkiego — jak by wyglądał?
+en: If you had a year off, what would you do?
+de: Wenn du ein Jahr frei hättest, was würdest du tun?
+es: Si tuvieras un año libre, ¿qué harías?
+pt: Se tivesses um ano livre, o que farias?
+fr: Si tu avais un an de pause, que ferais-tu ?

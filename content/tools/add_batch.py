@@ -2,7 +2,7 @@
 """Dopisuje partię nowych kart do src/<deck>.txt z kolejnymi stabilnymi ID.
 
 Format pliku partii (UTF-8):
-    = <deck> <kategoria> <poziom>          # ustawia talię/kategorię/poziom dla kolejnych wierszy
+    = <deck> <kategoria> <poziom> [tagi]   # ustawia talię/kategorię/poziom dla kolejnych wierszy
     pl ¦ en ¦ de ¦ es ¦ pt ¦ fr            # jedna karta w 6 językach (separator: „ ¦ ”)
 Linie puste i zaczynające się od „#” są pomijane.
 
@@ -30,6 +30,7 @@ def main() -> int:
         return 2
     dry = "--dry" in sys.argv
     deck = cat = lvl = None
+    tags = ""
     out: dict[str, list[str]] = {}
     counters: dict[str, int] = {}
     errs = 0
@@ -38,7 +39,9 @@ def main() -> int:
         if not line or line.startswith("#"):
             continue
         if line.startswith("="):
-            deck, cat, lvl = line[1:].split()
+            head = line[1:].split()
+            deck, cat, lvl = head[:3]
+            tags = head[3] if len(head) > 3 else ""
             continue
         parts = [p.strip() for p in line.split(" ¦ ")]
         if deck is None or len(parts) != 6 or not all(parts):
@@ -55,7 +58,7 @@ def main() -> int:
             counters[deck] = next_id(path, deck)
         cid = f"{deck}-{counters[deck]:04d}"
         counters[deck] += 1
-        block = [f"@{cid} {cat} {lvl}"] + [f"{lang}: {t}" for lang, t in zip(LANGS, parts)]
+        block = [f"@{cid} {cat} {lvl}" + (f" {tags}" if tags else "")] + [f"{lang}: {t}" for lang, t in zip(LANGS, parts)]
         out.setdefault(deck, []).append("\n".join(block))
     if errs:
         print(f"{errs} błędów — nic nie zapisano")

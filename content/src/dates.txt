@@ -254,3 +254,219 @@ de: Ein Bummel über den Markt
 es: Paseo por un mercado
 pt: Passeio por um mercado
 fr: Balade au marché
+
+@dates-0034 daily 1 home,free
+pl: Wieczór starych zdjęć z kakao
+en: An old-photos evening with cocoa
+de: Ein Abend mit alten Fotos und Kakao
+es: Una noche de fotos antiguas con cacao
+pt: Uma noite de fotos antigas com chocolate quente
+fr: Une soirée vieilles photos et chocolat chaud
+
+@dates-0035 daily 1 home,free
+pl: Domowe kino z biletami i przerwą na popcorn
+en: A home cinema with tickets and a popcorn break
+de: Heimkino mit Tickets und Popcornpause
+es: Cine en casa con entradas y pausa para palomitas
+pt: Cinema em casa com bilhetes e intervalo para pipocas
+fr: Ciné maison avec billets et entracte pop-corn
+
+@dates-0036 daily 1 home,free
+pl: Wspólne układanie puzzli przy muzyce
+en: A jigsaw puzzle with music on
+de: Gemeinsam puzzeln mit Musik
+es: Hacer un puzle con música
+pt: Fazer um puzzle com música
+fr: Un puzzle à deux en musique
+
+@dates-0037 daily 1 home,free
+pl: Wieczór bez telefonów z planszówką
+en: A phone-free board-game night
+de: Ein handyfreier Spieleabend
+es: Noche de juegos de mesa sin móviles
+pt: Noite de jogos de tabuleiro sem telemóveis
+fr: Une soirée jeux de société sans téléphone
+
+@dates-0038 daily 1 home,free
+pl: Gotowanie dania z kraju, którego nie znacie
+en: Cooking a dish from a country you don't know
+de: Ein Gericht aus einem unbekannten Land kochen
+es: Cocinar un plato de un país que no conocéis
+pt: Cozinhar um prato de um país que não conhecem
+fr: Cuisiner un plat d'un pays que vous ne connaissez pas
+
+@dates-0039 daily 1 home,free
+pl: Domowe spa: maseczki, herbata i spokojna muzyka
+en: A home spa: face masks, tea and calm music
+de: Wellness zu Hause: Masken, Tee und ruhige Musik
+es: Spa en casa: mascarillas, té y música tranquila
+pt: Spa em casa: máscaras, chá e música calma
+fr: Spa maison : masques, thé et musique douce
+
+@dates-0040 daily 1 home,free
+pl: Wspólne pisanie listu do siebie za rok
+en: Writing a letter to yourselves for next year
+de: Gemeinsam einen Brief an euch in einem Jahr schreiben
+es: Escribir una carta a vosotros dentro de un año
+pt: Escrever uma carta para vocês daqui a um ano
+fr: Écrire une lettre à vous-mêmes dans un an
+
+@dates-0041 daily 1 home,free
+pl: Nocny maraton ulubionych teledysków
+en: A late-night favourite music-video marathon
+de: Ein nächtlicher Musikvideo-Marathon
+es: Maratón nocturno de videoclips favoritos
+pt: Maratona noturna de videoclipes preferidos
+fr: Un marathon nocturne de clips préférés
+
+@dates-0042 daily 1 home,free
+pl: Budowanie fortu z koców
+en: Building a blanket fort
+de: Eine Deckenburg bauen
+es: Construir un fuerte de mantas
+pt: Construir um forte de mantas
+fr: Construire une cabane en couvertures
+
+@dates-0043 daily 1 home,free
+pl: Wieczór tańca w kuchni
+en: A kitchen dance night
+de: Ein Tanzabend in der Küche
+es: Noche de baile en la cocina
+pt: Noite de dança na cozinha
+fr: Une soirée danse dans la cuisine
+
+@dates-0044 daily 1 out,free
+pl: Wschód słońca z termosem kawy
+en: Sunrise with a flask of coffee
+de: Sonnenaufgang mit einer Thermoskanne Kaffee
+es: Amanecer con un termo de café
+pt: Nascer do sol com um termo de café
+fr: Lever de soleil avec un thermos de café
+
+@dates-0045 daily 1 out,free
+pl: Spacer śladem miejsc z waszych początków
+en: A walk through the places from your early days
+de: Ein Spaziergang zu den Orten eurer Anfänge
+es: Un paseo por los sitios de vuestros inicios
+pt: Um passeio pelos sítios do vosso início
+fr: Une balade sur les lieux de vos débuts
+
+@dates-0046 daily 1 out,free
+pl: Wycieczka rowerowa bez celu
+en: A bike ride with no destination
+de: Eine Radtour ohne Ziel
+es: Una ruta en bici sin destino
+pt: Um passeio de bicicleta sem destino
+fr: Une balade à vélo sans destination
+
+@dates-0047 daily 1 out,free
+pl: Oglądanie gwiazd za miastem
+en: Stargazing outside the city
+de: Sterne schauen außerhalb der Stadt
+es: Ver las estrellas fuera de la ciudad
+pt: Ver as estrelas fora da cidade
+fr: Observer les étoiles hors de la ville
+
+@dates-0048 daily 1 out,free
+pl: Fotograficzny spacer: każde robi 10 zdjęć na temat
+en: A photo walk: each takes 10 shots on a theme
+de: Ein Fotospaziergang: jede Person macht 10 Fotos zu einem Thema
+es: Paseo fotográfico: cada cual hace 10 fotos sobre un tema
+pt: Passeio fotográfico: cada um tira 10 fotos sobre um tema
+fr: Balade photo : chacun prend 10 photos sur un thème
+
+@dates-0049 daily 1 out,free
+pl: Darmowy dzień muzeów w waszym mieście
+en: A free museum day in your city
+de: Ein kostenloser Museumstag in eurer Stadt
+es: Un día de museos gratis en vuestra ciudad
+pt: Um dia de museus grátis na vossa cidade
+fr: Une journée musées gratuite dans votre ville
+
+@dates-0050 daily 1 out,free
+pl: Piknik w parku z tym, co jest w lodówce
+en: A park picnic with whatever's in the fridge
+de: Ein Picknick im Park mit dem, was im Kühlschrank ist
+es: Pícnic en el parque con lo que haya en la nevera
+pt: Piquenique no parque com o que houver no frigorífico
+fr: Un pique-nique au parc avec ce qu'il y a dans le frigo
+
+@dates-0051 daily 1 out,cheap
+pl: Lody w najstarszej lodziarni w okolicy
+en: Ice cream at the oldest parlour nearby
+de: Eis in der ältesten Eisdiele der Gegend
+es: Helado en la heladería más antigua de la zona
+pt: Gelado na geladaria mais antiga da zona
+fr: Une glace chez le plus vieux glacier du coin
+
+@dates-0052 daily 1 out,cheap
+pl: Pchli targ z małym budżetem na prezent dla siebie nawzajem
+en: A flea market with a small budget to gift each other
+de: Ein Flohmarkt mit kleinem Budget für Geschenke füreinander
+es: Un mercadillo con poco presupuesto para regalaros algo
+pt: Uma feira da ladra com pouco orçamento para se oferecerem algo
+fr: Une brocante avec un petit budget pour s'offrir un cadeau
+
+@dates-0053 daily 1 out,cheap
+pl: Kręgle albo bilard
+en: Bowling or pool
+de: Bowling oder Billard
+es: Bolos o billar
+pt: Bowling ou bilhar
+fr: Bowling ou billard
+
+@dates-0054 daily 1 out,cheap
+pl: Wieczór karaoke
+en: A karaoke night
+de: Ein Karaoke-Abend
+es: Una noche de karaoke
+pt: Uma noite de karaoke
+fr: Une soirée karaoké
+
+@dates-0055 daily 1 out,cheap
+pl: Pociąg do pobliskiego miasteczka na cały dzień
+en: A train to a nearby town for the day
+de: Mit dem Zug für einen Tag in eine nahe Kleinstadt
+es: Un tren a un pueblo cercano para todo el día
+pt: Um comboio até uma vila próxima para o dia todo
+fr: Un train vers une petite ville voisine pour la journée
+
+@dates-0056 daily 1 out,cheap
+pl: Śniadanie w kawiarni, której jeszcze nie znacie
+en: Breakfast at a café you've never tried
+de: Frühstück in einem Café, das ihr noch nicht kennt
+es: Desayunar en una cafetería nueva para vosotros
+pt: Pequeno-almoço num café que ainda não conhecem
+fr: Petit-déj dans un café que vous ne connaissez pas
+
+@dates-0057 daily 1 out
+pl: Warsztaty ceramiki dla dwojga
+en: A pottery workshop for two
+de: Ein Töpferkurs zu zweit
+es: Un taller de cerámica para dos
+pt: Um workshop de cerâmica a dois
+fr: Un atelier poterie à deux
+
+@dates-0058 daily 1 out
+pl: Ścianka wspinaczkowa
+en: A climbing wall
+de: Eine Kletterhalle
+es: Un rocódromo
+pt: Uma parede de escalada
+fr: Un mur d'escalade
+
+@dates-0059 daily 1 out
+pl: Kajaki na rzece
+en: Kayaking on a river
+de: Kajakfahren auf einem Fluss
+es: Kayak en un río
+pt: Caiaque num rio
+fr: Du kayak sur une rivière
+
+@dates-0061 daily 1 out
+pl: Lekcja tańca na próbę
+en: A trial dance class
+de: Eine Probestunde Tanz
+es: Una clase de baile de prueba
+pt: Uma aula de dança experimental
+fr: Un cours de danse d'essai

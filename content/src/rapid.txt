@@ -706,3 +706,363 @@ de: Schnell! :: Über Eifersucht reden / Eifersucht verschweigen
 es: ¡Rápido! :: Hablar de los celos / Callarse los celos
 pt: Rápido! :: Falar dos ciúmes / Calar os ciúmes
 fr: Vite ! :: Parler de la jalousie / Garder la jalousie pour soi
+
+@rapid-0091 daily 1
+pl: Szybko! :: Jajecznica / Jajko na miękko
+en: Quick! :: Scrambled eggs / Soft-boiled egg
+de: Schnell! :: Rührei / Weiches Ei
+es: ¡Rápido! :: Huevos revueltos / Huevo pasado por agua
+pt: Rápido! :: Ovos mexidos / Ovo cozido mole
+fr: Vite ! :: Œufs brouillés / Œuf à la coque
+
+@rapid-0092 daily 1
+pl: Szybko! :: Czekolada gorzka / Czekolada mleczna
+en: Quick! :: Dark chocolate / Milk chocolate
+de: Schnell! :: Zartbitter / Vollmilch
+es: ¡Rápido! :: Chocolate negro / Chocolate con leche
+pt: Rápido! :: Chocolate negro / Chocolate de leite
+fr: Vite ! :: Chocolat noir / Chocolat au lait
+
+@rapid-0093 daily 1
+pl: Szybko! :: Okno otwarte / Okno zamknięte w nocy
+en: Quick! :: Window open at night / Window closed at night
+de: Schnell! :: Fenster nachts offen / Fenster nachts zu
+es: ¡Rápido! :: Ventana abierta de noche / Ventana cerrada de noche
+pt: Rápido! :: Janela aberta à noite / Janela fechada à noite
+fr: Vite ! :: Fenêtre ouverte la nuit / Fenêtre fermée la nuit
+
+@rapid-0094 daily 1
+pl: Szybko! :: Jedna kołdra / Dwie kołdry
+en: Quick! :: One duvet / Two duvets
+de: Schnell! :: Eine Bettdecke / Zwei Bettdecken
+es: ¡Rápido! :: Un edredón / Dos edredones
+pt: Rápido! :: Um edredão / Dois edredões
+fr: Vite ! :: Une couette / Deux couettes
+
+@rapid-0095 daily 1
+pl: Szybko! :: Sushi / Pierogi
+en: Quick! :: Sushi / Dumplings
+de: Schnell! :: Sushi / Teigtaschen
+es: ¡Rápido! :: Sushi / Empanadillas
+pt: Rápido! :: Sushi / Pastéis
+fr: Vite ! :: Sushis / Raviolis
+
+@rapid-0096 daily 1
+pl: Szybko! :: Winda / Schody
+en: Quick! :: Lift / Stairs
+de: Schnell! :: Aufzug / Treppe
+es: ¡Rápido! :: Ascensor / Escaleras
+pt: Rápido! :: Elevador / Escadas
+fr: Vite ! :: Ascenseur / Escaliers
+
+@rapid-0097 daily 1
+pl: Szybko! :: Kawa z mlekiem / Czarna kawa
+en: Quick! :: White coffee / Black coffee
+de: Schnell! :: Kaffee mit Milch / Schwarzer Kaffee
+es: ¡Rápido! :: Café con leche / Café solo
+pt: Rápido! :: Café com leite / Café simples
+fr: Vite ! :: Café au lait / Café noir
+
+@rapid-0098 daily 1
+pl: Szybko! :: Pizza na cienkim / Pizza na grubym
+en: Quick! :: Thin-crust pizza / Deep-dish pizza
+de: Schnell! :: Dünne Pizza / Dicke Pizza
+es: ¡Rápido! :: Pizza fina / Pizza gruesa
+pt: Rápido! :: Piza fina / Piza alta
+fr: Vite ! :: Pizza fine / Pizza épaisse
+
+@rapid-0099 daily 1
+pl: Szybko! :: Słuchawki / Głośnik
+en: Quick! :: Headphones / Speaker
+de: Schnell! :: Kopfhörer / Lautsprecher
+es: ¡Rápido! :: Auriculares / Altavoz
+pt: Rápido! :: Auscultadores / Coluna
+fr: Vite ! :: Casque / Enceinte
+
+@rapid-0100 daily 1
+pl: Szybko! :: Papierowa książka / E-book
+en: Quick! :: Paper book / E-book
+de: Schnell! :: Papierbuch / E-Book
+es: ¡Rápido! :: Libro en papel / Libro electrónico
+pt: Rápido! :: Livro em papel / E-book
+fr: Vite ! :: Livre papier / Liseuse
+
+@rapid-0101 daily 1
+pl: Szybko! :: Ciepła kołdra / Lekki koc
+en: Quick! :: Thick duvet / Light blanket
+de: Schnell! :: Warme Decke / Leichte Decke
+es: ¡Rápido! :: Edredón gordo / Manta ligera
+pt: Rápido! :: Edredão grosso / Manta leve
+fr: Vite ! :: Couette épaisse / Plaid léger
+
+@rapid-0102 daily 1
+pl: Szybko! :: Lody waniliowe / Lody czekoladowe
+en: Quick! :: Vanilla ice cream / Chocolate ice cream
+de: Schnell! :: Vanilleeis / Schokoeis
+es: ¡Rápido! :: Helado de vainilla / Helado de chocolate
+pt: Rápido! :: Gelado de baunilha / Gelado de chocolate
+fr: Vite ! :: Glace vanille / Glace chocolat
+
+@rapid-0103 daily 1
+pl: Szybko! :: Szybkie zakupy z listą / Spacer po sklepie bez listy
+en: Quick! :: Speed shop with a list / Browse with no list
+de: Schnell! :: Schnell mit Liste einkaufen / Ohne Liste stöbern
+es: ¡Rápido! :: Compra rápida con lista / Pasear sin lista
+pt: Rápido! :: Compras rápidas com lista / Passear sem lista
+fr: Vite ! :: Courses éclair avec liste / Flâner sans liste
+
+@rapid-0104 daily 1
+pl: Szybko! :: Burger / Kebab
+en: Quick! :: Burger / Kebab
+de: Schnell! :: Burger / Döner
+es: ¡Rápido! :: Hamburguesa / Kebab
+pt: Rápido! :: Hambúrguer / Kebab
+fr: Vite ! :: Burger / Kebab
+
+@rapid-0105 daily 1
+pl: Szybko! :: Planować / Improwizować
+en: Quick! :: Plan / Improvise
+de: Schnell! :: Planen / Improvisieren
+es: ¡Rápido! :: Planificar / Improvisar
+pt: Rápido! :: Planear / Improvisar
+fr: Vite ! :: Planifier / Improviser
+
+@rapid-0106 humor 1
+pl: Szybko! :: Mieć płetwy / Mieć rogi
+en: Quick! :: Have flippers / Have horns
+de: Schnell! :: Flossen haben / Hörner haben
+es: ¡Rápido! :: Tener aletas / Tener cuernos
+pt: Rápido! :: Ter barbatanas / Ter chifres
+fr: Vite ! :: Avoir des palmes / Avoir des cornes
+
+@rapid-0107 humor 1
+pl: Szybko! :: Pingwiny / Flamingi
+en: Quick! :: Penguins / Flamingos
+de: Schnell! :: Pinguine / Flamingos
+es: ¡Rápido! :: Pingüinos / Flamencos
+pt: Rápido! :: Pinguins / Flamingos
+fr: Vite ! :: Manchots / Flamants
+
+@rapid-0108 humor 1
+pl: Szybko! :: Śpiewać jak robot / Mówić jak pirat
+en: Quick! :: Sing like a robot / Talk like a pirate
+de: Schnell! :: Wie ein Roboter singen / Wie ein Pirat reden
+es: ¡Rápido! :: Cantar como un robot / Hablar como un pirata
+pt: Rápido! :: Cantar como um robô / Falar como um pirata
+fr: Vite ! :: Chanter comme un robot / Parler comme un pirate
+
+@rapid-0109 humor 1
+pl: Szybko! :: Kosmos / Głębia oceanu
+en: Quick! :: Space / Deep ocean
+de: Schnell! :: Weltall / Tiefsee
+es: ¡Rápido! :: Espacio / Fondo del mar
+pt: Rápido! :: Espaço / Fundo do mar
+fr: Vite ! :: Espace / Fond de l'océan
+
+@rapid-0110 humor 1
+pl: Szybko! :: Czarodziej / Rycerz
+en: Quick! :: Wizard / Knight
+de: Schnell! :: Zauberei / Rittertum
+es: ¡Rápido! :: Magia / Caballería
+pt: Rápido! :: Magia / Cavalaria
+fr: Vite ! :: Magie / Chevalerie
+
+@rapid-0111 humor 1
+pl: Szybko! :: Żelki / Lizaki
+en: Quick! :: Gummy bears / Lollipops
+de: Schnell! :: Gummibärchen / Lutscher
+es: ¡Rápido! :: Gominolas / Piruletas
+pt: Rápido! :: Gomas / Chupa-chupas
+fr: Vite ! :: Bonbons gélifiés / Sucettes
+
+@rapid-0112 humor 1
+pl: Szybko! :: Kostium kota / Kostium dinozaura
+en: Quick! :: Cat costume / Dinosaur costume
+de: Schnell! :: Katzenkostüm / Dinokostüm
+es: ¡Rápido! :: Disfraz de gato / Disfraz de dinosaurio
+pt: Rápido! :: Fato de gato / Fato de dinossauro
+fr: Vite ! :: Costume de chat / Costume de dinosaure
+
+@rapid-0113 dreams 1
+pl: Szybko! :: Islandia / Bali
+en: Quick! :: Iceland / Bali
+de: Schnell! :: Island / Bali
+es: ¡Rápido! :: Islandia / Bali
+pt: Rápido! :: Islândia / Bali
+fr: Vite ! :: Islande / Bali
+
+@rapid-0114 dreams 1
+pl: Szybko! :: Nowy Jork / Tokio
+en: Quick! :: New York / Tokyo
+de: Schnell! :: New York / Tokio
+es: ¡Rápido! :: Nueva York / Tokio
+pt: Rápido! :: Nova Iorque / Tóquio
+fr: Vite ! :: New York / Tokyo
+
+@rapid-0115 dreams 1
+pl: Szybko! :: Lot balonem / Skok ze spadochronem
+en: Quick! :: Balloon flight / Skydive
+de: Schnell! :: Ballonfahrt / Fallschirmsprung
+es: ¡Rápido! :: Vuelo en globo / Salto en paracaídas
+pt: Rápido! :: Voo de balão / Salto de paraquedas
+fr: Vite ! :: Montgolfière / Saut en parachute
+
+@rapid-0116 dreams 1
+pl: Szybko! :: Domek w górach / Mieszkanie nad morzem
+en: Quick! :: Mountain cabin / Seaside flat
+de: Schnell! :: Hütte in den Bergen / Wohnung am Meer
+es: ¡Rápido! :: Cabaña en la montaña / Piso junto al mar
+pt: Rápido! :: Cabana na montanha / Apartamento junto ao mar
+fr: Vite ! :: Chalet en montagne / Appart en bord de mer
+
+@rapid-0117 dreams 1
+pl: Szybko! :: Podróż w przeszłość / Podróż w przyszłość o 100 lat
+en: Quick! :: Trip to the past / Trip 100 years ahead
+de: Schnell! :: Reise in die Vergangenheit / Reise 100 Jahre voraus
+es: ¡Rápido! :: Viaje al pasado / Viaje 100 años al futuro
+pt: Rápido! :: Viagem ao passado / Viagem 100 anos ao futuro
+fr: Vite ! :: Voyage dans le passé / Voyage 100 ans dans le futur
+
+@rapid-0118 intimacy 1
+pl: Szybko! :: Pocałunek w czoło / Pocałunek w policzek
+en: Quick! :: Forehead kiss / Cheek kiss
+de: Schnell! :: Kuss auf die Stirn / Kuss auf die Wange
+es: ¡Rápido! :: Beso en la frente / Beso en la mejilla
+pt: Rápido! :: Beijo na testa / Beijo na bochecha
+fr: Vite ! :: Bisou sur le front / Bisou sur la joue
+
+@rapid-0119 intimacy 1
+pl: Szybko! :: Wspólne gotowanie / Wspólny taniec
+en: Quick! :: Cooking together / Dancing together
+de: Schnell! :: Zusammen kochen / Zusammen tanzen
+es: ¡Rápido! :: Cocinar a dos / Bailar a dos
+pt: Rápido! :: Cozinhar a dois / Dançar a dois
+fr: Vite ! :: Cuisiner à deux / Danser à deux
+
+@rapid-0120 intimacy 1
+pl: Szybko! :: Wspólny prysznic / Masaż olejkiem
+en: Quick! :: Shower together / Oil massage
+de: Schnell! :: Gemeinsam duschen / Ölmassage
+es: ¡Rápido! :: Ducha a dos / Masaje con aceite
+pt: Rápido! :: Duche a dois / Massagem com óleo
+fr: Vite ! :: Douche à deux / Massage à l'huile
+
+@rapid-0121 intimacy 1
+pl: Szybko! :: Wiadomość z czułym słowem / Zdjęcie z buziakiem
+en: Quick! :: A sweet text / A photo with a kiss
+de: Schnell! :: Eine liebe Nachricht / Ein Foto mit Kuss
+es: ¡Rápido! :: Un mensaje bonito / Una foto con un beso
+pt: Rápido! :: Uma mensagem querida / Uma foto com um beijo
+fr: Vite ! :: Un message doux / Une photo avec un bisou
+
+@rapid-0122 future 1
+pl: Szybko! :: Mały pies / Duży pies
+en: Quick! :: Small dog / Big dog
+de: Schnell! :: Kleiner Hund / Großer Hund
+es: ¡Rápido! :: Perro pequeño / Perro grande
+pt: Rápido! :: Cão pequeno / Cão grande
+fr: Vite ! :: Petit chien / Grand chien
+
+@rapid-0123 future 1
+pl: Szybko! :: Stare mieszkanie z duszą / Nowe mieszkanie z windą
+en: Quick! :: Old flat with character / New flat with a lift
+de: Schnell! :: Altbau mit Charme / Neubau mit Aufzug
+es: ¡Rápido! :: Piso antiguo con encanto / Piso nuevo con ascensor
+pt: Rápido! :: Casa antiga com charme / Casa nova com elevador
+fr: Vite ! :: Appart ancien avec du charme / Appart neuf avec ascenseur
+
+@rapid-0124 future 1
+pl: Szybko! :: Wesele latem / Wesele zimą
+en: Quick! :: Summer wedding / Winter wedding
+de: Schnell! :: Hochzeit im Sommer / Hochzeit im Winter
+es: ¡Rápido! :: Boda en verano / Boda en invierno
+pt: Rápido! :: Casamento no verão / Casamento no inverno
+fr: Vite ! :: Mariage en été / Mariage en hiver
+
+@rapid-0125 money 1
+pl: Szybko! :: Wspólne konto / Osobne konta
+en: Quick! :: Joint account / Separate accounts
+de: Schnell! :: Gemeinsames Konto / Getrennte Konten
+es: ¡Rápido! :: Cuenta común / Cuentas separadas
+pt: Rápido! :: Conta conjunta / Contas separadas
+fr: Vite ! :: Compte commun / Comptes séparés
+
+@rapid-0126 money 1
+pl: Szybko! :: Drogi urlop raz / Tanie wyjazdy często
+en: Quick! :: One pricey holiday / Cheap trips often
+de: Schnell! :: Einmal teurer Urlaub / Oft günstige Trips
+es: ¡Rápido! :: Un viaje caro / Escapadas baratas a menudo
+pt: Rápido! :: Uma viagem cara / Escapadinhas baratas muitas vezes
+fr: Vite ! :: Un voyage cher / Souvent des petits voyages pas chers
+
+@rapid-0127 family 1
+pl: Szybko! :: Wspólne święta z obiema rodzinami / Święta na zmianę
+en: Quick! :: Holidays with both families / Alternating holidays
+de: Schnell! :: Feiertage mit beiden Familien / Feiertage abwechselnd
+es: ¡Rápido! :: Fiestas con ambas familias / Fiestas alternas
+pt: Rápido! :: Festas com as duas famílias / Festas alternadas
+fr: Vite ! :: Fêtes avec les deux familles / Fêtes en alternance
+
+@rapid-0128 memories 1
+pl: Szybko! :: Pierwszy pocałunek / Pierwsze „kocham cię”
+en: Quick! :: First kiss / First 'I love you'
+de: Schnell! :: Erster Kuss / Erstes „Ich liebe dich“
+es: ¡Rápido! :: Primer beso / Primer «te quiero»
+pt: Rápido! :: Primeiro beijo / Primeiro «amo-te»
+fr: Vite ! :: Premier baiser / Premier « je t'aime »
+
+@rapid-0129 memories 1
+pl: Szybko! :: Wspólne zdjęcia / Wspólne filmiki
+en: Quick! :: Photos together / Videos together
+de: Schnell! :: Gemeinsame Fotos / Gemeinsame Videos
+es: ¡Rápido! :: Fotos en pareja / Vídeos en pareja
+pt: Rápido! :: Fotos a dois / Vídeos a dois
+fr: Vite ! :: Photos à deux / Vidéos à deux
+
+@rapid-0130 conflict 1
+pl: Szybko! :: Pisać o problemie / Mówić o problemie
+en: Quick! :: Write about a problem / Talk about a problem
+de: Schnell! :: Über ein Problem schreiben / Über ein Problem reden
+es: ¡Rápido! :: Escribir sobre un problema / Hablar de un problema
+pt: Rápido! :: Escrever sobre um problema / Falar de um problema
+fr: Vite ! :: Écrire sur un problème / Parler d'un problème
+
+@rapid-0131 deep 1
+pl: Szybko! :: Spokój / Ekscytacja
+en: Quick! :: Calm / Excitement
+de: Schnell! :: Ruhe / Aufregung
+es: ¡Rápido! :: Calma / Emoción
+pt: Rápido! :: Calma / Entusiasmo
+fr: Vite ! :: Calme / Excitation
+
+@rapid-0132 deep 1
+pl: Szybko! :: Kilka bliskich osób / Wiele znajomych
+en: Quick! :: A few close people / Lots of acquaintances
+de: Schnell! :: Wenige enge Menschen / Viele Bekannte
+es: ¡Rápido! :: Pocas personas cercanas / Muchos conocidos
+pt: Rápido! :: Poucas pessoas próximas / Muitos conhecidos
+fr: Vite ! :: Quelques proches / Beaucoup de connaissances
+
+@rapid-0133 trust 1
+pl: Szybko! :: Wiedzieć wszystko / Mieć swoje sekrety
+en: Quick! :: Know everything / Keep some secrets
+de: Schnell! :: Alles wissen / Eigene Geheimnisse haben
+es: ¡Rápido! :: Saberlo todo / Tener secretos propios
+pt: Rápido! :: Saber tudo / Ter segredos próprios
+fr: Vite ! :: Tout savoir / Garder ses secrets
+
+@rapid-0134 boundaries 1
+pl: Szybko! :: Wspólne hobby / Osobne hobby
+en: Quick! :: Shared hobby / Separate hobbies
+de: Schnell! :: Gemeinsames Hobby / Getrennte Hobbys
+es: ¡Rápido! :: Afición común / Aficiones separadas
+pt: Rápido! :: Passatempo comum / Passatempos separados
+fr: Vite ! :: Loisir commun / Loisirs séparés
+
+@rapid-0135 start 1
+pl: Szybko! :: Miłość od pierwszego wejrzenia / Miłość z przyjaźni
+en: Quick! :: Love at first sight / Love grown from friendship
+de: Schnell! :: Liebe auf den ersten Blick / Liebe aus Freundschaft
+es: ¡Rápido! :: Amor a primera vista / Amor desde la amistad
+pt: Rápido! :: Amor à primeira vista / Amor nascido da amizade
+fr: Vite ! :: Coup de foudre / Amour né d'une amitié
