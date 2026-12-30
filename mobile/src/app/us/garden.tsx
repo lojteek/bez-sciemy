@@ -10,7 +10,8 @@ import { fmtDate, t, type Key } from '@/i18n';
 import { DecoArt, PlantArt, TreeArt } from '@/ui/garden/art';
 import { Icon } from '@/ui/icons';
 import { Btn, Card, Chip, errText, Field, Header, IconBtn, Progress, QueryView, Screen, Segmented, Txt, toast } from '@/ui/kit';
-import { PetView } from '@/ui/Pet';
+import { PetAvatar } from '@/pet/Avatar';
+import type { PetGame } from '@/pet/api';
 import { C, R, S } from '@/ui/theme';
 
 type Sel = { type: 'plant'; id: string } | { type: 'item'; id: string } | { type: 'cell'; x: number; y: number } | null;
@@ -249,6 +250,7 @@ function Scene({
   const center = (x: number, y: number, w = 1, h = 1) => toScreen(x + w / 2, y + h / 2);
   const ghostBad = drag ? occupied(drag.x, drag.y, drag.w, drag.h, drag.id) : false;
   const pet = g.pet && g.pet.area === area ? g.pet : null;
+  const petGame = useQuery<PetGame>('/pet').data;
   const [px, py] = !pet ? [0, 0] : pet.activity === 'sleep_tree' ? [W - TW * 2.2, top + TW * 0.35] : center(Math.min(GW - 1, Math.max(0, pet.x)), Math.min(GH - 1, Math.max(0, pet.y)));
   const a11y = t('garden.scene_a11y', { n: objs.filter((o) => o.type === 'plant').length, bloom: g.plants.filter((p) => p.bloom && !p.archived).length });
   return (
@@ -300,7 +302,7 @@ function Scene({
       </Svg>
       {pet ? (
         <View pointerEvents="none" style={{ position: 'absolute', left: px - TW * 0.55, top: py - TW * 0.95 }}>
-          <PetView size={TW * 1.1} mood={pet.activity.startsWith('sleep') ? 'sleepy' : pet.activity === 'walk' ? 'calm' : 'happy'} outfit={pet.outfit} heart={pet.activity === 'happy' || pet.activity === 'cheer'} />
+          <PetAvatar size={TW * 1.1} pet={petGame} sleeping={pet.activity.startsWith('sleep')} />
         </View>
       ) : null}
       {pet ? (

@@ -1,7 +1,7 @@
 """Gra zwierzaka: adopcja we dwoje, karmienie gestem (jedzenie znika dopiero po udanym podaniu), kąpiel, sen, ekonomia."""
 import asyncio
 import uuid
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 
 from app.petgame import catalog as K
 from app.petgame import needs as N
@@ -118,7 +118,7 @@ async def test_sleep_regenerates_while_app_closed(pair, monkeypatch):
 
 
 async def test_long_absence_is_rest_not_empty_bars():
-    t0 = datetime(2027, 1, 1, tzinfo=timezone.utc)
+    t0 = datetime(2027, 1, 1, tzinfo=UTC)
     full = {n: 90 for n in N.NEEDS}
     after_day = N.advance(full, t0, t0 + timedelta(days=3))
     assert all(v >= K.REST_FLOOR for v in after_day.values())
@@ -131,7 +131,7 @@ async def test_long_absence_is_rest_not_empty_bars():
 def test_balance_simulation_daily_routines():
     """Symulacja: para zagląda 2× dziennie i robi podstawową opiekę — potrzeby trzymają się w zdrowym zakresie,
     a para grająca raz w tygodniu wraca do zwierzaka w stanie odpoczynku, nie pustego."""
-    t = datetime(2027, 1, 1, 8, tzinfo=timezone.utc)
+    t = datetime(2027, 1, 1, 8, tzinfo=UTC)
     s = {n: 70 for n in N.NEEDS}
     mins = []
     for _day in range(30):

@@ -1,0 +1,147 @@
+// Pełnoekranowa gra zwierzaka: HUD (imię, poziom, monety, potrzeby), pokoje przewijane palcem
+// lub z małej nawigacji, płynne przejście między pokojami. Bez dolnej nawigacji aplikacji.
+import { router } from 'expo-router';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Animated, PanResponder, Platform, Pressable, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import Svg, { Path } from 'react-native-svg';
+
+import { useLive } from '@/api/live';
+import { t, type Key } from '@/i18n';
+import { Txt, toast } from '@/ui/kit';
+import { C } from '@/ui/theme';
+
+import { care, type PetGame } from './api';
+import type { Room } from './behaviors';
+import { PetBrain, usePetPose } from './brain';
+import { NeedIcon } from './icons';
+import { INK } from './palette';
+import { isNight } from './rooms/common';
+import { Kitchen } from './rooms/Kitchen';
+
+export const ROOMS: Room[] = ['kitchen'];
+const NEEDS = ['fullness', 'energy', 'hygiene', 'fun', 'closeness'] as const;
+
+export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerName?: string }) {
+  const ins = useSafeAreaInsets();
+  const [box, setBox] = useState({ w: 360, h: 640 });
+  const [room, setRoom] = useState<Room>('kitchen');
+  const [slide] = useState(() => new Animated.Value(0));
+  const brain = useMemo(() => new PetBrain(g.species!, g.personality, 'kitchen'), [g.species, g.personality]);
+  const pose = usePetPose(brain);
+  const lastPet = useRef(0);
+  const night = isNight();
+
+  useEffect(() => {
+    brain.set({ mood: g.mood, room });
+    brain.setSleeping(g.asleep);
+  }, [brain, g.mood, g.asleep, room]);
+  // obecność i czynności drugiej osoby
+  useLive((e) => {
+    if (e.type === 'presence' && e.data.here && e.data.user_id !== me) brain.play('partner_arrive');
+    if (e.type === 'pet' && e.data.by && e.data.by !== me && e.data.act && partnerName && !['pet', 'wake'].includes(String(e.data.act))) {
+      const k = `pg.ev.${e.data.act}` as Key;
+      toast(t(k, { name: partnerName, pet: g.name }));
+    }
+  });
+
+  const go = (r: Room, dir: 1 | -1) => {
+    if (r === room) return;
+    Animated.timing(slide, { toValue: -dir, duration: 160, useNativeDriver: Platform.OS !== 'web' }).start(() => {
+      setRoom(r);
+      slide.setValue(dir);
+      Animated.timing(slide, { toValue: 0, duration: 200, useNativeDriver: Platform.OS !== 'web' }).start();
+    });
+  };
+  const idx = ROOMS.indexOf(room);
+  const [swipe] = useState(() =>
+    PanResponder.create({
+      // przesunięcie palcem po brzegu sceny zmienia pokój (środek należy do zwierzaka i przedmiotów)
+      onMoveShouldSetPanResponderCapture: (e, gs) => Math.abs(gs.dx) > 40 && Math.abs(gs.dy) < 20 && (gs.x0 < 36 || gs.x0 > box.w - 36),
+      onPanResponderRelease: (_, gs) => {
+        const i = ROOMS.indexOf(room);
+        if (gs.dx < -60 && i < ROOMS.length - 1) go(ROOMS[i + 1], 1);
+        if (gs.dx > 60 && i > 0) go(ROOMS[i - 1], -1);
+      },
+    }),
+  );
+
+  const onPetted = async (zone: string) => {
+    const now = Date.now();
+    if (now - lastPet.current < 15000) return; // nagroda za głaskanie co jakiś czas, nie za każdy ruch
+    lastPet.current = now;
+    try {
+      await care('pet', { zone });
+    } catch {
+      // głaskanie działa lokalnie także offline
+    }
+  };
+  const onTapPet = async () => {
+    if (g.asleep) {
+      brain.setSleeping(false);
+      brain.play('wake');
+      try {
+        await care('wake');
+      } catch {
+        toast(t('pg.offline'));
+      }
+      return;
+    }
+    brain.play('name_react');
+  };
+
+  const HUD = 92;
+  const NAV = 46;
+  const sceneH = box.h - HUD - NAV;
+  return (
+    <View style={{ flex: 1, backgroundColor: C.cream, paddingTop: ins.top, paddingBottom: ins.bottom }} onLayout={(e) => setBox({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height - ins.top - ins.bottom })}>
+      {/* HUD */}
+      <View style={{ height: HUD, paddingHorizontal: 12, gap: 8, justifyContent: 'center' }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+          <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel={t('common.back')} testID="pet-back" hitSlop={10}
+            style={{ width: 40, height: 40, borderRadius: 20, borderWidth: 3, borderColor: INK, backgroundColor: C.white, alignItems: 'center', justifyContent: 'center' }}>
+            <Svg width={18} height={18} viewBox="0 0 24 24"><Path d="M 15 4 L 7 12 L 15 20" stroke={INK} strokeWidth={3.4} fill="none" strokeLinecap="round" strokeLinejoin="round" /></Svg>
+          </Pressable>
+          <View style={{ flex: 1, gap: 3 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
+              <Txt v="title" numberOfLines={1} testID="pet-name" style={{ flexShrink: 1 }}>{g.name}</Txt>
+              <Txt v="small" color={C.muted} numberOfLines={1}>{t('pg.level', { n: g.pet_level.level })} · {t(`pg.stage.${g.stage}` as Key)}</Txt>
+            </View>
+            <View style={{ height: 6, borderRadius: 3, backgroundColor: '#E6DFCF', overflow: 'hidden', maxWidth: 180 }} accessibilityLabel={`${Math.round(g.pet_level.progress * 100)}%`}>
+              <View style={{ width: `${g.pet_level.progress * 100}%`, height: 6, backgroundColor: C.tomato }} />
+            </View>
+          </View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5, paddingHorizontal: 10, paddingVertical: 6, borderRadius: 999, borderWidth: 2.6, borderColor: INK, backgroundColor: C.white }}>
+            <NeedIcon k="coin" size={18} />
+            <Txt v="label" testID="pet-coins">{g.coins}</Txt>
+          </View>
+        </View>
+        <View style={{ flexDirection: 'row', gap: 10 }} accessible accessibilityLabel={NEEDS.map((k) => `${t(`pg.need.${k}` as Key)} ${g.needs[k]}%`).join(', ')}>
+          {NEEDS.map((k) => (
+            <View key={k} style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 4 }} testID={`need-${k}`}>
+              <NeedIcon k={k} size={16} />
+              <View style={{ flex: 1, height: 7, borderRadius: 4, backgroundColor: '#E6DFCF', overflow: 'hidden' }}>
+                <View style={{ width: `${g.needs[k]}%`, height: 7, backgroundColor: g.needs[k] < 30 ? C.tomato : INK }} />
+              </View>
+            </View>
+          ))}
+        </View>
+      </View>
+      {/* scena */}
+      <View style={{ height: sceneH + NAV, overflow: 'hidden' }} {...swipe.panHandlers}>
+        <Animated.View style={{ flex: 1, transform: [{ translateX: slide.interpolate({ inputRange: [-1, 1], outputRange: [-box.w, box.w] }) }] }}>
+          {room === 'kitchen' ? <Kitchen g={g} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} busy={false} /> : null}
+        </Animated.View>
+        {/* mała nawigacja pokoi */}
+        <View style={{ height: NAV, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, backgroundColor: C.cream, borderTopWidth: 3, borderColor: INK }}>
+          {ROOMS.map((r, i) => (
+            <Pressable key={r} onPress={() => go(r, i > idx ? 1 : -1)} testID={`room-${r}`} accessibilityRole="tab" accessibilityState={{ selected: r === room }}
+              style={{ paddingHorizontal: 12, paddingVertical: 5, borderRadius: 999, borderWidth: 2.6, borderColor: INK, backgroundColor: r === room ? C.ink : C.white }}>
+              <Txt v="small" color={r === room ? C.white : C.ink}>{t(`pg.room.${r}` as Key)}</Txt>
+            </Pressable>
+          ))}
+        </View>
+      </View>
+    </View>
+  );
+}

@@ -8,8 +8,8 @@ from sqlalchemy import func, select, update
 from app import db as dbmod
 from app.eat import providers as P
 from app.eat import ranking as R
-from app.routers import eat as E
 from app.models import Job, Memory, Notification
+from app.routers import eat as E
 from app.security import now
 from app.worker import run_due
 

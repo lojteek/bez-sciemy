@@ -9,7 +9,8 @@ import { fmtDate, t, type Key } from '@/i18n';
 import { useCouple } from '@/state/session';
 import { Icon, type IconName } from '@/ui/icons';
 import { Avatar, Card, Chip, Field, Progress, Row, Txt, tap } from '@/ui/kit';
-import { PetView } from '@/ui/Pet';
+import { PetAvatar } from '@/pet/Avatar';
+import type { PetGame } from '@/pet/api';
 import { C, R, S } from '@/ui/theme';
 
 type Feature = { id: string; key: Key; icon: IconName; to: string; sub?: string };
@@ -25,7 +26,6 @@ type Overview = {
   secrets: number;
   pins: number;
 };
-type PetT = { name: string; level: { level: number; progress: number }; mood: 'happy' | 'calm'; outfit: Record<string, string> };
 
 export const SECTIONS: { key: Key; items: Feature[] }[] = [
   {
@@ -86,7 +86,7 @@ export default function Us() {
   const ins = useSafeAreaInsets();
   const couple = useCouple().data;
   const ov = useQuery<Overview>('/space');
-  const pet = useQuery<PetT>('/pet');
+  const pet = useQuery<PetGame>('/pet');
   const [q, setQ] = useState('');
   const [pins, setPins] = useState<string[]>(['timeline', 'calendar', 'love_touch']);
   useEffect(() => {
@@ -153,14 +153,16 @@ export default function Us() {
           </Pressable>
         </View>
 
-        <Card tint="powder" onPress={() => router.push('/us/pet')} a11y={pet.data ? `${pet.data.name}, ${t('us.level', { n: pet.data.level.level })}` : t('feat.pet')} testID="pet-card">
+        <Card tint="powder" onPress={() => router.push('/us/pet')} a11y={pet.data ? `${pet.data.name}, ${t('us.level', { n: pet.data.pet_level.level })}` : t('feat.pet')} testID="pet-card">
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: S.m }}>
-            <PetView size={140} mood={pet.data?.mood} outfit={pet.data?.outfit} heart />
+            <View style={{ width: 140, height: 140 }}>
+              <PetAvatar size={140} pet={pet.data} />
+            </View>
             <View style={{ flex: 1, gap: S.s }}>
               <Txt v="h2">{pet.data?.name ?? '…'}</Txt>
-              <Txt v="title">{t('us.level', { n: pet.data?.level.level ?? 1 })}</Txt>
+              <Txt v="title">{t('us.level', { n: pet.data?.pet_level.level ?? 1 })}</Txt>
               <View style={{ borderWidth: 2, borderColor: C.ink, borderRadius: 10, padding: 2 }}>
-                <Progress value={pet.data?.level.progress ?? 0} color={C.tomato} bg="transparent" h={10} />
+                <Progress value={pet.data?.pet_level.progress ?? 0} color={C.tomato} bg="transparent" h={10} />
               </View>
             </View>
           </View>

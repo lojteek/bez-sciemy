@@ -6,7 +6,9 @@ import { StrokesView } from '@/game/DrawPad';
 import { Eyes, MOOD_EYES } from './Eyes';
 import Svg from 'react-native-svg';
 import { PlantArt, TreeArt } from './garden/art';
-import { PetView } from './Pet';
+import { useQuery } from '@/api/query';
+import { PetAvatar } from '@/pet/Avatar';
+import type { PetGame } from '@/pet/api';
 import { HeartShape } from './ThoughtHeart';
 import { Icon } from './icons';
 import { Txt } from './kit';
@@ -284,7 +286,7 @@ export function WidgetPreview({ kind, size, bg, names, s, now }: { kind: string;
     case 'garden_pet':
       body = (
         <Row>
-          <PetView size={size === 'small' ? 90 : 100} mood="happy" />
+          <GardenPet size={size === 'small' ? 90 : 100} />
           {size !== 'small' ? (
             <View style={{ flex: 1 }}>
               <Txt v="title" color={fg}>
@@ -324,4 +326,13 @@ export function WidgetPreview({ kind, size, bg, names, s, now }: { kind: string;
 
 function Row({ children }: { children: React.ReactNode }) {
   return <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>{children}</View>;
+}
+
+function GardenPet({ size }: { size: number }) {
+  const pet = useQuery<PetGame>('/pet').data;
+  return (
+    <View style={{ width: size, height: size }}>
+      <PetAvatar size={size} pet={pet} live={false} />
+    </View>
+  );
 }
