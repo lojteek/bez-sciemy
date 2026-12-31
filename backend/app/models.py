@@ -385,6 +385,25 @@ class InventoryItem(Base):
     __table_args__ = (UniqueConstraint("couple_id", "item_id"),)
 
 
+class PetGameRun(Base):
+    """Jedna rozgrywka minigry: ziarno i czas startu od serwera, wynik zapisany raz (rekordy i nagrody)."""
+
+    __tablename__ = "pet_game_runs"
+    __table_args__ = (Index("ix_pet_game_runs_best", "couple_id", "game", "status"),)
+    id: Mapped[uuid.UUID] = pk()
+    couple_id: Mapped[uuid.UUID] = fk("couples.id")
+    user_id: Mapped[uuid.UUID] = fk("users.id")
+    game: Mapped[str] = mapped_column(String(16))
+    seed: Mapped[int] = mapped_column(Integer)
+    coop: Mapped[bool] = mapped_column(Boolean, default=False)
+    joined_by: Mapped[uuid.UUID | None] = fk("users.id", nullable=True, ondelete="SET NULL")
+    started_at: Mapped[datetime] = ts()
+    finished_at: Mapped[datetime | None] = ts(nullable=True, default=False)
+    score: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    coins: Mapped[int] = mapped_column(Integer, default=0)
+    status: Mapped[str] = mapped_column(String(12), default="open")  # open | done | rejected | expired
+
+
 class PetAction(Base):
     __tablename__ = "pet_actions"
     id: Mapped[uuid.UUID] = pk()

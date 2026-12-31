@@ -10,7 +10,7 @@ import { cache } from '@/lib/store';
 
 import type { Room } from './behaviors';
 
-export type Doing = '' | 'feed' | 'cook' | 'bath' | 'brush' | 'play' | 'decor' | 'dress' | 'train' | 'sleep' | 'pet';
+export type Doing = '' | 'feed' | 'cook' | 'bath' | 'brush' | 'play' | 'decor' | 'dress' | 'train' | 'sleep' | 'pet' | 'game';
 export type PartnerHand = { x: number; y: number; on: boolean; hold: string | null; t: number };
 export type ThrowMsg = { from: string; toy: string; x: number; y: number; vx: number; vy: number; to_partner: boolean };
 type State = { rooms: Record<string, { room: Room | null; doing: string }>; hand: PartnerHand | null; locks: Record<string, string>; queued: number };

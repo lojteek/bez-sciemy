@@ -47,7 +47,7 @@ Sztuczki (E4): 12 nowych animacji (`trick_*`: siad, leżeć, obrót, zostań, sk
 | Salon: tapeta w pasy, okno, półka z książkami, kanapa z poduszką, roślina, parkiet, dywan | gotowe |
 | Zabawki: piłka, frisbee, pluszak, laser (kropka), piórko, kłębek (z nitką), bańki, balon, karton | gotowe |
 | Garderoba: drążek z wieszakami, lustro w ramie z odbiciem zwierzaka, dywanik | gotowe |
-| Pokój zabaw: okno, tablica z łapką i gwiazdkami, płotek do skoków, podest | gotowe (minigry: E7) |
+| Pokój zabaw: okno, tablica z łapką i gwiazdkami, płotek do skoków, podest | gotowe |
 | Tapety (`DecorArt.tsx`): paski, kropki, serca, gwiazdy, liście, kratka, fale, cegła, chmurki, galaktyka | gotowe |
 | Podłogi: dąb, orzech, szachownica, miętowe kafle, 2 wykładziny, jodełka, kamień, trawa, marmur | gotowe |
 | Meble (30) i dekoracje (20): fotele, regały, lampy, rośliny, drapaki, buda, akwarium, pianino, kominek, globus, obrazy, zegar, lampki, girlandy, dywaniki… | gotowe, każdy osobny rysunek |
@@ -86,3 +86,4 @@ Ikony potrzeb (sytość, energia, higiena, zabawa, bliskość) i moneta są goto
 Brak: chrupanie, picie, mruczenie, szczekanie, miauczenie, piszczałka, plusk i UI (E9).
 
 | Etapy rozwoju: ekran „Rozwój” i animacja nowego etapu (`Growth.tsx`), 12 zachowań zależnych od etapu | pies i kot | gotowe |
+| Minigry: zwierzak z gotowymi minami (`games/GamePet.tsx`), serca, moneta, gwiazdka, kamyk, kasztan, chmura, deski 4 rodzajów, karton, kałuża, płotek, koszyki, miska, karty memory, klocki, ikony 10 gier (`games/art.tsx`, `games/Arcade.tsx`) | pies i kot | gotowe |

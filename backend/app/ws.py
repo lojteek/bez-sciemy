@@ -148,6 +148,8 @@ async def ws_endpoint(ws: WebSocket, ticket: str):
                 await out(pet_hub.lock(c, u, str(msg.get("item", "")), bool(msg.get("on"))))
             elif t == "pet_throw":
                 await out(pet_hub.throw(c, u, msg))
+            elif t == "pet_game":
+                await out(pet_hub.game(c, u, msg))
             elif t == "pet_act":
                 evs = pet_hub.act(c, u, str(msg.get("kind", "")))
                 await out(evs)

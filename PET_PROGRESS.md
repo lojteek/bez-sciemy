@@ -20,7 +20,7 @@ Nic tutaj nie było testowane na fizycznym telefonie. Sprawdzone są tylko web (
 | E4 | Garderoba, dekorowanie, sklep i ekonomia, sztuczki (minimalne liczby przedmiotów ze specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E5 | Synchronizacja wspólnej opieki | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E6 | Etapy rozwoju (tylko pies i kot, zgodnie ze zmianą specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
-| E7 | 10 minigier | brak |
+| E7 | 10 minigier | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E8 | Ogródek, widżety, Premium | częściowo |
 | E9 | Testy, balans, optymalizacja | częściowo |
 
@@ -29,6 +29,81 @@ Szczegóły statusów częściowych:
 - **E9**: jest test balansu potrzeb na serwerze. Brak: pomiaru FPS na telefonie.
 
 **Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze dla zgodności. Stare ubranka przechodzą do nowych slotów (`normalize_outfit`), a stare przedmioty z nagród zostają w ekwipunku.
+
+## E7 — co jest zrobione
+
+### Salon gier (nowy pokój „Gry” w świecie zwierzaka, bez nowej zakładki w aplikacji)
+- 10 autorskich minigier ze zwierzakiem (ten sam rig, strój i etap rozwoju co w pokojach).
+- Na karcie gry: rekord własny, rekord drugiej osoby (przyjazna rywalizacja, bez rankingu opiekunów) i rekord wspólny.
+- „Dziś do zdobycia: N/80”: monety z minigier mają dzienny limit, więc gry nie zastępują opieki.
+- Gdy zwierzak śpi, gry są wyłączone z komunikatem.
+
+### Gry (`mobile/src/pet/games/`), każda z prawdziwym sterowaniem i rosnącą trudnością
+1. **Łapanie przekąsek**: zwierzak idzie za palcem i łapie jedzenie. Kamyki i kasztany zabierają serce, złota gwiazdka daje 3 punkty. Co 10 punktów jedzenie spada szybciej, a złych rzeczy przybywa.
+2. **Skoki po platformach**: zwierzak sam się odbija, palec kieruje w bok. Wyżej deski są rzadsze, ruchome i kruche, sprężyny wybijają wysoko. Wynik w metrach.
+3. **Bieg przez przeszkody**: stuknięcie to skok, drugie w powietrzu to wyższy skok. Kartony, kałuże i płotki zabierają serce, monety w łukach dają punkty. Bieg przyspiesza, przeszkody pojawiają się parami.
+4. **Memory**: pary obrazków, punkty za serie. Ułożona plansza daje +15 s i większą planszę (6, potem 8, potem 10 par).
+5. **Łapanie baniek**: zadanie u góry („jedzenie” albo „zabawki”) zmienia się co kilka sekund. Zła bańka zabiera serce. Gra trwa 60 s, a od 3. poziomu bańki falują.
+6. **Gdzie jest {imię}?**: koszyki mieszają się coraz szybciej i jest ich coraz więcej (3 → 5).
+7. **Gotowanie na czas**: zamówienie składników po kolei, zły składnik wysypuje miskę. Przepisy są coraz dłuższe, a czasu coraz mniej.
+8. **Tor przeszkód**: zwierzaka prowadzi się palcem po krętej ścieżce, z gwiazdkami i chorągiewkami (punkty powrotu). Każdy tor jest węższy i ma więcej toczących się piłek.
+9. **Piłka w górę**: podbijanie spadającej piłki, przy czym kierunek zależy od miejsca stuknięcia. Piłka spada coraz szybciej, maleje, a od 3. poziomu wieje wiatr.
+10. **Wspólna wieża**: kołyszący się klocek, przy czym to, co wystaje poza wieżę, odpada. Idealne trafienie zostawia pełną szerokość. Co 5 klocków klocek kołysze się szybciej.
+
+### Każda gra ma
+- Instrukcję z ilustracją i odliczanie 3-2-1.
+- Pasek z wynikiem, poziomem, sercami (tam, gdzie są) i rekordem.
+- Ekran końca: wynik, „Nowy rekord!”, porównanie z rekordem drugiej osoby, monety albo informację o limicie, „Jeszcze raz” i „Inna gra”.
+- Zapis wyniku przy wyjściu w trakcie gry.
+- Pętlę animacji, która staje, gdy aplikacja jest w tle.
+
+### Tryby
+- **Solo**: wszystkie gry.
+- **Rywalizacja o rekord**:
+  - rekord drugiej osoby widać na karcie gry i w instrukcji („Rekord do pobicia: Wojtek – 12”);
+  - po jego pobiciu druga osoba dostaje jedno powiadomienie dziennie na grę („Nowy rekord w minigrze… Spróbujesz go pobić?”);
+  - w historii opieki pojawia się wpis.
+- **Razem na dwóch telefonach** (memory i wieża):
+  - zaproszenie z paskiem „Dołącz / Później”, który działa w każdym pokoju;
+  - ten sam poziom z ziarna od serwera i ruchy na zmianę (w memory pomyłka oddaje ruch);
+  - przez kanał na żywo idą tylko ruchy (odkryta karta, miejsce zrzutu klocka jako ułamek szerokości ekranu), nie klatki;
+  - gdy druga osoba wyjdzie, gra toczy się dalej solo.
+
+### Serwer (`backend/app/routers/petgames.py`, `petgame/minigames.py`, migracja `8c2d3e4f5061_petgames`)
+- Start gry daje ziarno i czas startu.
+- Wynik sprawdzany jest względem czasu gry: wynik niemożliwy w tym czasie zostaje odrzucony, bez rekordu i bez monet.
+- Gra krótsza niż 5 s nie daje nagrody.
+- Monety przyznawane są raz na grę (ponowiony zapis zwraca ten sam wynik) i w dziennym limicie 80. Gra wspólna daje ×1,5, też w tym limicie.
+- Gra wspólna: dołączyć może tylko druga osoba z pary, w ciągu 3 minut i tylko raz. Oba telefony mogą zapisać wynik, ale nagroda jest jedna.
+- Gra cieszy zwierzaka (+radość, −energia), ale nie daje punktów rozwoju, żeby dorastanie dalej trwało miesiące.
+
+### Testy E7
+- Backend `tests/test_petgames.py`, 7 testów:
+  - katalog i sufit nagrody;
+  - odrzucenie niemożliwego wyniku;
+  - jednorazowa nagroda przy powtórzonym zapisie;
+  - krótka gra bez nagrody;
+  - limit dzienny;
+  - rekordy i jedno powiadomienie o pobitym rekordzie;
+  - gra wspólna: obca para, dołączenie do własnej gry, równoczesny zapis z obu telefonów;
+  - śpiący zwierzak;
+  - przekaz ruchów tylko do salonu gier.
+- Cały backend: 168 testów zaliczonych.
+- E2E `mobile/e2e/petgames.cjs` przechodzi w całości. Każda z 10 gier rozegrana sterowaniem jak palcem:
+  - automat łapie przekąski, skacze po deskach, przeskakuje przeszkody, przebija właściwe bańki, podbija piłkę;
+  - rozwiązuje memory, gotuje zamówienia, prowadzi po torze, układa wieżę;
+  - wynik trafia do salonu gier, monety do wspólnego portfela, a rekord widać u drugiej osoby;
+  - wspólna wieża i wspólne memory na dwóch kontach: ten sam wynik, oddanie ruchu, wyjście drugiej osoby;
+  - po wyczerpaniu limitu gra nie daje monet;
+  - brak błędów konsoli.
+- `e2e/pet.cjs`, `petshop.cjs`, `petlive.cjs` i `petstage.cjs` nadal przechodzą.
+- Zrzuty: `design-audit/pet/e7/`.
+
+### Znane braki E7
+- Nie sprawdzane na fizycznym telefonie (płynność 60 kl./s, dotyk wieloma palcami).
+- Brak dźwięków (dźwięki są w planie E9).
+- Grę „Gdzie jest…?” test tylko kończy, nie wygrywa: automat nie widzi, pod którym koszykiem jest zwierzak.
+- Gry wspólne są dwie (memory i wieża). Pozostałe osiem to solo z rywalizacją o rekord.
 
 ## E6 — co jest zrobione
 

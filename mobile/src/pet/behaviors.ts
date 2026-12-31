@@ -2,7 +2,7 @@
 // ma własną długość, wagę wyboru (potrzeby, charakter, pokój) i dotyczy psa, kota lub obu.
 import type { Pose, Posture, Species, Stage } from './types';
 
-export type Room = 'kitchen' | 'bath' | 'bedroom' | 'living' | 'wardrobe' | 'garden' | 'play' | 'adopt';
+export type Room = 'kitchen' | 'bath' | 'bedroom' | 'living' | 'wardrobe' | 'garden' | 'play' | 'games' | 'adopt';
 export type Interaction = 'none' | 'pet_head' | 'pet_back' | 'pet_belly' | 'chin' | 'tickle' | 'lifted' | 'food_near' | 'brush' | 'soap' | 'shower' | 'towel';
 export type Ctx = {
   species: Species;

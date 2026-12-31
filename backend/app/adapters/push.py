@@ -26,22 +26,22 @@ SAFE_TEXT = {
 
 # Komunikaty nowych funkcji (klucz = title_key). {name} — imię nadawcy, nic więcej.
 EXTRA_TEXT = {
-    "pl": {"pet_grew": "Nowy etap rozwoju zwierzaka. Zajrzyjcie!", "thought_someone": "Ktoś przed chwilą o Tobie pomyślał", "thought_match": "Wasze myśli spotkały się w tym samym momencie",
+    "pl": {"pet_record": "Nowy rekord w minigrze ze zwierzakiem. Spróbujesz go pobić?", "pet_grew": "Nowy etap rozwoju zwierzaka. Zajrzyjcie!", "thought_someone": "Ktoś przed chwilą o Tobie pomyślał", "thought_match": "Wasze myśli spotkały się w tym samym momencie",
            "eat_invite": "{name} chce z Tobą wybrać restaurację", "eat_match": "Macie wspólny wybór restauracji",
            "eat_review": "Jak było? Oceńcie wspólną kolację"},
-    "en": {"pet_grew": "Your pet just reached a new stage. Come and see!", "thought_someone": "Someone just thought of you", "thought_match": "You thought of each other at the same moment",
+    "en": {"pet_record": "A new pet minigame record was set. Want to beat it?", "pet_grew": "Your pet just reached a new stage. Come and see!", "thought_someone": "Someone just thought of you", "thought_match": "You thought of each other at the same moment",
            "eat_invite": "{name} wants to pick a restaurant with you", "eat_match": "You both picked the same restaurant",
            "eat_review": "How was it? Rate your dinner together"},
-    "de": {"pet_grew": "Euer Tier hat eine neue Entwicklungsstufe erreicht. Schaut vorbei!", "thought_someone": "Gerade hat jemand an dich gedacht", "thought_match": "Ihr habt im selben Moment aneinander gedacht",
+    "de": {"pet_record": "Neuer Rekord im Haustier-Minispiel. Schaffst du mehr?", "pet_grew": "Euer Tier hat eine neue Entwicklungsstufe erreicht. Schaut vorbei!", "thought_someone": "Gerade hat jemand an dich gedacht", "thought_match": "Ihr habt im selben Moment aneinander gedacht",
            "eat_invite": "{name} möchte mit dir ein Restaurant aussuchen", "eat_match": "Ihr habt dasselbe Restaurant gewählt",
            "eat_review": "Wie war's? Bewertet euer Essen"},
-    "es": {"pet_grew": "Vuestra mascota ha llegado a una nueva etapa. ¡Venid a verla!", "thought_someone": "Alguien acaba de pensar en ti", "thought_match": "Habéis pensado el uno en el otro a la vez",
+    "es": {"pet_record": "Nuevo récord en un minijuego con la mascota. ¿Lo superas?", "pet_grew": "Vuestra mascota ha llegado a una nueva etapa. ¡Venid a verla!", "thought_someone": "Alguien acaba de pensar en ti", "thought_match": "Habéis pensado el uno en el otro a la vez",
            "eat_invite": "{name} quiere elegir restaurante contigo", "eat_match": "Habéis elegido el mismo restaurante",
            "eat_review": "¿Qué tal fue? Valorad la cena"},
-    "pt": {"pet_grew": "O vosso animal chegou a uma nova fase. Venham ver!", "thought_someone": "Alguém acabou de pensar em ti", "thought_match": "Pensaram um no outro no mesmo momento",
+    "pt": {"pet_record": "Novo recorde num minijogo com o animal. Consegues bater?", "pet_grew": "O vosso animal chegou a uma nova fase. Venham ver!", "thought_someone": "Alguém acabou de pensar em ti", "thought_match": "Pensaram um no outro no mesmo momento",
            "eat_invite": "{name} quer escolher um restaurante contigo", "eat_match": "Escolheram o mesmo restaurante",
            "eat_review": "Como foi? Avaliem o jantar"},
-    "fr": {"pet_grew": "Votre animal a atteint une nouvelle étape. Venez voir !", "thought_someone": "Quelqu'un vient de penser à toi", "thought_match": "Vous avez pensé l'un à l'autre au même moment",
+    "fr": {"pet_record": "Nouveau record dans un mini-jeu avec l'animal. Tu le bats ?", "pet_grew": "Votre animal a atteint une nouvelle étape. Venez voir !", "thought_someone": "Quelqu'un vient de penser à toi", "thought_match": "Vous avez pensé l'un à l'autre au même moment",
            "eat_invite": "{name} veut choisir un restaurant avec toi", "eat_match": "Vous avez choisi le même restaurant",
            "eat_review": "C'était comment ? Notez votre dîner"},
 }

@@ -6,7 +6,9 @@ import { Animated, PanResponder, Platform, Pressable, ScrollView, View } from 'r
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 
+import { ApiError } from '@/api/client';
 import { useLive, useLiveStatus } from '@/api/live';
+import { invalidate, useQuery } from '@/api/query';
 import { t, type Key } from '@/i18n';
 import { cache } from '@/lib/store';
 import { Txt, toast } from '@/ui/kit';
@@ -29,13 +31,16 @@ import { GrowthSheet, GrowUp, stageName } from './Growth';
 import { History, PartnerHandView, PresenceChip, TogetherBurst } from './PartnerLayer';
 import { petLive, usePetLive, type Doing } from './together';
 import { STAGES, type Stage } from './types';
+import { Arcade } from './games/Arcade';
+import { joinRun, startRun, type GameId, type GamesInfo, type Run } from './games/kit';
+import { GamePlay } from './games/Play';
 
-export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom', 'wardrobe', 'play'];
+export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom', 'wardrobe', 'play', 'games'];
 // w przeglądarce przeciąganie palcem/myszą nie może zaznaczać tekstu (zaznaczenie przewija i przerywa gest)
 const NO_SELECT = (Platform.OS === 'web' ? { userSelect: 'none' } : {}) as object;
 const NEEDS = ['fullness', 'energy', 'hygiene', 'fun', 'closeness'] as const;
 // co zwykle robi się w danym pokoju (podpis obecności dla drugiej osoby)
-const DOING: Partial<Record<Room, Doing>> = { kitchen: 'feed', living: 'play', bath: 'bath', bedroom: 'sleep', wardrobe: 'dress', play: 'train' };
+const DOING: Partial<Record<Room, Doing>> = { kitchen: 'feed', living: 'play', bath: 'bath', bedroom: 'sleep', wardrobe: 'dress', play: 'train', games: 'game' };
 
 export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerName?: string }) {
   const ins = useSafeAreaInsets();
@@ -55,6 +60,10 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   const [growth, setGrowth] = useState(false);
   const [grewFrom, setGrewFrom] = useState<Stage | null>(null);
   const [burst, setBurst] = useState(0);
+  const [playing, setPlaying] = useState<Run | null>(null); // trwająca minigra (pełny ekran)
+  const [invite, setInvite] = useState<{ run: string; game: GameId } | null>(null);
+  const [mgBusy, setMgBusy] = useState<GameId | null>(null);
+  const mgInfo = useQuery<GamesInfo>(playing ? '/pet/games' : null).data;
   // wspólna czynność na dwóch telefonach: zwierzak cieszy się podwójnie
   useEffect(
     () =>
@@ -147,6 +156,7 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   }, [g.stage]);
   // obecność i czynności drugiej osoby
   useLive((e) => {
+    if (e.type === 'pet.game.invite' && e.data.from !== me && !playing) setInvite({ run: String(e.data.run), game: e.data.game as GameId });
     if (e.type === 'presence' && e.data.here && e.data.user_id !== me) brain.play('partner_arrive');
     if (e.type === 'pet' && e.data.by && e.data.by !== me && e.data.act && partnerName && !['pet', 'wake'].includes(String(e.data.act))) {
       const k = `pg.ev.${e.data.act}` as Key;
@@ -154,6 +164,32 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
     }
   });
 
+  const mgError = (e: unknown) => {
+    const code = e instanceof ApiError ? e.code : '';
+    toast(t(code === 'run_closed' ? 'pg.mg.inviteGone' : code === 'pet_asleep' ? 'pg.mg.asleep' : 'pg.mg.saveErr', { name: g.name }));
+  };
+  const playGame = async (id: GameId, coop: boolean) => {
+    setMgBusy(id);
+    try {
+      setPlaying(await startRun(id, coop));
+    } catch (e) {
+      mgError(e);
+    } finally {
+      setMgBusy(null);
+    }
+  };
+  const joinGame = async () => {
+    if (!invite) return;
+    const run = invite.run;
+    setInvite(null);
+    try {
+      const r = await joinRun(run);
+      if (room !== 'games') setRoom('games'); // ruchy gry wspólnej idą tylko między osobami w salonie gier
+      setPlaying(r);
+    } catch (e) {
+      mgError(e);
+    }
+  };
   const go = (r: Room, dir: 1 | -1) => {
     if (r === room || draft) return;
     Animated.timing(slide, { toValue: -dir, duration: 160, useNativeDriver: Platform.OS !== 'web' }).start(() => {
@@ -247,13 +283,13 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
               <View style={{ width: `${g.pet_level.progress * 100}%`, height: 6, backgroundColor: C.tomato }} />
             </View>
           </View>
-          <Pressable onPress={() => (draft ? setDraft(null) : startDecor())} testID="pet-decorate" accessibilityRole="button" accessibilityLabel={t('pg.decor.open')} hitSlop={6}
+          {room === 'games' ? null : <Pressable onPress={() => (draft ? setDraft(null) : startDecor())} testID="pet-decorate" accessibilityRole="button" accessibilityLabel={t('pg.decor.open')} hitSlop={6}
             style={{ width: 40, height: 40, borderRadius: 20, borderWidth: 3, borderColor: INK, backgroundColor: draft ? C.butter : C.white, alignItems: 'center', justifyContent: 'center' }}>
             <Svg width={22} height={22} viewBox="0 0 24 24">
               <Path d="M 4 20 L 4 14 L 10 14 L 10 20 Z M 7 14 V 9 M 3 9 H 21 L 19 4 H 5 Z" fill="none" stroke={INK} strokeWidth={2.2} strokeLinejoin="round" />
               <Path d="M 15 20 V 12 M 13 12 h 4 M 14 20 h 2" stroke={INK} strokeWidth={2.2} strokeLinecap="round" />
             </Svg>
-          </Pressable>
+          </Pressable>}
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5, paddingHorizontal: 10, paddingVertical: 6, borderRadius: 999, borderWidth: 2.6, borderColor: INK, backgroundColor: C.white }}>
             <NeedIcon k="coin" size={18} />
             <Txt v="label" testID="pet-coins">{g.coins}</Txt>
@@ -278,6 +314,7 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
           {room === 'bath' ? <Bath g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'bedroom' ? <Bedroom g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'wardrobe' ? <Wardrobe g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} me={me} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
+          {room === 'games' ? <Arcade g={g} w={box.w} h={sceneH} partnerName={partnerName} busy={mgBusy} onPlay={(id, coop) => void playGame(id, coop)} /> : null}
           {room === 'play' ? <Play g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           <TogetherBurst x={box.w / 2} y={sceneH * 0.5} k={burst} />
           {partnerName ? <PartnerHandView hand={live.hand} w={box.w} h={sceneH} name={partnerName} g={g} /> : null}
@@ -313,6 +350,31 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
         </Pressable>
         </View>
       </View>
+      {invite && !playing ? (
+        <View style={{ position: 'absolute', left: 12, right: 12, top: ins.top + 76, zIndex: 40, flexDirection: 'row', alignItems: 'center', gap: 10, padding: 12, borderRadius: 18, borderWidth: 3, borderColor: INK, backgroundColor: C.butter }} testID="mg-invite">
+          <Txt v="label" style={{ flex: 1 }}>{t('pg.mg.invite', { name: partnerName ?? '', game: t(`pg.mg.${invite.game}.name` as Key, { name: g.name }) })}</Txt>
+          <Pressable onPress={() => setInvite(null)} testID="mg-invite-later" accessibilityRole="button" hitSlop={6} style={{ paddingHorizontal: 10, paddingVertical: 6 }}>
+            <Txt v="small">{t('pg.mg.later')}</Txt>
+          </Pressable>
+          <Pressable onPress={() => void joinGame()} testID="mg-invite-join" accessibilityRole="button" style={{ paddingHorizontal: 14, paddingVertical: 7, borderRadius: 999, borderWidth: 2.6, borderColor: INK, backgroundColor: C.tomato }}>
+            <Txt v="small" color={C.white}>{t('pg.mg.join')}</Txt>
+          </Pressable>
+        </View>
+      ) : null}
+      {playing ? (
+        <GamePlay
+          key={playing.run}
+          g={g}
+          me={me}
+          partnerName={partnerName}
+          first={playing}
+          best={mgInfo?.games.find((x) => x.id === playing.game)?.best}
+          onClose={() => {
+            setPlaying(null);
+            invalidate(['/pet/games', '/pet']);
+          }}
+        />
+      ) : null}
       {grewFrom ? <GrowUp g={g} from={grewFrom} onDone={() => { setGrewFrom(null); brain.play('hop'); }} /> : null}
     </View>
   );

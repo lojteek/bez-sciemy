@@ -13,8 +13,10 @@ import time
 from collections import defaultdict
 from dataclasses import dataclass, field
 
-ROOMS = {"kitchen", "living", "bath", "bedroom", "wardrobe", "play"}
-DOING = {"", "feed", "cook", "bath", "brush", "play", "decor", "dress", "train", "sleep", "pet"}
+ROOMS = {"kitchen", "living", "bath", "bedroom", "wardrobe", "play", "games"}
+DOING = {"", "feed", "cook", "bath", "brush", "play", "decor", "dress", "train", "sleep", "pet", "game"}
+GAME_ACTS = {"drop", "flip", "ready", "result", "leave", "turn"}  # ruchy gier wspólnych (wieża, memory)
+GAME_MAX = 600  # znaków danych ruchu
 HAND_MIN_S = 0.08  # ograniczenie częstotliwości podglądu palca
 LOCK_TTL = 12.0  # blokada wygasa sama (zerwane połączenie, zamknięta aplikacja)
 TOGETHER_WINDOW = 2.5  # obie osoby robią to samo w tym oknie = wspólnie
@@ -111,6 +113,21 @@ class PetHub:
             del cc.locks[item]
             return [("pet.lock", {"item": item, "by": u, "on": False}, None)]
         return []
+
+    def game(self, c: str, u: str, msg: dict) -> list[Out]:
+        """Ruch w grze wspólnej (wieża, memory): obie strony liczą grę z tego samego ziarna, więc wystarczy
+        przekazać sam ruch (np. miejsce zrzutu klocka, odkrytą kartę). Tylko do drugiej osoby w salonie gier."""
+        import json
+
+        me = self.c[c].rooms.get(u)
+        act = str(msg.get("act", ""))
+        run = str(msg.get("run", ""))[:40]
+        data = msg.get("data") if isinstance(msg.get("data"), dict) else {}
+        if not me or act not in GAME_ACTS or not run or len(json.dumps(data)) > GAME_MAX:
+            return []
+        n = msg.get("n")
+        ev = {"from": u, "run": run, "act": act, "data": data, "n": n if isinstance(n, int) else None}
+        return [("pet.game", ev, k) for k, v in self.c[c].rooms.items() if k != u and v["room"] == "games"]
 
     def throw(self, c: str, u: str, msg: dict, now: float | None = None) -> list[Out]:
         """Rzut zabawki: druga osoba w tym samym pokoju liczy lot u siebie z tej samej prędkości.
