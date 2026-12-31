@@ -367,6 +367,128 @@ export const BEHAVIORS: Behavior[] = [
     p.tail = osc(time, 3, 22);
     p.earL = p.earR = -8;
   } },
+  // ---------------- sztuczki (trening gestem; po opanowaniu także spontanicznie) ----------------
+  { id: 'trick_sit', dur: [1.6, 1.9], weight: () => 0, apply: (p, t) => {
+    const k = ramp(t, 0.2);
+    p.y = 6 * bell(Math.min(1, t * 3)) ;
+    p.squashY = 1 - 0.05 * bell(Math.min(1, t * 3));
+    p.headY = -4 * k;
+    p.gazeY = -0.3 * k;
+    p.smile = 0.8;
+    p.earL = p.earR = -6 * k;
+  } },
+  { id: 'trick_down', dur: [2, 2.4], posture: 'lie', weight: () => 0, apply: (p, t) => {
+    const k = ramp(t, 0.2);
+    p.headY = 4 * k;
+    p.gazeY = -0.5 * k;
+    p.lidHappy = 0.4 * k;
+    p.tail = 10;
+  } },
+  { id: 'trick_spin', dur: [1.6, 1.8], posture: 'stand', weight: () => 0, apply: (p, t) => {
+    // obrót wokół własnej osi: szerokość ciała i strona zwrotu zmieniają się jak przy okrążeniu
+    const a = t * Math.PI * 2;
+    p.squashX = 0.55 + 0.45 * Math.abs(Math.cos(a));
+    p.facing = Math.cos(a) >= 0 ? 1 : -1;
+    p.x = Math.sin(a) * 18;
+    p.tilt = Math.sin(a) * 6;
+    p.mouth = 0.4;
+    p.lidHappy = 0.8;
+    p.tail = Math.sin(a * 2) * 30;
+  } },
+  { id: 'trick_stay', dur: [2.6, 3], weight: () => 0, apply: (p, t, time) => {
+    // siedzi bez ruchu, tylko oczy i ogon zdradzają, jak bardzo chce wstać
+    p.gazeX = osc(time, 0.6, 0.25);
+    p.gazeY = -0.2;
+    p.tail = t > 0.6 ? osc(time, 5, 14) : 0;
+    p.brow = 0.3;
+    p.mouth = 0;
+    p.smile = 0.3;
+  } },
+  { id: 'trick_jump', dur: [1, 1.1], posture: 'stand', weight: () => 0, apply: (p, t) => {
+    const crouch = t < 0.25 ? bell(t / 0.5) : 0;
+    const air = t >= 0.25 ? bell((t - 0.25) / 0.75) : 0;
+    p.y = 10 * crouch - 96 * air;
+    p.squashY = 1 - 0.12 * crouch + 0.1 * air;
+    p.squashX = 1 + 0.1 * crouch - 0.06 * air;
+    p.legFL = p.legFR = -30 * air;
+    p.legBL = p.legBR = 26 * air;
+    p.earL = p.earR = -24 * air;
+    p.mouth = 0.6 * air;
+    p.lidHappy = air;
+  } },
+  { id: 'trick_high_five', dur: [1.4, 1.6], posture: 'hind', weight: () => 0, apply: (p, t) => {
+    const up = ramp(t, 0.3);
+    const hit = t > 0.45 && t < 0.6 ? 1 : 0;
+    p.legFR = 110 * up;
+    p.pawFRy = 46 * up + hit * 6;
+    p.legFL = 20 * up;
+    p.headRot = -10 * up;
+    p.lidHappy = up;
+    p.mouth = 0.5 * up;
+    p.hearts = hit;
+    p.tail = 24 * up;
+  } },
+  { id: 'trick_stand', dur: [2, 2.3], posture: 'hind', weight: () => 0, apply: (p, t, time) => {
+    const k = ramp(t, 0.2);
+    p.legFL = p.legFR = 40 * k;
+    p.pawFLy = p.pawFRy = 20 * k;
+    p.tilt = osc(time, 1.2, 4) * k; // balansuje
+    p.y = -8 * k;
+    p.gazeY = -0.4 * k;
+    p.smile = 0.9;
+  } },
+  { id: 'trick_perch', species: 'cat', dur: [1.4, 1.6], posture: 'stand', weight: () => 0, apply: (p, t) => {
+    // skok na podwyższenie i lądowanie na czterech łapach
+    const air = bell(Math.min(1, t / 0.6));
+    const land = t > 0.6 ? 1 : 0;
+    p.y = -70 * air - 52 * land;
+    p.x = 40 * Math.min(1, t / 0.6);
+    p.squashY = land ? 1 - 0.08 * bell((t - 0.6) / 0.4) : 1 + 0.08 * air;
+    p.legFL = p.legFR = -26 * air;
+    p.tail = 40 * air;
+    p.lidHappy = land * 0.6;
+  } },
+  { id: 'trick_tunnel', species: 'cat', dur: [2, 2.2], posture: 'stand', weight: () => 0, apply: (p, t) => {
+    // nisko przy ziemi, znika na chwilę i wyskakuje z drugiej strony
+    const low = ramp(t, 0.15);
+    p.squashY = 1 - 0.28 * low;
+    p.squashX = 1 + 0.12 * low;
+    p.y = 18 * low;
+    p.x = -90 + 180 * t;
+    p.earL = p.earR = 22 * low;
+    p.pupil = 1.35;
+    p.tail = -20 * low;
+  } },
+  { id: 'trick_target', species: 'cat', dur: [1.3, 1.5], weight: () => 0, apply: (p, t) => {
+    const reach = bell(Math.min(1, t / 0.7));
+    p.headX = 10 * reach;
+    p.headY = -6 * reach;
+    p.gazeX = 0.8;
+    p.gazeY = -0.4;
+    p.pupil = 1.3;
+    p.legFR = -40 * reach;
+    p.pawFRy = 30 * reach;
+    p.smile = t > 0.7 ? 1 : 0.4;
+  } },
+  { id: 'trick_fail', dur: [1.2, 1.4], weight: () => 0, apply: (p, t) => {
+    const k = bell(t);
+    p.headRot = 16 * k;
+    p.brow = 0.8 * k;
+    p.gazeX = 0.4 * k;
+    p.mouth = 0.15;
+    p.earL = 18 * k;
+    p.earR = -6 * k;
+    p.sweat = 0.6 * k;
+  } },
+  { id: 'trick_proud', dur: [1.4, 1.6], weight: () => 0, apply: (p, t, time) => {
+    const k = ramp(t, 0.15);
+    p.lidHappy = k;
+    p.mouth = 0.5 * k;
+    p.tail = osc(time, 4, 28);
+    p.blush = 0.8;
+    p.hearts = 0.6 * k;
+    p.chew = (time * 3) % 1;
+  } },
   // ---------------- pies ----------------
   { id: 'wag', species: 'dog', dur: [1.6, 2.4], idle: true, weight: (c) => (c.mood === 'happy' ? 4 : 1.6), apply: (p, t, time) => {
     p.tail = osc(time, 4.5, 30);

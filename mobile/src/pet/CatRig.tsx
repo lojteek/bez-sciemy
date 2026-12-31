@@ -4,8 +4,9 @@ import { memo, useId } from 'react';
 import Svg, { ClipPath, Defs, Ellipse, G, Path } from 'react-native-svg';
 
 import { fur, FUR, INK, IRIS, MOUTH, NOSE, TONGUE } from './palette';
-import { Blush, Bow, Brow, Collar, Dirt, Drops, Eye, rot, SW, Zz } from './parts';
+import { Blush, Brow, Dirt, Drops, Eye, rot, SW, Zz } from './parts';
 import { BUILD, type RigProps } from './types';
+import { BodyTrim, Shoe, WearBehind, WearBody, WearBow, WearFace, WearHead, WearHeadBack, WearNeck, type WearGeo } from './wear';
 
 const GROUND = 284;
 
@@ -27,7 +28,7 @@ function tailPath(kind: string, s: number) {
   return `M 0 0 C ${24 * s} ${-6 * s} ${40 * s * L} ${-30 * s * L} ${26 * s * L} ${-60 * s * L} C ${16 * s * L} ${-82 * s * L} ${34 * s * L} ${-100 * s * L} ${48 * s * L} ${-96 * s * L} C ${54 * s * L} ${-94 * s * L} ${54 * s * L} ${-84 * s * L} ${46 * s * L} ${-84 * s * L} C ${34 * s * L} ${-84 * s * L} ${28 * s * L} ${-72 * s * L} ${38 * s * L} ${-56 * s * L} C ${50 * s * L * w} ${-30 * s * L} ${30 * s} ${-6 * s} ${-2 * s} ${-12 * s} Z`;
 }
 
-function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps) {
+function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: RigProps) {
   const id = 'c' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const b = BUILD[stage];
   const pat = look.pattern ?? 'solid';
@@ -77,7 +78,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
   const tailBase: [number, number] = curl ? [150 + 80, bodyBot - 10] : loaf || belly ? [150 + bw * 1.55, bodyBot - 12] : stand ? [150 + bw * 0.9, neckY + 24] : [150 + bw * 1.05, bodyBot - 8];
   const tailRot = (curl ? 120 : loaf ? 50 : belly ? 60 : stand ? -10 : 0) + p.tail;
 
-  const paw = (x: number, y: number, w: number, c?: string) => (
+  const paw = (x: number, y: number, w: number, c?: string) => outfit.feet ? <Shoe id={outfit.feet} x={x} y={y} w={w} /> : (
     <G>
       <Ellipse cx={x} cy={y} rx={w} ry={w * 0.6} fill={c ?? (pat === 'socks' || tux ? FUR.white.fill : f.fill)} stroke={INK} strokeWidth={SW} />
       <Path d={`M ${x - w * 0.28} ${y - w * 0.05} v ${w * 0.38} M ${x + w * 0.28} ${y - w * 0.05} v ${w * 0.38}`} stroke={INK} strokeWidth={SW - 1.8} strokeLinecap="round" />
@@ -138,6 +139,16 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
     ));
   };
 
+  const wg: WearGeo = {
+    profile: false,
+    head: { cx: hcx, cy: hcy, top: hcy - hh * 0.98, w: hw * 0.92 },
+    eyes: { pts: [[hcx - eyeDX, eyeY], [hcx + eyeDX, eyeY]], r: eyeRx },
+    neck: { cx: 150, cy: neckY + 4 - breathY, w: bw * 0.6 },
+    body: curl || loaf || belly ? { x1: 150 - bw * 1.7, x2: 150 + bw * 1.7, top: neckY - 16, bot: bodyBot } : { x1: 150 - bw * 1.2, x2: 150 + bw * 1.2, top: neckY - 6, bot: bodyBot },
+    back: { x: 150, y: neckY + 2, w: bw * 0.85 },
+    initial: name?.[0]?.toUpperCase(),
+  };
+
   const ear = (side: -1 | 1, angle: number) => {
     const ax = hcx + side * hw * 0.56;
     const ay = hcy - hh * 0.78;
@@ -163,6 +174,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
           </G>
         ) : null}
         {hips()}
+        <WearBehind outfit={outfit} g={wg} />
         <G transform={`translate(0 ${-breathY}) scale(1 ${1 + p.breath * 0.014})`}>
           <Defs>
             <ClipPath id={`${id}b`}>
@@ -190,7 +202,9 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
             <Ellipse cx={150} cy={neckY - 2} rx={bw * 0.8} ry={16} fill={f.shade} opacity={0.9} />
             {p.wet > 0.05 ? <Path d={bodyD} fill={INK} opacity={wetDim} /> : null}
           </G>
+          <WearBody outfit={outfit} g={wg} clip={`${id}b`} />
           <Path d={bodyD} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+          <BodyTrim outfit={outfit} g={wg} />
           {curl ? (
             <G transform={`translate(${tailBase[0] - 4} ${bodyBot - 6}) ${rot(p.tail * 0.2, 0, 0)}`}>
               <Path d={`M 0 0 C -30 10 -110 14 -150 -4 C -158 -8 -150 -18 -140 -14 C -100 0 -40 -4 -4 -14 Z`} fill={calico ? patchB : f.fill} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
@@ -207,7 +221,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
             {paw(150 + 18, bodyBot - 2, 12)}
           </G>
         ) : null}
-        {outfit.neck || outfit.tag ? <Collar cx={150} cy={neckY + 4 - breathY} w={bw * 0.6} color={outfit.neck === 'collar_blue' ? '#4C8FD6' : outfit.neck === 'collar_green' ? '#5DAA4E' : '#FF402D'} tag={outfit.tag} /> : null}
+        <WearNeck outfit={outfit} g={wg} />
         <G transform={`translate(${p.headX} ${p.headY + breathY * 0.5}) ${rot(p.headRot, hcx, curl ? hcy + 20 : neckY)}`}>
           {ear(-1, p.earL)}
           {ear(1, -p.earR)}
@@ -216,6 +230,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
               <Path d={headD} />
             </ClipPath>
           </Defs>
+          <WearHeadBack outfit={outfit} g={wg} />
           <Path d={headD} fill={f.fill} />
           <G clipPath={`url(#${id}h)`}>
             {calico ? (
@@ -277,7 +292,9 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
               <Path d={`M ${hcx + 22} ${noseY + 6} L ${hcx + 56} ${noseY - 2 + p.purr * 2} M ${hcx + 22} ${noseY + 11} L ${hcx + 56} ${noseY + 13}`} />
             </G>
           ) : null}
-          {outfit.hat === 'bow_pink' ? <Bow x={hcx + hw * 0.32} y={hcy - hh * 0.88} s={0.9} color="#FF9EB5" /> : null}
+          <WearFace outfit={outfit} g={wg} />
+          <WearHead outfit={outfit} g={wg} />
+          {outfit.bow ? <WearBow id={outfit.bow} x={hcx + hw * 0.32} y={hcy - hh * 0.88} s={0.9} /> : null}
           <Drops wet={p.wet} x={hcx} y={hcy + hh * 0.8} w={hw * 1.6} />
         </G>
         <Zz a={p.zz} x={hcx + hw * 0.85} y={hcy - hh * 1.25} />
@@ -286,4 +303,4 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
   );
 }
 
-export const CatRig = memo(CatRigImpl, (a, b) => a.pose === b.pose && a.look === b.look && a.stage === b.stage && a.dirt === b.dirt && a.outfit === b.outfit && a.size === b.size);
+export const CatRig = memo(CatRigImpl, (a, b) => a.pose === b.pose && a.look === b.look && a.stage === b.stage && a.dirt === b.dirt && a.outfit === b.outfit && a.size === b.size && a.name === b.name);

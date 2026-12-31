@@ -1,6 +1,6 @@
 // Stan gry z serwera i wywołania czynności. Serwer jest źródłem prawdy (potrzeby, spiżarnia, monety);
 // klient wysyła wyłącznie wyniki skończonych czynności, nigdy klatek animacji.
-import { post, uuid } from '@/api/client';
+import { del, patch, post, uuid } from '@/api/client';
 import { setData } from '@/api/query';
 
 import type { Look, Species, Stage } from './types';
@@ -30,9 +30,24 @@ export type PetGame = {
   coins: number;
   outfit: Record<string, string>;
   version: number;
+  inventory: { id: string; source: string }[];
+  catalog: ShopItem[];
+  premium: boolean;
+  decor: Partial<Record<DecorRoom, RoomDecor>>;
+  decor_version: number;
+  looks: SavedLook[];
+  trick_list: Record<string, number>;
   result?: string;
   reward?: { xp: number; coins: number; level_up?: number | null } | null;
 };
+
+export type ShopItem = { id: string; cat: string; slot: string; price: number; level: number; premium: boolean; kind?: string; place?: 'floor' | 'wall'; owned: boolean };
+export type DecorRoom = 'kitchen' | 'living' | 'bath' | 'bedroom' | 'wardrobe' | 'play';
+export type Placed = { id: string; x: number; y: number; flip?: boolean };
+export type RoomDecor = { wall?: string; floor?: string; bed?: string; items?: Placed[] };
+export type SavedLook = { id: string; name: string; outfit: Record<string, string>; fav: boolean; by: string; propose: boolean };
+export const WEAR_SLOTS = ['head', 'face', 'bow', 'neck', 'body', 'feet', 'back'] as const;
+export type WearSlot = (typeof WEAR_SLOTS)[number];
 
 export const PERSONALITIES = ['energetic', 'lazy', 'cuddly', 'shy', 'mischief', 'curious'] as const;
 
@@ -46,3 +61,15 @@ export const buy = async (food: string, qty = 1) => put(await post<PetGame>('/pe
 export const cook = async (recipe: string) => put(await post<PetGame>('/pet/cook', { recipe, idem: uuid() }));
 export const propose = async (b: { species: Species; name: string; personality: string; look: Look }) => put(await post<PetGame>('/pet/adopt', b));
 export const accept = async (of: 'partner' | 'random') => put(await post<PetGame>('/pet/adopt/accept', { of }));
+
+// --- sklep, garderoba, wystrój, sztuczki (E4)
+export const buyItem = async (item: string) => put(await post<PetGame & { bought: string | null }>('/pet/shop/buy', { item, idem: uuid() }));
+export const wear = async (outfit: Partial<Record<WearSlot, string | null>>, replace = false) => put(await post<PetGame>('/pet/wear', { outfit, replace }));
+export const saveLook = async (name: string, outfit: Record<string, string>, propose = false) => put(await post<PetGame>('/pet/looks', { name, outfit, propose }));
+export const favLook = async (id: string, fav: boolean) => put(await patch<PetGame>(`/pet/looks/${id}`, { fav }));
+export const wearLook = async (id: string) => put(await post<PetGame>(`/pet/looks/${id}/wear`, {}));
+export const deleteLook = async (id: string) => put(await del<PetGame>(`/pet/looks/${id}`));
+export const saveDecor = async (room: DecorRoom, version: number, d: RoomDecor & { reset?: string[] }) => put(await post<PetGame>('/pet/decor', { room, version, ...d }));
+export type TrickRes = PetGame & { trick: { id: string; ok?: boolean; gain?: number; mastery: number } };
+export const trickTry = async (trick: string) => put(await post<TrickRes>('/pet/trick/try', { trick, idem: uuid() })) as TrickRes;
+export const trickTreat = async (trick: string) => put(await post<TrickRes>('/pet/trick/treat', { trick, idem: uuid() })) as TrickRes;

@@ -15,8 +15,10 @@ import { care, type PetGame } from '../api';
 import type { PetBrain } from '../brain';
 import { INK } from '../palette';
 import { PetStage } from '../PetStage';
+import { DecorLayer } from './DecorLayer';
 import type { Pose } from '../types';
 import { Floor, SW, Window } from './common';
+import { BedVariant, Wallpaper } from './DecorArt';
 
 const PLUSH = ['bear', 'bunny', 'star'] as const;
 type Plush = (typeof PLUSH)[number];
@@ -113,7 +115,7 @@ export function Bedroom({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
 
   return (
     <View style={{ width: w, height: h }}>
-      <BedroomArt w={w} h={h} floorY={floorY} bed={bed} night={night} light={light} />
+      <BedroomArt w={w} h={h} floorY={floorY} bed={bed} night={night} light={light} wall={g.decor?.bedroom?.wall} floor={g.decor?.bedroom?.floor} bedId={g.decor?.bedroom?.bed} />
       {/* pluszaki na półce */}
       {PLUSH.map((p, i) => (
         <Pressable key={p} onPress={() => {
@@ -124,6 +126,7 @@ export function Bedroom({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
           <PlushArt id={p} size={40} />
         </Pressable>
       ))}
+      <DecorLayer items={g.decor?.bedroom?.items} w={w} h={h} />
       <PetStage brain={brain} pose={pose} species={g.species!} look={g.look} stage={g.stage} outfit={g.outfit} hygiene={g.needs.hygiene} size={size} left={petLeft} top={petTop} liftable={!g.asleep} onPetted={onPetted} onTap={onTapPet} onLiftDrop={onDrop} disabled={busy} />
       {/* pluszak w łóżku */}
       {inBed && plush ? (
@@ -164,7 +167,7 @@ export function Bedroom({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
   );
 }
 
-function BedroomArt({ w, h, floorY, bed, night, light }: { w: number; h: number; floorY: number; bed: { x1: number; x2: number; y: number }; night: boolean; light: boolean }) {
+function BedroomArt({ w, h, floorY, bed, night, light, wall, floor, bedId }: { w: number; h: number; floorY: number; bed: { x1: number; x2: number; y: number }; night: boolean; light: boolean; wall?: string; floor?: string; bedId?: string }) {
   const bw = bed.x2 - bed.x1;
   return (
     <Svg width={w} height={h} style={{ position: 'absolute' }}>
@@ -172,6 +175,7 @@ function BedroomArt({ w, h, floorY, bed, night, light }: { w: number; h: number;
       {Array.from({ length: Math.ceil(w / 40) + 1 }, (_, i) =>
         Array.from({ length: Math.ceil(floorY / 40) }, (_, j) => <Circle key={`${i}-${j}`} cx={i * 40 + (j % 2) * 20} cy={j * 40 + 20} r={2.4} fill="#C9B9E3" />),
       )}
+      {wall ? <Wallpaper id={wall} w={w} h={floorY} night={night} /> : null}
       <Window x={w * 0.42} y={h * 0.07} w={w * 0.26} h={h * 0.2} night={night || !light} />
       {/* zasłonki */}
       <Path d={`M ${w * 0.39} ${h * 0.05} q ${w * 0.04} ${h * 0.12} 0 ${h * 0.25} h ${w * 0.05} q ${-w * 0.03} ${-h * 0.12} 0 ${-h * 0.25} Z`} fill="#FFB3C1" stroke={INK} strokeWidth={2.6} strokeLinejoin="round" />
@@ -182,14 +186,18 @@ function BedroomArt({ w, h, floorY, bed, night, light }: { w: number; h: number;
       {/* obrazek */}
       <Rect x={w * 0.78} y={h * 0.1} width={w * 0.16} height={h * 0.13} rx={6} fill="#FFFFFF" stroke={INK} strokeWidth={SW - 0.6} />
       <Path d={`M ${w * 0.8} ${h * 0.21} l ${w * 0.04} ${-h * 0.05} l ${w * 0.03} ${h * 0.03} l ${w * 0.03} ${-h * 0.04} l ${w * 0.02} ${h * 0.06} Z`} fill="#9ED38A" stroke={INK} strokeWidth={2} strokeLinejoin="round" />
-      <Floor w={w} y={floorY} h={h - floorY} color="#D9B98C" line="#C4A06E" />
+      <Floor w={w} y={floorY} h={h - floorY} color="#D9B98C" line="#C4A06E" skin={floor} />
       <Ellipse cx={w * 0.25} cy={h * 0.93} rx={w * 0.2} ry={h * 0.04} fill="#FFD3D1" stroke={INK} strokeWidth={SW - 0.8} />
-      {/* łóżko: zagłówek, materac, poduszka, nóżki */}
+      {bedId && bedId !== 'bed_basic' ? <BedVariant id={bedId} x1={bed.x1} x2={bed.x2} y={bed.y} h={h} /> : (
+        <G>
+          {/* łóżko: zagłówek, materac, poduszka, nóżki */}
       <Path d={`M ${bed.x1 + 6} ${bed.y} V ${bed.y - h * 0.2} Q ${bed.x1 + 6} ${bed.y - h * 0.26} ${bed.x1 + 40} ${bed.y - h * 0.26} H ${bed.x2 - 40} Q ${bed.x2 - 6} ${bed.y - h * 0.26} ${bed.x2 - 6} ${bed.y - h * 0.2} V ${bed.y} Z`} fill="#C98A4B" stroke={INK} strokeWidth={SW} />
       <Rect x={bed.x1} y={bed.y} width={bw} height={50} rx={12} fill="#FFFFFF" stroke={INK} strokeWidth={SW} />
       <Rect x={bed.x1 + bw * 0.1} y={bed.y - 34} width={bw * 0.42} height={40} rx={16} fill="#FFF7E8" stroke={INK} strokeWidth={SW} />
       <Rect x={bed.x1 + 8} y={bed.y + 50} width={14} height={22} fill="#A66F37" stroke={INK} strokeWidth={2.4} />
       <Rect x={bed.x2 - 22} y={bed.y + 50} width={14} height={22} fill="#A66F37" stroke={INK} strokeWidth={2.4} />
+        </G>
+      )}
     </Svg>
   );
 }

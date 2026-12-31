@@ -7,19 +7,23 @@
 // Każda ukończona zabawa to jedno wywołanie /pet/care play (serwer liczy energię, radość i nagrody).
 import * as Haptics from 'expo-haptics';
 import { useEffect, useRef, useState } from 'react';
-import { PanResponder, Platform, View } from 'react-native';
+import { PanResponder, Platform, Pressable, ScrollView, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 
 import { ApiError } from '@/api/client';
 import { t, type Key } from '@/i18n';
 import { Txt, toast } from '@/ui/kit';
 
-import { care, type PetGame } from '../api';
+import { buyItem, care, type PetGame, type ShopItem } from '../api';
+import { INK } from '../palette';
+import { C } from '@/ui/theme';
 import type { PetBrain } from '../brain';
 import { headBox } from '../geometry';
 import { PetStage } from '../PetStage';
+import { DecorLayer } from './DecorLayer';
 import { flingVelocity, makeBody, resting, step, type Body, type ToyKind, type World } from '../physics';
 import type { Pose } from '../types';
+import { ShopToyArt } from './DecorArt';
 import { LivingArt, ToyArt, TOYS, type ToyId } from './ToyArt';
 import { Tray, TraySlot, TRAY_H } from './Tray';
 
@@ -70,6 +74,24 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
         brain.play('lie_down');
         toast(t('pg.tired', { name: g.name }));
       } else if ((e as ApiError).code === 'pet_asleep') toast(t('pg.asleep', { name: g.name }));
+    }
+  };
+  const [shopOpen, setShop] = useState(false);
+  const [buying, setBuying] = useState<string | null>(null);
+  const ownedToys = g.catalog.filter((it) => it.cat === 'toy' && it.owned);
+  const shopToys = g.catalog.filter((it) => it.cat === 'toy' && !it.owned);
+  const buyToy = async (it: ShopItem) => {
+    if (it.premium && !g.premium) return toast(t('pg.shop.premium'));
+    if (it.level > g.pet_level.level) return toast(t('pg.shop.level_n', { n: it.level }));
+    if (buying !== it.id) return setBuying(it.id); // pierwsze stuknięcie pokazuje cenę, drugie kupuje
+    setBuying(null);
+    try {
+      await buyItem(it.id);
+      hap('ok');
+      brain.play(species === 'dog' ? 'wag' : 'slow_blink');
+      toast(t('pg.toyshop.bought', { item: t(`pet.item.${it.id}` as Key) }));
+    } catch (e) {
+      toast((e as ApiError).code === 'not_enough_coins' ? t('pg.no_coins') : (e as ApiError).offline ? t('pg.offline') : t('common.error'));
     }
   };
   const rewardRef = useRef(reward);
@@ -233,9 +255,11 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
         drag.current = { id: -1, last: { x: p.x, y: p.y, t: Date.now() } };
         return;
       }
-      const kind = toy as ToyKind;
-      const keep = bodies.current.filter((b) => b.kind !== kind && b.kind !== 'bubble').slice(-2);
+      const shop = id.startsWith('toy_') ? g.catalog.find((it) => it.id === id) : undefined;
+      const kind = (shop?.kind ?? toy) as ToyKind;
+      const keep = bodies.current.filter((b) => (b.art ?? b.kind) !== id && b.kind !== 'bubble').slice(-2);
       const b = makeBody(nextId.current++, kind, p.x, p.y - 40);
+      if (shop) b.art = id;
       b.held = 'user';
       bodies.current = [...keep, ...bodies.current.filter((x) => x.kind === 'bubble'), b];
       if (sim.current.carrying != null && !bodies.current.some((x) => x.id === sim.current.carrying)) sim.current.carrying = null;
@@ -312,11 +336,12 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
   return (
     <View style={{ width: w, height: h }}>
       <View ref={scene} collapsable={false} style={{ width: w, height: sceneH, overflow: 'hidden' }}>
-        <LivingArt w={w} h={sceneH} floorY={floorY} night={night} />
+        <LivingArt w={w} h={sceneH} floorY={floorY} night={night} wall={g.decor?.living?.wall} floor={g.decor?.living?.floor} />
         {/* karton za zwierzakiem (kot wchodzi do środka) */}
         {view.bodies.filter((b) => b.kind === 'box').map((b) => (
           <BodyView key={b.id} b={b} onGrab={grab} onMove={moveToy} onEnd={endToy} />
         ))}
+        <DecorLayer items={g.decor?.living?.items} w={w} h={h} />
         <PetStage brain={brain} pose={pose} species={species} look={g.look} stage={g.stage} outfit={g.outfit} hygiene={g.needs.hygiene} size={size} left={petLeft} top={petTop} liftable={false} onPetted={onPetted} onTap={onTapPet} />
         {P.boxed ? (
           <View pointerEvents="none" style={{ position: 'absolute', left: P.x - 46, top: petFloor - 66 }}>
@@ -345,12 +370,46 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
           </View>
         ) : null}
       </View>
+      {shopOpen ? (
+        <View testID="toyshop" style={{ position: 'absolute', left: 8, right: 8, bottom: TRAY_H + 8, borderRadius: 18, borderWidth: 3, borderColor: INK, backgroundColor: C.cream, padding: 8, gap: 6 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+            <Txt v="label" style={{ flex: 1 }}>{t('pg.toyshop.title')}</Txt>
+            <Pressable onPress={() => setShop(false)} testID="toyshop-close" accessibilityRole="button" accessibilityLabel={t('common.close')} hitSlop={10}><Txt v="label">✕</Txt></Pressable>
+          </View>
+          {!shopToys.length ? <Txt v="small" color={C.muted}>{t('pg.toyshop.all')}</Txt> : null}
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 6 }}>
+            {shopToys.map((it) => {
+              const locked = (it.premium && !g.premium) || it.level > g.pet_level.level;
+              return (
+                <Pressable key={it.id} onPress={() => void buyToy(it)} testID={`buy-${it.id}`} accessibilityRole="button" accessibilityLabel={`${t(`pet.item.${it.id}` as Key)} ${it.price}`}
+                  style={{ width: 84, borderRadius: 14, borderWidth: 2.4, borderColor: INK, backgroundColor: buying === it.id ? C.butter : C.white, alignItems: 'center', padding: 4, opacity: locked ? 0.5 : 1 }}>
+                  <ShopToyArt id={it.id} size={44} />
+                  <Txt v="small" numberOfLines={1} style={{ fontSize: 10 }}>{t(`pet.item.${it.id}` as Key)}</Txt>
+                  <Txt v="small" style={{ fontSize: 11 }} color={buying === it.id ? C.tomato : C.ink}>
+                    {it.premium && !g.premium ? 'Premium' : it.level > g.pet_level.level ? t('pg.level', { n: it.level }) : buying === it.id ? t('pg.buy_for', { n: it.price }) : `${it.price}`}
+                  </Txt>
+                </Pressable>
+              );
+            })}
+          </ScrollView>
+        </View>
+      ) : null}
       <Tray color="#FFA597">
         {TOYS.map((id) => (
           <TraySlot key={id} id={id} testID={`toy-${id}`} label={t(`pg.toy.${id}` as Key)} onStart={startToy} onMove={moveToy} onEnd={endToy}>
             <ToyArt id={id} size={46} />
           </TraySlot>
         ))}
+        {ownedToys.map((it) => (
+          <TraySlot key={it.id} id={it.id} testID={`toy-${it.id}`} label={t(`pet.item.${it.id}` as Key)} onStart={startToy} onMove={moveToy} onEnd={endToy}>
+            <ShopToyArt id={it.id} size={46} />
+          </TraySlot>
+        ))}
+        <Pressable onPress={() => setShop((v) => !v)} testID="toy-shop" accessibilityRole="button" accessibilityLabel={t('pg.toyshop.title')}
+          style={{ width: 70, height: 74, borderRadius: 16, borderWidth: 3, borderColor: INK, backgroundColor: C.butter, alignItems: 'center', justifyContent: 'center' }}>
+          <Txt v="title">+</Txt>
+          <Txt v="small" center>{t('pg.toyshop.short')}</Txt>
+        </Pressable>
       </Tray>
     </View>
   );
@@ -381,7 +440,7 @@ function BodyView({ b, onGrab, onMove, onEnd }: { b: Body; onGrab: (id: number, 
         </Svg>
       ) : null}
       <View {...pan.panHandlers} testID={`body-${b.kind}`} style={{ position: 'absolute', left: b.x - d / 2, top: b.y - d / 2, width: d, height: d, transform: [{ rotate: `${b.rot % 360}deg` }] }}>
-        <ToyArt id={b.kind} size={d} />
+        {b.art ? <ShopToyArt id={b.art} size={d} /> : <ToyArt id={b.kind} size={d} />}
       </View>
     </>
   );

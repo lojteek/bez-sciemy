@@ -2,6 +2,7 @@
 import { memo } from 'react';
 import Svg, { Circle, G, Path, Rect } from 'react-native-svg';
 
+import { Wallpaper } from './DecorArt';
 import { INK } from '../palette';
 import { Floor, SW, Window } from './common';
 
@@ -12,7 +13,7 @@ export const KITCHEN = {
   stove: { x: 0.74, y: 0.42, w: 0.23, h: 0.18 },
 };
 
-function KitchenArtImpl({ w, h, night, fridgeOpen }: { w: number; h: number; night: boolean; fridgeOpen: boolean }) {
+function KitchenArtImpl({ w, h, night, fridgeOpen, wall, floor }: { w: number; h: number; night: boolean; fridgeOpen: boolean; wall?: string; floor?: string }) {
   const fy = h * KITCHEN.floorY;
   const F = KITCHEN.fridge;
   const fx = w * F.x;
@@ -26,6 +27,7 @@ function KitchenArtImpl({ w, h, night, fridgeOpen }: { w: number; h: number; nig
       {Array.from({ length: Math.ceil(w / 36) }, (_, i) => (
         <Rect key={i} x={i * 36} y={0} width={14} height={fy} fill={night ? '#E2D6B6' : '#F6EBC9'} />
       ))}
+      {wall ? <Wallpaper id={wall} w={w} h={fy} night={night} /> : null}
       {/* kafelki nad blatem */}
       <Rect x={0} y={h * 0.4} width={w} height={fy - h * 0.4} fill="#FFFFFF" />
       {Array.from({ length: Math.ceil(w / 28) + 1 }, (_, i) => (
@@ -70,7 +72,7 @@ function KitchenArtImpl({ w, h, night, fridgeOpen }: { w: number; h: number; nig
           </G>
         )}
       </G>
-      <Floor w={w} y={fy} h={h - fy} color="#E8C48C" line="#D2AB70" />
+      <Floor w={w} y={fy} h={h - fy} color="#E8C48C" line="#D2AB70" skin={floor} />
     </Svg>
   );
 }

@@ -356,6 +356,10 @@ class Pet(Base):
     tricks: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")  # {trick_id: 0-100}
     adopt: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")  # propozycje adopcji obu osób
     adopted_at: Mapped[datetime | None] = ts(nullable=True, default=False)
+    # sklep E4: wystrój pokoi {room: {wall, floor, bed, items: [{id, x, y}]}}, zapisane stylizacje [{name, outfit, fav}]
+    decor: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")
+    looks: Mapped[list] = mapped_column(J, default=list, server_default="[]")
+    decor_version: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
     __table_args__ = (UniqueConstraint("couple_id"),)
 
 

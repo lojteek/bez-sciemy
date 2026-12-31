@@ -17,7 +17,7 @@ Nic tutaj nie było testowane na fizycznym telefonie. Sprawdzone są tylko web (
 | E1 | Audyt starego zwierzaka, zachowanie danych (stary stan „chmurka” = nieadoptowany, imię/monety/ubranka zostają) | gotowe |
 | E2 | Pies i kot (rigi), kuchnia, animacje, karmienie gestem, adopcja | gotowe (szczegóły niżej) |
 | E3 | Łazienka (maska brudu), sypialnia, salon z fizyką | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
-| E4 | Garderoba, dekorowanie, sklep i ekonomia (minimalne liczby przedmiotów ze specyfikacji) | brak, patrz uwaga 1 |
+| E4 | Garderoba, dekorowanie, sklep i ekonomia, sztuczki (minimalne liczby przedmiotów ze specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E5 | Synchronizacja wspólnej opieki | częściowo |
 | E6 | Etapy rozwoju | częściowo |
 | E7 | 10 minigier | brak |
@@ -30,7 +30,90 @@ Szczegóły statusów częściowych:
 - **E8**: w ogródku, zakładce My i podglądzie widżetu jest już nowy rig. Brak: zachowań w ogródku, nowych widżetów i kosmetyków Premium.
 - **E9**: jest test balansu potrzeb na serwerze. Brak: pomiaru FPS na telefonie.
 
-**Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze. Nowy ekran gry nie ma jeszcze garderoby, więc w aplikacji czasowo nie da się zmienić ubranka. Wraca to w E4 jako przeciąganie ubrań na zwierzaka.
+**Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze dla zgodności. Stare ubranka przechodzą do nowych slotów (`normalize_outfit`), a stare przedmioty z nagród zostają w ekwipunku.
+
+## E4 — co jest zrobione
+
+### Backend (`petgame/shop.py`, `routers/petshop.py`, migracja `7b1c2d3e4f50_petshop`)
+- Katalog: 178 przedmiotów. Minimum ze specyfikacji jest spełnione z wyjątkiem jedzenia (54, wymagane 50 — już było z E2):
+  - 20 czapek, 15 okularów, 43 ubrania (w tym 5 strojów);
+  - 20 zabawek, 30 mebli, 20 dekoracji, 10 tapet, 10 podłóg, 10 łóżek.
+- Każdy przedmiot ma cenę, kategorię, slot oraz wymagany poziom zwierzaka. Część to Premium, wyłącznie kosmetyki.
+- Zakup: idempotentny, blokuje wiersz portfela ogródka, więc dwa telefony naraz płacą raz. Monety pochodzą ze wspólnego portfela ogródka. Kupione rzeczy zostają po wygaśnięciu Premium.
+- Ubieranie: 7 slotów (głowa, twarz, kokardka, szyja, tułów, łapy, grzbiet). Serwer sprawdza, czy rzecz jest kupiona i pasuje do slotu.
+- Stylizacje: do 12 sztuk. Można zapisać, oznaczyć jako ulubioną, usunąć, a także zaproponować drugiej osobie, która przyjmuje propozycję, zakładając ją.
+- Wystrój: 6 pokoi, tapeta, podłoga, łóżko (tylko sypialnia) i do 12 przedmiotów na pokój.
+  - Wersja wystroju chroni przed nadpisaniem zmian drugiej osoby (409, a klient pobiera świeży stan).
+  - Przedmiot postawiony w jednym pokoju znika z innego.
+- Sztuczki: pies 8, kot 8, z wymaganym poziomem.
+  - Próba ma szansę zależną od opanowania i charakteru.
+  - Nagroda (smakołyk) jest możliwa tylko 30 s po udanej próbie.
+  - Przyrost maleje wraz z opanowaniem; obowiązuje dzienny limit na sztuczkę.
+  - Monety i XP za trening idą przez `_care_reward`, z małym XP, żeby nie skracać krzywej poziomów.
+
+### Ubrania na postaci (`wear.tsx`)
+- Wszystkie 98 ubrań, czapek i okularów to osobne rysunki wektorowe na rigach psa, kota i profilu (SideRig).
+- Każda rzecz rysuje się w warstwie swojej części ciała, więc rusza się z głową, tułowiem i łapami w każdej pozie i etapie.
+- Szczegóły:
+  - koszulki i bluzy są przycinane do sylwetki;
+  - kaptury mają uszy, peleryna i skrzydła są za ciałem;
+  - buty zastępują łapki, a zawieszka pokazuje pierwszą literę imienia.
+
+### Garderoba (`rooms/Wardrobe.tsx`)
+- Zwierzak siedzi przed lustrem z odbiciem w tej samej pozie i ubraniu.
+- Rzecz bierze się z tacki ruchem w górę i przeciąga na właściwą część ciała.
+  - Zły cel: rzecz wraca, a w dymku nad zwierzakiem pojawia się podpowiedź („To się zakłada na głowę”).
+  - Nie kupiona rzecz: przymiarka tylko na podglądzie z paskiem „Kup · N” / „Anuluj”.
+- Stuknięcie w chip po lewej zdejmuje rzecz.
+- Przyciski: Losuj (z posiadanych), Zapisz, Zaproponuj, Stylizacje (lista z ulubionymi i propozycjami od drugiej osoby na górze).
+- 8 kart: czapki, okulary, ubrania, stroje, szyja, kokardki, buty, plecaki. Rzeczy zablokowane poziomem lub Premium są oznaczone.
+
+### Urządzanie (`Decorator.tsx`, `rooms/DecorArt.tsx`, `rooms/DecorLayer.tsx`)
+- Przycisk w HUD otwiera tryb urządzania bieżącego pokoju.
+- Tapetę, podłogę, łóżko, mebel lub dekorację przeciąga się z tacki do pokoju.
+  - Ustawiony przedmiot przesuwa się palcem, stuknięcie go odwraca, a zrzucenie na tackę zabiera.
+  - Meble stają na podłodze, a dekoracje ścienne wiszą nad nią.
+- „Kup i zapisz · N” kupuje brakujące rzeczy i zapisuje pokój. Druga osoba widzi zmianę po odświeżeniu stanu.
+- Tapety i podłogi działają we wszystkich 6 pokojach, a 10 łóżek w sypialni.
+
+### Zabawki ze sklepu (salon)
+- 20 zabawek ma własne rysunki i fizykę swojego rodzaju (piłka, pluszak, frisbee, kłębek, balon, karton). Kupione trafiają na tackę salonu.
+- Sklep z zabawkami: pierwsze stuknięcie pokazuje cenę, drugie kupuje.
+
+### Pokój zabaw — trening sztuczek (`rooms/Play.tsx`)
+- Wybierasz sztuczkę i rysujesz jej gest palcem nad zwierzakiem; widać ślad palca.
+  - Gesty: w dół, w górę, w lewo, w prawo, kółko, zygzak, przytrzymanie, podwójne stuknięcie.
+- Zwierzak próbuje i wykonuje sztuczkę albo robi minę „nie wyszło”.
+- Po udanej próbie smakołyk trzeba przeciągnąć do pyszczka; dopiero to podnosi opanowanie (pasek 0–100%).
+- Nowe animacje: `trick_sit`, `trick_down`, `trick_spin`, `trick_stay`, `trick_jump`, `trick_high_five`, `trick_stand`, `trick_perch`, `trick_tunnel`, `trick_target`, `trick_fail`, `trick_proud`. Do tego `give_paw` i `bring_toy` z E2.
+- Opanowane sztuczki zwierzak co jakiś czas pokazuje sam w salonie i pokoju zabaw.
+
+### Testy E4
+- Backend: `tests/test_petshop.py`, 9 testów:
+  - minimalne liczby w katalogu;
+  - podwójny zakup z dwóch telefonów;
+  - poziom, Premium i zachowanie rzeczy po wygaśnięciu Premium;
+  - sloty, stylizacje i propozycje;
+  - wersje wystroju, sztuczki z idempotencją i limitem, krzywa.
+  - Cały backend: 150 testów zaliczonych.
+- E2E `mobile/e2e/petshop.cjs` (dwa konta, Playwright, web) — cały przechodzi:
+  - zły cel z podpowiedzią;
+  - przymiarka, zakup i pobranie 40 monet;
+  - okulary, buty i koszulka zakładane gestem, zdejmowanie;
+  - zapis stylizacji i propozycja od drugiej osoby przyjęta przez pierwszą;
+  - urządzanie salonu (tapeta, podłoga, fotel przesunięty palcem, zegar) z zakupem przy zapisie, a druga osoba widzi fotel;
+  - łóżko w sypialni, zakup kaczki i rzut;
+  - sztuczka „siad” gestem w dół i smakołyk do pyszczka podnosi opanowanie;
+  - brak błędów konsoli.
+- Wcześniejszy `e2e/pet.cjs` (E2–E3) nadal przechodzi.
+- Zrzuty: `design-audit/pet/e4/e4-01…e4-15.png`.
+
+### Znane braki E4
+- Nic nie było sprawdzane na fizycznym telefonie.
+- Kot w garderobie i pokoju zabaw nie ma własnego przebiegu e2e. Ubrania na kocie są sprawdzone tylko na zrzutach podglądu rigów.
+- Stroje z kapturem nie mają osobnej miniatury z uszami na tacce, tylko tułów.
+- Kot nie wskakuje jeszcze na postawione meble. Meble są dekoracją, bez fizyki.
+- Przymiarka wystroju i ubrań nie jest synchronizowana na żywo; druga osoba widzi wynik po zapisie.
 
 ## E3 — co jest zrobione
 

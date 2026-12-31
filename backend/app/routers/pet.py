@@ -14,6 +14,8 @@ from ..deps import Ctx, ctx, err
 from ..models import InventoryItem, Pet, PetAction, PetEvent
 from ..petgame import catalog as PK
 from ..petgame import needs as PN
+from ..petgame import shop as SH
+from ..premium import couple_premium
 from ..progress import _bump, award, level_for
 from ..security import now
 
@@ -125,6 +127,7 @@ async def pet_out(c: Ctx, p: Pet) -> dict:
     plv = PN.level_of(p.care_xp)
     asleep = p.sleep_since is not None
     n = _needs(p)
+    owned = {i.item_id for i in inv}
     pantry = {k: v for k, v in (p.pantry or {}).items() if v > 0 and k in PK.FOOD}
     game = {
         "adopted": _adopted(p), "species": p.species if _adopted(p) else None, "personality": p.personality,
@@ -134,9 +137,13 @@ async def pet_out(c: Ctx, p: Pet) -> dict:
         "pet_level": plv, "stage": PN.stage_of(plv["level"]), "rewards": {str(k): v for k, v in PK.REWARDS.items()},
         "pantry": pantry, "free_food": [k for k, v in PK.FOOD.items() if v["price"] == 0],
         "foods": {k: {**v} for k, v in PK.FOOD.items()}, "recipes": PK.RECIPES, "cook_level": PK.COOK_LEVEL,
-        "tricks": p.tricks or {}, "proposals": p.adopt or {},
+        "tricks": {k: v for k, v in (p.tricks or {}).items() if not k.startswith("_")},
+        "trick_list": SH.TRICKS.get(p.species, {}) if _adopted(p) else {}, "proposals": p.adopt or {},
+        "decor": p.decor or {}, "decor_version": p.decor_version, "looks": p.looks or [],
+        "catalog": [{"id": k, **v, "owned": k in owned} for k, v in SH.SHOP.items()],
+        "premium": await couple_premium(c.db, c.couple.id),
     }
-    return {**game, "name": p.name, "level": lvl, "fullness": p.fullness, "joy": p.joy, "outfit": p.outfit,
+    return {**game, "name": p.name, "level": lvl, "fullness": p.fullness, "joy": p.joy, "outfit": SH.normalize_outfit(p.outfit),
             "home": p.home, "version": p.version, "coins": coins,
             "inventory": [{"id": i.item_id, "source": i.source} for i in inv],
             "shop": [{"id": k, **v, "owned": any(i.item_id == k for i in inv),

@@ -5,8 +5,9 @@ import { memo, useId } from 'react';
 import Svg, { ClipPath, Defs, Ellipse, G, Path } from 'react-native-svg';
 
 import { fur, INK, IRIS, MOUTH, NOSE, TONGUE } from './palette';
-import { Blush, Bow, Brow, Collar, Dirt, Drops, Eye, rot, SW, Zz } from './parts';
+import { Blush, Brow, Dirt, Drops, Eye, rot, SW, Zz } from './parts';
 import { BUILD, type Pose, type RigProps } from './types';
+import { BodyTrim, Shoe, WearBehind, WearBody, WearBow, WearFace, WearHead, WearHeadBack, WearNeck, type WearGeo } from './wear';
 
 const GROUND = 284;
 
@@ -37,7 +38,8 @@ function tailPath(kind: string, s: number) {
   }
 }
 
-function Paw({ x, y, w, color, socks }: { x: number; y: number; w: number; color: string; socks?: string }) {
+function Paw({ x, y, w, color, socks, shoe }: { x: number; y: number; w: number; color: string; socks?: string; shoe?: string }) {
+  if (shoe) return <Shoe id={shoe} x={x} y={y} w={w} />;
   return (
     <G>
       <Ellipse cx={x} cy={y} rx={w} ry={w * 0.55} fill={socks ?? color} stroke={INK} strokeWidth={SW} />
@@ -46,7 +48,7 @@ function Paw({ x, y, w, color, socks }: { x: number; y: number; w: number; color
   );
 }
 
-function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps) {
+function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: RigProps) {
   const id = 'd' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const b = BUILD[stage];
   const f = fur(look.fur);
@@ -100,12 +102,12 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
       return (
         <G transform={rot(angle + side * 20, sx, neckY + 30)}>
           <Path d={`M ${sx - 11} ${neckY + 30} L ${ex - 11} ${neckY - 14} L ${ex + 11} ${neckY - 14} L ${sx + 11} ${neckY + 30} Z`} fill={f.fill} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-          <Paw x={ex} y={neckY - 16} w={13} color={f.fill} socks={socks} />
+          <Paw x={ex} y={neckY - 16} w={13} color={f.fill} socks={socks} shoe={outfit.feet} />
         </G>
       );
     }
     if (lying) {
-      return <Paw x={150 + side * bw * 0.55} y={bodyBot - 4} w={17} color={f.fill} socks={socks} />;
+      return <Paw x={150 + side * bw * 0.55} y={bodyBot - 4} w={17} color={f.fill} socks={socks} shoe={outfit.feet} />;
     }
     const endY = (hind ? shoulderY + legLen * 0.6 : stand ? GROUND - 4 : bodyBot) - lift;
     const top = hind ? shoulderY + 6 : shoulderY;
@@ -115,7 +117,7 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
         <Path d={`M ${sx - 15} ${top + 6} C ${sx - 17} ${top + (endY - top) * 0.45} ${sx - 12} ${endY - 22} ${sx - 11} ${endY - 4} M ${sx + 11} ${endY - 4} C ${sx + 12} ${endY - 22} ${sx + 17} ${top + (endY - top) * 0.45} ${sx + 15} ${top + 6}`} fill="none" stroke={INK} strokeWidth={SW} strokeLinecap="round" />
         <Path d={`M ${sx + side * 7} ${top + 14} Q ${sx + side * 9} ${(top + endY) / 2} ${sx + side * 6} ${endY - 14}`} stroke={f.shade} strokeWidth={4} fill="none" strokeLinecap="round" />
         {pat === 'socks' ? <Path d={`M ${sx - 10} ${endY - 18} L ${sx + 10} ${endY - 18} L ${sx + 10} ${endY - 4} L ${sx - 10} ${endY - 4} Z`} fill={f.light} /> : null}
-        <Paw x={sx} y={endY} w={15} color={f.fill} socks={socks} />
+        <Paw x={sx} y={endY} w={15} color={f.fill} socks={socks} shoe={outfit.feet} />
       </G>
     );
   };
@@ -126,7 +128,7 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
       return [-1, 1].map((side) => (
         <G key={side} transform={rot((side === -1 ? p.legBL : p.legBR) - side * 24, 150 + side * bw * 1.1, bodyBot - 10)}>
           <Path d={`M ${150 + side * bw * 1.1 - 12} ${bodyBot - 10} L ${150 + side * bw * 1.2 - 12} ${bodyBot - 54} L ${150 + side * bw * 1.2 + 12} ${bodyBot - 54} L ${150 + side * bw * 1.1 + 12} ${bodyBot - 10} Z`} fill={f.fill} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-          <Paw x={150 + side * bw * 1.2} y={bodyBot - 56} w={14} color={f.fill} socks={socks} />
+          <Paw x={150 + side * bw * 1.2} y={bodyBot - 56} w={14} color={f.fill} socks={socks} shoe={outfit.feet} />
         </G>
       ));
     }
@@ -136,7 +138,7 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
         return (
           <G key={side} transform={rot(side === -1 ? p.legBL : p.legBR, x, bodyBot - 8)}>
             <Path d={`M ${x - 11} ${bodyBot - 10} L ${x - 11} ${GROUND - 6} L ${x + 11} ${GROUND - 6} L ${x + 11} ${bodyBot - 10} Z`} fill={f.shade} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-            <Paw x={x} y={GROUND - 4} w={14} color={f.shade} socks={socks} />
+            <Paw x={x} y={GROUND - 4} w={14} color={f.shade} socks={socks} shoe={outfit.feet} />
           </G>
         );
       });
@@ -148,7 +150,7 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
         <G key={side}>
           <Ellipse cx={x} cy={bodyBot - 26} rx={36 * b.body} ry={30 * b.leg} fill={f.fill} stroke={INK} strokeWidth={SW} />
           <Path d={`M ${x - side * 18} ${bodyBot - 44} Q ${x + side * 6} ${bodyBot - 50} ${x + side * 22} ${bodyBot - 32}`} stroke={f.shade} strokeWidth={6} fill="none" strokeLinecap="round" />
-          <Paw x={x - side * 10} y={bodyBot - 2} w={19} color={f.fill} socks={socks} />
+          <Paw x={x - side * 10} y={bodyBot - 2} w={19} color={f.fill} socks={socks} shoe={outfit.feet} />
         </G>
       );
     });
@@ -170,6 +172,15 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
   };
 
   const mouthOpen = Math.max(p.mouth, p.chew * 0.55);
+  const wg: WearGeo = {
+    profile: false,
+    head: { cx: hcx, cy: hcy, top: hcy - hh * 1.04, w: hw },
+    eyes: { pts: [[hcx - eyeDX, eyeY], [hcx + eyeDX, eyeY]], r: eyeRx },
+    neck: { cx: 150, cy: neckY + 6 - breathY, w: bw * 0.7 },
+    body: lying || belly ? { x1: 150 - bw * 1.7, x2: 150 + bw * 1.7, top: neckY - 18, bot: bodyBot } : { x1: 150 - bw * 1.16, x2: 150 + bw * 1.16, top: neckY - 6, bot: bodyBot },
+    back: { x: 150, y: neckY + 2, w: bw * 0.9 },
+    initial: name?.[0]?.toUpperCase(),
+  };
   const headT = `translate(${p.headX} ${p.headY + breathY * 0.5}) ${rot(p.headRot, hcx, neckY)}`;
 
   return (
@@ -182,6 +193,7 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
           <Path d={tailPath(look.tail ?? 'curl', b.tail)} fill={pat === 'saddle' ? f.patch : f.fill} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
         </G>
         {backLegs()}
+        <WearBehind outfit={outfit} g={wg} />
         {/* tułów */}
         <G transform={`translate(0 ${-breathY}) scale(1 ${1 + p.breath * 0.012})`}>
           <Defs>
@@ -205,13 +217,15 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
             {belly ? <Ellipse cx={150} cy={bodyBot - 26} rx={bw * 0.9} ry={24} fill={f.light} /> : null}
             {p.wet > 0.05 ? <Path d={bodyD} fill={INK} opacity={wetDim} /> : null}
           </G>
+          <WearBody outfit={outfit} g={wg} clip={`${id}b`} />
           <Path d={bodyD} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+          <BodyTrim outfit={outfit} g={wg} />
           {tufts ? <Path d={`M ${150 - bw * 0.95} ${neckY + 40} l -9 -2 l 7 -7 M ${150 + bw * 0.95} ${neckY + 40} l 9 -2 l -7 -7`} stroke={INK} strokeWidth={SW - 1} fill="none" strokeLinecap="round" strokeLinejoin="round" /> : null}
           <Dirt spots={DOG_DIRT.slice(6)} dirt={dirt?.slice(6)} />
         </G>
         {frontLeg(-1, p.legFL, p.pawFLy)}
         {frontLeg(1, -p.legFR, p.pawFRy)}
-        {outfit.neck || outfit.tag ? <Collar cx={150} cy={neckY + 6 - breathY} w={bw * 0.7} color={outfit.neck === 'collar_blue' ? '#4C8FD6' : outfit.neck === 'collar_green' ? '#5DAA4E' : '#FF402D'} tag={outfit.tag} /> : null}
+        <WearNeck outfit={outfit} g={wg} />
         {/* głowa */}
         <G transform={headT}>
           {floppy ? null : ear(-1, p.earL)}
@@ -221,6 +235,7 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
               <Path d={headD} />
             </ClipPath>
           </Defs>
+          <WearHeadBack outfit={outfit} g={wg} />
           <Path d={headD} fill={f.fill} />
           <G clipPath={`url(#${id}h)`}>
             {pat === 'patch_eye' ? <Ellipse cx={hcx + eyeDX + 4} cy={eyeY - 4} rx={hw * 0.42} ry={hh * 0.48} fill={f.patch} /> : null}
@@ -275,7 +290,9 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
           {/* nos z odblaskiem */}
           <Path d={`M ${hcx - 12 * mz} ${noseY - 4} Q ${hcx} ${noseY - 9} ${hcx + 12 * mz} ${noseY - 4} Q ${hcx + 10 * mz} ${noseY + 7} ${hcx} ${noseY + 8} Q ${hcx - 10 * mz} ${noseY + 7} ${hcx - 12 * mz} ${noseY - 4} Z`} fill={nose} stroke={INK} strokeWidth={SW - 1.4} strokeLinejoin="round" />
           <Ellipse cx={hcx - 4} cy={noseY - 3} rx={3.4} ry={2} fill="#FFFFFF" opacity={0.85} />
-          {outfit.hat === 'bow_pink' ? <Bow x={hcx + hw * 0.45} y={hcy - hh * 0.9} s={1} color="#FF9EB5" /> : null}
+          <WearFace outfit={outfit} g={wg} />
+          <WearHead outfit={outfit} g={wg} />
+          {outfit.bow ? <WearBow id={outfit.bow} x={hcx + hw * 0.45} y={hcy - hh * 0.9} s={1} /> : null}
           <Drops wet={p.wet} x={hcx} y={hcy + hh * 0.9} w={hw * 1.6} />
         </G>
         <Zz a={p.zz} x={hcx + hw * 0.9} y={hcy - hh * 1.2} />
@@ -284,5 +301,5 @@ function DogRigImpl({ pose: p, look, stage, dirt, outfit = {}, size }: RigProps)
   );
 }
 
-export const DogRig = memo(DogRigImpl, (a, b) => a.pose === b.pose && a.look === b.look && a.stage === b.stage && a.dirt === b.dirt && a.outfit === b.outfit && a.size === b.size);
+export const DogRig = memo(DogRigImpl, (a, b) => a.pose === b.pose && a.look === b.look && a.stage === b.stage && a.dirt === b.dirt && a.outfit === b.outfit && a.size === b.size && a.name === b.name);
 export type { Pose };

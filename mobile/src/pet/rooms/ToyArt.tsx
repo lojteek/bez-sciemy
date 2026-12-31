@@ -2,6 +2,7 @@
 import Svg, { Circle, Ellipse, G, Line, Path, Rect } from 'react-native-svg';
 
 import { INK } from '../palette';
+import { FloorSkin, Wallpaper } from './DecorArt';
 
 export type ToyId = 'ball' | 'frisbee' | 'plush' | 'yarn' | 'balloon' | 'box' | 'bubbles' | 'laser' | 'feather';
 export const TOYS: ToyId[] = ['ball', 'frisbee', 'plush', 'laser', 'feather', 'yarn', 'bubbles', 'balloon', 'box'];
@@ -79,13 +80,14 @@ export function ToyArt({ id, size = 48 }: { id: ToyId | 'bubble'; size?: number 
   );
 }
 
-export function LivingArt({ w, h, floorY, night }: { w: number; h: number; floorY: number; night: boolean }) {
+export function LivingArt({ w, h, floorY, night, wall, floor }: { w: number; h: number; floorY: number; night: boolean; wall?: string; floor?: string }) {
   return (
     <Svg width={w} height={h} style={{ position: 'absolute' }}>
       <Rect x={0} y={0} width={w} height={floorY} fill={night ? '#E3D9C2' : '#F6EEDB'} />
       {Array.from({ length: Math.ceil(w / 56) + 1 }, (_, i) => (
         <Path key={i} d={`M ${i * 56 + 14} 0 v ${floorY} M ${i * 56 + 42} 0 v ${floorY}`} stroke={night ? '#D6CBB0' : '#EDE2C8'} strokeWidth={6} />
       ))}
+      {wall ? <Wallpaper id={wall} w={w} h={floorY} night={night} /> : null}
       {/* okno */}
       <G>
         <Rect x={w * 0.08} y={h * 0.08} width={w * 0.3} height={h * 0.24} rx={10} fill={night ? '#2B3566' : '#BFE3F7'} stroke={INK} strokeWidth={3.4} />
@@ -116,8 +118,8 @@ export function LivingArt({ w, h, floorY, night }: { w: number; h: number; floor
           <Ellipse key={'l' + i} cx={w * 0.04 + 24 + dx} cy={floorY - 38 + dy} rx={12} ry={7} fill="#5DAA4E" stroke={INK} strokeWidth={2.4} transform={`rotate(${dx} ${w * 0.04 + 24 + dx} ${floorY - 38 + dy})`} />
         ))}
       </G>
-      <Rect x={0} y={floorY} width={w} height={h - floorY} fill="#C98A4B" />
-      {Array.from({ length: 5 }, (_, i) => (
+      {floor ? <FloorSkin id={floor} w={w} y={floorY} h={h - floorY} /> : <Rect x={0} y={floorY} width={w} height={h - floorY} fill="#C98A4B" />}
+      {floor ? null : Array.from({ length: 5 }, (_, i) => (
         <Path key={'f' + i} d={`M 0 ${floorY + ((h - floorY) / 5) * (i + 0.6)} H ${w}`} stroke="#B07436" strokeWidth={2} />
       ))}
       <Rect x={0} y={floorY - 6} width={w} height={10} fill="#FFFFFF" stroke={INK} strokeWidth={3.4} />

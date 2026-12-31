@@ -8,8 +8,9 @@ import { memo, useId } from 'react';
 import Svg, { Circle, ClipPath, Defs, Ellipse, G, Path } from 'react-native-svg';
 
 import { fur, FUR, INK, IRIS, MOUTH, NOSE, TONGUE } from './palette';
-import { Blush, Bow, Brow, Dirt, Drops, Eye, rot, SW } from './parts';
+import { Blush, Brow, Dirt, Drops, Eye, rot, SW } from './parts';
 import { BUILD, type RigProps, type Species } from './types';
+import { BodyTrim, Shoe, WearBehind, WearBody, WearBow, WearFace, WearHead, WearHeadBack, WearNeck, WearOver, type WearGeo } from './wear';
 
 const GROUND = 284;
 const TAU = Math.PI * 2;
@@ -19,14 +20,14 @@ type Seg = { x: number; y: number };
 const step = (o: Seg, len: number, deg: number): Seg => ({ x: o.x + len * Math.sin((deg * Math.PI) / 180), y: o.y + len * Math.cos((deg * Math.PI) / 180) });
 
 /** Kończyna jako gruba „kapsuła” z konturem: biodro → kolano → stopa. */
-function Limb({ pts, w, color, paw, pawColor }: { pts: Seg[]; w: number; color: string; paw: number; pawColor: string }) {
+function Limb({ pts, w, color, paw, pawColor, shoe }: { pts: Seg[]; w: number; color: string; paw: number; pawColor: string; shoe?: string }) {
   const d = 'M ' + pts.map((p) => `${f1(p.x)} ${f1(p.y)}`).join(' L ');
   const foot = pts[pts.length - 1];
   return (
     <G>
       <Path d={d} stroke={INK} strokeWidth={w + SW * 2} strokeLinecap="round" strokeLinejoin="round" fill="none" />
       <Path d={d} stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-      <Ellipse cx={foot.x + paw * 0.35} cy={foot.y + 1} rx={paw} ry={paw * 0.58} fill={pawColor} stroke={INK} strokeWidth={SW - 0.6} />
+      {shoe ? <Shoe id={shoe} x={foot.x} y={foot.y} w={paw} profile /> : <Ellipse cx={foot.x + paw * 0.35} cy={foot.y + 1} rx={paw} ry={paw * 0.58} fill={pawColor} stroke={INK} strokeWidth={SW - 0.6} />}
     </G>
   );
 }
@@ -38,7 +39,7 @@ const SIDE_DIRT = (hx: number, hy: number, R: number, x1: number, x2: number, cy
   [x1 + 6, GROUND - 14, 7], [x2 - 6, GROUND - 14, 7], [x1 + 22, GROUND - 26, 6], [x2 - 20, GROUND - 26, 6], [(x1 + x2) / 2 - 16, cy, 7], [(x1 + x2) / 2 + 24, cy + h * 0.2, 7],
 ];
 
-function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size }: RigProps & { species: Species }) {
+function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size, name }: RigProps & { species: Species }) {
   const id = 's' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const cat = species === 'cat';
   const b = BUILD[stage];
@@ -94,7 +95,7 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size }:
     const foot = pts[2];
     if (foot.y > GROUND - 6) pts[2] = { ...foot, y: GROUND - 6 };
     const color = near ? (tux ? white : f.fill) : f.shade;
-    const limb = <Limb key={k} pts={pts} w={lw} color={color} paw={lw * 0.78} pawColor={near ? sockC : pat === 'socks' || tux ? '#E3DCCD' : f.shade} />;
+    const limb = <Limb key={k} pts={pts} w={lw} color={color} paw={lw * 0.78} pawColor={near ? sockC : pat === 'socks' || tux ? '#E3DCCD' : f.shade} shoe={outfit.feet} />;
     return limb;
   };
 
@@ -207,6 +208,17 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size }:
   const neckW = (cat ? 26 : 32) * b.body;
   const spots = SIDE_DIRT(hx, hy, R, x1, x2, cy, h);
   const wetDim = p.wet * 0.28;
+  const nmx = (neckA.x + neckB.x) / 2;
+  const nmy = (neckA.y + neckB.y) / 2;
+  const wg: WearGeo = {
+    profile: true,
+    head: { cx: hx, cy: hy, top: hy - R * (cat ? 0.95 : 1), w: R },
+    eyes: { pts: [[eyeX, eyeY]], r: erx },
+    neck: { cx: nmx + 3, cy: nmy, w: neckW / 2 + 4 },
+    body: { x1, x2, top: cy - h, bot: cy + h },
+    back: { x: x1 + L * 0.48, y: cy - h, w: h },
+    initial: name?.[0]?.toUpperCase(),
+  };
 
   return (
     <Svg width={size} height={size} viewBox="0 0 300 300">
@@ -214,6 +226,7 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size }:
         <Ellipse cx={150} cy={GROUND + 2} rx={(L * 0.62 + 30) * Math.max(0.55, 1 + bob / 60)} ry={9} fill={INK} opacity={0.12} />
         <G transform={`translate(0 ${bob}) ${rot(-pitch, 150, cy)}`}>
           {tail()}
+          <WearBehind outfit={outfit} g={wg} />
           {leg('BR')}
           {leg('FR')}
           {leg('BL')}
@@ -252,21 +265,22 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size }:
               : null}
             {p.wet > 0.05 ? <Path d={bodyD} fill={INK} opacity={wetDim} /> : null}
           </G>
+          <WearBody outfit={outfit} g={wg} clip={`${id}b`} />
           <Path d={bodyD} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-          {crease('BL')}
-          {crease('FL')}
+          {outfit.body && outfit.body.startsWith('costume') ? null : crease('BL')}
+          {outfit.body && outfit.body.startsWith('costume') ? null : crease('FL')}
+          <BodyTrim outfit={outfit} g={wg} />
           <Path d={neckD} stroke={tux ? FUR.black.fill : f.fill} strokeWidth={neckW} strokeLinecap="round" fill="none" />
           {tux ? <Path d={`M ${neckA.x + 6} ${neckA.y + 10} L ${neckB.x + 6} ${neckB.y + 4}`} stroke={white} strokeWidth={neckW * 0.4} strokeLinecap="round" /> : null}
           <Dirt spots={spots.slice(6)} dirt={dirt?.slice(6)} />
-          {outfit.neck || outfit.tag ? (
-            <G transform={rot(-38, (neckA.x + neckB.x) / 2 + 6, (neckA.y + neckB.y) / 2 + 6)}>
-              <Path d={`M ${(neckA.x + neckB.x) / 2 - 2} ${(neckA.y + neckB.y) / 2 - neckW / 2 - 4} h 10 v ${neckW + 8} h -10 Z`} fill={outfit.neck === 'collar_blue' ? '#4C8FD6' : outfit.neck === 'collar_green' ? '#5DAA4E' : '#FF402D'} stroke={INK} strokeWidth={SW - 1} strokeLinejoin="round" />
-              {outfit.tag ? <Circle cx={(neckA.x + neckB.x) / 2 + 3} cy={(neckA.y + neckB.y) / 2 + neckW / 2 + 12} r={7} fill="#F6C945" stroke={INK} strokeWidth={SW - 1.4} /> : null}
-            </G>
-          ) : null}
+          <WearOver outfit={outfit} g={wg} />
+          <G transform={rot(-38, nmx + 6, nmy + 6)}>
+            <WearNeck outfit={outfit} g={wg} />
+          </G>
           {/* głowa (lekko kontruje bujanie ciała) */}
           <G transform={`${rot(pitch * 0.6 + p.headRot * 0.3, hx, hy + R * 0.5)} translate(0 ${-bob * 0.2})`}>
             {ear(false)}
+            <WearHeadBack outfit={outfit} g={wg} />
             <Path d={headD} fill={tux ? FUR.black.fill : f.fill} />
             <G clipPath={`url(#${id}h)`}>
               {cat ? (
@@ -313,7 +327,9 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size }:
             {cat && look.whiskers !== 'none' ? (
               <Path d={`M ${hx + R * 0.86} ${hy + R * 0.22} l ${R * 0.75} ${-R * 0.12} M ${hx + R * 0.86} ${hy + R * 0.3} l ${R * 0.78} ${R * 0.04} M ${hx + R * 0.84} ${hy + R * 0.38} l ${R * 0.7} ${R * 0.2}`} stroke={look.whiskers === 'ink' ? INK : '#FFFFFF'} strokeWidth={2} strokeLinecap="round" />
             ) : null}
-            {outfit.hat === 'bow_pink' ? <Bow x={hx + R * 0.1} y={hy - R * 0.92} s={0.9} color="#FF9EB5" /> : null}
+            <WearFace outfit={outfit} g={wg} />
+            <WearHead outfit={outfit} g={wg} />
+            {outfit.bow ? <WearBow id={outfit.bow} x={hx + R * 0.1} y={hy - R * 0.92} s={0.9} /> : null}
             <Drops wet={p.wet} x={hx} y={hy + R * 0.9} w={R * 1.6} />
           </G>
         </G>
@@ -322,4 +338,4 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size }:
   );
 }
 
-export const SideRig = memo(SideRigImpl, (a, b) => a.pose === b.pose && a.look === b.look && a.stage === b.stage && a.dirt === b.dirt && a.outfit === b.outfit && a.size === b.size && a.species === b.species);
+export const SideRig = memo(SideRigImpl, (a, b) => a.pose === b.pose && a.look === b.look && a.stage === b.stage && a.dirt === b.dirt && a.outfit === b.outfit && a.size === b.size && a.species === b.species && a.name === b.name);

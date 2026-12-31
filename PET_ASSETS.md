@@ -13,7 +13,8 @@ Status **gotowe** znaczy, że element jest narysowany i widoczny na zrzucie. **S
 | Brud (plamy) | 18 punktów na zwierzaka, krycie na plamę | gotowe (rysunek); pomiar pokrycia: E3 |
 | Krople (mokra sierść), Zz (sen) | — | gotowe |
 | Obroża + zawieszka, kokardka | 3 kolory obroży | gotowe |
-| Ubrania: czapki, okulary, koszulki, bluzy, buty, plecaki, kostiumy | specyfikacja: 40 ubrań, 20 czapek, 15 okularów | brak (E4) |
+| Ubrania (`wear.tsx`): 20 czapek, 15 okularów, 43 ubrania (koszulki, bluzy, swetry, płaszcz, tutu, sukienka, 5 strojów, szaliki, obroże, muszka, naszyjniki, 3 kokardki, 5 par butów, 4 plecaki) | przód psa i kota, profil, wszystkie etapy | gotowe |
+| Miniatury przedmiotów (`ShopIcon.tsx`) | wszystkie 178 przedmiotów sklepu | gotowe (stroje z kapturem: tylko tułów) |
 
 ## Zachowania (`behaviors.ts`)
 
@@ -32,7 +33,7 @@ Wciąż bez sceny:
 
 Chód i bieg z profilu: gotowe (`SideRig.tsx`, osobna anatomia psa i kota, stęp i galop). Brakuje klatki obrotu między profilem a widokiem z przodu.
 
-Sztuczki z poziomem opanowania 0–100% (pies 8, kot 8) są zaplanowane na E4. Backend ma już pole `tricks`.
+Sztuczki (E4): 12 nowych animacji (`trick_*`: siad, leżeć, obrót, zostań, skok, piątka, na dwóch łapach, wskocz wyżej, tunel, dotknij celu, porażka, duma). Do tego `give_paw` (daj łapę) i `bring_toy` (aport). Pies ma ich 59, kot 62.
 
 ## Pokoje
 
@@ -45,7 +46,13 @@ Sztuczki z poziomem opanowania 0–100% (pies 8, kot 8) są zaplanowane na E4. B
 | Sypialnia: tapeta w kropki, okno z zasłonkami, obrazek, półka, łóżko z zagłówkiem i poduszką, kołdra (przeciągana), lampka (włącz/wyłącz, przyciemnienie), dywan, 3 pluszaki | gotowe |
 | Salon: tapeta w pasy, okno, półka z książkami, kanapa z poduszką, roślina, parkiet, dywan | gotowe |
 | Zabawki: piłka, frisbee, pluszak, laser (kropka), piórko, kłębek (z nitką), bańki, balon, karton | gotowe |
-| Garderoba, pokój zabaw | brak (E4–E7) |
+| Garderoba: drążek z wieszakami, lustro w ramie z odbiciem zwierzaka, dywanik | gotowe |
+| Pokój zabaw: okno, tablica z łapką i gwiazdkami, płotek do skoków, podest | gotowe (minigry: E7) |
+| Tapety (`DecorArt.tsx`): paski, kropki, serca, gwiazdy, liście, kratka, fale, cegła, chmurki, galaktyka | gotowe |
+| Podłogi: dąb, orzech, szachownica, miętowe kafle, 2 wykładziny, jodełka, kamień, trawa, marmur | gotowe |
+| Meble (30) i dekoracje (20): fotele, regały, lampy, rośliny, drapaki, buda, akwarium, pianino, kominek, globus, obrazy, zegar, lampki, girlandy, dywaniki… | gotowe, każdy osobny rysunek |
+| Łóżka (10): chmurka, kosz, poducha, baldachim, piętrowe, hamak, karton, serce, namiot, zamek | gotowe |
+| Zabawki ze sklepu (20): własne rysunki, fizyka rodzaju (piłka/pluszak/frisbee/kłębek/balon/karton) | gotowe |
 | Pokój adopcyjny (prosty: tło + podłoga) | gotowe, uproszczony |
 
 ## Jedzenie (`FoodArt.tsx`) — 54 produkty

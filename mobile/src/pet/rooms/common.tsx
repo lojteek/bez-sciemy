@@ -2,6 +2,7 @@
 import { Circle, G, Path, Rect } from 'react-native-svg';
 
 import { INK } from '../palette';
+import { FloorSkin } from './DecorArt';
 
 export const SW = 3.4;
 export const isNight = (d = new Date()) => d.getHours() >= 21 || d.getHours() < 6;
@@ -28,8 +29,16 @@ export function Window({ x, y, w, h, night }: { x: number; y: number; w: number;
   );
 }
 
-export function Floor({ w, y, h, color, line }: { w: number; y: number; h: number; color: string; line: string }) {
+export function Floor({ w, y, h, color, line, skin }: { w: number; y: number; h: number; color: string; line: string; skin?: string }) {
   const rows = 4;
+  if (skin) {
+    return (
+      <G>
+        <FloorSkin id={skin} w={w} y={y} h={h} />
+        <Rect x={0} y={y - 6} width={w} height={10} fill="#FFFFFF" stroke={INK} strokeWidth={SW} />
+      </G>
+    );
+  }
   return (
     <G>
       <Rect x={0} y={y} width={w} height={h} fill={color} />

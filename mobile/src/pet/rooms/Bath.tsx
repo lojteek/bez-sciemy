@@ -21,6 +21,7 @@ import { DOG_DIRT } from '../DogRig';
 import { dirtFromHygiene, spotToView } from '../geometry';
 import { INK } from '../palette';
 import { PetStage } from '../PetStage';
+import { DecorLayer } from './DecorLayer';
 import type { Pose } from '../types';
 import { BATH, BATH_TOOLS, BathArt, ToolArt, TubFront, type BathTool } from './BathArt';
 import { Tray, TraySlot, TRAY_H } from './Tray';
@@ -175,7 +176,8 @@ export function Bath({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
   return (
     <View style={{ width: w, height: h }}>
       <View ref={scene} collapsable={false} style={{ width: w, height: sceneH }}>
-        <BathArt w={w} h={sceneH} night={night} />
+        <BathArt w={w} h={sceneH} night={night} wall={g.decor?.bath?.wall} floor={g.decor?.bath?.floor} />
+        <DecorLayer items={g.decor?.bath?.items} w={w} h={h} />
         <PetStage brain={brain} pose={pose} species={g.species!} look={g.look} stage={g.stage} outfit={g.outfit} dirt={wash.dirt} size={size} left={petLeft} top={petTop} liftable={false} onPetted={onPetted} onTap={onTapPet} disabled={!!tool} />
         {/* piana dokładnie na plamach */}
         <Svg width={w} height={sceneH} style={{ position: 'absolute' }} pointerEvents="none">

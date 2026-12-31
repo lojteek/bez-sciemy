@@ -16,6 +16,7 @@ import { FoodArt } from '../FoodArt';
 import { headBox } from '../geometry';
 import { INK } from '../palette';
 import { PetStage } from '../PetStage';
+import { DecorLayer } from './DecorLayer';
 import type { Pose } from '../types';
 import { Fridge } from './Fridge';
 import { KITCHEN, KitchenArt, Table } from './KitchenArt';
@@ -134,7 +135,7 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
   return (
     <View style={{ width: w, height: h }}>
       <View ref={scene} style={{ width: w, height: sceneH }} collapsable={false}>
-        <KitchenArt w={w} h={sceneH} night={night} fridgeOpen={!!fridge} />
+        <KitchenArt w={w} h={sceneH} night={night} fridgeOpen={!!fridge} wall={g.decor?.kitchen?.wall} floor={g.decor?.kitchen?.floor} />
         <Pressable
           onPress={() => setFridge('pantry')}
           accessibilityRole="button"
@@ -149,6 +150,7 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
           testID="kitchen-stove"
           style={{ position: 'absolute', left: w * S2.x, top: sceneH * S2.y - 30, width: w * S2.w, height: sceneH * 0.2 }}
         />
+        <DecorLayer items={g.decor?.kitchen?.items} w={w} h={h} />
         <PetStage brain={brain} pose={pose} species={g.species!} look={g.look} stage={g.stage} outfit={g.outfit} hygiene={g.needs.hygiene} size={size} left={petLeft} top={petTop} liftable={false} onPetted={onPetted} onTap={onTapPet} disabled={!!eating} />
         <Table w={w} y={tableY} />
         <View pointerEvents="none" testID="pet-mouth" style={{ position: 'absolute', left: mouth.x - 2, top: mouth.y - 2, width: 4, height: 4 }} />

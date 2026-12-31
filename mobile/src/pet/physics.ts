@@ -11,6 +11,7 @@ export type Body = {
   r: number;
   rot: number;
   held: 'user' | 'pet' | null;
+  art?: string; // zabawka ze sklepu (własny rysunek, fizyka rodzaju `kind`)
   rest: number; // sprężystość odbicia 0..1
   drag: number; // opór powietrza (1/s)
   friction: number; // tarcie na podłodze (1/s)

@@ -120,6 +120,7 @@ CARE = {
     "play": {"xp": 3, "coins": 1, "daily": 10},
     "sleep": {"xp": 6, "coins": 2, "daily": 2},
     "cook": {"xp": 8, "coins": 2, "daily": 4},
+    "trick": {"xp": 1, "coins": 1, "daily": 4},  # główną nagrodą jest postęp sztuczki; XP małe, by rozwój dalej trwał miesiące
 }
 BATH_MIN_COVERAGE = 0.85
 BATH_MIN_MS = 12000

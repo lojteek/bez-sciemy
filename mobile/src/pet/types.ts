@@ -64,4 +64,4 @@ export const BUILD: Record<Stage, Build> = {
   mature: { head: 1, body: 1.04, leg: 1, ear: 1.06, eye: 0.96, muzzle: 1.04, tail: 1.04, size: 1.02, grey: 1 },
 };
 
-export type RigProps = { pose: Pose; look: Look; stage: Stage; dirt?: number[]; outfit?: Record<string, string>; size: number };
+export type RigProps = { pose: Pose; look: Look; stage: Stage; dirt?: number[]; outfit?: Record<string, string>; size: number; name?: string };

@@ -3,12 +3,13 @@
 import { memo } from 'react';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
 
+import { Wallpaper } from './DecorArt';
 import { INK } from '../palette';
 import { Floor, SW, Window } from './common';
 
 export const BATH = { floorY: 0.64, tubTop: 0.66, tubH: 0.24 };
 
-function BathArtImpl({ w, h, night }: { w: number; h: number; night: boolean }) {
+function BathArtImpl({ w, h, night, wall, floor }: { w: number; h: number; night: boolean; wall?: string; floor?: string }) {
   const fy = h * BATH.floorY;
   const T = 30;
   return (
@@ -20,6 +21,7 @@ function BathArtImpl({ w, h, night }: { w: number; h: number; night: boolean }) 
       {Array.from({ length: Math.ceil(fy / T) + 1 }, (_, i) => (
         <Path key={'h' + i} d={`M 0 ${i * T} H ${w}`} stroke="#BFDCE8" strokeWidth={2} />
       ))}
+      {wall ? <Wallpaper id={wall} w={w} h={fy} night={night} /> : null}
       {/* pas ozdobny */}
       <Rect x={0} y={h * 0.34} width={w} height={12} fill="#9ED3F2" stroke={INK} strokeWidth={2.4} />
       <Window x={w * 0.66} y={h * 0.06} w={w * 0.22} h={h * 0.17} night={night} />
@@ -41,7 +43,7 @@ function BathArtImpl({ w, h, night }: { w: number; h: number; night: boolean }) 
       {/* bateria i słuchawka na ścianie */}
       <Path d={`M ${w * 0.5} ${h * BATH.tubTop} V ${h * 0.47} Q ${w * 0.5} ${h * 0.43} ${w * 0.54} ${h * 0.43} H ${w * 0.58}`} stroke="#A8A8A8" strokeWidth={6} fill="none" strokeLinecap="round" />
       <Rect x={w * 0.57} y={h * 0.42} width={16} height={9} rx={3} fill="#C9C9C9" stroke={INK} strokeWidth={2.4} />
-      <Floor w={w} y={fy} h={h - fy} color="#EADCC6" line="#D9C6A8" />
+      <Floor w={w} y={fy} h={h - fy} color="#EADCC6" line="#D9C6A8" skin={floor} />
       {/* dywanik */}
       <Ellipse cx={w * 0.5} cy={h * 0.95} rx={w * 0.3} ry={h * 0.035} fill="#9ED3F2" stroke={INK} strokeWidth={SW - 0.8} />
     </Svg>
