@@ -19,15 +19,18 @@ Status **gotowe** znaczy, że element jest narysowany i widoczny na zrzucie. **S
 
 | Gatunek | Liczba | Status |
 |---|---|---|
-| Pies | 46 (37 wspólnych + 9 psich) | gotowe, w maszynie stanów |
-| Kot | 49 (37 wspólnych + 12 kocich) | gotowe, w maszynie stanów |
+| Pies | 49 (40 wspólnych + 9 psich) | gotowe, w maszynie stanów |
+| Kot | 52 (40 wspólnych + 12 kocich) | gotowe, w maszynie stanów |
 
-Zachowania wymagające pokoi i przedmiotów jeszcze nie mają sceny:
-- aport z prawdziwą piłką (E3, salon z fizyką);
-- laser i kłębek (E3);
-- karton i wskakiwanie na meble (E3);
-- kopanie w ogródku z nagrodą (E8);
-- otrzepywanie po prawdziwej kąpieli (E3; animacja istnieje).
+Doszły 3 zachowania zabawy: `swat` (trącenie łapą), `catch_jump` (skok i łapanie), `carry` (niesienie w pysku). Pies ma ich teraz 49, kot 52. Do tego nakładka ruchu (krok, podskok) przy przemieszczaniu się.
+
+Mają już scenę (E3): aport z piłką, frisbee i pluszakiem, laser, kłębek, piórko, bańki, balon, karton, otrząsanie po kąpieli, zasypianie w łóżku.
+
+Wciąż bez sceny:
+- wskakiwanie na meble;
+- kopanie w ogródku z nagrodą (E8).
+
+Brakująca animacja: chód i bieg z profilu (teraz tylko widok z przodu).
 
 Sztuczki z poziomem opanowania 0–100% (pies 8, kot 8) są zaplanowane na E4. Backend ma już pole `tricks`.
 
@@ -37,7 +40,12 @@ Sztuczki z poziomem opanowania 0–100% (pies 8, kot 8) są zaplanowane na E4. B
 |---|---|
 | Kuchnia: tapeta, kafelki, okno dzień/noc, półka ze słoikami, lodówka (zamknięta/otwarta), kuchenka z garnkiem, stół, podłoga | gotowe |
 | Garnek do gotowania (wypełnienie, mieszanie, para) | gotowe |
-| Łazienka, sypialnia, salon, garderoba, pokój zabaw | brak (E3–E7) |
+| Łazienka: kafelki, pas ozdobny, lustro, półka z kosmetykami, wieszak z ręcznikiem, bateria, okno, wanna na nóżkach (przód nad zwierzakiem), kaczka, dywanik, piana, krople | gotowe |
+| Przybory: mydło, prysznic (z kroplami), ręcznik, szczotka | gotowe |
+| Sypialnia: tapeta w kropki, okno z zasłonkami, obrazek, półka, łóżko z zagłówkiem i poduszką, kołdra (przeciągana), lampka (włącz/wyłącz, przyciemnienie), dywan, 3 pluszaki | gotowe |
+| Salon: tapeta w pasy, okno, półka z książkami, kanapa z poduszką, roślina, parkiet, dywan | gotowe |
+| Zabawki: piłka, frisbee, pluszak, laser (kropka), piórko, kłębek (z nitką), bańki, balon, karton | gotowe |
+| Garderoba, pokój zabaw | brak (E4–E7) |
 | Pokój adopcyjny (prosty: tło + podłoga) | gotowe, uproszczony |
 
 ## Jedzenie (`FoodArt.tsx`) — 54 produkty

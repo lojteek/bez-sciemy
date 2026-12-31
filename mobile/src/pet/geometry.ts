@@ -32,3 +32,18 @@ export function zoneAt(species: Species, stage: Stage, posture: Posture, x: numb
   if (y < h.head.y2) return y > h.chinY && Math.abs(x - 150) < 30 ? 'chin' : 'head';
   return Math.abs(x - 150) < 40 ? 'belly' : 'back';
 }
+
+/** Brud widoczny na sierści z poziomu higieny: najpierw łapy i brzuch, potem tułów, na końcu głowa.
+ * Wartości 0..1 na każdą z 18 plam rigu (indeksy 0–5 głowa, 6+ tułów). */
+const DIRT_ORDER = [14, 15, 12, 13, 11, 9, 10, 17, 8, 6, 7, 16, 3, 4, 5, 0, 1, 2];
+export function dirtFromHygiene(h: number): number[] {
+  const n = Math.round(((100 - h) / 100) * 18 * 1.15);
+  const d = new Array(18).fill(0);
+  DIRT_ORDER.slice(0, Math.min(18, n)).forEach((i, k) => (d[i] = k < n - 1 ? 1 : 0.6));
+  return h >= 95 ? new Array(18).fill(0) : d;
+}
+/** Środek plamy w układzie widoku 300×300 (po skali etapu), do pomiaru pokrycia przy myciu. */
+export function spotToView(stage: Stage, x: number, y: number) {
+  const s = BUILD[stage].size;
+  return { x: 150 + (x - 150) * s, y: GROUND - (GROUND - y) * s };
+}

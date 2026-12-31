@@ -1,0 +1,388 @@
+// Salon: zabawa z fizyką. Zabawkę wyciąga się z tacki i rzuca (prędkość = prędkość palca); leżącą zabawkę
+// można złapać i rzucić znowu. Zwierzak sam goni zabawki:
+//  - pies aportuje piłkę, frisbee i pluszaka (łapie frisbee w locie), kot trąca piłkę i kłębek łapą,
+//  - laser: zwierzak goni czerwoną kropkę (kot czai się i skacze), piórko: macha łapą, gdy jest blisko,
+//  - bańki: zwierzak podskakuje i je łapie, palec też je przebija; balon podbija nosem,
+//  - karton: kot do niego wchodzi, pies go obwąchuje.
+// Każda ukończona zabawa to jedno wywołanie /pet/care play (serwer liczy energię, radość i nagrody).
+import * as Haptics from 'expo-haptics';
+import { useEffect, useRef, useState } from 'react';
+import { PanResponder, Platform, View } from 'react-native';
+import Svg, { Circle, Path } from 'react-native-svg';
+
+import { ApiError } from '@/api/client';
+import { t, type Key } from '@/i18n';
+import { Txt, toast } from '@/ui/kit';
+
+import { care, type PetGame } from '../api';
+import type { PetBrain } from '../brain';
+import { headBox } from '../geometry';
+import { PetStage } from '../PetStage';
+import { flingVelocity, makeBody, resting, step, type Body, type ToyKind, type World } from '../physics';
+import type { Pose } from '../types';
+import { LivingArt, ToyArt, TOYS, type ToyId } from './ToyArt';
+import { Tray, TraySlot, TRAY_H } from './Tray';
+
+const hap = (k: 'light' | 'ok' = 'light') => {
+  if (Platform.OS === 'web') return;
+  if (k === 'ok') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
+  else void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+};
+const SPEED: Record<string, number> = { energetic: 1.35, lazy: 0.7, curious: 1.1, shy: 0.85, mischief: 1.2, cuddly: 1 };
+
+type PetSim = { x: number; carrying: number | null; swats: number; chase: number; pops: number; lastAct: number; tired: boolean; boxed: boolean; feather: number };
+
+export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
+  g: PetGame; brain: PetBrain; pose: Pose; w: number; h: number; night: boolean; onPetted: (z: string) => void; onTapPet: () => void;
+}) {
+  const scene = useRef<React.ComponentRef<typeof View>>(null);
+  const origin = useRef({ x: 0, y: 0 });
+  const sceneH = h - TRAY_H;
+  const floorY = sceneH * 0.62;
+  const petFloor = sceneH * 0.92;
+  const size = Math.min(w * 0.58, sceneH * 0.5);
+  const world: World = { w, floor: petFloor, ceil: 8 };
+  const species = g.species!;
+
+  const bodies = useRef<Body[]>([]);
+  const sim = useRef<PetSim>({ x: w * 0.5, carrying: null, swats: 0, chase: 0, pops: 0, lastAct: 0, tired: g.needs.energy < 15, boxed: false, feather: 0 });
+  const pointer = useRef<{ kind: 'laser' | 'feather'; x: number; y: number } | null>(null);
+  const drag = useRef<{ id: number; last: { x: number; y: number; t: number } } | null>(null);
+  const lastReward = useRef<Record<string, number>>({});
+  const nextId = useRef(1);
+  type View_ = { bodies: Body[]; x: number; boxed: boolean; tired: boolean; ptr: { kind: 'laser' | 'feather'; x: number; y: number } | null; time: number };
+  const [view, setView] = useState<View_>(() => ({ bodies: [], x: w * 0.5, boxed: false, tired: g.needs.energy < 15, ptr: null, time: 0 }));
+  const env = useRef({ species, stage: g.stage, personality: g.personality, size, petFloor, w, asleep: g.asleep });
+  useEffect(() => {
+    env.current = { species, stage: g.stage, personality: g.personality, size, petFloor, w, asleep: g.asleep };
+  });
+
+  const reward = async (toy: string) => {
+    const now = Date.now();
+    if (now - (lastReward.current[toy] ?? 0) < 8000) return;
+    lastReward.current[toy] = now;
+    try {
+      await care('play', { toy });
+      hap('ok');
+    } catch (e) {
+      if ((e as ApiError).code === 'pet_tired') {
+        sim.current.tired = true;
+        brain.play('lie_down');
+        toast(t('pg.tired', { name: g.name }));
+      } else if ((e as ApiError).code === 'pet_asleep') toast(t('pg.asleep', { name: g.name }));
+    }
+  };
+  const rewardRef = useRef(reward);
+  useEffect(() => {
+    rewardRef.current = reward;
+  });
+
+  // pętla fizyki i „rozumu” zabawy
+  useEffect(() => {
+    let raf = 0;
+    let last = performance.now();
+    const loop = (now: number) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      const E = env.current;
+      const P = sim.current;
+      const head = headBox(E.species, E.stage);
+      const mouthY = E.petFloor - E.size * 0.95 + (head.mouth.y / 300) * E.size;
+      bodies.current = bodies.current.map((b) => step(b, dt, world)).filter((b) => !(b.kind === 'bubble' && (b.age > 7 || b.y < 20)));
+      let target: number | null = null;
+      let focus: { x: number; y: number } | null = null;
+      const tired = P.tired || E.asleep;
+      const ptr = pointer.current;
+      const carried = P.carrying != null ? bodies.current.find((b) => b.id === P.carrying) : undefined;
+      if (carried) {
+        carried.x = P.x + E.size * 0.04;
+        carried.y = mouthY + 8;
+        target = E.w * 0.5;
+        if (Math.abs(P.x - target) < 16) {
+          carried.held = null;
+          carried.vx = 40;
+          carried.vy = -60;
+          P.carrying = null;
+          brain.play(E.species === 'dog' ? 'wag' : 'slow_blink');
+          void rewardRef.current(carried.kind);
+        }
+      } else if (ptr && !tired) {
+        target = ptr.x;
+        focus = { x: (ptr.x - P.x) / (E.size / 2), y: (ptr.y - mouthY) / (E.size / 2) };
+        const near = Math.abs(ptr.x - P.x) < E.size * 0.22;
+        if (ptr.kind === 'laser') {
+          if (!near) P.chase += dt;
+          if (near && now - P.lastAct > 1300) {
+            P.lastAct = now;
+            brain.play(E.species === 'cat' ? 'hunt_crouch' : 'swat');
+          }
+          if (P.chase > 5) {
+            P.chase = 0;
+            void rewardRef.current('laser');
+          }
+        } else if (Math.hypot(ptr.x - P.x, ptr.y - mouthY) < E.size * 0.45 && now - P.lastAct > 700) {
+          P.lastAct = now;
+          brain.play(E.species === 'dog' && Math.random() < 0.4 ? 'catch_jump' : 'swat');
+          hap();
+          P.feather += 1;
+          if (P.feather >= 5) {
+            P.feather = 0;
+            void rewardRef.current('feather');
+          }
+        }
+      } else if (!tired) {
+        // najbliższa ciekawa zabawka
+        const cand = bodies.current.filter((b) => !b.held).sort((a, b) => Math.abs(a.x - P.x) - Math.abs(b.x - P.x))[0];
+        if (cand) {
+          target = cand.x;
+          focus = { x: (cand.x - P.x) / (E.size / 2), y: (cand.y - mouthY) / (E.size / 2) };
+          const dx = Math.abs(cand.x - P.x);
+          const reach = E.size * 0.16 + cand.r;
+          const low = cand.y > E.petFloor - E.size * 0.35;
+          if (cand.kind === 'box') {
+            if (dx < reach && !P.boxed && now - P.lastAct > 2500) {
+              P.lastAct = now;
+              P.boxed = E.species === 'cat';
+              brain.play(E.species === 'cat' ? 'hide' : 'sniff');
+              void rewardRef.current('box');
+            }
+          } else if (cand.kind === 'bubble') {
+            if (Math.hypot(cand.x - P.x, cand.y - mouthY) < E.size * 0.35 && now - P.lastAct > 450) {
+              P.lastAct = now;
+              brain.play(E.species === 'dog' ? 'catch_jump' : 'swat');
+              bodies.current = bodies.current.filter((b) => b.id !== cand.id);
+              P.pops += 1;
+              hap();
+            }
+          } else if (cand.kind === 'balloon') {
+            if (dx < reach && cand.y > E.petFloor - E.size * 0.7 && now - P.lastAct > 600) {
+              P.lastAct = now;
+              cand.vy = -380;
+              cand.vx += (cand.x > P.x ? 1 : -1) * 120;
+              brain.play('catch_jump');
+              P.swats += 1;
+            }
+          } else if (E.species === 'dog' && cand.kind === 'frisbee' && dx < reach * 1.4 && cand.y < E.petFloor - 40 && cand.y > E.petFloor - E.size * 0.9) {
+            P.carrying = cand.id;
+            cand.held = 'pet';
+            brain.play('catch_jump');
+            hap('ok');
+          } else if (dx < reach && low) {
+            if (E.species === 'dog' && cand.kind !== 'yarn' && resting(cand, world)) {
+              P.carrying = cand.id;
+              cand.held = 'pet';
+              brain.play('carry');
+            } else if (now - P.lastAct > 650) {
+              P.lastAct = now;
+              const dir = cand.x >= P.x ? 1 : -1;
+              cand.vx = dir * (240 + Math.random() * 160);
+              cand.vy = -220 - Math.random() * 120;
+              brain.play('swat');
+              hap();
+              P.swats += 1;
+            }
+          }
+          if (P.swats >= 3) {
+            P.swats = 0;
+            void rewardRef.current(cand.kind);
+          }
+          if (P.pops >= 6) {
+            P.pops = 0;
+            void rewardRef.current('bubbles');
+          }
+        }
+      }
+      // ruch po podłodze
+      let move = 0;
+      if (target != null && !tired) {
+        const dx = target - P.x;
+        const sp = 300 * (SPEED[E.personality] ?? 1);
+        if (Math.abs(dx) > 14) {
+          P.x += Math.sign(dx) * Math.min(Math.abs(dx), sp * dt);
+          move = Math.sign(dx) * (Math.abs(dx) > 110 ? 1 : 0.45);
+          P.boxed = false;
+        }
+      }
+      P.x = Math.max(E.size * 0.32, Math.min(E.w - E.size * 0.32, P.x));
+      brain.set({ move, ...(brain.ctx.interaction === 'none' ? { focus } : {}) });
+      setView({ bodies: bodies.current.map((b) => ({ ...b })), x: P.x, boxed: P.boxed, tired: P.tired, ptr: pointer.current ? { ...pointer.current } : null, time: now / 1000 });
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => {
+      cancelAnimationFrame(raf);
+      brain.set({ move: 0, focus: null });
+    };
+    // świat zależy tylko od rozmiaru sceny
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [w, sceneH, brain]);
+
+  const toScene = (px: number, py: number) => ({ x: px - origin.current.x, y: py - origin.current.y });
+  const startToy = (id: string, px: number, py: number) => {
+    if (g.asleep) return toast(t('pg.asleep', { name: g.name }));
+    scene.current?.measureInWindow((x, y) => {
+      origin.current = { x, y };
+      const p = toScene(px, py);
+      const toy = id as ToyId;
+      if (toy === 'laser' || toy === 'feather') {
+        pointer.current = { kind: toy, x: p.x, y: toy === 'laser' ? Math.max(p.y, floorY) : p.y - 40 };
+        return;
+      }
+      if (toy === 'bubbles') {
+        pointer.current = null;
+        drag.current = { id: -1, last: { x: p.x, y: p.y, t: Date.now() } };
+        return;
+      }
+      const kind = toy as ToyKind;
+      const keep = bodies.current.filter((b) => b.kind !== kind && b.kind !== 'bubble').slice(-2);
+      const b = makeBody(nextId.current++, kind, p.x, p.y - 40);
+      b.held = 'user';
+      bodies.current = [...keep, ...bodies.current.filter((x) => x.kind === 'bubble'), b];
+      if (sim.current.carrying != null && !bodies.current.some((x) => x.id === sim.current.carrying)) sim.current.carrying = null;
+      drag.current = { id: b.id, last: { x: p.x, y: p.y, t: Date.now() } };
+    });
+  };
+  const moveToy = (px: number, py: number) => {
+    const p = toScene(px, py);
+    if (pointer.current) {
+      pointer.current = { ...pointer.current, x: p.x, y: pointer.current.kind === 'laser' ? Math.max(p.y, floorY) : p.y - 40 };
+      return;
+    }
+    const d = drag.current;
+    if (!d) return;
+    d.last = { x: p.x, y: p.y, t: Date.now() };
+    const b = bodies.current.find((x) => x.id === d.id);
+    if (b) {
+      b.x = p.x;
+      b.y = Math.min(p.y - 40, petFloor - b.r);
+    }
+  };
+  const endToy = (px: number, py: number, gs: { vx: number; vy: number }) => {
+    if (pointer.current) {
+      pointer.current = null;
+      return;
+    }
+    const d = drag.current;
+    drag.current = null;
+    if (!d) return;
+    const p = toScene(px, py);
+    if (d.id === -1) {
+      // dmuchnięcie: kilka baniek z miejsca puszczenia
+      const fresh = Array.from({ length: 7 }, (_, i) => {
+        const b = makeBody(nextId.current++, 'bubble', p.x + (i - 3) * 10, Math.min(p.y - 50, petFloor - 80));
+        b.vx = (Math.random() - 0.5) * 140;
+        b.vy = -40 - Math.random() * 80;
+        b.r = 9 + Math.random() * 8;
+        return b;
+      });
+      bodies.current = [...bodies.current.filter((b) => b.kind !== 'bubble').slice(-3), ...fresh];
+      return;
+    }
+    const b = bodies.current.find((x) => x.id === d.id);
+    if (!b) return;
+    const v = flingVelocity(gs.vx, gs.vy);
+    b.held = null;
+    b.vx = v.vx;
+    b.vy = v.vy;
+    if (Math.hypot(v.vx, v.vy) > 600) brain.play('surprised');
+  };
+  // ponowne złapanie zabawki leżącej w pokoju / przebicie bańki palcem
+  const grab = (id: number, px: number, py: number) => {
+    scene.current?.measureInWindow((x, y) => {
+      origin.current = { x, y };
+      const b = bodies.current.find((q) => q.id === id);
+      if (!b) return;
+      if (b.kind === 'bubble') {
+        bodies.current = bodies.current.filter((q) => q.id !== id);
+        sim.current.pops += 1;
+        hap();
+        return;
+      }
+      if (sim.current.carrying === id) sim.current.carrying = null;
+      b.held = 'user';
+      drag.current = { id, last: { x: px - x, y: py - y, t: Date.now() } };
+    });
+  };
+
+  const P = view;
+  const petLeft = P.x - size / 2;
+  const petTop = petFloor - size * 0.95;
+  const ptr = view.ptr;
+  const hint = P.tired ? 'pg.liv.tired' : view.bodies.length || ptr ? null : 'pg.liv.hint';
+  return (
+    <View style={{ width: w, height: h }}>
+      <View ref={scene} collapsable={false} style={{ width: w, height: sceneH, overflow: 'hidden' }}>
+        <LivingArt w={w} h={sceneH} floorY={floorY} night={night} />
+        {/* karton za zwierzakiem (kot wchodzi do środka) */}
+        {view.bodies.filter((b) => b.kind === 'box').map((b) => (
+          <BodyView key={b.id} b={b} onGrab={grab} onMove={moveToy} onEnd={endToy} />
+        ))}
+        <PetStage brain={brain} pose={pose} species={species} look={g.look} stage={g.stage} outfit={g.outfit} hygiene={g.needs.hygiene} size={size} left={petLeft} top={petTop} liftable={false} onPetted={onPetted} onTap={onTapPet} />
+        {P.boxed ? (
+          <View pointerEvents="none" style={{ position: 'absolute', left: P.x - 46, top: petFloor - 66 }}>
+            <ToyArt id="box" size={92} />
+          </View>
+        ) : null}
+        {view.bodies.filter((b) => b.kind !== 'box').map((b) => (
+          <BodyView key={b.id} b={b} onGrab={grab} onMove={moveToy} onEnd={endToy} />
+        ))}
+        {ptr?.kind === 'laser' ? (
+          <Svg pointerEvents="none" width={40} height={40} style={{ position: 'absolute', left: ptr.x - 20, top: ptr.y - 20 }}>
+            <Circle cx={20} cy={20} r={14} fill="#FF402D" opacity={0.25} />
+            <Circle cx={20} cy={20} r={6} fill="#FF402D" />
+          </Svg>
+        ) : null}
+        {ptr?.kind === 'feather' ? (
+          <View pointerEvents="none" style={{ position: 'absolute', left: ptr.x - 30, top: ptr.y - 30, transform: [{ rotate: `${Math.sin(view.time * 6) * 14}deg` }] }}>
+            <ToyArt id="feather" size={64} />
+          </View>
+        ) : null}
+        {hint ? (
+          <View pointerEvents="none" style={{ position: 'absolute', left: 12, right: 12, top: 10, alignItems: 'center' }}>
+            <View style={{ backgroundColor: '#FFFFFFE6', borderRadius: 999, borderWidth: 2.6, borderColor: '#141414', paddingHorizontal: 12, paddingVertical: 6 }} testID="living-hint">
+              <Txt v="small">{t(hint as Key, { name: g.name })}</Txt>
+            </View>
+          </View>
+        ) : null}
+      </View>
+      <Tray color="#FFA597">
+        {TOYS.map((id) => (
+          <TraySlot key={id} id={id} testID={`toy-${id}`} label={t(`pg.toy.${id}` as Key)} onStart={startToy} onMove={moveToy} onEnd={endToy}>
+            <ToyArt id={id} size={46} />
+          </TraySlot>
+        ))}
+      </Tray>
+    </View>
+  );
+}
+
+function BodyView({ b, onGrab, onMove, onEnd }: { b: Body; onGrab: (id: number, px: number, py: number) => void; onMove: (px: number, py: number) => void; onEnd: (px: number, py: number, gs: { vx: number; vy: number }) => void }) {
+  const cb = useRef({ onGrab, onMove, onEnd });
+  useEffect(() => {
+    cb.current = { onGrab, onMove, onEnd };
+  });
+  // eslint-disable-next-line react-hooks/refs
+  const [pan] = useState(() =>
+    PanResponder.create({
+      onStartShouldSetPanResponder: () => true,
+      onPanResponderTerminationRequest: () => false,
+      onPanResponderGrant: (e) => cb.current.onGrab(b.id, e.nativeEvent.pageX, e.nativeEvent.pageY),
+      onPanResponderMove: (e) => cb.current.onMove(e.nativeEvent.pageX, e.nativeEvent.pageY),
+      onPanResponderRelease: (e, gs) => cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY, gs),
+      onPanResponderTerminate: (e, gs) => cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY, gs),
+    }),
+  );
+  const d = b.r * 2.4;
+  return (
+    <>
+      {b.trail && b.trail.length > 2 ? (
+        <Svg pointerEvents="none" style={{ position: 'absolute', left: 0, top: 0 }} width={2000} height={2000}>
+          <Path d={'M ' + b.trail.map((p) => `${p.x.toFixed(1)} ${(p.y + b.r * 0.6).toFixed(1)}`).join(' L ')} stroke="#9D4EDD" strokeWidth={2.4} fill="none" strokeLinecap="round" />
+        </Svg>
+      ) : null}
+      <View {...pan.panHandlers} testID={`body-${b.kind}`} style={{ position: 'absolute', left: b.x - d / 2, top: b.y - d / 2, width: d, height: d, transform: [{ rotate: `${b.rot % 360}deg` }] }}>
+        <ToyArt id={b.kind} size={d} />
+      </View>
+    </>
+  );
+}

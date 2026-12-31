@@ -149,6 +149,129 @@ const center = async (l) => {
   await w.waitForTimeout(500);
   ok(await tid(w, 'food-chicken').isVisible(), 'kurczak na półce');
 
+  // ---------- łazienka: brud znika tylko tam, gdzie umyto ----------
+  const psql = (q) => execSync(`psql postgresql://bez:bez@localhost:5432/bezsciemy -qc "${q} where couple_id='${cid}'"`);
+  psql("update pets set hygiene=15, energy=55, needs_at=now()");
+  const openGame = async () => {
+    await go(w, '/us/pet');
+    if (await tid(w, 'card-go').isVisible().catch(() => false)) await tid(w, 'card-go').click();
+    await w.waitForTimeout(500);
+  };
+  await openGame();
+  await tid(w, 'room-bath').click();
+  await w.waitForTimeout(900);
+  ok(await tid(w, 'bath-progress').isVisible(), 'łazienka: pasek postępu kąpieli');
+  await shot(w, 'pet-11-bath-dirty');
+  const cover = async () => parseInt((await tid(w, 'bath-cover').textContent()) || '0', 10);
+  const sb = await tid(w, 'pet-stage').boundingBox();
+  const tub = sb.y + sb.height * 0.98;
+  // jedno pociągnięcie w jednym miejscu nie wystarcza
+  const scrub = async (tool, rows, yOff = 0) => {
+    const from = await center(tid(w, `tool-${tool}`));
+    await w.mouse.move(from.x, from.y);
+    await w.mouse.down();
+    await w.mouse.move(from.x, from.y - 30, { steps: 3 });
+    for (let r = 0; r < rows; r++) {
+      const y = sb.y + 40 + ((tub - 80 - sb.y) * r) / Math.max(1, rows - 1) + 40 - yOff;
+      for (let i = 0; i <= 14; i++) {
+        const x = sb.x + 20 + ((sb.width - 40) * (r % 2 ? 14 - i : i)) / 14;
+        await w.mouse.move(x, y, { steps: 2 });
+      }
+    }
+    return { up: () => w.mouse.up() };
+  };
+  let h = await scrub('soap', 2);
+  await h.up();
+  const partial = await cover();
+  ok(partial === 0, `samo mydło nie myje — trzeba spłukać (pokrycie ${partial}%)`);
+  h = await scrub('soap', 9);
+  await shot(w, 'pet-12-bath-foam');
+  await h.up();
+  h = await scrub('shower', 9, 50);
+  await shot(w, 'pet-13-bath-shower');
+  await h.up();
+  const washed = await cover();
+  ok(washed >= 85, `po namydleniu i spłukaniu czysto (pokrycie ${washed}%)`);
+  const mid = (await w.api('/pet')).body;
+  ok(mid.needs.hygiene < 50, 'mokry zwierzak — kąpiel jeszcze nie zaliczona');
+  for (let k = 0; k < 3; k++) {
+    h = await scrub('towel', 9);
+    await h.up();
+  }
+  await shot(w, 'pet-14-bath-towel');
+  await w.waitForTimeout(12500);
+  const bathed = (await w.api('/pet')).body;
+  ok(bathed.needs.hygiene >= 99, `kąpiel zaliczona przez serwer (higiena ${bathed.needs.hygiene})`);
+  await shot(w, 'pet-15-bath-clean');
+  const r422 = await w.api('/pet/care', { kind: 'bath', idem: 'x' + Date.now(), coverage: 0.3, ms: 20000 });
+  ok(r422.status === 422, 'serwer odrzuca kąpiel z niskim pokryciem');
+
+  // ---------- salon: rzut piłką, pies aportuje ----------
+  await tid(w, 'room-living').click();
+  await w.waitForTimeout(800);
+  ok(await tid(w, 'living-hint').isVisible(), 'salon: podpowiedź zabawy');
+  await shot(w, 'pet-16-living');
+  const joy0 = (await w.api('/pet')).body.needs.fun;
+  const ball = await center(tid(w, 'toy-ball'));
+  await w.mouse.move(ball.x, ball.y);
+  await w.mouse.down();
+  await w.mouse.move(ball.x, ball.y - 40, { steps: 3 });
+  await w.mouse.move(ball.x - 60, ball.y - 220, { steps: 4 });
+  await w.mouse.move(ball.x + 120, ball.y - 330, { steps: 2 });
+  await w.mouse.up();
+  await w.waitForTimeout(250);
+  await shot(w, 'pet-17-ball-flight');
+  const y1 = (await tid(w, 'body-ball').boundingBox()).y;
+  await w.waitForTimeout(350);
+  const y2 = (await tid(w, 'body-ball').boundingBox()).y;
+  ok(y1 !== y2, 'piłka porusza się (fizyka)');
+  await w.waitForTimeout(6000);
+  await shot(w, 'pet-18-fetch');
+  const joy1 = (await w.api('/pet')).body.needs.fun;
+  ok(joy1 > joy0, `aport nagrodzony radością (${joy0} → ${joy1})`);
+  // laser
+  const las = await center(tid(w, 'toy-laser'));
+  await w.mouse.move(las.x, las.y);
+  await w.mouse.down();
+  await w.mouse.move(las.x, las.y - 60, { steps: 3 });
+  for (let i = 0; i < 30; i++) {
+    await w.mouse.move(60 + (i % 2 ? 260 : 0), las.y - 140 - (i % 3) * 10, { steps: 5 });
+    await w.waitForTimeout(60);
+  }
+  await shot(w, 'pet-19-laser');
+  await w.mouse.up();
+
+  // ---------- sypialnia: przenieś do łóżka, przykryj, zgaś światło ----------
+  psql("update pets set energy=40, needs_at=now()");
+  await openGame();
+  await tid(w, 'room-bedroom').click();
+  await w.waitForTimeout(900);
+  await shot(w, 'pet-20-bedroom');
+  const bs = await tid(w, 'pet-stage').boundingBox();
+  const grab = { x: bs.x + bs.width / 2, y: bs.y + bs.height * 0.55 };
+  await w.mouse.move(grab.x, grab.y);
+  await w.mouse.down();
+  await w.waitForTimeout(650);
+  await w.mouse.move(grab.x + 120, grab.y - 90, { steps: 14 });
+  await w.mouse.up();
+  await w.waitForTimeout(900);
+  ok(/Przykryj/.test((await tid(w, 'bed-hint').textContent()) || ''), 'zwierzak w łóżku');
+  const du = await tid(w, 'duvet').boundingBox();
+  await drag(w, { x: du.x + du.width / 2, y: du.y + 20 }, { x: du.x + du.width / 2, y: du.y - 120 });
+  await w.waitForTimeout(400);
+  ok(/lampk/.test((await tid(w, 'bed-hint').textContent()) || ''), 'przykryty kołdrą');
+  await tid(w, 'lamp').click();
+  await w.waitForTimeout(2600);
+  const slept = (await w.api('/pet')).body;
+  ok(slept.asleep, 'po zgaszeniu światła zwierzak śpi (serwer)');
+  await shot(w, 'pet-21-sleeping');
+  await tid(w, 'lamp').click();
+  await w.waitForTimeout(300);
+  const ss = await tid(w, 'pet-stage').boundingBox();
+  await w.mouse.click(ss.x + ss.width / 2, ss.y + ss.height * 0.4);
+  await w.waitForTimeout(1200);
+  ok(!(await w.api('/pet')).body.asleep, 'stuknięcie budzi');
+
   // druga osoba widzi tego samego zwierzaka
   await go(o, '/us/pet');
   if (await tid(o, 'card-go').isVisible().catch(() => false)) await tid(o, 'card-go').click();

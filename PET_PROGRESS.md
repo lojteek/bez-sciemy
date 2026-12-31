@@ -16,7 +16,7 @@ Nic tutaj nie było testowane na fizycznym telefonie. Sprawdzone są tylko web (
 |---|---|---|
 | E1 | Audyt starego zwierzaka, zachowanie danych (stary stan „chmurka” = nieadoptowany, imię/monety/ubranka zostają) | gotowe |
 | E2 | Pies i kot (rigi), kuchnia, animacje, karmienie gestem, adopcja | gotowe (szczegóły niżej) |
-| E3 | Łazienka (maska brudu), sypialnia, salon z fizyką | brak (backend `/pet/care` bath/sleep/wake/play już jest) |
+| E3 | Łazienka (maska brudu), sypialnia, salon z fizyką | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E4 | Garderoba, dekorowanie, sklep i ekonomia (minimalne liczby przedmiotów ze specyfikacji) | brak, patrz uwaga 1 |
 | E5 | Synchronizacja wspólnej opieki | częściowo |
 | E6 | Etapy rozwoju | częściowo |
@@ -31,6 +31,71 @@ Szczegóły statusów częściowych:
 - **E9**: jest test balansu potrzeb na serwerze. Brak: pomiaru FPS na telefonie.
 
 **Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze. Nowy ekran gry nie ma jeszcze garderoby, więc w aplikacji czasowo nie da się zmienić ubranka. Wraca to w E4 jako przeciąganie ubrań na zwierzaka.
+
+## E3 — co jest zrobione
+
+Pokoje w grze: Kuchnia → Salon → Łazienka → Sypialnia (zakładki u dołu albo przesunięcie palcem od brzegu ekranu).
+
+### Wspólne
+- `rooms/Tray.tsx`: jedna tacka przedmiotów dla wszystkich pokoi. Przedmiot bierze się ruchem w górę, a puszczenie przekazuje prędkość palca (rzut).
+- Brud widać w każdym pokoju. Wynika z higieny (`dirtFromHygiene`), od najbardziej typowych miejsc (łapy, brzuch) po głowę.
+- Gdy zwierzak się porusza, mózg nakłada ruch: krok, podskok, pochylenie, wzrok w kierunku ruchu, a u psa język przy biegu.
+- Naprawiony błąd zmiany pokoju gestem. Rodzic liczył przesunięcie z danych, które nie zerowały się między gestami, i przechwytywał co drugi dotyk. Teraz liczy je od własnego punktu startu.
+- W przeglądarce przeciąganie nie zaznacza tekstu. Zaznaczanie przewijało tackę i przerywało gest.
+
+### Łazienka (`rooms/Bath.tsx`, `BathArt.tsx`)
+- Zwierzak siedzi w wannie, przód wanny jest rysowany nad nim. Do tego kafelki, lustro, półka, ręcznik, okno dzień/noc, kaczka.
+- Przybory z tacki: mydło, prysznic, ręcznik, szczotka.
+- Każda z 18 plam ma własny stan: brud, piana, namydlona, mokra, czysta.
+  - Mydło zamienia brud w pianę tylko tam, gdzie przesuwa się palec.
+  - Prysznic spłukuje pianę. Plama jest czysta dopiero po namydleniu i spłukaniu, bo sama woda prawie nie myje.
+  - Ręcznik wyciera mokrą sierść. Mokry zwierzak ma kropelki na sierści.
+- Pokrycie to odsetek naprawdę umytych plam, widoczny na pasku z bieżącym krokiem.
+- Kąpiel trafia na serwer dopiero wtedy, gdy jest czysto (≥85%), sucho i minęło co najmniej 12 s. Serwer sam odrzuca niepełną kąpiel (422).
+- Po spłukaniu zwierzak się otrząsa.
+- Szczotka działa na suchą sierść i po wyczesaniu daje osobną nagrodę (`care brush`).
+
+### Sypialnia (`rooms/Bedroom.tsx`)
+- Usypianie:
+  1. przytrzymaj zwierzaka i przenieś go do łóżka;
+  2. przeciągnij kołdrę w górę;
+  3. zgaś lampkę: pokój ciemnieje, zwierzak ziewa i zasypia (`care sleep`).
+- Śpiący ma pozę snu i „z”. Energia rośnie na serwerze także przy zamkniętej aplikacji.
+- Wypoczęty zwierzak (energia > 85) nie chce spać.
+- Pluszaki z półki (miś, króliczek, gwiazdka) stuknięciem kładzie się do łóżka.
+- Stuknięcie w zwierzaka albo w kołdrę budzi go (`care wake`).
+
+### Salon (`physics.ts`, `rooms/Living.tsx`, `ToyArt.tsx`)
+- Fizyka 2D z krokiem do 1/120 s: grawitacja, opór, odbicia ze sprężystością, tarcie toczenia, obrót od toczenia, ściany i sufit.
+- Każda zabawka ma własne parametry:
+  - frisbee szybuje;
+  - balon i bańki unoszą się i falują;
+  - karton prawie się nie odbija;
+  - kłębek zostawia nitkę.
+- Rzut ma prędkość palca. Zabawkę leżącą w pokoju można złapać i rzucić znowu, a bańkę przebić palcem.
+- Zwierzak sam wybiera najbliższą zabawkę i do niej biegnie. Prędkość zależy od charakteru.
+  - Pies aportuje piłkę i pluszaka (niesie w pysku na środek), łapie frisbee w locie, podbija balon, łapie bańki.
+  - Kot trąca piłkę i kłębek łapą, czai się i skacze na laser, wchodzi do kartonu.
+  - Piórko macha nad zwierzakiem, a ten łapie je łapą albo skacze.
+- Nagroda (`care play` z rodzajem zabawki): za oddany aport, 3 trącenia, 6 baniek, 5 łapnięć piórka albo 5 s gonienia lasera. Każda zabawka nagradza najwyżej raz na 8 s.
+- Zmęczony zwierzak (409 `pet_tired`) kładzie się, a salon podpowiada sypialnię.
+
+### Testy E3
+- `mobile/e2e/pet.cjs` (dwa konta, web), wszystko przechodzi:
+  - łazienka: samo mydło daje 0% → po namydleniu i spłukaniu 100% → mokry zwierzak nie jest jeszcze zaliczony → po ręczniku serwer zapisuje higienę 100; serwer odrzuca kąpiel z pokryciem 0,3;
+  - salon: piłka porusza się (fizyka), aport podnosi radość (np. 83 → 96);
+  - sypialnia: przeniesienie do łóżka, kołdra, lampka → serwer: śpi; stuknięcie budzi;
+  - brak błędów konsoli.
+- Backend: 141 testów przechodzi, ruff czysty. Mobile: tsc, eslint (0 ostrzeżeń), testy jednostkowe.
+- Zrzuty: `design-audit/pet/pet-11…21` (pies), `cat-kitchen/living/bath/bedroom.png` (kot).
+- Testowane tylko w przeglądarce. Nie na fizycznym telefonie.
+
+### Znane braki E3
+- Bieg i chód są rysowane w widoku z przodu, bez profilu. Przy szybkim ruchu nogi wyglądają sztywno, szczególnie u kota. Potrzebny jest osobny rig z boku z cyklem chodu.
+- Kot nie wskakuje jeszcze na meble (kanapa jest tłem, nie platformą).
+- Rzucanie piłki między dwoma telefonami: E5.
+- Brak dźwięków (plusk, mruczenie, piszczałka piłki).
+- Pora dnia w oknie zależy tylko od zegara telefonu, a w sypialni także od lampki.
 
 ## E2 — co jest zrobione
 

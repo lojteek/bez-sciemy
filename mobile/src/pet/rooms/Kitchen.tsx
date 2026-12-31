@@ -2,8 +2,8 @@
 // je wzrokiem, otwiera pyszczek, gryzie i przeżuwa (jedzenie znika kęsami, lecą okruszki), reaguje na smak,
 // a najedzony odmawia. Upuszczone obok wraca na półkę; ze spiżarni znika dopiero po potwierdzeniu serwera.
 import * as Haptics from 'expo-haptics';
-import { useEffect, useRef, useState } from 'react';
-import { Animated, PanResponder, Platform, Pressable, ScrollView, View } from 'react-native';
+import { useRef, useState } from 'react';
+import { Animated, Platform, Pressable, View } from 'react-native';
 
 import { ApiError } from '@/api/client';
 import { t, type Key } from '@/i18n';
@@ -19,8 +19,8 @@ import { PetStage } from '../PetStage';
 import type { Pose } from '../types';
 import { Fridge } from './Fridge';
 import { KITCHEN, KitchenArt, Table } from './KitchenArt';
+import { Tray, TraySlot, TRAY_H } from './Tray';
 
-const SHELF_H = 96;
 const ND = Platform.OS !== 'web';
 const hap = (s: 'light' | 'ok' | 'warn') => {
   if (Platform.OS === 'web') return;
@@ -44,7 +44,7 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
   const [fridge, setFridge] = useState<'pantry' | 'cook' | null>(null);
   const crumbId = useRef(0);
 
-  const sceneH = h - SHELF_H;
+  const sceneH = h - TRAY_H;
   const size = Math.min(w * 0.96, sceneH * 0.82);
   const tableY = sceneH * KITCHEN.tableY;
   const petLeft = (w - size) / 2;
@@ -149,7 +149,7 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
           testID="kitchen-stove"
           style={{ position: 'absolute', left: w * S2.x, top: sceneH * S2.y - 30, width: w * S2.w, height: sceneH * 0.2 }}
         />
-        <PetStage brain={brain} pose={pose} species={g.species!} look={g.look} stage={g.stage} outfit={g.outfit} size={size} left={petLeft} top={petTop} liftable={false} onPetted={onPetted} onTap={onTapPet} disabled={!!eating} />
+        <PetStage brain={brain} pose={pose} species={g.species!} look={g.look} stage={g.stage} outfit={g.outfit} hygiene={g.needs.hygiene} size={size} left={petLeft} top={petTop} liftable={false} onPetted={onPetted} onTap={onTapPet} disabled={!!eating} />
         <Table w={w} y={tableY} />
         <View pointerEvents="none" testID="pet-mouth" style={{ position: 'absolute', left: mouth.x - 2, top: mouth.y - 2, width: 4, height: 4 }} />
         {crumbs.map((c) => (
@@ -165,58 +165,23 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
         ))}
       </View>
       {/* półka z jedzeniem */}
-      <View style={{ height: SHELF_H, backgroundColor: '#C98A4B', borderTopWidth: 3.4, borderColor: INK }}>
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, alignItems: 'center', gap: 6 }} scrollEnabled={!drag}>
-          {items.map((id) => (
-            <FoodSlot key={id} id={id} count={g.free_food.includes(id) ? null : g.pantry[id]} dragging={drag?.food === id} onStart={startDrag} onMove={moveDrag} onEnd={(x, y) => void endDrag(x, y)} />
-          ))}
-          <Pressable onPress={() => setFridge('pantry')} style={{ width: 70, height: 74, borderRadius: 16, borderWidth: 3, borderColor: INK, backgroundColor: C.butter, alignItems: 'center', justifyContent: 'center' }} testID="kitchen-more" accessibilityRole="button">
-            <Txt v="title">+</Txt>
-            <Txt v="small" center>{t('pg.shop_food')}</Txt>
-          </Pressable>
-        </ScrollView>
-      </View>
+      <Tray locked={!!drag}>
+        {items.map((id) => (
+          <TraySlot key={id} id={id} testID={`food-${id}`} label={t(`food.${id}` as Key)} badge={g.free_food.includes(id) ? null : g.pantry[id]} dim={drag?.food === id} onStart={startDrag} onMove={moveDrag} onEnd={(x, y) => void endDrag(x, y)}>
+            <FoodArt id={id} size={48} />
+          </TraySlot>
+        ))}
+        <Pressable onPress={() => setFridge('pantry')} style={{ width: 70, height: 74, borderRadius: 16, borderWidth: 3, borderColor: INK, backgroundColor: C.butter, alignItems: 'center', justifyContent: 'center' }} testID="kitchen-more" accessibilityRole="button">
+          <Txt v="title">+</Txt>
+          <Txt v="small" center>{t('pg.shop_food')}</Txt>
+        </Pressable>
+      </Tray>
       {drag ? (
         <Animated.View pointerEvents="none" style={{ position: 'absolute', left: 0, top: 0, transform: [...pos.getTranslateTransform(), { scale }] }}>
           <FoodArt id={drag.food} size={56} />
         </Animated.View>
       ) : null}
       {fridge ? <Fridge g={g} tab={fridge} onTab={setFridge} onClose={() => setFridge(null)} brain={brain} /> : null}
-    </View>
-  );
-}
-
-function FoodSlot({ id, count, dragging, onStart, onMove, onEnd }: { id: string; count: number | null; dragging: boolean; onStart: (id: string, x: number, y: number) => void; onMove: (x: number, y: number) => void; onEnd: (x: number, y: number) => void }) {
-  const cb = useRef({ onStart, onMove, onEnd });
-  useEffect(() => {
-    cb.current = { onStart, onMove, onEnd };
-  });
-  // Handlery gestów czytają ref wyłącznie w zdarzeniach, nie w renderze.
-  // eslint-disable-next-line react-hooks/refs
-  const [pan] = useState(() =>
-    PanResponder.create({
-      // przeciąganie w górę = branie jedzenia; poziomo przewija się półka
-      onMoveShouldSetPanResponder: (_, gs) => gs.dy < -6 && Math.abs(gs.dy) > Math.abs(gs.dx),
-      onPanResponderTerminationRequest: () => false,
-      onPanResponderGrant: (e) => cb.current.onStart(id, e.nativeEvent.pageX, e.nativeEvent.pageY),
-      onPanResponderMove: (e) => cb.current.onMove(e.nativeEvent.pageX, e.nativeEvent.pageY),
-      onPanResponderRelease: (e) => cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY),
-      onPanResponderTerminate: (e) => cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY),
-    }),
-  );
-  return (
-    <View
-      {...pan.panHandlers}
-      testID={`food-${id}`}
-      accessibilityLabel={t(`food.${id}` as Key)}
-      style={{ width: 70, height: 74, borderRadius: 16, backgroundColor: '#FFF7E8', borderWidth: 3, borderColor: INK, alignItems: 'center', justifyContent: 'center', opacity: dragging ? 0.35 : 1 }}
-    >
-      <FoodArt id={id} size={48} />
-      {count != null ? (
-        <View style={{ position: 'absolute', right: -4, top: -6, minWidth: 22, height: 22, borderRadius: 11, backgroundColor: C.tomato, borderWidth: 2, borderColor: INK, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}>
-          <Txt v="small" color={C.white} style={{ fontWeight: '700' }}>{count}</Txt>
-        </View>
-      ) : null}
     </View>
   );
 }

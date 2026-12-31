@@ -99,6 +99,26 @@ export class PetBrain {
     }
     this.cur.apply(p, Math.min(1, k), t, c);
     if (c.wet > 0) p.wet = Math.max(p.wet, c.wet);
+    // w wannie siedzi (plamy brudu są w układzie pozy siedzącej); wyjątek: otrząsanie
+    if (c.room === 'bath' && this.cur.id !== 'shake_off') p.posture = 'sit';
+    // w łóżku leży (śpiący ma własne pozy snu)
+    if (c.bed && !this.sleeping && !['yawn', 'wake'].includes(this.cur.id)) p.posture = 'lie';
+    // ruch po pokoju: chód/bieg nakładany na każde zachowanie (front, przechył w stronę ruchu)
+    const mv = c.move ?? 0;
+    if (Math.abs(mv) > 0.05 && !this.sleeping) {
+      const fast = Math.abs(mv) > 0.6;
+      const step = Math.sin(t * Math.PI * 2 * (fast ? 4.4 : 2.4));
+      p.posture = 'stand';
+      p.legFL = p.legBR = step * (fast ? 22 : 12);
+      p.legFR = p.legBL = -step * (fast ? 22 : 12);
+      p.y = Math.min(p.y, -Math.abs(step) * (fast ? 10 : 4));
+      p.tilt = Math.sign(mv) * (fast ? 7 : 4);
+      p.headRot = Math.sign(mv) * 10;
+      p.gazeX = Math.sign(mv) * 0.8;
+      p.earL = p.earR = fast ? -14 : -6;
+      p.tail = step * 18;
+      if (fast && c.species === 'dog') p.tongue = Math.max(p.tongue, 0.6);
+    }
     // mruganie (nie podczas snu i zamkniętych oczu)
     if (!this.sleeping && p.lid < 0.6 && p.lidHappy < 0.5) {
       if (t > this.nextBlink) {

@@ -17,9 +17,14 @@ import { PetBrain, usePetPose } from './brain';
 import { NeedIcon } from './icons';
 import { INK } from './palette';
 import { isNight } from './rooms/common';
+import { Bath } from './rooms/Bath';
+import { Bedroom } from './rooms/Bedroom';
 import { Kitchen } from './rooms/Kitchen';
+import { Living } from './rooms/Living';
 
-export const ROOMS: Room[] = ['kitchen'];
+export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom'];
+// w przeglądarce przeciąganie palcem/myszą nie może zaznaczać tekstu (zaznaczenie przewija i przerywa gest)
+const NO_SELECT = (Platform.OS === 'web' ? { userSelect: 'none' } : {}) as object;
 const NEEDS = ['fullness', 'energy', 'hygiene', 'fun', 'closeness'] as const;
 
 export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerName?: string }) {
@@ -54,14 +59,35 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
     });
   };
   const idx = ROOMS.indexOf(room);
+  const nav = useRef({ room, w: box.w, go });
+  useEffect(() => {
+    nav.current = { room, w: box.w, go };
+  });
+  // Własny punkt startu gestu: gestureState rodzica, który nie został responderem, nie zeruje się między
+  // gestami (x0 = 0, dx narasta), więc nie wolno na nim polegać przy przechwytywaniu.
+  const swipeStart = useRef<{ x: number; y: number; edge: boolean } | null>(null);
+  // eslint-disable-next-line react-hooks/refs
   const [swipe] = useState(() =>
     PanResponder.create({
-      // przesunięcie palcem po brzegu sceny zmienia pokój (środek należy do zwierzaka i przedmiotów)
-      onMoveShouldSetPanResponderCapture: (e, gs) => Math.abs(gs.dx) > 40 && Math.abs(gs.dy) < 20 && (gs.x0 < 36 || gs.x0 > box.w - 36),
-      onPanResponderRelease: (_, gs) => {
-        const i = ROOMS.indexOf(room);
-        if (gs.dx < -60 && i < ROOMS.length - 1) go(ROOMS[i + 1], 1);
-        if (gs.dx > 60 && i > 0) go(ROOMS[i - 1], -1);
+      onStartShouldSetPanResponderCapture: (e) => {
+        const x = e.nativeEvent.pageX;
+        swipeStart.current = { x, y: e.nativeEvent.pageY, edge: x < 36 || x > nav.current.w - 36 };
+        return false;
+      },
+      // przesunięcie palcem od brzegu sceny zmienia pokój (środek należy do zwierzaka i przedmiotów)
+      onMoveShouldSetPanResponderCapture: (e) => {
+        const st = swipeStart.current;
+        if (!st?.edge) return false;
+        return Math.abs(e.nativeEvent.pageX - st.x) > 40 && Math.abs(e.nativeEvent.pageY - st.y) < 24;
+      },
+      onPanResponderRelease: (e) => {
+        const st = swipeStart.current;
+        swipeStart.current = null;
+        if (!st) return;
+        const dx = e.nativeEvent.pageX - st.x;
+        const i = ROOMS.indexOf(nav.current.room);
+        if (dx < -60 && i < ROOMS.length - 1) nav.current.go(ROOMS[i + 1], 1);
+        if (dx > 60 && i > 0) nav.current.go(ROOMS[i - 1], -1);
       },
     }),
   );
@@ -94,7 +120,7 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   const NAV = 46;
   const sceneH = box.h - HUD - NAV;
   return (
-    <View style={{ flex: 1, backgroundColor: C.cream, paddingTop: ins.top, paddingBottom: ins.bottom }} onLayout={(e) => setBox({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height - ins.top - ins.bottom })}>
+    <View style={[{ flex: 1, backgroundColor: C.cream, paddingTop: ins.top, paddingBottom: ins.bottom }, NO_SELECT]} onLayout={(e) => setBox({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height - ins.top - ins.bottom })}>
       {/* HUD */}
       <View style={{ height: HUD, paddingHorizontal: 12, gap: 8, justifyContent: 'center' }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
@@ -131,6 +157,9 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
       <View style={{ height: sceneH + NAV, overflow: 'hidden' }} {...swipe.panHandlers}>
         <Animated.View style={{ flex: 1, transform: [{ translateX: slide.interpolate({ inputRange: [-1, 1], outputRange: [-box.w, box.w] }) }] }}>
           {room === 'kitchen' ? <Kitchen g={g} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} busy={false} /> : null}
+          {room === 'living' ? <Living g={g} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
+          {room === 'bath' ? <Bath g={g} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
+          {room === 'bedroom' ? <Bedroom g={g} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
         </Animated.View>
         {/* mała nawigacja pokoi */}
         <View style={{ height: NAV, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, backgroundColor: C.cream, borderTopWidth: 3, borderColor: INK }}>

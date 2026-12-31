@@ -14,6 +14,8 @@ export type Ctx = {
   interaction: Interaction;
   wet: number;
   reduce: boolean;
+  bed?: boolean; // leży w łóżku (sypialnia)
+  move?: number; // -1..1: zwierzak przemieszcza się po pokoju (bieg w stronę zabawki)
 };
 export type Behavior = {
   id: string;
@@ -336,6 +338,34 @@ export const BEHAVIORS: Behavior[] = [
     p.zz = 1;
     p.earR = osc(time, 0.13, 4);
     p.tail = osc(time, 0.08, 6);
+  } },
+  // ---------------- zabawa w salonie ----------------
+  { id: 'swat', dur: [0.55, 0.7], apply: (p, t, time, c) => {
+    const k = bell(t);
+    p.pawFLy = -26 * k;
+    p.legFL = -30 * k;
+    p.pupil = 1.35;
+    p.brow = 0.5 * k;
+    p.mouth = 0.4 * k;
+    p.headRot = -6 * k;
+    p.earL = p.earR = c.species === 'cat' ? 8 * k : -10 * k;
+  } },
+  { id: 'catch_jump', dur: [0.7, 0.8], posture: 'stand', apply: (p, t) => {
+    const k = bell(t);
+    p.y = -70 * k;
+    p.squashY = 1 + 0.08 * k;
+    p.squashX = 1 - 0.05 * k;
+    p.mouth = 0.9 * k;
+    p.pupil = 1.3;
+    p.legFL = p.legFR = -24 * k;
+    p.legBL = p.legBR = 18 * k;
+    p.earL = p.earR = -20 * k;
+  } },
+  { id: 'carry', dur: [0.6, 0.6], posture: 'stand', apply: (p, t, time) => {
+    p.mouth = 0.45;
+    p.lidHappy = 0.6;
+    p.tail = osc(time, 3, 22);
+    p.earL = p.earR = -8;
   } },
   // ---------------- pies ----------------
   { id: 'wag', species: 'dog', dur: [1.6, 2.4], idle: true, weight: (c) => (c.mood === 'happy' ? 4 : 1.6), apply: (p, t, time) => {

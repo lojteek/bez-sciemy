@@ -6,7 +6,7 @@ import { Animated, PanResponder, Platform, View } from 'react-native';
 
 import type { PetBrain } from './brain';
 import type { Interaction } from './behaviors';
-import { headBox, zoneAt } from './geometry';
+import { dirtFromHygiene, headBox, zoneAt } from './geometry';
 import { PetRig } from './PetRig';
 import type { Look, Pose, Species, Stage } from './types';
 
@@ -24,6 +24,7 @@ type Props = {
   stage: Stage;
   outfit?: Record<string, string>;
   dirt?: number[];
+  hygiene?: number; // gdy brak własnej maski brudu: brud wynika z higieny
   size: number;
   left: number;
   top: number;
@@ -34,7 +35,7 @@ type Props = {
   disabled?: boolean;
 };
 
-export function PetStage({ brain, pose, species, look, stage, outfit, dirt, size, left, top, liftable = true, onPetted, onTap, onLiftDrop, disabled }: Props) {
+export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygiene, size, left, top, liftable = true, onPetted, onTap, onLiftDrop, disabled }: Props) {
   const [lift] = useState(() => new Animated.ValueXY({ x: 0, y: 0 }));
   const g = useRef({ t0: 0, x: 0, y: 0, dist: 0, lifting: false, petted: false, lastHap: 0, taps: [] as number[], timer: null as ReturnType<typeof setTimeout> | null });
   // obszar dotyku = sylwetka (głowa + tułów), żeby zwierzak nie zasłaniał przedmiotów w pokoju
@@ -128,7 +129,7 @@ export function PetStage({ brain, pose, species, look, stage, outfit, dirt, size
   return (
     <Animated.View pointerEvents="box-none" style={{ position: 'absolute', left, top, width: size, height: size, transform: lift.getTranslateTransform() }}>
       <View pointerEvents="none">
-        <PetRig species={species} pose={pose} look={look} stage={stage} outfit={outfit} dirt={dirt} size={size} />
+        <PetRig species={species} pose={pose} look={look} stage={stage} outfit={outfit} dirt={dirt ?? dirtFromHygiene(hygiene ?? 100)} size={size} />
       </View>
       <View
         {...pan.panHandlers}
