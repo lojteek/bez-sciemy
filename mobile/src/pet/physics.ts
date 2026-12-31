@@ -12,6 +12,7 @@ export type Body = {
   rot: number;
   held: 'user' | 'pet' | null;
   art?: string; // zabawka ze sklepu (własny rysunek, fizyka rodzaju `kind`)
+  flying?: boolean; // wyrzucona przez sufit na drugi telefon (bez odbić)
   rest: number; // sprężystość odbicia 0..1
   drag: number; // opór powietrza (1/s)
   friction: number; // tarcie na podłodze (1/s)
@@ -88,4 +89,10 @@ export function flingVelocity(vx: number, vy: number, max = 2400) {
   const m = Math.hypot(sx, sy);
   const k = m > max ? max / m : 1;
   return { vx: sx * k, vy: sy * k };
+}
+
+/** Lot bez ścian i sufitu (zabawka wylatuje górą ekranu na drugi telefon). */
+export function flyStep(b: Body, dt: number): Body {
+  const vy = b.vy + b.g * 0.4 * dt;
+  return { ...b, x: b.x + b.vx * dt, y: b.y + vy * dt, vy, rot: b.rot + b.vx * dt * 2, age: b.age + dt };
 }

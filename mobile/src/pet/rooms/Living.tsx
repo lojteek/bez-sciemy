@@ -21,12 +21,14 @@ import type { PetBrain } from '../brain';
 import { headBox } from '../geometry';
 import { PetStage } from '../PetStage';
 import { DecorLayer } from './DecorLayer';
-import { flingVelocity, makeBody, resting, step, type Body, type ToyKind, type World } from '../physics';
+import { flingVelocity, flyStep, makeBody, PROPS, resting, step, type Body, type ToyKind, type World } from '../physics';
 import type { Pose } from '../types';
 import { ShopToyArt } from './DecorArt';
 import { LivingArt, ToyArt, TOYS, type ToyId } from './ToyArt';
 import { Tray, TraySlot, TRAY_H } from './Tray';
+import { petLive, type ThrowMsg } from '../together';
 
+const PROPS_KINDS = Object.keys(PROPS) as ToyKind[];
 const hap = (k: 'light' | 'ok' = 'light') => {
   if (Platform.OS === 'web') return;
   if (k === 'ok') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
@@ -36,8 +38,10 @@ const SPEED: Record<string, number> = { energetic: 1.35, lazy: 0.7, curious: 1.1
 
 type PetSim = { x: number; carrying: number | null; swats: number; chase: number; pops: number; lastAct: number; tired: boolean; boxed: boolean; feather: number };
 
-export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
+export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partner }: {
   g: PetGame; brain: PetBrain; pose: Pose; w: number; h: number; night: boolean; onPetted: (z: string) => void; onTapPet: () => void;
+  /** imię drugiej osoby, gdy jest teraz w salonie (rzut piłki na jej telefon) */
+  partner?: string | null;
 }) {
   const scene = useRef<React.ComponentRef<typeof View>>(null);
   const origin = useRef({ x: 0, y: 0 });
@@ -56,15 +60,52 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
   const nextId = useRef(1);
   type View_ = { bodies: Body[]; x: number; boxed: boolean; tired: boolean; ptr: { kind: 'laser' | 'feather'; x: number; y: number } | null; time: number };
   const [view, setView] = useState<View_>(() => ({ bodies: [], x: w * 0.5, boxed: false, tired: g.needs.energy < 15, ptr: null, time: 0 }));
-  const env = useRef({ species, stage: g.stage, personality: g.personality, size, petFloor, w, asleep: g.asleep });
+  const env = useRef({ species, stage: g.stage, personality: g.personality, size, petFloor, w, asleep: g.asleep, partner: partner ?? null });
   useEffect(() => {
-    env.current = { species, stage: g.stage, personality: g.personality, size, petFloor, w, asleep: g.asleep };
+    env.current = { species, stage: g.stage, personality: g.personality, size, petFloor, w, asleep: g.asleep, partner: partner ?? null };
   });
+  const itemKey = (b: Body) => `toy:${b.art ?? b.kind}`;
+  // dwie osoby złapały tę samą zabawkę w tej samej chwili: serwer przyznał ją tej drugiej — puszczamy swoją
+  useEffect(
+    () =>
+      petLive.onLockDenied((item) => {
+        const d = drag.current;
+        const b = d ? bodies.current.find((x) => x.id === d.id) : undefined;
+        if (!b || itemKey(b) !== item) return;
+        drag.current = null;
+        petLive.setHold(null);
+        bodies.current = bodies.current.filter((x) => x.id !== b.id);
+        toast(t('pg.live.held', { name: env.current.partner ?? '' }));
+      }),
+    [],
+  );
+  // zabawka od drugiej osoby: ten sam rzut (pozycja i prędkość względem sceny) liczony tutaj;
+  // „do Ciebie” = wyleciała górą jej ekranu i spada z góry na tym telefonie
+  useEffect(
+    () =>
+      petLive.onThrow((m: ThrowMsg) => {
+        const E = env.current;
+        const shop = m.toy.startsWith('toy_') ? g.catalog.find((it) => it.id === m.toy) : undefined;
+        const kind = (shop?.kind ?? m.toy) as ToyKind;
+        if (!PROPS_KINDS.includes(kind)) return;
+        const keep = bodies.current.filter((b) => (b.art ?? b.kind) !== m.toy && b.kind !== 'bubble').slice(-2);
+        const b = m.to_partner ? makeBody(nextId.current++, kind, m.x * E.w, 30, m.vx * E.w * 0.6, 260) : makeBody(nextId.current++, kind, m.x * E.w, m.y * sceneH, m.vx * E.w, m.vy * sceneH);
+        if (shop) b.art = m.toy;
+        bodies.current = [...keep, ...bodies.current.filter((x) => x.kind === 'bubble'), b];
+        if (m.to_partner) {
+          brain.play(E.species === 'dog' ? 'catch_jump' : 'surprised');
+          if (E.partner) toast(t('pg.live.incoming', { name: E.partner }));
+        }
+      }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [brain, sceneH],
+  );
 
   const reward = async (toy: string) => {
     const now = Date.now();
     if (now - (lastReward.current[toy] ?? 0) < 8000) return;
     lastReward.current[toy] = now;
+    petLive.act('play');
     try {
       await care('play', { toy });
       hap('ok');
@@ -110,7 +151,14 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
       const P = sim.current;
       const head = headBox(E.species, E.stage);
       const mouthY = E.petFloor - E.size * 0.95 + (head.mouth.y / 300) * E.size;
-      bodies.current = bodies.current.map((b) => step(b, dt, world)).filter((b) => !(b.kind === 'bubble' && (b.age > 7 || b.y < 20)));
+      bodies.current = bodies.current
+        .map((b) => (b.flying ? flyStep(b, dt) : step(b, dt, world)))
+        .filter((b) => !(b.kind === 'bubble' && (b.age > 7 || b.y < 20)));
+      // zabawka wyrzucona mocno w górę przy obecności drugiej osoby leci na jej telefon
+      for (const b of bodies.current.filter((q) => q.flying && q.y < -q.r * 2)) {
+        petLive.throw({ toy: b.art ?? b.kind, x: b.x / E.w, y: 0, vx: b.vx / E.w, vy: 0, to_partner: true });
+      }
+      bodies.current = bodies.current.filter((q) => !(q.flying && q.y < -q.r * 2));
       let target: number | null = null;
       let focus: { x: number; y: number } | null = null;
       const tired = P.tired || E.asleep;
@@ -257,6 +305,11 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
       }
       const shop = id.startsWith('toy_') ? g.catalog.find((it) => it.id === id) : undefined;
       const kind = (shop?.kind ?? toy) as ToyKind;
+      if (petLive.heldBy(`toy:${id}`)) {
+        toast(t('pg.live.held', { name: env.current.partner ?? '' }));
+        return;
+      }
+      petLive.lock(`toy:${id}`, true);
       const keep = bodies.current.filter((b) => (b.art ?? b.kind) !== id && b.kind !== 'bubble').slice(-2);
       const b = makeBody(nextId.current++, kind, p.x, p.y - 40);
       if (shop) b.art = id;
@@ -308,6 +361,14 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
     b.held = null;
     b.vx = v.vx;
     b.vy = v.vy;
+    petLive.lock(itemKey(b), false);
+    const E = env.current;
+    if (E.partner && b.kind !== 'box' && v.vy < -1300 && Math.abs(v.vy) > Math.abs(v.vx)) {
+      b.flying = true; // poleci przez sufit na drugi telefon
+      hap('ok');
+    } else if (E.partner) {
+      petLive.throw({ toy: b.art ?? b.kind, x: b.x / w, y: b.y / sceneH, vx: v.vx / w, vy: v.vy / sceneH, to_partner: false });
+    }
     if (Math.hypot(v.vx, v.vy) > 600) brain.play('surprised');
   };
   // ponowne złapanie zabawki leżącej w pokoju / przebicie bańki palcem
@@ -322,6 +383,12 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
         hap();
         return;
       }
+      const by = petLive.heldBy(itemKey(b));
+      if (by) {
+        toast(t('pg.live.held', { name: env.current.partner ?? '' }));
+        return;
+      }
+      petLive.lock(itemKey(b), true);
       if (sim.current.carrying === id) sim.current.carrying = null;
       b.held = 'user';
       drag.current = { id, last: { x: px - x, y: py - y, t: Date.now() } };

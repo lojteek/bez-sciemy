@@ -112,6 +112,11 @@ REWARDS = {2: "toy_ball", 3: "wardrobe", 5: "stage", 7: "cooking", 10: "furnitur
            30: "special_look", 40: "unique_furniture", 50: "final_form"}
 
 # XP i monety za opiekę: dzienny limit na rodzaj (żeby nie farmić), monety tylko w ramach limitu
+# wspólna czynność na dwóch telefonach naraz (głaskanie, kąpiel, gotowanie): raz na wspólną chwilę
+TOGETHER_COINS = 3
+TOGETHER_CLOSENESS = 5
+TOGETHER_DAILY = 6  # dziennie; dalej wspólne chwile są tylko radością zwierzaka, bez monet
+
 CARE = {
     "feed": {"xp": 4, "coins": 1, "daily": 8},
     "bath": {"xp": 12, "coins": 4, "daily": 2},

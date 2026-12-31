@@ -1,8 +1,9 @@
 // Stan gry z serwera i wywołania czynności. Serwer jest źródłem prawdy (potrzeby, spiżarnia, monety);
 // klient wysyła wyłącznie wyniki skończonych czynności, nigdy klatek animacji.
-import { del, patch, post, uuid } from '@/api/client';
+import { ApiError, del, patch, post, uuid } from '@/api/client';
 import { setData } from '@/api/query';
 
+import { enqueueCare } from './together';
 import type { Look, Species, Stage } from './types';
 
 export type Needs = { fullness: number; energy: number; hygiene: number; fun: number; closeness: number };
@@ -56,7 +57,17 @@ const put = (p: PetGame) => {
   return p;
 };
 export const feed = async (food: string) => put(await post<PetGame>('/pet/feed', { food, idem: uuid() }));
-export const care = async (kind: string, extra: Record<string, unknown> = {}) => put(await post<PetGame>('/pet/care', { kind, idem: uuid(), ...extra }));
+/** Opieka. Bez internetu trafia do kolejki (zwraca null) i wysyła się po ponownym połączeniu. */
+export const care = async (kind: string, extra: Record<string, unknown> = {}): Promise<PetGame | null> => {
+  const body = { kind, idem: uuid(), ...extra };
+  try {
+    return put(await post<PetGame>('/pet/care', body));
+  } catch (e) {
+    if (!(e as ApiError).offline) throw e;
+    await enqueueCare(body);
+    return null;
+  }
+};
 export const buy = async (food: string, qty = 1) => put(await post<PetGame>('/pet/buy', { food, qty, idem: uuid() }));
 export const cook = async (recipe: string) => put(await post<PetGame>('/pet/cook', { recipe, idem: uuid() }));
 export const propose = async (b: { species: Species; name: string; personality: string; look: Look }) => put(await post<PetGame>('/pet/adopt', b));

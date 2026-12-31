@@ -440,6 +440,8 @@ export function ToastHost() {
   return (
     <Animated.View
       accessibilityLiveRegion="polite"
+      // komunikat bez „Cofnij” nie przechwytuje dotyku (nie blokuje tacki w grze ani przycisków pod spodem)
+      pointerEvents={m.undo ? 'box-none' : 'none'}
       style={{ position: 'absolute', left: S.page, right: S.page, bottom: ins.bottom + 96, opacity: a, backgroundColor: C.ink, borderRadius: R.input, padding: S.m, flexDirection: 'row', alignItems: 'center', gap: S.m }}
     >
       <Txt color={C.cream} style={{ flex: 1 }}>

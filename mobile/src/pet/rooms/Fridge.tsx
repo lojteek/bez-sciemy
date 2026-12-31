@@ -10,6 +10,7 @@ import { t, type Key } from '@/i18n';
 import { Btn, Txt, errText, toast } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
+import { petLive } from '../together';
 import { buy, cook, type PetGame } from '../api';
 import type { PetBrain } from '../brain';
 import { FoodArt } from '../FoodArt';
@@ -161,7 +162,7 @@ function Cooking({ g, brain, onDone }: { g: PetGame; brain: PetBrain; onDone: ()
     <View style={{ flex: 1, padding: 12, gap: 10, alignItems: 'center' }}>
       <Txt v="title">{t(`food.${recipe}` as Key)}</Txt>
       <Txt v="small" color={C.muted} center>{left.length ? t('pg.cook_drag') : stir < 1 ? t('pg.cook_stir') : t('pg.cook_ready')}</Txt>
-      <StirPot fill={filled} stir={stir} enabled={!left.length && stir < 1} onStir={setStir} />
+      <StirPot fill={filled} stir={stir} enabled={!left.length && stir < 1} onStir={(v) => { petLive.act('cook'); setStir(v); }} />
       <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
         {Object.entries(need).map(([k, n]) =>
           Array.from({ length: n - (added[k] ?? 0) }, (_, i) => {

@@ -7,6 +7,7 @@ import { Txt } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
 import { INK } from '../palette';
+import { petLive } from '../together';
 
 export const TRAY_H = 96;
 export type DragCb = {
@@ -43,10 +44,19 @@ export function TraySlot({ id, testID, label, dim, badge, selected, children, ..
     PanResponder.create({
       onMoveShouldSetPanResponder: (_, gs) => gs.dy < -6 && Math.abs(gs.dy) > Math.abs(gs.dx),
       onPanResponderTerminationRequest: () => false,
-      onPanResponderGrant: (e) => cb.current.onStart(id, e.nativeEvent.pageX, e.nativeEvent.pageY),
+      onPanResponderGrant: (e) => {
+        petLive.setHold(id); // druga osoba widzi, co niosę
+        cb.current.onStart(id, e.nativeEvent.pageX, e.nativeEvent.pageY);
+      },
       onPanResponderMove: (e, gs) => cb.current.onMove(e.nativeEvent.pageX, e.nativeEvent.pageY, gs),
-      onPanResponderRelease: (e, gs) => cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY, gs),
-      onPanResponderTerminate: (e, gs) => cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY, gs),
+      onPanResponderRelease: (e, gs) => {
+        petLive.setHold(null);
+        cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY, gs);
+      },
+      onPanResponderTerminate: (e, gs) => {
+        petLive.setHold(null);
+        cb.current.onEnd(e.nativeEvent.pageX, e.nativeEvent.pageY, gs);
+      },
     }),
   );
   return (

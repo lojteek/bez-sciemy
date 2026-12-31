@@ -6,7 +6,7 @@ import { Animated, PanResponder, Platform, Pressable, ScrollView, View } from 'r
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 
-import { useLive } from '@/api/live';
+import { useLive, useLiveStatus } from '@/api/live';
 import { t, type Key } from '@/i18n';
 import { Txt, toast } from '@/ui/kit';
 import { C } from '@/ui/theme';
@@ -24,11 +24,15 @@ import { Kitchen } from './rooms/Kitchen';
 import { Living } from './rooms/Living';
 import { Play, TRICK_ANIM } from './rooms/Play';
 import { Wardrobe } from './rooms/Wardrobe';
+import { History, PartnerHandView, PresenceChip, TogetherBurst } from './PartnerLayer';
+import { petLive, usePetLive, type Doing } from './together';
 
 export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom', 'wardrobe', 'play'];
 // w przeglądarce przeciąganie palcem/myszą nie może zaznaczać tekstu (zaznaczenie przewija i przerywa gest)
 const NO_SELECT = (Platform.OS === 'web' ? { userSelect: 'none' } : {}) as object;
 const NEEDS = ['fullness', 'energy', 'hygiene', 'fun', 'closeness'] as const;
+// co zwykle robi się w danym pokoju (podpis obecności dla drugiej osoby)
+const DOING: Partial<Record<Room, Doing>> = { kitchen: 'feed', living: 'play', bath: 'bath', bedroom: 'sleep', wardrobe: 'dress', play: 'train' };
 
 export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerName?: string }) {
   const ins = useSafeAreaInsets();
@@ -42,6 +46,63 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   const [draft, setDraft] = useState<RoomDecor | null>(null); // tryb urządzania bieżącego pokoju
   const [dragDecor, setDragDecor] = useState<string | null>(null);
   const editRoom = room as DecorRoom;
+  const live = usePetLive(me, room, draft ? 'decor' : DOING[room] ?? '');
+  const status = useLiveStatus();
+  const [hist, setHist] = useState(false);
+  const [burst, setBurst] = useState(0);
+  // wspólna czynność na dwóch telefonach: zwierzak cieszy się podwójnie
+  useEffect(
+    () =>
+      petLive.onTogether((kind) => {
+        brain.play('partner_arrive');
+        setBurst((k) => k + 1);
+        toast(t(`pg.together.${kind}` as Key, { pet: g.name }));
+      }),
+    [brain, g.name],
+  );
+  // druga osoba wchodzi do tego samego pokoju
+  const partnerRoom = live.partner?.room ?? null;
+  const prevPartnerRoom = useRef<string | null>(null);
+  useEffect(() => {
+    if (partnerRoom === room && prevPartnerRoom.current !== room && partnerName) {
+      brain.play('partner_arrive');
+      toast(t('pg.live.joined', { name: partnerName, room: t(`pg.room.${room}` as Key) }));
+    }
+    prevPartnerRoom.current = partnerRoom;
+  }, [partnerRoom, room, partnerName, brain]);
+  // mój palec na scenie → podgląd dla drugiej osoby (tylko gdy jest w tym samym pokoju)
+  const sceneRef = useRef<React.ComponentRef<typeof View>>(null);
+  const sceneOrigin = useRef({ x: 0, y: 0 });
+  const sharing = useRef(false);
+  useEffect(() => {
+    sharing.current = partnerRoom === room;
+  });
+  const measureScene = () => sceneRef.current?.measureInWindow((x, y) => (sceneOrigin.current = { x, y }));
+  const handAt = (px: number, py: number, on: boolean) => {
+    if (!sharing.current) return;
+    petLive.hand((px - sceneOrigin.current.x) / Math.max(1, box.w), (py - sceneOrigin.current.y) / Math.max(1, sceneHRef.current), on);
+  };
+  const sceneHRef = useRef(400);
+  const handProps =
+    Platform.OS === 'web'
+      ? {
+          onPointerDown: (e: { nativeEvent: { pageX: number; pageY: number } }) => {
+            measureScene();
+            handAt(e.nativeEvent.pageX, e.nativeEvent.pageY, true);
+          },
+          onPointerMove: (e: { nativeEvent: { pageX: number; pageY: number; buttons?: number } }) => {
+            if (e.nativeEvent.buttons) handAt(e.nativeEvent.pageX, e.nativeEvent.pageY, true);
+          },
+          onPointerUp: (e: { nativeEvent: { pageX: number; pageY: number } }) => handAt(e.nativeEvent.pageX, e.nativeEvent.pageY, false),
+        }
+      : {
+          onTouchStart: (e: { nativeEvent: { pageX: number; pageY: number } }) => {
+            measureScene();
+            handAt(e.nativeEvent.pageX, e.nativeEvent.pageY, true);
+          },
+          onTouchMove: (e: { nativeEvent: { pageX: number; pageY: number } }) => handAt(e.nativeEvent.pageX, e.nativeEvent.pageY, true),
+          onTouchEnd: (e: { nativeEvent: { pageX: number; pageY: number } }) => handAt(e.nativeEvent.pageX, e.nativeEvent.pageY, false),
+        };
   const startDecor = () => {
     const d = g.decor?.[editRoom] ?? {};
     setDraft({ wall: d.wall, floor: d.floor, bed: d.bed, items: [...(d.items ?? [])] });
@@ -117,6 +178,7 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   );
 
   const onPetted = async (zone: string) => {
+    petLive.act('pet');
     const now = Date.now();
     if (now - lastPet.current < 15000) return; // nagroda za głaskanie co jakiś czas, nie za każdy ruch
     lastPet.current = now;
@@ -143,6 +205,9 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   const HUD = 92;
   const NAV = 46;
   const sceneH = box.h - HUD - NAV;
+  useEffect(() => {
+    sceneHRef.current = sceneH;
+  });
   return (
     <View style={[{ flex: 1, backgroundColor: C.cream, paddingTop: ins.top, paddingBottom: ins.bottom }, NO_SELECT]} onLayout={(e) => setBox({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height - ins.top - ins.bottom })}>
       {/* HUD */}
@@ -186,17 +251,31 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
       </View>
       {/* scena */}
       <View style={{ height: sceneH + NAV, overflow: 'hidden' }} {...swipe.panHandlers}>
-        <Animated.View style={{ flex: 1, transform: [{ translateX: slide.interpolate({ inputRange: [-1, 1], outputRange: [-box.w, box.w] }) }] }}>
+        <Animated.View ref={sceneRef} collapsable={false} onLayout={measureScene} {...handProps} style={{ flex: 1, transform: [{ translateX: slide.interpolate({ inputRange: [-1, 1], outputRange: [-box.w, box.w] }) }] }}>
           {room === 'kitchen' ? <Kitchen g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} busy={false} /> : null}
-          {room === 'living' ? <Living g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
+          {room === 'living' ? <Living g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} partner={partnerRoom === 'living' ? partnerName : null} /> : null}
           {room === 'bath' ? <Bath g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'bedroom' ? <Bedroom g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'wardrobe' ? <Wardrobe g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} me={me} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'play' ? <Play g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
+          <TogetherBurst x={box.w / 2} y={sceneH * 0.5} k={burst} />
+          {partnerName ? <PartnerHandView hand={live.hand} w={box.w} h={sceneH} name={partnerName} g={g} /> : null}
+          {status === 'off' || live.queued ? (
+            <View pointerEvents="none" testID="pet-offline" style={{ position: 'absolute', right: 10, top: 52, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, borderWidth: 2, borderColor: INK, backgroundColor: '#FFF3D6' }}>
+              <Txt v="small" style={{ fontSize: 11 }}>{live.queued ? t('pg.live.queued', { n: live.queued }) : t('pg.live.offline')}</Txt>
+            </View>
+          ) : null}
+          {hist ? <History me={me} partnerName={partnerName} petName={g.name} onClose={() => setHist(false)} /> : null}
           {draft ? <Decorator g={g} room={editRoom} w={box.w} h={sceneH} draft={draft} setDraft={setDraft} onClose={() => { setDraft(null); setDragDecor(null); }} onDragging={setDragDecor} /> : null}
         </Animated.View>
         {/* mała nawigacja pokoi */}
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ height: NAV, flexGrow: 0, backgroundColor: C.cream, borderTopWidth: 3, borderColor: INK }} contentContainerStyle={{ alignItems: 'center', gap: 8, paddingHorizontal: 10, flexGrow: 1, justifyContent: 'center' }}>
+        <View style={{ height: NAV, flexDirection: 'row', alignItems: 'center', backgroundColor: C.cream, borderTopWidth: 3, borderColor: INK }}>
+        {partnerName && live.partner?.room ? (
+          <View style={{ paddingLeft: 8, maxWidth: box.w * 0.42 }}>
+            <PresenceChip name={partnerName} room={live.partner.room} here={live.partner.room === room} doing={live.partner.doing} pet={g.name} onPress={() => go(live.partner!.room as Room, ROOMS.indexOf(live.partner!.room as Room) > idx ? 1 : -1)} />
+          </View>
+        ) : null}
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ height: NAV, flex: 1 }} contentContainerStyle={{ alignItems: 'center', gap: 8, paddingHorizontal: 10, flexGrow: 1, justifyContent: 'center' }}>
           {ROOMS.map((r, i) => (
             <Pressable key={r} onPress={() => go(r, i > idx ? 1 : -1)} testID={`room-${r}`} accessibilityRole="tab" accessibilityState={{ selected: r === room }}
               style={{ paddingHorizontal: 12, paddingVertical: 5, borderRadius: 999, borderWidth: 2.6, borderColor: INK, backgroundColor: r === room ? C.ink : C.white }}>
@@ -204,6 +283,13 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
             </Pressable>
           ))}
         </ScrollView>
+        <Pressable onPress={() => setHist((v) => !v)} testID="pet-history-btn" accessibilityRole="button" accessibilityLabel={t('pg.hist.title')} hitSlop={6}
+          style={{ width: 34, height: 34, marginRight: 8, borderRadius: 17, borderWidth: 2.6, borderColor: INK, backgroundColor: hist ? C.butter : C.white, alignItems: 'center', justifyContent: 'center' }}>
+          <Svg width={18} height={18} viewBox="0 0 24 24">
+            <Path d="M 12 3 A 9 9 0 1 1 3.6 8.6 M 3 3 V 9 H 9 M 12 7 V 12 L 15.5 14.5" fill="none" stroke={INK} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" />
+          </Svg>
+        </Pressable>
+        </View>
       </View>
     </View>
   );

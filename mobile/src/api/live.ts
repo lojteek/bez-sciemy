@@ -76,7 +76,7 @@ export async function connect() {
     s.onopen = () => {
       retry = 0;
       setStatus('on');
-      ping = setInterval(() => send({ type: 'ping' }), 25000);
+      ping = setInterval(() => send({ t: 'ping' }), 25000);
     };
     s.onmessage = (m) => {
       let e: LiveEvent;
@@ -89,6 +89,8 @@ export async function connect() {
         const present = (e.data?.present as string[] | undefined) ?? [];
         partnerOnline = present.some((u) => u !== myId);
         clockSkew = Number(e.data?.server_time ?? 0) * 1000 - Date.now();
+        // po (ponownym) połączeniu stan mógł się zmienić bez nas: świeże dane wspólnych funkcji
+        invalidate(['/pet', '/today', '/garden']);
         statusSubs.forEach((f) => f());
       }
       if (e.type === 'presence' && e.data?.user_id !== myId) {

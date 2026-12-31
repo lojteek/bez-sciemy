@@ -90,6 +90,34 @@ async def _care_reward(c: Ctx, p: Pet, kind: str, idem: str) -> dict:
     return {"xp": meta["xp"], "coins": meta["coins"], "level_up": after if after > before else None}
 
 
+async def apply_together(couple_id: uuid.UUID, kind: str, at: float) -> bool:
+    """Wspólna czynność na dwóch telefonach (wykryta przez kanał na żywo) — bonus przyznaje serwer od razu,
+    raz na wspólną chwilę i najwyżej PK.TOGETHER_DAILY razy dziennie. Bez rankingu: bonus dostaje wspólny
+    zwierzak i wspólny portfel, a w historii nie ma, kto „zaczął”."""
+    from sqlalchemy import func
+
+    from ..db import sessionmaker
+    from ..models import XpLedger
+
+    async with sessionmaker()() as db:
+        p = (await db.execute(select(Pet).where(Pet.couple_id == couple_id).with_for_update())).scalar_one_or_none()
+        if not p or not _adopted(p) or p.sleep_since is not None:
+            return False
+        day0 = now().replace(hour=0, minute=0, second=0, microsecond=0)
+        n = (await db.execute(select(func.count()).select_from(XpLedger).where(
+            XpLedger.couple_id == couple_id, XpLedger.source == "pet_together", XpLedger.created_at >= day0))).scalar_one()
+        if n >= PK.TOGETHER_DAILY or not await award(db, couple_id, "pet_together", f"{kind}:{int(at)}", 0, coins=PK.TOGETHER_COINS):
+            await db.rollback()
+            return False
+        p.closeness = PN.clamp(p.closeness + PK.TOGETHER_CLOSENESS)
+        p.joy = PN.clamp(p.joy + 3)
+        p.version += 1
+        db.add(PetEvent(couple_id=couple_id, user_id=None, kind="together", data={"kind": kind}))
+        await db.commit()
+    await emit(couple_id, "pet", {"act": "together", "kind": kind})
+    return True
+
+
 async def _event(c: Ctx, kind: str, data: dict, user: bool = True) -> None:
     c.db.add(PetEvent(couple_id=c.couple.id, user_id=c.user.id if user else None, kind=kind, data=data))
 

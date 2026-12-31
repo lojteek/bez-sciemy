@@ -12,6 +12,7 @@ from fastapi import APIRouter, Depends, WebSocket, WebSocketDisconnect
 
 from .bus import bus, emit
 from .deps import Ctx, ctx
+from .petgame.live import hub as pet_hub
 from .security import decode_ws_ticket, ws_ticket
 
 router = APIRouter(tags=["ws"])
@@ -80,9 +81,15 @@ async def ws_endpoint(ws: WebSocket, ticket: str):
                 await ws.send_json({"type": m["type"], "data": m["data"]})
 
     task = asyncio.create_task(pump())
+
+    async def out(events):
+        for typ, data, to in events:
+            await emit(cid, typ, data, to=uuid.UUID(to) if to else None)
+
     try:
         await ws.send_json({"type": "hello", "data": {"server_time": time.time(),
-                                                      "present": [k for k, v in presence[c].items() if v > 0]}})
+                                                      "present": [k for k, v in presence[c].items() if v > 0],
+                                                      "pet": pet_hub.snapshot(c)}})
         while True:
             msg = await ws.receive_json()
             t = msg.get("t")
@@ -132,6 +139,24 @@ async def ws_endpoint(ws: WebSocket, ticket: str):
                 if isinstance(pts, list) and len(pts) <= 64:
                     await emit(cid, "live." + t, {"from": u, "pts": pts, "color": msg.get("color"), "w": msg.get("w"),
                                                   "canvas": msg.get("canvas", "main")})
+            elif t == "pet_room":
+                await out(pet_hub.room(c, u, msg.get("room"), str(msg.get("doing") or "")))
+            elif t == "pet_hand":
+                with contextlib.suppress(TypeError, ValueError):
+                    await out(pet_hub.hand(c, u, msg.get("x", 0), msg.get("y", 0), bool(msg.get("on")), msg.get("hold")))
+            elif t == "pet_lock":
+                await out(pet_hub.lock(c, u, str(msg.get("item", "")), bool(msg.get("on"))))
+            elif t == "pet_throw":
+                await out(pet_hub.throw(c, u, msg))
+            elif t == "pet_act":
+                evs = pet_hub.act(c, u, str(msg.get("kind", "")))
+                await out(evs)
+                for typ, data, _ in evs:
+                    if typ == "pet.together":
+                        from .routers.pet import apply_together
+
+                        with contextlib.suppress(Exception):  # bonus to dodatek: błąd bazy nie zrywa kanału
+                            await apply_together(cid, data["kind"], data["at"])
             elif t == "gaze":
                 await emit(cid, "gaze", {"from": u, "x": msg.get("x"), "y": msg.get("y")})
     except (WebSocketDisconnect, RuntimeError, ValueError):
@@ -142,6 +167,8 @@ async def ws_endpoint(ws: WebSocket, ticket: str):
         presence[c][u] -= 1
         await bus().unsubscribe(c, q)
         if presence[c][u] <= 0:
+            with contextlib.suppress(Exception):
+                await out(pet_hub.leave(c, u))
             touch_consent[c].pop(u, None)
             touches[c].pop(u, None)
             holds[c].pop(u, None)

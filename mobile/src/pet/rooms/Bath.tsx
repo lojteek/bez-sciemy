@@ -19,6 +19,7 @@ import type { PetBrain } from '../brain';
 import { CAT_DIRT } from '../CatRig';
 import { DOG_DIRT } from '../DogRig';
 import { dirtFromHygiene, spotToView } from '../geometry';
+import { petLive } from '../together';
 import { INK } from '../palette';
 import { PetStage } from '../PetStage';
 import { DecorLayer } from './DecorLayer';
@@ -119,6 +120,7 @@ export function Bath({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
     const cy = id === 'shower' ? y + 50 : y;
     const hit = spots.map((s, i) => (!s.hidden && Math.hypot(s.x - x, s.y - cy) < R + s.r ? i : -1)).filter((i) => i >= 0);
     const onPet = x > petLeft + size * 0.15 && x < petLeft + size * 0.85 && cy > petTop + size * 0.2 && cy < rimY;
+    if (onPet) petLive.act(id === 'brush' ? 'brush' : 'bath'); // druga osoba myjąca w tej samej chwili = wspólna kąpiel
     brain.set({ interaction: onPet ? (id === 'towel' ? 'towel' : id === 'brush' ? 'brush' : id) : 'none', focus: { x: (x - (petLeft + size / 2)) / (size / 2), y: (y - (petTop + size * 0.5)) / (size / 2) } });
     if (!hit.length) return;
     const now = Date.now();

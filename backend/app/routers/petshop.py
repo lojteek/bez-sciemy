@@ -248,6 +248,7 @@ async def decor(b: Decor, c: Ctx = Depends(ctx)):
     rooms[b.room] = room
     p.decor = rooms
     p.decor_version += 1
+    await _event(c, "decor", {"room": b.room})
     await c.db.commit()
     await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "decor", "room": b.room})
     return await pet_out(c, p)

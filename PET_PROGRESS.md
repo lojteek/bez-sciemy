@@ -18,19 +18,83 @@ Nic tutaj nie było testowane na fizycznym telefonie. Sprawdzone są tylko web (
 | E2 | Pies i kot (rigi), kuchnia, animacje, karmienie gestem, adopcja | gotowe (szczegóły niżej) |
 | E3 | Łazienka (maska brudu), sypialnia, salon z fizyką | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E4 | Garderoba, dekorowanie, sklep i ekonomia, sztuczki (minimalne liczby przedmiotów ze specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
-| E5 | Synchronizacja wspólnej opieki | częściowo |
+| E5 | Synchronizacja wspólnej opieki | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E6 | Etapy rozwoju | częściowo |
 | E7 | 10 minigier | brak |
 | E8 | Ogródek, widżety, Premium | częściowo |
 | E9 | Testy, balans, optymalizacja | częściowo |
 
 Szczegóły statusów częściowych:
-- **E5**: ten sam stan na obu telefonach, zdarzenia WS i komunikaty „Ola karmi…” są gotowe. Brak: obecności w pokoju, blokad przedmiotów i rzucania piłki między telefonami.
 - **E6**: 5 etapów zmienia proporcje rigu i odblokowania (gotowanie od poziomu 7). Brak: osobnych animacji i umiejętności dla każdego etapu.
 - **E8**: w ogródku, zakładce My i podglądzie widżetu jest już nowy rig. Brak: zachowań w ogródku, nowych widżetów i kosmetyków Premium.
 - **E9**: jest test balansu potrzeb na serwerze. Brak: pomiaru FPS na telefonie.
 
 **Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze dla zgodności. Stare ubranka przechodzą do nowych slotów (`normalize_outfit`), a stare przedmioty z nagród zostają w ekwipunku.
+
+## E5 — co jest zrobione
+
+Zasada: prawdziwy stan gry (potrzeby, monety, ekwipunek, wystrój) trzyma baza i zmienia go tylko REST z blokadą wiersza. Kanał na żywo (WebSocket) przenosi wyłącznie lekkie sygnały, bez klatek animacji: palec najwyżej ~12 razy na sekundę, rzut jako jedno zdarzenie z prędkością. Animację i fizykę liczy każdy telefon u siebie.
+
+### Serwer (`petgame/live.py`, `ws.py`)
+- `PetHub` w pamięci procesu WS przechowuje:
+  - pokój i czynność każdej osoby;
+  - ostatni ruch palca;
+  - blokady przedmiotów (wygasają same po 12 s, zwalniają się przy zmianie pokoju i rozłączeniu);
+  - wspólne chwile.
+- Nowe komunikaty: `pet_room`, `pet_hand`, `pet_lock`, `pet_throw`, `pet_act`. Serwer wysyła `pet.room`, `pet.hand`, `pet.lock`, `pet.throw`, `pet.together`. `hello` po połączeniu zawiera migawkę pokoi i blokad.
+- Palec i rzut trafiają tylko do drugiej osoby w tym samym pokoju. Wartości są przycinane do zakresu, a częstotliwość ograniczona.
+- Wspólna chwila: ta sama czynność (głaskanie, kąpiel, czesanie, gotowanie, zabawa) obu osób w tym samym pokoju w ciągu 2,5 s.
+  - Bonus przyznaje serwer od razu w `apply_together`: +5 bliskości, +3 radości, 3 monety do wspólnego portfela.
+  - Raz na wspólną chwilę (idempotentnie), najwyżej 6 razy dziennie, przerwa 20 s.
+  - W historii nie ma, kto „zaczął”. Nie ma rankingu opiekunów.
+- Nowe wpisy historii: `decor` (zapis wystroju) i `together`.
+- Ograniczenie: stan na żywo jest w pamięci jednego procesu WS, tak samo jak obecność i Love Touch. Przy kilku procesach WS trzeba go przenieść do Redis.
+
+### Aplikacja (`pet/together.ts`, `PartnerLayer.tsx`, zmiany w pokojach)
+- Znacznik obecności na pasku pokoi: „Ola jest w kuchni” → „Ola jest tutaj” → „Ola urządza pokój”. Stuknięcie przenosi do pokoju drugiej osoby.
+  - Wejście drugiej osoby do mojego pokoju: zwierzak się cieszy i pojawia się komunikat „Ola dołącza · Salon”.
+- Palec drugiej osoby: miękkie kółko z inicjałem i imieniem, z ikoną niesionej rzeczy (zabawka, jedzenie, ubranie, mebel). Znika po puszczeniu i po zmianie pokoju.
+- Wspólne głaskanie, kąpiel, czesanie i mieszanie w garnku: serduszka nad zwierzakiem i komunikat, np. „Wspólne głaskanie · Pestka jest w siódmym niebie”.
+- Salon:
+  - Rzut zabawki widać na drugim telefonie (ta sama pozycja i prędkość, lot liczony lokalnie).
+  - Mocny rzut w górę przelatuje przez sufit na telefon drugiej osoby i spada z góry, z komunikatem „Zabawka leci od: Ola!”.
+- Blokada: zabawki trzymanej przez drugą osobę nie da się wziąć („Ola trzyma tę zabawkę”). Jeśli obie osoby złapią ją w tej samej chwili, serwer przyznaje ją jednej, a druga ją puszcza.
+- Historia opieki (przycisk zegara): ostatnie 30 zdarzeń, np. karmienie, gotowanie, kąpiel, zakupy, sztuczki, wystrój, wspólne chwile. Kto: „Ty”, imię albo zwierzak.
+- Bez internetu: opieka (głaskanie, czesanie, kąpiel, zabawa, sen) trafia do kolejki z kluczem idempotencji. Kolejka wysyła się po ponownym połączeniu i co 12 s, a powtórzenie nie liczy się podwójnie. Widoczny jest znacznik „Bez internetu · do wysłania: N”.
+- Ponowne połączenie: klient przypomina serwerowi swój pokój, pobiera świeży stan (`/pet`, `/today`, `/garden`) i wysyła kolejkę.
+- Poprawki przy okazji:
+  - komunikaty (toast) bez „Cofnij” nie blokują już dotyku, wcześniej zasłaniały tackę w grze;
+  - ping WebSocketu miał zły format.
+- Jednoczesne karmienie i podwójne wydanie monet obsługiwała już blokada wiersza z E2/E4. Jest na to test.
+
+### Testy E5
+- Backend `tests/test_petlive.py`, 7 testów:
+  - pokoje i zwalnianie blokad;
+  - palec tylko do tego samego pokoju, z limitem częstotliwości;
+  - blokada „kto pierwszy”, wygasanie, cudzej nie zdejmie;
+  - rzut z przycinaniem;
+  - wspólna chwila (okno, pokój, przerwa);
+  - bonus raz na chwilę i dzienny limit;
+  - jednoczesne karmienie z dwóch telefonów.
+  - Cały backend: 157 testów zaliczonych.
+- E2E `mobile/e2e/petlive.cjs` (dwa konta, Playwright, web), cały przechodzi, 3 przebiegi z rzędu:
+  - obecność w różnych pokojach i w tym samym;
+  - palec drugiej osoby w tym samym miejscu sceny;
+  - wspólne głaskanie: serduszka i dokładnie jeden bonus;
+  - blokada piłki i rzut przez sufit na drugi telefon;
+  - zmiana pokoju (palec znika);
+  - głaskanie bez internetu w kolejce, zapisane po powrocie sieci;
+  - historia;
+  - wyjście z gry (znacznik znika);
+  - brak błędów konsoli.
+- `e2e/pet.cjs` i `e2e/petshop.cjs` nadal przechodzą.
+- Zrzuty: `design-audit/pet/e5/e5-01…e5-08.png`.
+
+### Znane braki E5
+- Nic nie było sprawdzane na dwóch fizycznych telefonach.
+- Przymiarka ubrań i szkic wystroju drugiej osoby nie są widoczne na żywo; widać palec z niesioną rzeczą, a wynik po zapisie.
+- Na telefonach o różnych proporcjach palec drugiej osoby jest przeliczany proporcjonalnie do sceny, więc może być lekko przesunięty względem przedmiotów.
+- Kuchnia: w jednym ręcznym teście głaskanie myszką nie zadziałało przy zwierzaku (możliwe, że przez nakładkę). Do sprawdzenia na telefonie.
 
 ## E4 — co jest zrobione
 
