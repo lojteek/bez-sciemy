@@ -475,15 +475,9 @@ function Tasks({ g, run }: { g: Garden; run: (fn: () => Promise<unknown>, ok?: s
             small
             kind="outline"
             icon="paw"
-            disabled={g.pet.found_today}
-            label={g.pet.found_today ? t('garden.pet_found_done') : t('garden.pet_find', { name: g.pet.name })}
-            onPress={() =>
-              run(async () => {
-                const r = (await gardenAct('pet-find')) as Garden & { found?: { water?: number; coins?: number; seed?: string } };
-                const f = r.found;
-                if (f) toast(f.water !== undefined ? t('garden.found_water', { n: f.water }) : f.coins ? t('garden.found_coins', { n: f.coins }) : t('garden.found_seed', { name: t(`plant.${f.seed}` as Key) }));
-              })
-            }
+            label={g.pet.found_today ? t('garden.pet_visit', { name: g.pet.name }) : t('garden.pet_dig', { name: g.pet.name })}
+            onPress={() => router.push('/us/pet?room=garden')}
+            testID="garden-pet-room"
           />
         ) : null}
       </View>

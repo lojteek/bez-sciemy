@@ -11,7 +11,7 @@ import { act, DateField, PhotoPick, validDay, type Picked } from '@/ui/forms';
 import { Avatar, Btn, Card, Chip, Divider, Field, Header, Row, Screen, Toggle, Txt } from '@/ui/kit';
 import { C, S } from '@/ui/theme';
 
-const CATS = ['reaction', 'mood', 'game', 'daily', 'calendar', 'letter', 'coupon', 'secret', 'capsule'] as const;
+const CATS = ['reaction', 'mood', 'game', 'daily', 'calendar', 'letter', 'coupon', 'secret', 'capsule', 'thought', 'eat', 'garden', 'pet'] as const;
 
 export default function Settings() {
   const c = useCouple().data;

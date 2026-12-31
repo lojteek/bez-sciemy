@@ -3,6 +3,7 @@ package app.bezsciemy.android.widget
 
 import android.content.Context
 import android.content.Intent
+import android.graphics.Bitmap
 import android.net.Uri
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
@@ -11,6 +12,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
+import androidx.glance.Image
+import androidx.glance.ImageProvider
+import androidx.glance.layout.ContentScale
+import androidx.glance.layout.fillMaxWidth
 import androidx.glance.LocalSize
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
@@ -46,11 +51,12 @@ open class BzWidget(private val kind: Kind) : GlanceAppWidget() {
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         val stored = context.getSharedPreferences(WidgetData.PREFS, Context.MODE_PRIVATE).getString(WidgetData.KEY, null)
-        provideContent { Content(context, stored) }
+        val bmp = kind.image?.let { WidgetImages.load(context, it) }
+        provideContent { Content(context, stored, bmp) }
     }
 
     @Composable
-    private fun Content(ctx: Context, stored: String?) {
+    private fun Content(ctx: Context, stored: String?, bmp: Bitmap?) {
         val size = LocalSize.current
         // Android nie ma osobnej blokady dla widżetów aplikacji (poza AOD w niektórych nakładkach) — wariant `home`
         val r = WidgetData.render(stored, kind, lock = false, t = { tr(ctx, it) })
@@ -61,6 +67,7 @@ open class BzWidget(private val kind: Kind) : GlanceAppWidget() {
                 .clickable(actionStartActivity(intent)).semantics { contentDescription = tr(ctx, "widget." + kind.id) + ": " + r.big },
             verticalAlignment = Alignment.CenterVertically,
         ) {
+            if (bmp != null && !r.locked) Image(ImageProvider(bmp), contentDescription = null, modifier = GlanceModifier.defaultWeight().fillMaxWidth(), contentScale = ContentScale.Fit)
             if (r.big.isNotEmpty()) Text(r.big, style = TextStyle(color = fg, fontSize = if (size.width < 200.dp) 22.sp else 32.sp, fontWeight = FontWeight.Bold), maxLines = 4)
             if (r.sub.isNotEmpty()) Text(r.sub, style = TextStyle(color = fg, fontSize = 13.sp), maxLines = 3)
         }
@@ -85,3 +92,14 @@ class GardenWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppW
 class PlantWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = BzWidget(Kind.PLANT) }
 class TreeWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = BzWidget(Kind.TREE) }
 class GardenPetWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = BzWidget(Kind.GARDEN_PET) }
+class PetWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = BzWidget(Kind.PET) }
+class PetMoodWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = BzWidget(Kind.PET_MOOD) }
+class PetRoomWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = BzWidget(Kind.PET_ROOM) }
+class PetNamesWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = BzWidget(Kind.PET_NAMES) }
+
+/** PNG zwierzaka zapisane przez aplikację (src/pet/WidgetImages.tsx) w katalogu prywatnym aplikacji. */
+object WidgetImages {
+    val NAMES = setOf("pet_plain", "pet_room", "pet_garden")
+    fun file(ctx: Context, name: String) = java.io.File(ctx.filesDir, "widgets").apply { mkdirs() }.resolve("$name.png")
+    fun load(ctx: Context, name: String): Bitmap? = file(ctx, name).takeIf { it.exists() }?.let { android.graphics.BitmapFactory.decodeFile(it.path) }
+}

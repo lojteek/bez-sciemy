@@ -5,7 +5,7 @@ import org.json.JSONObject
 import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 
-enum class Kind(val id: String, val free: Boolean, val sizes: List<String>, val link: String) {
+enum class Kind(val id: String, val free: Boolean, val sizes: List<String>, val link: String, val image: String? = null) {
     COUNTER("counter", true, listOf("small", "medium", "lock"), "today"),
     MOOD("mood", true, listOf("small", "medium", "lock"), "mood"),
     QUESTION("question", true, listOf("medium", "large"), "daily/question"),
@@ -24,7 +24,12 @@ enum class Kind(val id: String, val free: Boolean, val sizes: List<String>, val 
     GARDEN("garden", true, listOf("medium", "large"), "us/garden"),
     PLANT("plant", true, listOf("small", "lock"), "us/garden?water=1"),
     TREE("tree", true, listOf("small", "medium"), "us/tree"),
-    GARDEN_PET("garden_pet", true, listOf("small", "medium"), "us/garden");
+    GARDEN_PET("garden_pet", true, listOf("small", "medium"), "us/pet?room=garden", "pet_garden"),
+    // zwierzak: obraz (PNG z aplikacji, ten sam rysunek co podgląd) + imię i stan z migawki
+    PET("pet", true, listOf("small", "medium"), "us/pet", "pet_plain"),
+    PET_MOOD("pet_mood", true, listOf("small", "lock"), "us/pet", "pet_plain"),
+    PET_ROOM("pet_room", false, listOf("medium", "large"), "us/pet?room=living", "pet_room"),
+    PET_NAMES("pet_names", false, listOf("small", "medium"), "us/pet", "pet_plain");
 
     val deepLink: String get() = "bezsciemy:///$link"
 }
@@ -88,7 +93,14 @@ object WidgetData {
                 }
             } ?: (t("widget.garden.empty") to "")
             Kind.TREE -> obj("tree")?.let { t("tree.stage." + it.optString("stage")) to "${it.optInt("days")} ${t("widget.days")}" } ?: ("—" to "")
-            Kind.GARDEN_PET -> (obj("garden_pet")?.optString("name") ?: "—") to t("widget.garden_pet.sub")
+            Kind.GARDEN_PET, Kind.PET, Kind.PET_MOOD, Kind.PET_ROOM, Kind.PET_NAMES -> obj("pet")?.let { p ->
+                val state = t("widget.pet.now").replace("{state}", t("widget.pet.mood." + p.optString("mood")))
+                p.optString("name") to when (kind) {
+                    Kind.PET_NAMES -> pair
+                    Kind.GARDEN_PET -> t("widget.garden_pet.sub")
+                    else -> state
+                }
+            } ?: (obj("garden_pet")?.optString("name")?.let { it to t("widget.garden_pet.sub") } ?: (t("widget.pet.none") to ""))
         }
         return Render(big, sub, false, bg, fg(bg), kind.deepLink)
     }

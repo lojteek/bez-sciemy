@@ -3,7 +3,7 @@
 // w Expo Go i w przeglądarce go nie ma — wtedy zapis jest pomijany (podgląd w aplikacji działa dalej).
 import { NativeModules, Platform } from 'react-native';
 
-type Bridge = { setSnapshot(json: string): Promise<void>; reload(): Promise<void> };
+type Bridge = { setSnapshot(json: string): Promise<void>; setImage?(name: string, base64: string): Promise<void>; reload(): Promise<void> };
 const mod: Bridge | undefined = Platform.OS === 'web' ? undefined : (NativeModules.BezSciemyWidgets as Bridge | undefined);
 
 // własne nazwy roślin nie trafiają na ekran blokady (zostaje nazwa gatunku)
@@ -23,6 +23,17 @@ export async function pushSnapshot(snap: Record<string, unknown>, designs: unkno
     // osobne warianty: ekran główny (pełny) i blokada (bez prywatnych treści, jeśli tak ustawiono)
     await mod.setSnapshot(JSON.stringify({ home: snap, lock: forLockScreen(snap, hidePrivate), designs, saved_at: new Date().toISOString() }));
     await mod.reload();
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** Zapisuje PNG (base64) do wspólnego magazynu widżetów pod nazwą `name` (np. pet_room). */
+export async function pushImage(name: string, base64: string) {
+  if (!mod?.setImage) return false;
+  try {
+    await mod.setImage(name, base64);
     return true;
   } catch {
     return false;

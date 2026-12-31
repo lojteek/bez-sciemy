@@ -7,7 +7,7 @@ import { Eyes, MOOD_EYES } from './Eyes';
 import Svg from 'react-native-svg';
 import { PlantArt, TreeArt } from './garden/art';
 import { useQuery } from '@/api/query';
-import { PetAvatar } from '@/pet/Avatar';
+import { PetWidgetArt } from '@/pet/WidgetArt';
 import type { PetGame } from '@/pet/api';
 import { HeartShape } from './ThoughtHeart';
 import { Icon } from './icons';
@@ -34,6 +34,7 @@ export type Snapshot = {
   garden?: { water: number; water_cap: number; bloom: number; plants: WPlant[] } | null;
   tree?: { stage: string; stage_idx: number; days: number } | null;
   garden_pet?: { name: string; species: string } | null;
+  pet?: { name: string; species: string; stage: string; mood: string; asleep: boolean; night: boolean; needs: Record<string, number> } | null;
 };
 type WPlant = { id: string; species: string; name: string | null; stage: number; stage_name: string; progress: number; needs_water: boolean; bloom: boolean };
 const plantName = (p: WPlant) => p.name || t(`plant.${p.species}` as Key);
@@ -284,21 +285,11 @@ export function WidgetPreview({ kind, size, bg, names, s, now }: { kind: string;
       );
       break;
     case 'garden_pet':
-      body = (
-        <Row>
-          <GardenPet size={size === 'small' ? 90 : 100} />
-          {size !== 'small' ? (
-            <View style={{ flex: 1 }}>
-              <Txt v="title" color={fg}>
-                {s?.garden_pet?.name ?? '—'}
-              </Txt>
-              <Txt v="small" color={fg}>
-                {t('widget.garden_pet.sub')}
-              </Txt>
-            </View>
-          ) : null}
-        </Row>
-      );
+    case 'pet':
+    case 'pet_mood':
+    case 'pet_room':
+    case 'pet_names':
+      body = <PetBody kind={kind} size={size} s={s} fg={fg} w={w} h={h} />;
       break;
     case 'drawing':
       body = s?.drawing?.length ? <StrokesView strokes={s.drawing} size={Math.min(w, h) - 24} bg="transparent" /> : <Txt color={fg}>{t('widget.no_drawing')}</Txt>;
@@ -328,11 +319,47 @@ function Row({ children }: { children: React.ReactNode }) {
   return <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>{children}</View>;
 }
 
-function GardenPet({ size }: { size: number }) {
-  const pet = useQuery<PetGame>('/pet').data;
+/** Widżety zwierzaka: wygląd z gry (ten sam rysunek trafia jako obraz do widżetów natywnych), tekst z migawki. */
+function PetBody({ kind, size, s, fg, w, h }: { kind: string; size: Size; s?: Snapshot; fg: string; w: number; h: number }) {
+  const g = useQuery<PetGame>('/pet').data;
+  const gd = useQuery<{ plants: { species: string; bloom: boolean }[] }>(kind === 'garden_pet' ? '/garden' : null).data;
+  const p = s?.pet;
+  if (!g?.adopted || !p) return <Txt v="small" color={fg}>{t('widget.pet.none')}</Txt>;
+  const state = t('widget.pet.now', { state: t(`widget.pet.mood.${p.mood}` as Key) });
+  if (size === 'lock') {
+    return (
+      <View testID={`wpet-${kind}`}>
+        <Txt v="title" color={fg} numberOfLines={1}>{p.name}</Txt>
+        <Txt v="small" color={fg} numberOfLines={1}>{state}</Txt>
+      </View>
+    );
+  }
+  const pad = 16;
+  const scene = kind === 'pet_room' ? 'room' : kind === 'garden_pet' ? 'garden' : 'plain';
+  const names = s && s.names.partner ? t('widget.names', { a: s.names.me, b: s.names.partner }) : s?.names.me ?? '';
+  const sub = kind === 'pet_names' ? names : kind === 'garden_pet' ? t('widget.garden_pet.sub') : state;
+  if (scene !== 'plain') {
+    // pełne tło sceny, podpis w rogu
+    return (
+      <View style={{ margin: -pad, width: w, height: h }} testID={`wpet-${kind}`}>
+        <PetWidgetArt pet={g} scene={scene} w={w} h={h} night={p.night} plants={(gd?.plants ?? []).filter((x) => x.bloom).map((x) => x.species)} />
+        <View style={{ position: 'absolute', left: 12, top: 10, backgroundColor: '#FFFFFFE6', borderRadius: 12, borderWidth: 2, borderColor: C.ink, paddingHorizontal: 8, paddingVertical: 3 }}>
+          <Txt v="label">{p.name}</Txt>
+          {size !== 'small' ? <Txt v="small">{sub}</Txt> : null}
+        </View>
+      </View>
+    );
+  }
+  const art = size === 'small' ? (kind === 'pet' ? 120 : 72) : 120;
   return (
-    <View style={{ width: size, height: size }}>
-      <PetAvatar size={size} pet={pet} live={false} />
+    <View style={{ flexDirection: size === 'small' ? 'column' : 'row', alignItems: 'center', gap: 8, flex: 1 }} testID={`wpet-${kind}`}>
+      <PetWidgetArt pet={g} scene="plain" w={art} h={art} night={p.night} />
+      {size !== 'small' || kind !== 'pet' ? (
+        <View style={{ flex: size === 'small' ? 0 : 1, flexShrink: 0, alignItems: size === 'small' ? 'center' : 'flex-start' }}>
+          <Txt v={size === 'small' ? 'label' : 'title'} color={fg} numberOfLines={1} style={{ flexShrink: 0 }}>{p.name}</Txt>
+          <Txt v="small" color={fg} numberOfLines={2}>{kind === 'pet_mood' && size === 'small' ? t(`widget.pet.mood.${p.mood}` as Key) : sub}</Txt>
+        </View>
+      ) : null}
     </View>
   );
 }

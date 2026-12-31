@@ -31,7 +31,7 @@ const hap = (k: 'light' | 'ok' | 'warn') => {
   else void Haptics.notificationAsync(k === 'ok' ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Warning).catch(() => {});
 };
 
-export const WEAR_TABS = ['head', 'face', 'body', 'costume', 'neck', 'bow', 'feet', 'back'] as const;
+export const WEAR_TABS = ['head', 'face', 'body', 'costume', 'neck', 'bow', 'feet', 'back', 'aura'] as const;
 type Tab = (typeof WEAR_TABS)[number];
 const tabOf = (it: ShopItem): Tab => (it.id.startsWith('costume_') ? 'costume' : (it.slot as Tab));
 const CHIPS_H = 40;
@@ -86,6 +86,7 @@ export function Wardrobe({ g, brain, pose, w, h, me, onPetted, onTapPet }: {
     body: { x: 150, y: hb.neckY + (284 - hb.neckY) * 0.42 },
     back: { x: 150, y: hb.neckY + (284 - hb.neckY) * 0.3 },
     feet: { x: 150, y: 276 },
+    aura: { x: 150, y: 170 }, // efekt: wystarczy upuścić na zwierzaka
   };
   const toRig = (x: number, y: number) => ({ x: ((x - petLeft) / size) * 300, y: ((y - petTop) / size) * 300 });
   const toScene = (px: number, py: number) => ({ x: px - origin.current.x, y: py - origin.current.y });
@@ -119,7 +120,7 @@ export function Wardrobe({ g, brain, pose, w, h, me, onPetted, onTapPet }: {
     if (!onPet) return;
     // najbliższa strefa ciała; tułów i grzbiet to ta sama okolica
     const near = (Object.keys(zones) as WearSlot[]).reduce((a, k) => (Math.hypot(r.x - zones[k].x, r.y - zones[k].y) < Math.hypot(r.x - zones[a].x, r.y - zones[a].y) ? k : a), 'head' as WearSlot);
-    const okZone = near === slot || (['body', 'back'].includes(near) && ['body', 'back'].includes(slot)) || Math.hypot(r.x - zones[slot].x, r.y - zones[slot].y) < 46;
+    const okZone = near === slot || slot === 'aura' || (['body', 'back'].includes(near) && ['body', 'back'].includes(slot)) || Math.hypot(r.x - zones[slot].x, r.y - zones[slot].y) < 46;
     if (!okZone) {
       brain.play('head_tilt');
       hap('warn');

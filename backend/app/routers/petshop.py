@@ -16,9 +16,11 @@ from ..bus import emit
 from ..deps import Ctx, ctx, err
 from ..garden.economy import lock_garden, spend
 from ..models import InventoryItem, Pet
+from ..notify import notify
 from ..petgame import needs as PN
 from ..petgame import shop as SH
 from ..premium import couple_premium
+from ..progress import _bump
 from ..security import now
 from .pet import _adopted, _care_reward, _event, _idem, _locked, _pet, grew_push, pet_out
 
@@ -62,6 +64,10 @@ async def buy_item(b: Buy, c: Ctx = Depends(ctx)):
     await _event(c, "buy", {"item": b.item})
     await c.db.commit()
     await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "buy", "item": b.item})
+    # nowa zabawka: druga osoba dostaje najwyżej jedno takie powiadomienie dziennie
+    if meta["cat"] == "toy" and c.partner_id and await _bump(c.db, c.couple.id, f"pgift:{c.today()}") == 1:
+        await c.db.commit()
+        await notify(c.db, c.partner_id, c.couple.id, "pet", "pet_gift", "/us/pet?room=living", {"name": c.user.name})
     return {**await pet_out(c, p), "bought": b.item}
 
 

@@ -109,6 +109,24 @@
     <string name="bz_widget_note_desc" formatted="false">Liścik od drugiej osoby</string>
     <string name="bz_widget_open_app" formatted="false">Otwórz aplikację, aby załadować widżet</string>
     <string name="bz_widget_partner_answered" formatted="false">Druga osoba już odpowiedziała</string>
+    <string name="bz_widget_pet" formatted="false">Zwierzak</string>
+    <string name="bz_widget_pet_desc" formatted="false">Wasz zwierzak taki, jaki jest teraz</string>
+    <string name="bz_widget_pet_mood_bored" formatted="false">pora zabawy</string>
+    <string name="bz_widget_pet_mood_calm" formatted="false">spokojny dzień</string>
+    <string name="bz_widget_pet_mood_dirty" formatted="false">pora kąpieli</string>
+    <string name="bz_widget_pet_mood_happy" formatted="false">świetny humor</string>
+    <string name="bz_widget_pet_mood_hungry" formatted="false">pora jedzenia</string>
+    <string name="bz_widget_pet_mood_lonely" formatted="false">tęsknota za Wami</string>
+    <string name="bz_widget_pet_mood_sleeping" formatted="false">słodki sen</string>
+    <string name="bz_widget_pet_mood_tired" formatted="false">pora odpoczynku</string>
+    <string name="bz_widget_pet_none" formatted="false">Adoptujcie zwierzaka</string>
+    <string name="bz_widget_pet_now" formatted="false">Teraz: {state}</string>
+    <string name="bz_widget_pet_mood" formatted="false">Humor zwierzaka</string>
+    <string name="bz_widget_pet_mood_desc" formatted="false">Czego zwierzak teraz potrzebuje</string>
+    <string name="bz_widget_pet_names" formatted="false">Zwierzak i Wy</string>
+    <string name="bz_widget_pet_names_desc" formatted="false">Zwierzak z Waszymi imionami</string>
+    <string name="bz_widget_pet_room" formatted="false">Zwierzak w pokoju</string>
+    <string name="bz_widget_pet_room_desc" formatted="false">Zwierzak w urządzonym przez Was pokoju, w dzień i w nocy</string>
     <string name="bz_widget_photo" formatted="false">Zdjęcie</string>
     <string name="bz_widget_photo_desc" formatted="false">Najnowsze zdjęcie ze wspomnień</string>
     <string name="bz_widget_plant" formatted="false">Roślina</string>

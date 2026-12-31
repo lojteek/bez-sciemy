@@ -24,6 +24,14 @@ class BezSciemyWidgetsModule(private val ctx: ReactApplicationContext) : ReactCo
     }
 
     @ReactMethod
+    fun setImage(name: String, base64: String, promise: Promise) {
+        // tylko znane nazwy obrazów zwierzaka — bez ścieżek z zewnątrz
+        if (name !in WidgetImages.NAMES) { promise.reject("bad_image", "unknown image"); return }
+        runCatching { WidgetImages.file(ctx, name).writeBytes(android.util.Base64.decode(base64, android.util.Base64.DEFAULT)) }
+            .onSuccess { promise.resolve(null) }.onFailure { promise.reject("write", it) }
+    }
+
+    @ReactMethod
     fun reload(promise: Promise) {
         CoroutineScope(Dispatchers.Default).launch {
             Kind.values().forEach { k -> runCatching { BzWidget(k).updateAll(ctx) } }

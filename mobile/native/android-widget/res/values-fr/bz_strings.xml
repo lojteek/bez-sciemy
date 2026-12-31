@@ -109,6 +109,24 @@
     <string name="bz_widget_note_desc" formatted="false">Un mot de l’autre personne</string>
     <string name="bz_widget_open_app" formatted="false">Ouvre l’appli pour charger le widget</string>
     <string name="bz_widget_partner_answered" formatted="false">L’autre personne a déjà répondu</string>
+    <string name="bz_widget_pet" formatted="false">Animal</string>
+    <string name="bz_widget_pet_desc" formatted="false">Votre animal tel qu\'il est en ce moment</string>
+    <string name="bz_widget_pet_mood_bored" formatted="false">l\'heure de jouer</string>
+    <string name="bz_widget_pet_mood_calm" formatted="false">une journée calme</string>
+    <string name="bz_widget_pet_mood_dirty" formatted="false">l\'heure du bain</string>
+    <string name="bz_widget_pet_mood_happy" formatted="false">de très bonne humeur</string>
+    <string name="bz_widget_pet_mood_hungry" formatted="false">l\'heure de manger</string>
+    <string name="bz_widget_pet_mood_lonely" formatted="false">vous manque</string>
+    <string name="bz_widget_pet_mood_sleeping" formatted="false">doux rêves</string>
+    <string name="bz_widget_pet_mood_tired" formatted="false">l\'heure de se reposer</string>
+    <string name="bz_widget_pet_none" formatted="false">Adoptez un animal</string>
+    <string name="bz_widget_pet_now" formatted="false">En ce moment : {state}</string>
+    <string name="bz_widget_pet_mood" formatted="false">Humeur de l\'animal</string>
+    <string name="bz_widget_pet_mood_desc" formatted="false">Ce dont votre animal a besoin</string>
+    <string name="bz_widget_pet_names" formatted="false">Votre animal et vous</string>
+    <string name="bz_widget_pet_names_desc" formatted="false">Votre animal avec vos prénoms</string>
+    <string name="bz_widget_pet_room" formatted="false">Animal dans sa pièce</string>
+    <string name="bz_widget_pet_room_desc" formatted="false">Votre animal dans la pièce décorée, de jour comme de nuit</string>
     <string name="bz_widget_photo" formatted="false">Photo</string>
     <string name="bz_widget_photo_desc" formatted="false">La dernière photo de vos souvenirs</string>
     <string name="bz_widget_plant" formatted="false">Plante</string>

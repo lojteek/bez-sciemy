@@ -34,18 +34,19 @@ import { STAGES, type Stage } from './types';
 import { Arcade } from './games/Arcade';
 import { joinRun, startRun, type GameId, type GamesInfo, type Run } from './games/kit';
 import { GamePlay } from './games/Play';
+import { Garden } from './rooms/Garden';
 
-export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom', 'wardrobe', 'play', 'games'];
+export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom', 'wardrobe', 'garden', 'play', 'games'];
 // w przeglądarce przeciąganie palcem/myszą nie może zaznaczać tekstu (zaznaczenie przewija i przerywa gest)
 const NO_SELECT = (Platform.OS === 'web' ? { userSelect: 'none' } : {}) as object;
 const NEEDS = ['fullness', 'energy', 'hygiene', 'fun', 'closeness'] as const;
 // co zwykle robi się w danym pokoju (podpis obecności dla drugiej osoby)
-const DOING: Partial<Record<Room, Doing>> = { kitchen: 'feed', living: 'play', bath: 'bath', bedroom: 'sleep', wardrobe: 'dress', play: 'train', games: 'game' };
+const DOING: Partial<Record<Room, Doing>> = { kitchen: 'feed', living: 'play', bath: 'bath', bedroom: 'sleep', wardrobe: 'dress', play: 'train', games: 'game', garden: 'garden' };
 
-export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerName?: string }) {
+export function Game({ g, me, partnerName, initialRoom }: { g: PetGame; me: string; partnerName?: string; initialRoom?: string }) {
   const ins = useSafeAreaInsets();
   const [box, setBox] = useState({ w: 360, h: 640 });
-  const [room, setRoom] = useState<Room>('kitchen');
+  const [room, setRoom] = useState<Room>(() => (ROOMS.includes(initialRoom as Room) ? (initialRoom as Room) : 'kitchen'));
   const [slide] = useState(() => new Animated.Value(0));
   const brain = useMemo(() => new PetBrain(g.species!, g.personality, 'kitchen'), [g.species, g.personality]);
   const pose = usePetPose(brain);
@@ -283,7 +284,7 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
               <View style={{ width: `${g.pet_level.progress * 100}%`, height: 6, backgroundColor: C.tomato }} />
             </View>
           </View>
-          {room === 'games' ? null : <Pressable onPress={() => (draft ? setDraft(null) : startDecor())} testID="pet-decorate" accessibilityRole="button" accessibilityLabel={t('pg.decor.open')} hitSlop={6}
+          {room === 'games' || room === 'garden' ? null : <Pressable onPress={() => (draft ? setDraft(null) : startDecor())} testID="pet-decorate" accessibilityRole="button" accessibilityLabel={t('pg.decor.open')} hitSlop={6}
             style={{ width: 40, height: 40, borderRadius: 20, borderWidth: 3, borderColor: INK, backgroundColor: draft ? C.butter : C.white, alignItems: 'center', justifyContent: 'center' }}>
             <Svg width={22} height={22} viewBox="0 0 24 24">
               <Path d="M 4 20 L 4 14 L 10 14 L 10 20 Z M 7 14 V 9 M 3 9 H 21 L 19 4 H 5 Z" fill="none" stroke={INK} strokeWidth={2.2} strokeLinejoin="round" />
@@ -315,6 +316,7 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
           {room === 'bedroom' ? <Bedroom g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'wardrobe' ? <Wardrobe g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} me={me} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'games' ? <Arcade g={g} w={box.w} h={sceneH} partnerName={partnerName} busy={mgBusy} onPlay={(id, coop) => void playGame(id, coop)} /> : null}
+          {room === 'garden' ? <Garden g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           {room === 'play' ? <Play g={gv} brain={brain} pose={pose} w={box.w} h={sceneH} night={night} onPetted={(z) => void onPetted(z)} onTapPet={() => void onTapPet()} /> : null}
           <TogetherBurst x={box.w / 2} y={sceneH * 0.5} k={burst} />
           {partnerName ? <PartnerHandView hand={live.hand} w={box.w} h={sceneH} name={partnerName} g={g} /> : null}

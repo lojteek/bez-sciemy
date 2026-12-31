@@ -54,6 +54,7 @@ class Settings(BaseSettings):
     play_pubsub_email: str = ""  # konto usługi, którym Pub/Sub podpisuje push
     store_webhook_secret: str = ""  # tylko dev/test: POST /premium/webhook (symulacja zdarzeń sklepu)
     demo_enabled: bool = True
+    dev_pet_surprise: bool = False  # tylko dev/test: niespodzianka zwierzaka każdego dnia (e2e); w produkcji ignorowane
     reaction_limit_per_hour: int = 60
     flags_off: str = ""  # lista flag do ręcznego wyłączenia, np. "purchases,sign_in_google"
 

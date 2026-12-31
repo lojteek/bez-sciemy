@@ -11,10 +11,12 @@ from sqlalchemy.dialects.postgresql import insert
 
 from ..bus import emit
 from ..deps import Ctx, ctx, err
-from ..models import InventoryItem, Pet, PetAction, PetEvent
+from ..models import InventoryItem, Pet, PetAction, PetEvent, XpLedger
+from ..notify import notify
 from ..petgame import catalog as PK
 from ..petgame import needs as PN
 from ..petgame import shop as SH
+from ..petgame import surprise as PS
 from ..premium import couple_premium
 from ..progress import _bump, award, level_for
 from ..security import now
@@ -183,6 +185,7 @@ async def pet_out(c: Ctx, p: Pet) -> dict:
         "decor": p.decor or {}, "decor_version": p.decor_version, "looks": p.looks or [],
         "catalog": [{"id": k, **v, "owned": k in owned} for k, v in SH.SHOP.items()],
         "premium": await couple_premium(c.db, c.couple.id),
+        "surprise": await _surprise_state(c, p),
     }
     return {**game, "name": p.name, "level": lvl, "fullness": p.fullness, "joy": p.joy, "outfit": SH.normalize_outfit(p.outfit),
             "home": p.home, "version": p.version, "coins": coins,
@@ -193,11 +196,54 @@ async def pet_out(c: Ctx, p: Pet) -> dict:
             "legacy_mood": "happy" if p.joy >= 70 else "calm"}
 
 
+async def _surprise_state(c: Ctx, p: Pet) -> dict | None:
+    day = c.today()
+    if not _adopted(p) or not PS.available(c.couple.id, day, p.adopted_at):
+        return None
+    opened = (await c.db.execute(select(XpLedger.id).where(XpLedger.couple_id == c.couple.id, XpLedger.source == "pet_surprise",
+                                                           XpLedger.source_id == day.isoformat()))).first() is not None
+    return {"day": day.isoformat(), "opened": opened}
+
+
 @router.get("")
 async def get_pet(c: Ctx = Depends(ctx)):
     p = await _locked(c)
     await c.db.commit()
-    return await pet_out(c, p)
+    out = await pet_out(c, p)
+    s = out.get("surprise")
+    # pierwsze wejście w dniu niespodzianki: druga osoba dostaje jedno powiadomienie (z ciszą nocną i wyciszeniem)
+    if s and not s["opened"] and c.partner_id and await _bump(c.db, c.couple.id, f"psur:{s['day']}") == 1:
+        await c.db.commit()
+        await notify(c.db, c.partner_id, c.couple.id, "pet", "pet_surprise", "/us/pet?room=living", {"name": p.name})
+    return out
+
+
+class Open(BaseModel):
+    idem: str = Field(min_length=8, max_length=64)
+
+
+@router.post("/surprise/open")
+async def surprise_open(b: Open, c: Ctx = Depends(ctx)):
+    """Odpakowanie prezentu (gest w salonie). Ponowione żądanie i drugi telefon nie dają drugiej nagrody."""
+    p = await _locked(c)
+    day = c.today()
+    if not _adopted(p) or not PS.available(c.couple.id, day, p.adopted_at):
+        raise err(409, "no_surprise")
+    gift = PS.content(c.couple.id, day, PK.FOOD)
+    if await award(c.db, c.couple.id, "pet_surprise", day.isoformat(), 0, coins=gift.get("coins", 0)):
+        if "food" in gift:
+            pantry = dict(p.pantry or {})
+            pantry[gift["food"]] = pantry.get(gift["food"], 0) + gift["n"]
+            p.pantry = pantry
+        p.joy = min(100, p.joy + 4)
+        p.version += 1
+        await _event(c, "surprise", gift)
+        got = gift
+    else:
+        got = None  # już otwarte (druga osoba albo ponowione żądanie)
+    await c.db.commit()
+    await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "surprise"})
+    return {**await pet_out(c, p), "gift": got}
 
 
 @router.get("/events")

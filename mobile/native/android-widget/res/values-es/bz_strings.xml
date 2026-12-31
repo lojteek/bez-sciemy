@@ -109,6 +109,24 @@
     <string name="bz_widget_note_desc" formatted="false">Una nota de la otra persona</string>
     <string name="bz_widget_open_app" formatted="false">Abre la app para cargar el widget</string>
     <string name="bz_widget_partner_answered" formatted="false">La otra persona ya respondió</string>
+    <string name="bz_widget_pet" formatted="false">Mascota</string>
+    <string name="bz_widget_pet_desc" formatted="false">Vuestra mascota tal como está ahora</string>
+    <string name="bz_widget_pet_mood_bored" formatted="false">hora de jugar</string>
+    <string name="bz_widget_pet_mood_calm" formatted="false">un día tranquilo</string>
+    <string name="bz_widget_pet_mood_dirty" formatted="false">hora del baño</string>
+    <string name="bz_widget_pet_mood_happy" formatted="false">de muy buen humor</string>
+    <string name="bz_widget_pet_mood_hungry" formatted="false">hora de comer</string>
+    <string name="bz_widget_pet_mood_lonely" formatted="false">os echa de menos</string>
+    <string name="bz_widget_pet_mood_sleeping" formatted="false">dulces sueños</string>
+    <string name="bz_widget_pet_mood_tired" formatted="false">hora de descansar</string>
+    <string name="bz_widget_pet_none" formatted="false">Adoptad una mascota</string>
+    <string name="bz_widget_pet_now" formatted="false">Ahora: {state}</string>
+    <string name="bz_widget_pet_mood" formatted="false">Humor de la mascota</string>
+    <string name="bz_widget_pet_mood_desc" formatted="false">Qué necesita ahora la mascota</string>
+    <string name="bz_widget_pet_names" formatted="false">La mascota y vosotros</string>
+    <string name="bz_widget_pet_names_desc" formatted="false">La mascota con vuestros nombres</string>
+    <string name="bz_widget_pet_room" formatted="false">Mascota en su cuarto</string>
+    <string name="bz_widget_pet_room_desc" formatted="false">La mascota en el cuarto que decorasteis, de día y de noche</string>
     <string name="bz_widget_photo" formatted="false">Foto</string>
     <string name="bz_widget_photo_desc" formatted="false">La foto más reciente de vuestros recuerdos</string>
     <string name="bz_widget_plant" formatted="false">Planta</string>

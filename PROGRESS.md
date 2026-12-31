@@ -28,7 +28,7 @@ Routery: auth, me, couple, games (30+ trybów), media, today, closeness, pet, wi
 
 **E2E (web, Playwright, dwa konteksty):** `duo.cjs` (who, knowme, food), `touch.cjs` (Love Touch: obecność, jednostronna zgoda = czekanie, dopasowanie u obu) — przechodzą.
 
-**Widżety natywne:** 13 rodzajów, SwiftUI/WidgetKit + Kotlin/Glance, plugin Expo `withWidgets.js`. Android: `jvm-test` 6/6 ✅, `compile-check` (kompilacja Kotlin/Glance) ✅, `expo prebuild` zweryfikowany. iOS: niekompilowany (brak Xcode). Szczegóły: `docs/WIDGETS.md`.
+**Widżety natywne:** 22 rodzaje (13 klasycznych, 5 z Myślę o Tobie i ogródka, 4 nowe zwierzaka z E8), SwiftUI/WidgetKit + Kotlin/Glance, plugin Expo `withWidgets.js`. Android: `jvm-test` 8/8 ✅, `compile-check` (kompilacja Kotlin/Glance) ✅ przed E8; zmian z E8 nie skompilowano (brak Android SDK w kontenerze), `expo prebuild` zweryfikowany. iOS: niekompilowany (brak Xcode). Szczegóły: `docs/WIDGETS.md`.
 
 **Treść:** **2007 unikalnych kart bazowych** w 33 taliach, wszystkie w PL/EN/DE/ES/PT/FR (100%, 0 braków, 0 błędów walidatora). Pierwszy próg 2000 — **osiągnięty**; pełny zakres 5000–10 000 — otwarty. Walidator (`content/tools/build.py --check`): kopie, parafrazy (Jaccard ≥ 0,75), formy rodzajowe PL (skośniki, „partner”, przymiotniki, męskoosobowe -liśmy/-liście/-libyśmy, „oboje/obojga”) oraz ES/PT/FR. Partie dopisywane `content/tools/add_batch.py --skip-existing` (pomija pomysły już obecne w talii). Każda talia ma ≥ 2× najdłuższą sesję swojego trybu (ourstory, guessphoto, reflex, guessdate, quick są generowane bez talii). Talie 18+: afterdark 34, truth18 18, dare18 14, desire 44 — używane tylko po zgodzie obu osób (naprawione: prawda/wyzwanie 18+ po zmianie karty brało talię bez 18+; `pick` odrzucał karty 18+; test regresyjny).
 

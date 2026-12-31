@@ -9,7 +9,7 @@ from .adapters.push import PUSH_KEYS, send_push
 from .bus import emit
 from .models import Notification, User
 
-CATEGORIES = ("default", "game", "reaction", "daily", "capsule", "reminder", "mood", "thought", "eat", "garden")
+CATEGORIES = ("default", "game", "reaction", "daily", "capsule", "reminder", "mood", "thought", "eat", "garden", "pet")
 
 
 def in_quiet_hours(u: User, at: datetime | None = None) -> bool:

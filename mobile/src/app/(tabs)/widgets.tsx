@@ -14,6 +14,7 @@ import { Icon } from '@/ui/icons';
 import { Btn, Card, IconBtn, Segmented, Toggle, Txt } from '@/ui/kit';
 import { C, R, S, TINT_BG, type Tint } from '@/ui/theme';
 import { DIM, WidgetPreview, type Size, type Snapshot } from '@/ui/WidgetPreview';
+import { WidgetImages } from '@/pet/WidgetImages';
 
 type Kind = { id: string; free: boolean; sizes: Size[]; locked: boolean };
 type Design = { id: string; kind: string; name: string; config: { bg?: Tint; size?: Size; names?: boolean }; updated_at: string };
@@ -74,6 +75,7 @@ export default function WidgetsTab() {
 
   return (
     <View style={{ flex: 1, backgroundColor: C.cream, paddingTop: ins.top }}>
+      <WidgetImages night={!!snap.data?.pet?.night} plants={(snap.data?.garden?.plants ?? []).filter((p) => p.bloom).map((p) => p.species)} />
       <ScrollView contentContainerStyle={{ padding: S.page, gap: S.m, paddingBottom: S.xxl }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
           <Txt v="h1" accessibilityRole="header">

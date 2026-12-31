@@ -73,7 +73,7 @@ module.exports = function withWidgets(config) {
   config = withAndroidManifest(config, (c) => {
     const app = c.modResults.manifest.application[0];
     app.receiver = app.receiver || [];
-    const kinds = ['Counter', 'Mood', 'Question', 'Heart', 'Countdown', 'Streak', 'Photo', 'Note', 'Battery', 'Eyes', 'Distance', 'Memories', 'Drawing', 'Thought', 'Garden', 'Plant', 'Tree', 'GardenPet'];
+    const kinds = ['Counter', 'Mood', 'Question', 'Heart', 'Countdown', 'Streak', 'Photo', 'Note', 'Battery', 'Eyes', 'Distance', 'Memories', 'Drawing', 'Thought', 'Garden', 'Plant', 'Tree', 'GardenPet', 'Pet', 'PetMood', 'PetRoom', 'PetNames'];
     for (const k of kinds) {
       const name = `.widget.${k}WidgetReceiver`;
       if (app.receiver.some((r) => r.$['android:name'] === name)) continue;

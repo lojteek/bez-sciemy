@@ -13,8 +13,8 @@ import time
 from collections import defaultdict
 from dataclasses import dataclass, field
 
-ROOMS = {"kitchen", "living", "bath", "bedroom", "wardrobe", "play", "games"}
-DOING = {"", "feed", "cook", "bath", "brush", "play", "decor", "dress", "train", "sleep", "pet", "game"}
+ROOMS = {"kitchen", "living", "bath", "bedroom", "wardrobe", "garden", "play", "games"}
+DOING = {"", "feed", "cook", "bath", "brush", "play", "decor", "dress", "train", "sleep", "pet", "game", "garden"}
 GAME_ACTS = {"drop", "flip", "ready", "result", "leave", "turn"}  # ruchy gier wspólnych (wieża, memory)
 GAME_MAX = 600  # znaków danych ruchu
 HAND_MIN_S = 0.08  # ograniczenie częstotliwości podglądu palca

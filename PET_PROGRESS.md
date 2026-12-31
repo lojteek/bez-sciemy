@@ -21,14 +21,91 @@ Nic tutaj nie było testowane na fizycznym telefonie. Sprawdzone są tylko web (
 | E5 | Synchronizacja wspólnej opieki | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E6 | Etapy rozwoju (tylko pies i kot, zgodnie ze zmianą specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E7 | 10 minigier | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
-| E8 | Ogródek, widżety, Premium | częściowo |
+| E8 | Ogródek, widżety, powiadomienia, Premium | gotowe w aplikacji i na serwerze; widżety natywne bez kompilacji iOS (szczegóły niżej) |
 | E9 | Testy, balans, optymalizacja | częściowo |
 
 Szczegóły statusów częściowych:
-- **E8**: w ogródku, zakładce My i podglądzie widżetu jest już nowy rig. Brak: zachowań w ogródku, nowych widżetów i kosmetyków Premium.
 - **E9**: jest test balansu potrzeb na serwerze. Brak: pomiaru FPS na telefonie.
 
 **Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze dla zgodności. Stare ubranka przechodzą do nowych slotów (`normalize_outfit`), a stare przedmioty z nagród zostają w ekwipunku.
+
+## E8 — co jest zrobione
+
+### Ogródek w świecie zwierzaka (`rooms/Garden.tsx`, pokój „Ogródek”)
+Ten sam wspólny ogródek pary (rośliny, woda, drzewo związku i domek z `/garden`). Wszystko robi się gestem:
+- **Kopanie:** kopczyk stoi w innym miejscu każdego dnia (`dig_spot` z serwera). Pocierasz go palcem w lewo i w prawo, pies kopie (kot drapie), a znalezisko (woda, monety albo nasionko) przyznaje serwer raz dziennie (`/garden/pet-find`). Potem dołek zostaje do jutra.
+- **Podlewanie:** konewkę z tacki przeciągasz nad roślinę. Leje się woda, zwierzak podbiega i macha ogonem, a woda schodzi z prawdziwego zapasu (`/garden/water`, te same limity co w ogródku). Komunikat mówi, gdy roślina jest napojona albo za wcześnie na kolejne podlanie.
+- **Motyle:** dwa motyle (nocą świetliki) latają i uciekają przed palcem. Stuknięcie wysyła zwierzaka w pogoń, a 3 złapania liczą się jako zabawa (najwyżej raz na 8 s).
+- **Kwiaty:** stuknięta roślina = zwierzak podchodzi i ją wącha. Jeśli jeszcze nie kwitnie, pokazuje się podpowiedź.
+- **Drzewo związku:** stuknięcie = odpoczynek w cieniu (pies kładzie się, kot zwija w bochenek).
+- **Domek** (gdy jest w ogródku): stuknięcie = zwierzak chowa się do środka, widać tylko oczy. Drugie stuknięcie = wychodzi.
+- Bez dotyku zwierzak sam spaceruje między roślinami, drzewem i domkiem co 9–15 s.
+- Z ekranu ogródka (zakładka My) przycisk „Odwiedź zwierzaka” lub „Pestka chce kopać” otwiera ten pokój. Stary przycisk „znajdź” bez gestu usunięty.
+- Druga osoba widzi na swoim telefonie, że zwierzak jest w ogródku (`DOING garden`).
+
+### Niespodzianka (`rooms/Surprise.tsx`, `petgame/surprise.py`)
+- Mniej więcej co 3 dni (dzień wynika z daty i pary, bez losowania), najwcześniej 2 dni po adopcji, w salonie stoi prezent.
+- Otwiera się go, podnosząc wieczko palcem w górę. Za krótkie pociągnięcie: wieczko wraca na miejsce.
+- W środku są monety (8–20) albo przysmak do spiżarni. Nagroda jest raz na dzień dla pary (XpLedger, `POST /pet/surprise/open`), a drugi telefon dostaje „już otwarte”.
+
+### Powiadomienia (opcjonalne, nowa kategoria „Zwierzak” w ustawieniach)
+- „{name} ma znalezisko z ogródka. Zajrzyj!” — do drugiej osoby po kopaniu.
+- „{name} ma dla zwierzaka nową zabawkę” — po kupnie zabawki, najwyżej raz dziennie.
+- „{name} ma dla Was niespodziankę” — raz w dniu niespodzianki, do drugiej osoby.
+- „Odblokowaliście nowy etap rozwoju” — był już w E6.
+- Wszystkie idą przez `notify()`: cisza nocna, wyciszone kategorie i limit. Push zawiera tylko imię.
+- W ustawieniach doszły też brakujące przełączniki kategorii „Myślę o Tobie”, „Gdzie jemy?” i „Ogródek”.
+
+### Widżety (6 rodzajów zwierzaka)
+| Widżet | Rozmiary | Plan |
+|---|---|---|
+| Zwierzak (`pet`) | mały, średni | za darmo |
+| Humor zwierzaka (`pet_mood`) | mały, blokada | za darmo |
+| Zwierzak w pokoju (`pet_room`) — tapeta salonu z gry, dzień/noc | średni, duży | Premium |
+| Zwierzak i Wy (`pet_names`) — z imionami pary | mały, średni | Premium |
+| Zwierzak w ogródku (`garden_pet`) — kwitnące rośliny pary | mały, średni | za darmo (był, teraz z prawdziwym wyglądem) |
+| Śpiący nocą | — | nie jest osobnym rodzajem: każdy widżet zwierzaka pokazuje sen, gdy zwierzak śpi w grze, a nocą (22–6) niebo i okno robią się ciemne |
+
+- Stan pochodzi z serwera (`/widgets/snapshot` → `pet`: imię, gatunek, etap, nastrój z potrzeb, sen, noc). Wygląd to ten sam rig co w grze (sierść, uszy, strój, etap) w pozie ze stanu: śpi, ma ciężkie powieki albo się uśmiecha (`pet/WidgetArt.tsx`).
+- Na iOS i Androidzie widżet nie narysuje rigu SVG. Dlatego aplikacja renderuje ten sam rysunek poza ekranem i zapisuje PNG do wspólnego magazynu (`WidgetImages.tsx` → `setImage`, App Group na iOS, katalog prywatny na Androidzie, tylko 3 dozwolone nazwy plików). Odświeżanie następuje przy każdej zmianie stanu widocznego na widżecie.
+- Swift: `PetWidgetBody` i 4 nowe rodzaje. Kotlin: 4 nowe rodzaje, odbiorniki, obraz w Glance i pliki `widget_pet*_info.xml`. Plugin rejestruje nowe odbiorniki, a teksty w 6 językach są wygenerowane przez `gen_native_strings.py`.
+
+### Premium zwierzaka
+- **Efekty (nowa kategoria, slot `aura`, zakładka „Efekty” w garderobie):** 8 rodzajów cząstek, każda narysowana osobno (`pet/Aura.tsx`). Co kilka sekund unoszą się delikatnie, a przy głaskaniu i stuknięciu wybuchają. Przy „ogranicz ruch” zostaje jeden błysk.
+  - Za monety: serduszka, bańki, iskierki.
+  - W Premium: śnieg, gwiazdki, płatki róż, konfetti, tęcza.
+- Wcześniejsze kosmetyki Premium zostają (czapki, okulary, kostiumy, skrzydła, meble, tapeta galaktyka, marmur, łóżko zamek). Pełnią rolę „specjalnych mebli” i „motywów pomieszczeń”. Unikalne widżety Premium: pokój i imiona.
+- Kupione rzeczy Premium zostają i dają się zakładać po wygaśnięciu Premium (test).
+- Podstawowa opieka i podstawowe jedzenie nie mają żadnej blokady Premium (test sprawdza, że Premium mają wyłącznie kosmetyki).
+- „Wyjątkowe gatunki” celowo pominięte: zmiana specyfikacji dopuszcza tylko psa i kota.
+
+### Testy E8
+- Backend `tests/test_pet_e8.py`, 7 testów:
+  - niespodzianka tylko w jej dniu, nagroda raz (drugi telefon nie dostaje), powiadomienie raz i tylko do drugiej osoby;
+  - push o zabawce raz dziennie, a o ubraniu nie;
+  - znalezisko powiadamia drugą osobę, wyciszona kategoria nie wysyła pusha;
+  - widżety: darmowe i Premium, brak przed adopcją, głodny i śpiący w grze = głodny i śpiący na widżecie;
+  - efekty: zakup, slot, Premium, zostają po wygaśnięciu;
+  - Premium tylko dla kosmetyków.
+- Cały backend: 175 testów zaliczonych.
+- Android `native/android-widget/jvm-test`: 8/8 (nowy test zwierzaka: imię, stan, obraz, kłódka bez Premium, imiona pary).
+- E2E `mobile/e2e/petgarden.cjs` przechodzi w całości:
+  - kopanie pocieraniem → karta znaleziska, zapis na serwerze, powiadomienie u drugiej osoby;
+  - konewka przeciągnięta na roślinę, motyl, drzewo;
+  - prezent: krótkie pociągnięcie nie otwiera, długie otwiera, nagroda z serwera, drugi telefon nic nie dostaje;
+  - zakładka „Efekty”, efekt przy zwierzaku i wybuch przy stuknięciu, konfetti tylko w Premium;
+  - podgląd 5 widżetów zwierzaka z prawdziwym imieniem, a po uśpieniu w bazie podgląd pokazuje „słodki sen”;
+  - brak błędów konsoli.
+  - Wymaga API z `BZ_DEV_PET_SURPRISE=1`: przełącznik tylko dla dev/test, w produkcji ignorowany.
+- `e2e/pet.cjs`, `petshop.cjs`, `petlive.cjs`, `petstage.cjs` i `petgames.cjs` nadal przechodzą.
+- Zrzuty: `design-audit/pet/e8/`.
+
+### Znane braki E8
+- **iOS: widżety Swift nie były kompilowane** (brak Xcode w tym środowisku). Kod jest napisany wg API WidgetKit, ale pierwszy build na Macu może wymagać poprawek.
+- **Android: w tej zmianie brak kompilacji Kotlin/Glance**, bo w kontenerze nie ma Android SDK. Przechodzą tylko testy JVM warstwy danych (8/8). Wcześniejszy `compile-check` z E-widżetów przechodził.
+- Nic nie było sprawdzane na fizycznym telefonie, w tym zapis PNG do App Group i odświeżanie widżetu.
+- Obraz widżetu odświeża się, gdy aplikacja jest otwarta na zakładce Widżety (tam renderowany jest rysunek). Gdy zwierzak zaśnie przy zamkniętej aplikacji, tekst widżetu zmienia się po następnej synchronizacji, ale obraz dopiero po otwarciu aplikacji.
+- Wspólne kopanie na dwóch telefonach naraz nie jest osobną mechaniką: znalezisko i tak jest jedno dziennie dla pary.
 
 ## E7 — co jest zrobione
 

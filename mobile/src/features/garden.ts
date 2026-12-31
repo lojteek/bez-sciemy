@@ -51,7 +51,7 @@ export type Garden = {
   items: ItemT[];
   shop: { seeds: SeedShop[]; items: ItemShop[] };
   tasks: { id: string; progress: number; target: number; coins: number; done: boolean }[];
-  pet: null | { name: string; species: string; outfit: Record<string, string>; found_today: boolean; activity: string; x: number; y: number; area: number };
+  pet: null | { name: string; species: string; outfit: Record<string, string>; found_today: boolean; dig_spot: number; activity: string; x: number; y: number; area: number };
   seed_of_day: { species: string; claimed: boolean };
   visited_today: boolean;
 };

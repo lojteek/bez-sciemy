@@ -1,6 +1,7 @@
 // Migawka zapisana przez aplikację (src/lib/widgetBridge.ts) w App Group: klucz "bz.widgets".
 // Dwa warianty: `home` (pełny) i `lock` (bez prywatnych treści, jeśli użytkownik tak ustawił).
 import Foundation
+import UIKit
 
 let appGroup = "group.app.bezsciemy.shared"
 
@@ -26,6 +27,7 @@ struct PlantSnap: Codable { let id: String; let species: String; let name: Strin
 struct GardenSnap: Codable { let water: Int; let water_cap: Int; let plants: [PlantSnap]; let bloom: Int }
 struct TreeSnap: Codable { let stage: String; let stage_idx: Int; let days: Int }
 struct GardenPetSnap: Codable { let name: String; let species: String }
+struct PetSnap: Codable { let name: String; let species: String; let stage: String; let mood: String; let asleep: Bool; let night: Bool }
 
 struct Snapshot: Codable {
   let premium: Bool
@@ -47,6 +49,7 @@ struct Snapshot: Codable {
   let garden: GardenSnap?
   let tree: TreeSnap?
   let garden_pet: GardenPetSnap?
+  let pet: PetSnap?
   let valid_until: String?
 }
 
@@ -78,6 +81,12 @@ enum Store {
     }
     guard let fixed = try? JSONSerialization.data(withJSONObject: obj) else { return nil }
     return try? JSONDecoder().decode(Stored.self, from: fixed)
+  }
+
+  /// PNG zwierzaka zapisany przez aplikację (BezSciemyWidgets.setImage) w kontenerze App Group.
+  static func image(_ name: String) -> UIImage? {
+    guard let dir = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup) else { return nil }
+    return UIImage(contentsOfFile: dir.appendingPathComponent("\(name).png").path)
   }
 
   static func design(kind: String) -> (bg: String, names: Bool) {

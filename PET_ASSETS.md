@@ -54,6 +54,8 @@ Sztuczki (E4): 12 nowych animacji (`trick_*`: siad, leżeć, obrót, zostań, sk
 | Łóżka (10): chmurka, kosz, poducha, baldachim, piętrowe, hamak, karton, serce, namiot, zamek | gotowe |
 | Zabawki ze sklepu (20): własne rysunki, fizyka rodzaju (piłka/pluszak/frisbee/kłębek/balon/karton) | gotowe |
 | Pokój adopcyjny (prosty: tło + podłoga) | gotowe, uproszczony |
+| Ogródek (`rooms/Garden.tsx`): niebo dzień/noc, słońce/księżyc, chmura, płotek, łąka, ścieżka, rabata z doniczkami (rośliny pary z `PlantArt`), drzewo związku (`TreeArt`), domek, kopczyk i dołek, 2 motyle / świetliki, konewka z kroplami | gotowe |
+| Prezent niespodzianka (`rooms/Surprise.tsx`): pudełko, wstążka, wieczko podnoszone palcem | gotowe |
 
 ## Jedzenie (`FoodArt.tsx`) — 54 produkty
 
@@ -76,6 +78,14 @@ Każdy produkt ma własny rysunek, ale wiele z nich zbudowano z tego samego szab
 - Własny kształt (jeden produkt na szablon): woda, krewetka, rolki z łososiem, ryż, dynia, gruszka, omlet, klopsiki, owsianka, sucha karma, płatki rybne, jajko, kostka sera, ciastko z kocimiętką, torcik, brokuł, borówki, banan.
 
 Do poprawy w E9: osobne kształty dla produktów z tego samego szablonu (indyk ≠ kurczak, jagnięcina ≠ wołowina). Kolorystycznie już się różnią, ale sylwetka jest ta sama.
+
+## Efekty Premium (`Aura.tsx`) — 8
+
+Serduszka, bańki, iskierki, płatki śniegu, gwiazdki, płatki róż, konfetti, tęcza. Każdy rodzaj ma własny kształt cząstki, a ikona w sklepie jest z tych samych kształtów. Animacje: spokojne unoszenie i wybuch. Status: gotowe.
+
+## Widżety zwierzaka (`WidgetArt.tsx`)
+
+Sceny: sam zwierzak, pokój (tapeta salonu z gry, okno dzień/noc, podłoga), ogródek (niebo dzień/noc, łąka, kwitnące rośliny pary). Poza zwierzaka wynika ze stanu (sen, zmęczenie, radość). Status: gotowe w aplikacji, PNG do widżetów natywnych zapisywane przez most. Nie sprawdzone na telefonie.
 
 ## Ikony HUD (`icons.tsx`)
 

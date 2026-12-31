@@ -53,10 +53,10 @@ class WidgetDataTest {
         assertEquals("widget.open_app", WidgetData.render("{broken", Kind.MOOD, false, t, today).big)
     }
 
-    @Test fun eighteenKindsWithDeepLinks() {
-        assertEquals(18, Kind.values().size)
+    @Test fun allKindsWithDeepLinks() {
+        assertEquals(22, Kind.values().size)
         Kind.values().forEach { assertTrue(it.deepLink.startsWith("bezsciemy:///")) }
-        assertEquals(8, Kind.values().count { it.free })
+        assertEquals(10, Kind.values().count { it.free })
     }
 
     @Test fun thoughtAndGardenFromSnapshot() {
@@ -77,5 +77,20 @@ class WidgetDataTest {
         assertEquals("tree.stage.sapling", WidgetData.render(snap, Kind.TREE, lock = false, t = t).big)
         assertEquals("Pestka", WidgetData.render(snap, Kind.GARDEN_PET, lock = false, t = t).big)
         assertEquals("widget.garden.empty", WidgetData.render(snap.replace("\"garden\":{", "\"gardenX\":{"), Kind.PLANT, lock = false, t = t).big)
+    }
+
+    @Test fun petFromSnapshot() {
+        val snap = """{"designs":[],"saved_at":"x","lock":{},"home":{"premium":false,"names":{"me":"Ola","partner":"Wojtek"},
+          "pet":{"name":"Pestka","species":"cat","stage":"young","mood":"sleeping","asleep":true,"night":true,"needs":{}}}}"""
+        val t: (String) -> String = { if (it == "widget.pet.now") "Teraz: {state}" else it }
+        val p = WidgetData.render(snap, Kind.PET, lock = false, t = t)
+        assertEquals("Pestka", p.big)
+        assertEquals("Teraz: widget.pet.mood.sleeping", p.sub)
+        assertEquals("pet_plain", Kind.PET.image)
+        // Premium: zwierzak w pokoju i z imionami — bez Premium tylko kłódka
+        assertTrue(WidgetData.render(snap, Kind.PET_ROOM, lock = false, t = t).locked)
+        val paid = snap.replace("\"premium\":false", "\"premium\":true")
+        assertEquals("Ola · Wojtek", WidgetData.render(paid, Kind.PET_NAMES, lock = false, t = t).sub)
+        assertEquals("widget.pet.none", WidgetData.render(snap.replace("\"pet\":{", "\"petX\":{"), Kind.PET, lock = false, t = t).big)
     }
 }

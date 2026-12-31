@@ -40,6 +40,11 @@ KINDS = {
     "plant": {"free": True, "sizes": ["small", "lock"]},
     "tree": {"free": True, "sizes": ["small", "medium"]},
     "garden_pet": {"free": True, "sizes": ["small", "medium"]},
+    # zwierzak (E8): podstawowy i nastrój za darmo, zwierzak w pokoju i z imionami pary w Premium
+    "pet": {"free": True, "sizes": ["small", "medium"]},
+    "pet_mood": {"free": True, "sizes": ["small", "lock"]},
+    "pet_room": {"free": False, "sizes": ["medium", "large"]},
+    "pet_names": {"free": False, "sizes": ["small", "medium"]},
 }
 BGS = ("cream", "ink", "tomato", "powder", "butter", "lavender")
 
@@ -195,7 +200,24 @@ async def snapshot(c: Ctx = Depends(ctx)):
         "memories": [{"title": m.title, "year": m.day.year} for m in otd[:3]],
         "drawing": [{"pts": s.stroke["pts"][:200], "c": s.stroke.get("c"), "w": s.stroke.get("w")} for s in reversed(strokes)] if prem else None,
         **(await _garden_snap(c)),
+        "pet": await _pet_snap(c),
     }
+
+
+async def _pet_snap(c: Ctx) -> dict | None:
+    """Stan zwierzaka dla widżetów: ten sam co w grze (nastrój z potrzeb, sen, etap), bez historii i bez portfela."""
+    from ..models import Pet
+    from ..petgame import needs as PN
+    from .pet import _adopted, _needs
+
+    p = (await c.db.execute(select(Pet).where(Pet.couple_id == c.couple.id))).scalar_one_or_none()
+    if not p or not _adopted(p):
+        return None
+    n = _needs(p)
+    asleep = p.sleep_since is not None
+    hour = c.local_now().hour
+    return {"name": p.name, "species": p.species, "stage": PN.stage_of(PN.level_of(p.care_xp)["level"]), "mood": PN.mood(n, asleep),
+            "asleep": asleep, "night": hour >= 22 or hour < 6, "needs": {k: int(v) for k, v in n.items()}}
 
 
 async def _garden_snap(c: Ctx) -> dict:

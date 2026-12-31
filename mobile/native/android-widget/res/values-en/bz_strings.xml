@@ -109,6 +109,24 @@
     <string name="bz_widget_note_desc" formatted="false">A note from your partner</string>
     <string name="bz_widget_open_app" formatted="false">Open the app to load the widget</string>
     <string name="bz_widget_partner_answered" formatted="false">Your partner already answered</string>
+    <string name="bz_widget_pet" formatted="false">Pet</string>
+    <string name="bz_widget_pet_desc" formatted="false">Your pet just as it is right now</string>
+    <string name="bz_widget_pet_mood_bored" formatted="false">time to play</string>
+    <string name="bz_widget_pet_mood_calm" formatted="false">a calm day</string>
+    <string name="bz_widget_pet_mood_dirty" formatted="false">bath time</string>
+    <string name="bz_widget_pet_mood_happy" formatted="false">in a great mood</string>
+    <string name="bz_widget_pet_mood_hungry" formatted="false">time to eat</string>
+    <string name="bz_widget_pet_mood_lonely" formatted="false">missing you both</string>
+    <string name="bz_widget_pet_mood_sleeping" formatted="false">sweet dreams</string>
+    <string name="bz_widget_pet_mood_tired" formatted="false">time to rest</string>
+    <string name="bz_widget_pet_none" formatted="false">Adopt a pet</string>
+    <string name="bz_widget_pet_now" formatted="false">Now: {state}</string>
+    <string name="bz_widget_pet_mood" formatted="false">Pet mood</string>
+    <string name="bz_widget_pet_mood_desc" formatted="false">What your pet needs right now</string>
+    <string name="bz_widget_pet_names" formatted="false">Your pet and you</string>
+    <string name="bz_widget_pet_names_desc" formatted="false">Your pet with both your names</string>
+    <string name="bz_widget_pet_room" formatted="false">Pet in its room</string>
+    <string name="bz_widget_pet_room_desc" formatted="false">Your pet in the room you decorated, day and night</string>
     <string name="bz_widget_photo" formatted="false">Photo</string>
     <string name="bz_widget_photo_desc" formatted="false">Latest photo from your memories</string>
     <string name="bz_widget_plant" formatted="false">Plant</string>

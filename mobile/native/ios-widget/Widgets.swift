@@ -27,7 +27,8 @@ struct Provider: TimelineProvider {
 enum Kind: String, CaseIterable {
   case counter, mood, question, heart, countdown, streak, photo, note, battery, eyes, distance, memories, drawing
   case thought, garden, plant, tree, garden_pet
-  var free: Bool { [.counter, .mood, .question, .thought, .garden, .plant, .tree, .garden_pet].contains(self) }
+  case pet, pet_mood, pet_room, pet_names
+  var free: Bool { [.counter, .mood, .question, .thought, .garden, .plant, .tree, .garden_pet, .pet, .pet_mood].contains(self) }
   var families: [WidgetFamily] {
     switch self {
     case .counter, .mood, .countdown: return [.systemSmall, .systemMedium, .accessoryRectangular, .accessoryCircular]
@@ -38,7 +39,9 @@ enum Kind: String, CaseIterable {
     case .memories: return [.systemMedium, .systemLarge]
     case .thought, .plant: return [.systemSmall, .accessoryCircular, .accessoryRectangular]
     case .garden: return [.systemMedium, .systemLarge]
-    case .tree, .garden_pet: return [.systemSmall, .systemMedium]
+    case .tree, .garden_pet, .pet, .pet_names: return [.systemSmall, .systemMedium]
+    case .pet_mood: return [.systemSmall, .accessoryRectangular]
+    case .pet_room: return [.systemMedium, .systemLarge]
     }
   }
   /// Głębokie linki — trasy expo-router (src/app).
@@ -59,7 +62,10 @@ enum Kind: String, CaseIterable {
     // tap=1 / water=1: aplikacja po otwarciu sama wykonuje gest (bez tokenu w rozszerzeniu widżetu)
     case .thought: path = "thought?tap=1"
     case .plant: path = "us/garden?water=1"
-    case .garden, .garden_pet: path = "us/garden"
+    case .garden: path = "us/garden"
+    case .garden_pet: path = "us/pet?room=garden"
+    case .pet, .pet_mood, .pet_names: path = "us/pet"
+    case .pet_room: path = "us/pet?room=living"
     case .tree: path = "us/tree"
     }
     return URL(string: "bezsciemy:///\(path)")!
@@ -203,14 +209,39 @@ struct KindView: View {
         Text(s.tree.map { NSLocalizedString("tree.stage.\($0.stage)", comment: "") } ?? "—").font(BZ.display(15)).lineLimit(2)
         if let t = s.tree, !small { Text("\(t.days) " + NSLocalizedString("widget.days", comment: "")).font(BZ.body(12)) }
       }.foregroundStyle(fg)
-    case .garden_pet:
-      HStack(spacing: 10) {
-        DrawnEyes(color: fg, sleepy: (s.garden?.plants.isEmpty ?? true)).frame(width: small ? 56 : 80, height: small ? 30 : 44)
-        VStack(alignment: .leading) {
-          Text(s.garden_pet?.name ?? "—").font(BZ.display(15))
-          if !small { Text(NSLocalizedString("widget.garden_pet.sub", comment: "")).font(BZ.body(12)) }
+    case .garden_pet, .pet, .pet_mood, .pet_room, .pet_names:
+      PetWidgetBody(kind: kind, s: s, fg: fg, small: small, lock: e.isLock, names: names)
+    }
+  }
+}
+
+/// Zwierzak: obraz zapisany przez aplikację (src/pet/WidgetImages.tsx, ten sam rysunek co w podglądzie) + imię i stan z migawki.
+struct PetWidgetBody: View {
+  let kind: Kind; let s: Snapshot; let fg: Color; let small: Bool; let lock: Bool; let names: Bool
+
+  var body: some View {
+    if let p = s.pet {
+      let state = String(format: NSLocalizedString("widget.pet.now", comment: "").replacingOccurrences(of: "{state}", with: "%@"), NSLocalizedString("widget.pet.mood.\(p.mood)", comment: ""))
+      let pair = [s.names.me, s.names.partner].compactMap { $0 }.joined(separator: " · ")
+      let sub = kind == .pet_names ? pair : (kind == .garden_pet ? NSLocalizedString("widget.garden_pet.sub", comment: "") : state)
+      if lock {
+        VStack(alignment: .leading) { Text(p.name).font(BZ.display(14)); Text(state).font(BZ.body(11)) }.foregroundStyle(fg)
+      } else if kind == .pet_room || kind == .garden_pet {
+        ZStack(alignment: .topLeading) {
+          if let img = Store.image(kind == .pet_room ? "pet_room" : "pet_garden") { Image(uiImage: img).resizable().scaledToFill() }
+          VStack(alignment: .leading) { Text(p.name).font(BZ.display(14)); if !small { Text(sub).font(BZ.body(11)) } }
+            .padding(6).background(Color.white.opacity(0.9)).clipShape(RoundedRectangle(cornerRadius: 10)).padding(10).foregroundStyle(BZ.ink)
         }
-      }.foregroundStyle(fg)
+      } else {
+        HStack(spacing: 8) {
+          if let img = Store.image("pet_plain") { Image(uiImage: img).resizable().scaledToFit().frame(maxWidth: small ? 92 : 120) }
+          if !small || kind != .pet {
+            VStack(alignment: .leading) { Text(p.name).font(BZ.display(small ? 14 : 17)).lineLimit(1); Text(sub).font(BZ.body(12)).lineLimit(2) }
+          }
+        }.foregroundStyle(fg)
+      }
+    } else {
+      Text(NSLocalizedString("widget.pet.none", comment: "")).font(BZ.body(12)).foregroundStyle(fg)
     }
   }
 }
@@ -234,5 +265,6 @@ struct BezSciemyWidgets: WidgetBundle {
     BZWidget(kind: .battery); BZWidget(kind: .eyes); BZWidget(kind: .distance); BZWidget(kind: .memories)
     BZWidget(kind: .drawing)
     BZWidget(kind: .thought); BZWidget(kind: .garden); BZWidget(kind: .plant); BZWidget(kind: .tree); BZWidget(kind: .garden_pet)
+    BZWidget(kind: .pet); BZWidget(kind: .pet_mood); BZWidget(kind: .pet_room); BZWidget(kind: .pet_names)
   }
 }

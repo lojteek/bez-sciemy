@@ -196,7 +196,7 @@ async def garden_out(c: Ctx) -> dict:
                       for i in K.ITEMS.values() if not i.seasonal or i.seasonal in {e["id"] for e in evs} or i.id in owned],
         },
         "tasks": await _tasks(c),
-        "pet": ({"name": pet.name, "species": pet.species, "outfit": pet.outfit, "found_today": pet_found,
+        "pet": ({"name": pet.name, "species": pet.species, "outfit": pet.outfit, "found_today": pet_found, "dig_spot": dig_spot(c.couple.id, day),
                  **_pet_activity(c, plants, items, recent_water, here >= 2, t)} if pet else None),
         "seed_of_day": {"species": K.BASIC[day.toordinal() % len(K.BASIC)], "claimed": seed_day},
         "visited_today": await _count(c, "visit", c.user.id) > 0,
@@ -511,6 +511,11 @@ async def background(b: BgIn, c: Ctx = Depends(ctx)):
     return await _done(c, "background")
 
 
+def dig_spot(couple_id, day) -> float:
+    """Miejsce dzisiejszego kopania w ogródku zwierzaka (0–1 szerokości sceny): stałe w ciągu dnia, jedno dla pary."""
+    return round(0.3 + (int(hashlib.sha256(f"dig:{couple_id}:{day}".encode()).hexdigest()[:4], 16) % 40) / 100, 2)
+
+
 @router.post("/pet-find")
 async def pet_find(b: Idem, c: Ctx = Depends(ctx)):
     """Zwierzak raz dziennie znajduje drobiazg. Wynik wyznaczony z daty (nie losowanie za pieniądze)."""
@@ -533,6 +538,11 @@ async def pet_find(b: Idem, c: Ctx = Depends(ctx)):
         found["seed"] = sid
     g.version += 1
     out = await _done(c, "pet_find", found)
+    pet = (await c.db.execute(select(Pet).where(Pet.couple_id == c.couple.id))).scalar_one_or_none()
+    if pet and c.partner_id:  # druga osoba dowiaduje się o znalezisku (kategoria „zwierzak”, z ciszą nocną)
+        from ..notify import notify
+
+        await notify(c.db, c.partner_id, c.couple.id, "pet", "pet_found", "/us/pet?room=garden", {"name": pet.name})
     return {**out, "found": found}
 
 

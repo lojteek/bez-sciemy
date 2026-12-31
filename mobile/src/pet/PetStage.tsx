@@ -4,6 +4,7 @@ import * as Haptics from 'expo-haptics';
 import { useEffect, useRef, useState } from 'react';
 import { Animated, PanResponder, Platform, View } from 'react-native';
 
+import { Aura } from './Aura';
 import type { PetBrain } from './brain';
 import type { Interaction } from './behaviors';
 import { dirtFromHygiene, headBox, zoneAt } from './geometry';
@@ -37,6 +38,7 @@ type Props = {
 
 export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygiene, size, left, top, liftable = true, onPetted, onTap, onLiftDrop, disabled }: Props) {
   const [lift] = useState(() => new Animated.ValueXY({ x: 0, y: 0 }));
+  const [burst, setBurst] = useState(0); // efekt kosmetyczny (aura) wybucha przy głaskaniu i stuknięciu
   const g = useRef({ t0: 0, x: 0, y: 0, dist: 0, lifting: false, petted: false, lastHap: 0, taps: [] as number[], timer: null as ReturnType<typeof setTimeout> | null });
   // obszar dotyku = sylwetka (głowa + tułów), żeby zwierzak nie zasłaniał przedmiotów w pokoju
   const hb = headBox(species, stage).head;
@@ -88,6 +90,7 @@ export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygi
           if (!s.petted && now - s.t0 > 1500 && z !== 'none') {
             s.petted = true;
             latest.current.onPetted?.(z);
+            setBurst((b) => b + 1);
           }
         }
       },
@@ -115,6 +118,7 @@ export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygi
           hap('ok');
         } else {
           latest.current.onTap?.();
+          setBurst((b) => b + 1);
         }
       },
       onPanResponderTerminate: () => {
@@ -130,6 +134,7 @@ export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygi
     <Animated.View pointerEvents="box-none" style={{ position: 'absolute', left, top, width: size, height: size, transform: lift.getTranslateTransform() }}>
       <View pointerEvents="none">
         <PetRig species={species} pose={pose} look={look} stage={stage} outfit={outfit} dirt={dirt ?? dirtFromHygiene(hygiene ?? 100)} size={size} />
+        <Aura id={outfit?.aura} size={size} burst={burst} />
       </View>
       <View
         {...pan.panHandlers}

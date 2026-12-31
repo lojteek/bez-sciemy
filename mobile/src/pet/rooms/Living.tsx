@@ -25,6 +25,7 @@ import { flingVelocity, flyStep, makeBody, PROPS, resting, step, type Body, type
 import type { Pose } from '../types';
 import { ShopToyArt } from './DecorArt';
 import { LivingArt, ToyArt, TOYS, type ToyId } from './ToyArt';
+import { Surprise } from './Surprise';
 import { Tray, TraySlot, TRAY_H } from './Tray';
 import { petLive, type ThrowMsg } from '../together';
 
@@ -399,7 +400,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
   const petLeft = P.x - size / 2;
   const petTop = petFloor - size * 0.95;
   const ptr = view.ptr;
-  const hint = P.tired ? 'pg.liv.tired' : view.bodies.length || ptr ? null : 'pg.liv.hint';
+  const hint = P.tired ? 'pg.liv.tired' : g.surprise && !g.surprise.opened ? 'pg.sur.hint' : view.bodies.length || ptr ? null : 'pg.liv.hint';
   return (
     <View style={{ width: w, height: h }}>
       <View ref={scene} collapsable={false} style={{ width: w, height: sceneH, overflow: 'hidden' }}>
@@ -429,6 +430,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
             <ToyArt id="feather" size={64} />
           </View>
         ) : null}
+        {g.surprise ? <Surprise g={g} brain={brain} x={w * 0.8} y={petFloor} /> : null}
         {hint ? (
           <View pointerEvents="none" style={{ position: 'absolute', left: 12, right: 12, top: 10, alignItems: 'center' }}>
             <View style={{ backgroundColor: '#FFFFFFE6', borderRadius: 999, borderWidth: 2.6, borderColor: '#141414', paddingHorizontal: 12, paddingVertical: 6 }} testID="living-hint">

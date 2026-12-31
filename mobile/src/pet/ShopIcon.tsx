@@ -3,6 +3,7 @@
 import { memo } from 'react';
 import Svg, { ClipPath, Defs, G, Path, Rect } from 'react-native-svg';
 
+import { AuraShape } from './Aura';
 import { INK } from './palette';
 import { BedVariant, FloorSkin, ItemArt, ShopToyArt, Wallpaper } from './rooms/DecorArt';
 import { Shoe, WearBehind, WearBody, WearBow, WearFace, WearHead, WearNeck, type WearGeo } from './wear';
@@ -44,6 +45,17 @@ function ShopIconImpl({ id, slot, cat, size = 56 }: { id: string; slot: string; 
       return box(<WearBow id={id} x={60} y={60} s={2} />);
     case 'feet':
       return box(<G><Shoe id={id} x={36} y={64} w={20} /><Shoe id={id} x={84} y={64} w={20} /></G>);
+    case 'aura':
+      return box(
+        <G>
+          <Rect x={8} y={8} width={104} height={104} rx={24} fill="#FFF6E5" stroke={INK} strokeWidth={2.4} opacity={0.9} />
+          {[[14, 14, 1.9], [62, 30, 1.4], [26, 66, 1.5], [70, 72, 1.7]].map(([x, y, s], i) => (
+            <G key={i} transform={`translate(${x} ${y}) scale(${s})`}>
+              <AuraShape id={id} i={i} />
+            </G>
+          ))}
+        </G>,
+      );
     case 'back':
       return box(<WearBehind outfit={o} g={{ ...GEO, body: { x1: 30, x2: 90, top: 30, bot: 96 }, back: { x: 60, y: 28, w: 26 } }} />, '0 0 120 140');
     default:

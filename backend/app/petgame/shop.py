@@ -8,7 +8,7 @@ Premium odblokowuje możliwość kupienia wybranych kosmetyków; kupione zostaj�
 Identyfikatory starego sklepiku (hat_beret, scarf_red, bed_cloud…) są zachowane, żeby posiadane rzeczy działały dalej.
 """
 
-WEAR_SLOTS = ("head", "face", "bow", "neck", "body", "feet", "back")
+WEAR_SLOTS = ("head", "face", "bow", "neck", "body", "feet", "back", "aura")
 ROOMS = ("kitchen", "living", "bath", "bedroom", "wardrobe", "play")
 MAX_PLACED = 12  # przedmiotów na pokój
 
@@ -98,6 +98,11 @@ SHOP: dict[str, dict] = {
         ("oak", 70, 2, False), ("walnut", 80, 3, False), ("tiles_bw", 90, 4, False), ("tiles_mint", 90, 4, False),
         ("carpet_pink", 80, 3, False), ("carpet_blue", 80, 3, False), ("herringbone", 120, 7, False), ("stone", 100, 6, False),
         ("grass", 110, 8, False), ("marble", 200, 25, True)]},
+    # ---------------- efekty (8) — slot aura: cząstki przy głaskaniu i nagrodach; połowa w Premium ----------------
+    "fx_hearts": _i("effect", "aura", 60, 3), "fx_bubbles": _i("effect", "aura", 70, 4), "fx_sparkles": _i("effect", "aura", 80, 5),
+    "fx_snow": _i("effect", "aura", 140, 7, True), "fx_stars": _i("effect", "aura", 150, 8, True),
+    "fx_petals": _i("effect", "aura", 160, 9, True), "fx_confetti": _i("effect", "aura", 180, 10, True),
+    "fx_rainbow": _i("effect", "aura", 220, 14, True),
     # ---------------- łóżka (10) — sypialnia ----------------
     "bed_cloud": _i("bed", "bed", 90, 4), **{f"bed_{k}": _i("bed", "bed", p, lv, prem) for k, p, lv, prem in [
         ("basket", 80, 2, False), ("cushion", 70, 1, False), ("canopy", 220, 12, False), ("bunk", 180, 10, False),
@@ -105,8 +110,8 @@ SHOP: dict[str, dict] = {
         ("castle", 380, 30, True)]},
 }
 
-CATEGORIES = ("hat", "glasses", "clothes", "toy", "furniture", "decor", "wallpaper", "floor", "bed")
-MINIMUM = {"hat": 20, "glasses": 15, "clothes": 40, "toy": 20, "furniture": 30, "decor": 20, "wallpaper": 10, "floor": 10, "bed": 10}
+CATEGORIES = ("hat", "glasses", "clothes", "effect", "toy", "furniture", "decor", "wallpaper", "floor", "bed")
+MINIMUM = {"hat": 20, "glasses": 15, "clothes": 40, "toy": 20, "furniture": 30, "decor": 20, "wallpaper": 10, "floor": 10, "bed": 10, "effect": 8}
 
 # stare sloty strojów → nowe (stary sklepik miał hat/neck/face; kokardka była czapką)
 LEGACY_SLOT = {"hat": "head", "face": "face", "neck": "neck"}
