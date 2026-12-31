@@ -2,7 +2,7 @@
 // dzięki czemu maszyna stanów (brain.ts) steruje psem i kotem bez znajomości ich rysunku.
 export type Species = 'dog' | 'cat';
 export type Stage = 'baby' | 'toddler' | 'young' | 'adult' | 'mature';
-export type Posture = 'sit' | 'stand' | 'lie' | 'belly' | 'curl' | 'hind';
+export type Posture = 'sit' | 'stand' | 'lie' | 'belly' | 'curl' | 'hind' | 'walk'; // walk = profil (SideRig)
 export type Look = Record<string, string>;
 
 export type Pose = {
@@ -43,13 +43,15 @@ export type Pose = {
   zz: number; // 0..1 sen (oddech wolniejszy, „z” nad głową)
   hearts: number; // 0..1
   sweat: number; // 0..1 zmieszanie/nieśmiałość
+  gait: number; // faza cyklu kroku 0..1 (tylko walk)
+  run: number; // 0 stęp, 1 bieg/galop
 };
 
 export const BASE_POSE: Pose = {
   posture: 'sit', x: 0, y: 0, facing: 1, tilt: 0, squashX: 1, squashY: 1, breath: 0, headRot: 0, headX: 0, headY: 0,
   gazeX: 0, gazeY: 0.1, lid: 0, lidHappy: 0, pupil: 1, brow: 0, mouth: 0, smile: 0.4, tongue: 0, chew: 0,
   earL: 0, earR: 0, tail: 0, legFL: 0, legFR: 0, legBL: 0, legBR: 0, pawFLy: 0, pawFRy: 0, blush: 0.35,
-  wet: 0, fluff: 0, purr: 0, zz: 0, hearts: 0, sweat: 0,
+  wet: 0, fluff: 0, purr: 0, zz: 0, hearts: 0, sweat: 0, gait: 0, run: 0,
 };
 
 // proporcje etapów rozwoju — zmieniają budowę, nie tylko skalę

@@ -21,6 +21,7 @@ export class PetBrain {
   queued: string[] = [];
   nextBlink = 2;
   blinkAt = -1;
+  lastMove = { t: -9, dir: 1, fast: false }; // krótkie przytrzymanie chodu przy zatrzymaniu (bez migania widoków)
   sleeping = false;
   private rnd: () => number;
 
@@ -104,19 +105,23 @@ export class PetBrain {
     // w łóżku leży (śpiący ma własne pozy snu)
     if (c.bed && !this.sleeping && !['yawn', 'wake'].includes(this.cur.id)) p.posture = 'lie';
     // ruch po pokoju: chód/bieg nakładany na każde zachowanie (front, przechył w stronę ruchu)
-    const mv = c.move ?? 0;
+    let mv = c.move ?? 0;
+    if (Math.abs(mv) > 0.05) this.lastMove = { t, dir: mv > 0 ? 1 : -1, fast: Math.abs(mv) > 0.6 };
+    else if (t - this.lastMove.t < 0.22) mv = this.lastMove.dir * 0.3;
     if (Math.abs(mv) > 0.05 && !this.sleeping) {
       const fast = Math.abs(mv) > 0.6;
-      const step = Math.sin(t * Math.PI * 2 * (fast ? 4.4 : 2.4));
-      p.posture = 'stand';
-      p.legFL = p.legBR = step * (fast ? 22 : 12);
-      p.legFR = p.legBL = -step * (fast ? 22 : 12);
-      p.y = Math.min(p.y, -Math.abs(step) * (fast ? 10 : 4));
-      p.tilt = Math.sign(mv) * (fast ? 7 : 4);
-      p.headRot = Math.sign(mv) * 10;
-      p.gazeX = Math.sign(mv) * 0.8;
-      p.earL = p.earR = fast ? -14 : -6;
-      p.tail = step * 18;
+      // chód z profilu (SideRig): faza kroku płynie z czasem, bieg ma szybszy cykl
+      p.posture = 'walk';
+      p.facing = mv > 0 ? 1 : -1;
+      p.run = fast ? 1 : 0;
+      p.gait = (t * (fast ? 2.6 : 1.7)) % 1;
+      p.y = 0;
+      p.tilt = 0;
+      p.headRot = 0;
+      p.gazeX = p.facing * 0.8;
+      p.gazeY = 0;
+      p.earL = p.earR = fast ? -10 : 0;
+      p.tail = Math.sin(t * Math.PI * 2 * (c.species === 'dog' ? 3 : 1.2)) * (c.species === 'dog' ? 22 : 8);
       if (fast && c.species === 'dog') p.tongue = Math.max(p.tongue, 0.6);
     }
     // mruganie (nie podczas snu i zamkniętych oczu)

@@ -30,7 +30,7 @@ Wciąż bez sceny:
 - wskakiwanie na meble;
 - kopanie w ogródku z nagrodą (E8).
 
-Brakująca animacja: chód i bieg z profilu (teraz tylko widok z przodu).
+Chód i bieg z profilu: gotowe (`SideRig.tsx`, osobna anatomia psa i kota, stęp i galop). Brakuje klatki obrotu między profilem a widokiem z przodu.
 
 Sztuczki z poziomem opanowania 0–100% (pies 8, kot 8) są zaplanowane na E4. Backend ma już pole `tricks`.
 

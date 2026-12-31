@@ -90,8 +90,20 @@ Pokoje w grze: Kuchnia → Salon → Łazienka → Sypialnia (zakładki u dołu 
 - Zrzuty: `design-audit/pet/pet-11…21` (pies), `cat-kitchen/living/bath/bedroom.png` (kot).
 - Testowane tylko w przeglądarce. Nie na fizycznym telefonie.
 
+### Chód i bieg z profilu (`SideRig.tsx`)
+- Osobne rysunki psa i kota z boku, a nie obrócony widok z przodu.
+  - Pies: dłuższy pysk z nosem na końcu, uszy opadające, stojące albo złamane, cięższy tułów, ogon zwinięty, długi, krótki albo puszysty.
+  - Kot: okrągła głowa z krótkim noskiem, trójkątne, zaokrąglone albo zagięte uszy, wąsy, smuklejszy tułów, długi ogon w kształcie S.
+- Uwzględnia umaszczenie (łatka przy oku, maska, siodło, cętki, skarpetki, pręgi, trzy kolory, smoking), kolor oczu i nosa, obrożę z zawieszką, kokardkę i etap rozwoju (szczeniak i kociątko mają większą głowę i krótsze łapy).
+- Każda z czterech łap ma dwa odcinki i stopę. Bliższe łapy wychodzą spod tułowia, a linia uda i łopatki kołysze się z krokiem. Dalsze łapy są w cieniu.
+- Cykl kroku:
+  - stęp: kolejność boczna (TL → PL → TP → PP), lekkie bujanie;
+  - galop: pary łap prawie razem, tułów rozciąga się i ściska, faza lotu nad ziemią, pochylenie ciała, uszy w tył, język psa na wierzchu.
+- Mózg przełącza się na profil, gdy zwierzak się przemieszcza, w stronę ruchu. Przy zatrzymaniu przez 0,22 s utrzymuje krok, żeby widoki nie migały.
+- Zrzuty: `design-audit/pet/gait-sheet.png` (8 faz × stęp/galop × pies/kot × etapy), `dog-run-0…3.png`, `cat-run-0…3.png` (salon, pogoń za piłką).
+- Znany brak: zwrot z profilu do widoku z przodu jest natychmiastowy, bez klatki obrotu.
+
 ### Znane braki E3
-- Bieg i chód są rysowane w widoku z przodu, bez profilu. Przy szybkim ruchu nogi wyglądają sztywno, szczególnie u kota. Potrzebny jest osobny rig z boku z cyklem chodu.
 - Kot nie wskakuje jeszcze na meble (kanapa jest tłem, nie platformą).
 - Rzucanie piłki między dwoma telefonami: E5.
 - Brak dźwięków (plusk, mruczenie, piszczałka piłki).
