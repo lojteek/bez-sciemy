@@ -129,9 +129,10 @@ def normalize_outfit(outfit: dict | None) -> dict:
 
 # ---------------- sztuczki (po 8 na gatunek) ----------------
 TRICKS = {
-    "dog": {"sit": 1, "down": 2, "paw": 3, "spin": 4, "fetch": 5, "stay": 6, "jump": 7, "high_five": 9},
-    "cat": {"sit": 1, "spin": 3, "jump": 4, "high_five": 6, "perch": 7, "tunnel": 8, "target": 2, "stand": 5},
-}  # wartość = wymagany poziom zwierzaka
+    # maluch (1–4): podstawy; mały (5–11): pierwsze zabawy; młody (12–24): skoki i wytrwałość; dorosły (25+): mistrzostwo
+    "dog": {"sit": 1, "down": 2, "paw": 3, "spin": 5, "fetch": 7, "stay": 12, "jump": 14, "high_five": 25},
+    "cat": {"sit": 1, "target": 2, "spin": 4, "stand": 7, "jump": 12, "perch": 14, "tunnel": 18, "high_five": 25},
+}  # wartość = wymagany poziom zwierzaka (granice etapów w catalog.STAGES)
 TRICK_DAILY = 6  # udanych prób z nagrodą na sztuczkę dziennie (dalej zwierzak ćwiczy, ale bez postępu)
 TRICK_PENDING_S = 30  # tyle czasu jest na podanie smakołyka po udanej próbie
 

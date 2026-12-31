@@ -2,7 +2,7 @@
 // charakter i imię. Każda osoba składa propozycję; przy różnych propozycjach można przyjąć propozycję
 // drugiej osoby albo losować między nimi. Po adopcji: animowana karta adopcyjna (eksport 9:16).
 import * as Sharing from 'expo-sharing';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Animated, Platform, Pressable, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { captureRef } from 'react-native-view-shot';
@@ -129,8 +129,8 @@ const STILL = BASE_POSE;
 
 /** Pokój adopcyjny: oba zwierzaki żyją, chodzą i reagują na dotyk; stuknięcie wybiera gatunek. */
 function Playground({ species, looks, personality, onPick }: { species: Species; look: Look; looks: Record<Species, Look>; personality: string; onPick: (s: Species) => void }) {
-  const dog = useMemo(() => new PetBrain('dog', personality, 'adopt', 7), [personality]);
-  const cat = useMemo(() => new PetBrain('cat', personality, 'adopt', 13), [personality]);
+  const dog = useMemo(() => new PetBrain('dog', personality, 'adopt', 7, 'baby'), [personality]);
+  const cat = useMemo(() => new PetBrain('cat', personality, 'adopt', 13, 'baby'), [personality]);
   const dp = usePetPose(dog);
   const cp = usePetPose(cat);
   const W = 360;
@@ -156,6 +156,7 @@ export function AdoptionCard({ g, names, onDone }: { g: PetGame; names: { me: st
   const ref = useRef<React.ComponentRef<typeof View>>(null);
   const [inA] = useState(() => new Animated.Value(0));
   const brain = useMemo(() => new PetBrain(g.species!, g.personality, 'adopt'), [g.species, g.personality]);
+  useEffect(() => brain.set({ stage: g.stage }), [brain, g.stage]);
   const pose = usePetPose(brain);
   const [busy, setBusy] = useState(false);
   useState(() => Animated.spring(inA, { toValue: 1, friction: 6, useNativeDriver: Platform.OS !== 'web' }).start());

@@ -19,17 +19,90 @@ Nic tutaj nie było testowane na fizycznym telefonie. Sprawdzone są tylko web (
 | E3 | Łazienka (maska brudu), sypialnia, salon z fizyką | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E4 | Garderoba, dekorowanie, sklep i ekonomia, sztuczki (minimalne liczby przedmiotów ze specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E5 | Synchronizacja wspólnej opieki | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
-| E6 | Etapy rozwoju | częściowo |
+| E6 | Etapy rozwoju (tylko pies i kot, zgodnie ze zmianą specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E7 | 10 minigier | brak |
 | E8 | Ogródek, widżety, Premium | częściowo |
 | E9 | Testy, balans, optymalizacja | częściowo |
 
 Szczegóły statusów częściowych:
-- **E6**: 5 etapów zmienia proporcje rigu i odblokowania (gotowanie od poziomu 7). Brak: osobnych animacji i umiejętności dla każdego etapu.
 - **E8**: w ogródku, zakładce My i podglądzie widżetu jest już nowy rig. Brak: zachowań w ogródku, nowych widżetów i kosmetyków Premium.
 - **E9**: jest test balansu potrzeb na serwerze. Brak: pomiaru FPS na telefonie.
 
 **Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze dla zgodności. Stare ubranka przechodzą do nowych slotów (`normalize_outfit`), a stare przedmioty z nagród zostają w ekwipunku.
+
+## E6 — co jest zrobione
+
+Pozostałe gatunki z pierwszej specyfikacji świadomie pominięte: zmiana specyfikacji ogranicza zwierzaki do psa i kota. E6 dotyczy więc etapów rozwoju obu gatunków.
+
+### Wygląd (`types.ts` BUILD, `parts.tsx`, rigi przód i profil)
+Każdy etap zmienia budowę i detale, nie tylko skalę:
+- **Szczeniak / Kociątko**: duża głowa, krótkie łapki i duże stopy („dorasta do łap”), krótki ogon, trzy loki na czubku głowy, drugi błysk w oku, chwiejne łapki przy staniu.
+- **Mały piesek / Mały kotek**: jeden lok, wciąż duże stopy, proporcje pośrednie.
+- **Młody**: smukły nastolatek, węższy tułów, dłuższe nogi, największe uszy.
+- **Dorosły**: pełne proporcje.
+- **Dojrzały**: siwe, krzaczaste brwi, siwy pyszczek, lekko opadające powieki, jaśniejsza kryza na piersi, cięższy tułów.
+- Loki chowają się pod czapką, a kryza pod ubraniem lub obrożą.
+
+### Zachowania (`behaviors.ts`, `brain.ts`)
+- 12 nowych zachowań przypisanych do etapów:
+  - maluch: przewracanie się, czkawka, zasypianie na siedząco, pierwsze „hau”/„miau”;
+  - mały i młody: szaleńcze bieganie po pokoju, czajenie się i skok na muchę;
+  - młody: popisywanie się obrotem;
+  - dorosły i dojrzały: zadowolone westchnienie, uważne rozglądanie się ze skinieniem;
+  - dojrzały: błoga drzemka z podglądaniem, ostrożne kładzenie się.
+- Razem: pies 69, kot 75 zachowań.
+- Etap zmienia częstotliwość istniejących zachowań: maluch więcej ziewa i leży, młody ciągle biega i skacze, dojrzały rzadko biega, częściej leży i powoli mruga.
+- Etap zmienia też ruch:
+  - wysokość skoków: maluch ×0,55, młody ×1,15, dojrzały ×0,7;
+  - tempo: dojrzały robi wszystko wolniej.
+- Zachowania aktywne nie pojawiają się w wannie ani w łóżku.
+
+### Umiejętności i potrzeby (serwer)
+- Sztuczki odblokowują się etapami.
+  - Maluch: siad, leżeć/dotknij celu, daj łapę/obrót.
+  - Mały: obrót, aport, na tylnych łapkach.
+  - Młody: zostań, skok, wskakiwanie, tunel.
+  - Dorosły: przybij piątkę.
+- Zablokowana sztuczka mówi, z którym etapem przyjdzie.
+- Tempo potrzeb zależy od etapu i łączy się z charakterem:
+  - maluch szybciej się męczy, głodnieje i tęskni;
+  - młody szybciej się nudzi;
+  - dojrzały wolniej się męczy i nudzi.
+- Wejście w nowy etap (w opiece, gotowaniu albo treningu, kto by go nie wykonał):
+  - zdarzenie `grow` w historii opieki;
+  - powiadomienie dla obu osób („Nowy etap rozwoju zwierzaka. Zajrzyjcie!”), wysyłane po zapisie zmian, w 6 językach.
+
+### Aplikacja (`Growth.tsx`)
+- Nazwy etapów osobne dla psa i kota, w 6 językach (Szczeniak → Dojrzały pies, Kociątko → Dojrzały kot).
+- Ekran „Rozwój” (stuknięcie w poziom w nagłówku):
+  - pięć etapów z wyglądem tego samego zwierzaka w każdym wieku, przyszłe etapy przygaszone;
+  - opis charakteru etapu i sztuczki, które odblokowuje;
+  - postęp do następnego etapu.
+- Uroczyste wejście w nowy etap: poprzednia postać kurczy się w błysku gwiazdek, a nowa rośnie. Do tego nazwa etapu, opis, nowe sztuczki i „Super!”.
+  - Pokazuje się raz na urządzeniu, także wtedy, gdy zwierzak urósł przy opiece drugiej osoby albo przeskoczył kilka etapów.
+  - Zapamiętany etap nigdy się nie cofa. Ten błąd znalazł test: stary stan z pamięci podręcznej pokazywał animację drugi raz.
+
+### Testy E6
+- Backend `tests/test_petstage.py`, 4 testy:
+  - tempo potrzeb według etapu i charakteru;
+  - każdy etap odblokowuje sztuczki;
+  - nowy etap daje jedno zdarzenie i powiadomienie dla obu osób;
+  - poziom w obrębie etapu to nie wzrost.
+- Cały backend: 161 testów zaliczonych.
+- E2E `mobile/e2e/petstage.cjs` przechodzi w całości:
+  - pies i kot na każdym z 5 etapów w salonie;
+  - ekran „Rozwój”;
+  - sztuczka zablokowana do etapu;
+  - animacja nowego etapu u psa i u kota (skok z kociątka do dojrzałego);
+  - brak powtórki po ponownym wejściu;
+  - przywrócenie stanu, brak błędów konsoli.
+- `e2e/pet.cjs`, `e2e/petshop.cjs` i `e2e/petlive.cjs` nadal przechodzą.
+- Zrzuty: `design-audit/pet/e6/`.
+
+### Znane braki E6
+- Nie sprawdzane na fizycznym telefonie.
+- Kolor oczu kociątka nie zmienia się z wiekiem (prawdziwe kocięta mają niebieskie oczy). Zostaje kolor wybrany przy adopcji.
+- Zachowania zależne od etapu widać w ruchu. Zrzuty pokazują tylko pojedyncze klatki, nie ma nagrań.
 
 ## E5 — co jest zrobione
 

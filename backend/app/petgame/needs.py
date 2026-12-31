@@ -14,12 +14,15 @@ def clamp(v: float) -> int:
     return int(max(K.FLOOR, min(100, round(v))))
 
 
-def advance(state: dict, since: datetime, until: datetime, personality: str = "curious", asleep: bool = False) -> dict:
+def advance(state: dict, since: datetime, until: datetime, personality: str = "curious", asleep: bool = False,
+            stage: str = "adult") -> dict:
     """Zwraca nowe potrzeby po upływie czasu [since, until]. Zmiana zegara wstecz nic nie zmienia."""
     hours = max(0.0, (until - since).total_seconds() / 3600)
     rest = hours > K.REST_AFTER_H
     h = min(hours, K.REST_AFTER_H)
-    mult = K.PERSONALITY.get(personality, {})
+    pm = K.PERSONALITY.get(personality, {})
+    sm = K.STAGE_NEEDS.get(stage, {})
+    mult = {n: float(pm.get(n, 1.0)) * sm.get(n, 1.0) for n in NEEDS}
     out = {}
     for n in NEEDS:
         cur = float(state.get(n, 70))
@@ -30,7 +33,7 @@ def advance(state: dict, since: datetime, until: datetime, personality: str = "c
         elif asleep and n in ("fun", "closeness"):
             v = cur - K.DECAY[n] * 0.3 * h  # podczas snu prawie nie tęskni
         else:
-            v = cur - K.DECAY[n] * mult.get(n, 1.0) * h
+            v = cur - K.DECAY[n] * mult[n] * h
         if rest:
             v = max(v, min(cur, K.REST_FLOOR))
         out[n] = clamp(v)

@@ -54,14 +54,24 @@ export const BASE_POSE: Pose = {
   wet: 0, fluff: 0, purr: 0, zz: 0, hearts: 0, sweat: 0, gait: 0, run: 0,
 };
 
-// proporcje etapów rozwoju — zmieniają budowę, nie tylko skalę
-export type Build = { head: number; body: number; leg: number; ear: number; eye: number; muzzle: number; tail: number; size: number; grey: number };
-export const BUILD: Record<Stage, Build> = {
-  baby: { head: 1.18, body: 0.72, leg: 0.68, ear: 0.82, eye: 1.3, muzzle: 0.75, tail: 0.6, size: 0.7, grey: 0 },
-  toddler: { head: 1.1, body: 0.82, leg: 0.8, ear: 0.9, eye: 1.18, muzzle: 0.85, tail: 0.78, size: 0.8, grey: 0 },
-  young: { head: 1.02, body: 0.93, leg: 0.95, ear: 1, eye: 1.06, muzzle: 0.95, tail: 0.92, size: 0.9, grey: 0 },
-  adult: { head: 1, body: 1, leg: 1, ear: 1.04, eye: 1, muzzle: 1, tail: 1, size: 1, grey: 0 },
-  mature: { head: 1, body: 1.04, leg: 1, ear: 1.06, eye: 0.96, muzzle: 1.04, tail: 1.04, size: 1.02, grey: 1 },
+// Etapy rozwoju zmieniają budowę i detale, nie tylko skalę:
+// paw — wielkość łapek (maluch „dorasta do łap”), tuft — czubek włosów na głowie (0 brak, 1 lok, 2 trzy loki),
+// sparkle — drugi błysk w oku, droop — lekko opadające powieki, ruff — jaśniejsza kryza na piersi,
+// grey — siwy pyszczek i brwi, lanky — smukłość nastolatka (węższy tułów, dłuższe łapy).
+export type Build = {
+  head: number; body: number; leg: number; ear: number; eye: number; muzzle: number; tail: number; size: number;
+  grey: number; paw: number; tuft: 0 | 1 | 2; sparkle: boolean; droop: number; ruff: number;
 };
+
+export const BUILD: Record<Stage, Build> = {
+  baby: { head: 1.24, body: 0.74, leg: 0.62, ear: 0.8, eye: 1.34, muzzle: 0.7, tail: 0.5, size: 0.68, grey: 0, paw: 1.28, tuft: 2, sparkle: true, droop: 0, ruff: 0 },
+  toddler: { head: 1.12, body: 0.82, leg: 0.8, ear: 0.96, eye: 1.18, muzzle: 0.84, tail: 0.74, size: 0.8, grey: 0, paw: 1.2, tuft: 1, sparkle: true, droop: 0, ruff: 0 },
+  young: { head: 1, body: 0.88, leg: 1.1, ear: 1.1, eye: 1.04, muzzle: 0.98, tail: 1, size: 0.92, grey: 0, paw: 1.04, tuft: 0, sparkle: false, droop: 0, ruff: 0 },
+  adult: { head: 1, body: 1, leg: 1, ear: 1.04, eye: 1, muzzle: 1, tail: 1, size: 1, grey: 0, paw: 1, tuft: 0, sparkle: false, droop: 0, ruff: 0 },
+  mature: { head: 1, body: 1.06, leg: 0.98, ear: 1.04, eye: 0.95, muzzle: 1.05, tail: 1.02, size: 1.02, grey: 1, paw: 1, tuft: 0, sparkle: false, droop: 0.16, ruff: 1 },
+};
+export const STAGES: Stage[] = ['baby', 'toddler', 'young', 'adult', 'mature'];
+export const STAGE_LEVEL: Record<Stage, number> = { baby: 1, toddler: 5, young: 12, adult: 25, mature: 40 }; // jak STAGES w backend/app/petgame/catalog.py
+export const stageOf = (level: number): Stage => [...STAGES].reverse().find((s) => level >= STAGE_LEVEL[s]) ?? 'baby';
 
 export type RigProps = { pose: Pose; look: Look; stage: Stage; dirt?: number[]; outfit?: Record<string, string>; size: number; name?: string };

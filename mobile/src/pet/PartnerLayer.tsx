@@ -84,7 +84,7 @@ export function TogetherBurst({ x, y, k }: { x: number; y: number; k: number }) 
 }
 
 type Ev = { kind: string; data: Record<string, unknown>; user_id: string | null; at: string };
-const KNOWN = new Set(['fed', 'bought', 'cooked', 'sleep', 'wake', 'bath', 'play', 'buy', 'look_propose', 'look_accept', 'trick_mastered', 'adopted', 'level', 'decor', 'together']);
+const KNOWN = new Set(['fed', 'bought', 'cooked', 'sleep', 'wake', 'bath', 'play', 'buy', 'look_propose', 'look_accept', 'trick_mastered', 'adopted', 'level', 'decor', 'together', 'grow']);
 
 function when(at: string) {
   const d = new Date(at);
@@ -95,8 +95,9 @@ function when(at: string) {
   return d.toLocaleDateString();
 }
 
-function detail(e: Ev) {
+function detail(e: Ev, species: string) {
   const d = e.data ?? {};
+  if (e.kind === 'grow' && d.stage) return t(`pg.stage.${species}.${d.stage}` as Key);
   if (e.kind === 'fed' && d.food) return t(`food.${d.food}` as Key);
   if (e.kind === 'cooked' && d.recipe) return t(`food.${d.recipe}` as Key);
   if (e.kind === 'bought' && d.food) return t(`food.${d.food}` as Key);
@@ -110,7 +111,7 @@ function detail(e: Ev) {
   return '';
 }
 
-export function History({ me, partnerName, petName, onClose }: { me: string; partnerName?: string; petName: string; onClose: () => void }) {
+export function History({ me, partnerName, petName, species, onClose }: { me: string; partnerName?: string; petName: string; species: string; onClose: () => void }) {
   const [rows, setRows] = useState<Ev[] | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -129,11 +130,11 @@ export function History({ me, partnerName, petName, onClose }: { me: string; par
       <ScrollView contentContainerStyle={{ gap: 6, paddingBottom: 10 }}>
         {(rows ?? []).map((e, i) => {
           const who = e.user_id == null ? petName : e.user_id === me ? t('pg.hist.you') : partnerName ?? t('pg.hist.other');
-          const extra = detail(e);
+          const extra = detail(e, species);
           return (
             <View key={i} testID={`hist-${e.kind}`} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 8, paddingHorizontal: 10, borderRadius: 14, borderWidth: 2, borderColor: '#E3D9C2', backgroundColor: C.white }}>
               <Svg width={22} height={22} viewBox="0 0 24 24">
-                <Circle cx={12} cy={12} r={9} fill={e.kind === 'together' ? '#FF7A8A' : e.user_id === me ? C.butter : e.user_id ? '#C9B6FF' : '#BFE3C5'} stroke={INK} strokeWidth={2} />
+                <Circle cx={12} cy={12} r={9} fill={e.kind === 'together' ? '#FF7A8A' : e.kind === 'grow' ? '#FFB547' : e.user_id === me ? C.butter : e.user_id ? '#C9B6FF' : '#BFE3C5'} stroke={INK} strokeWidth={2} />
               </Svg>
               <View style={{ flex: 1 }}>
                 <Txt v="small" numberOfLines={2}>

@@ -4,8 +4,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, AppState } from 'react-native';
 
-import { BEHAVIORS, BY_ID, type Behavior, type Ctx, type Interaction, type Room } from './behaviors';
-import { BASE_POSE, type Pose, type Species } from './types';
+import { BEHAVIORS, BY_ID, STAGE_MOTION, stageWeight, type Behavior, type Ctx, type Interaction, type Room } from './behaviors';
+import { BASE_POSE, type Pose, type Species, type Stage } from './types';
 
 const INTERACTION_TO_BEHAVIOR: Partial<Record<Interaction, string>> = {
   pet_head: 'petted_head', pet_back: 'petted_back', pet_belly: 'petted_belly', chin: 'chin', tickle: 'tickle',
@@ -25,8 +25,8 @@ export class PetBrain {
   sleeping = false;
   private rnd: () => number;
 
-  constructor(species: Species, personality: string, room: Room, seed = Date.now()) {
-    this.ctx = { species, personality, mood: 'calm', room, time: 0, focus: null, interaction: 'none', wet: 0, reduce: false };
+  constructor(species: Species, personality: string, room: Room, seed = Date.now(), stage: Stage = 'adult') {
+    this.ctx = { species, personality, mood: 'calm', room, time: 0, focus: null, interaction: 'none', wet: 0, reduce: false, stage };
     let s = seed % 2147483647 || 1;
     this.rnd = () => ((s = (s * 48271) % 2147483647) / 2147483647);
   }
@@ -50,14 +50,15 @@ export class PetBrain {
   private start(b: Behavior, t: number) {
     this.cur = b;
     this.started = t;
-    this.dur = b.dur[0] + (b.dur[1] - b.dur[0]) * this.rnd();
+    this.dur = (b.dur[0] + (b.dur[1] - b.dur[0]) * this.rnd()) * (b.idle ? STAGE_MOTION[this.ctx.stage ?? 'adult'].speed : 1);
     this.history = [b.id, ...this.history].slice(0, 4);
   }
 
   private pickIdle(): Behavior {
     const c = this.ctx;
-    const pool = BEHAVIORS.filter((b) => b.idle && (!b.species || b.species === c.species) && !this.history.slice(0, 2).includes(b.id));
-    const w = pool.map((b) => Math.max(0, b.weight ? b.weight(c) : 1));
+    const st = c.stage ?? 'adult';
+    const pool = BEHAVIORS.filter((b) => b.idle && (!b.species || b.species === c.species) && (!b.stages || b.stages.includes(st)) && !this.history.slice(0, 2).includes(b.id));
+    const w = pool.map((b) => Math.max(0, (b.weight ? b.weight(c) : 1) * stageWeight(st, b.id)));
     let r = this.rnd() * w.reduce((a, x) => a + x, 0);
     for (let i = 0; i < pool.length; i++) {
       r -= w[i];
@@ -99,6 +100,8 @@ export class PetBrain {
       p.headRot = c.focus.x * 8;
     }
     this.cur.apply(p, Math.min(1, k), t, c);
+    if (p.y < 0) p.y *= STAGE_MOTION[c.stage ?? 'adult'].jump; // maluch skacze nisko, młody najwyżej
+    if (c.stage === 'baby' && p.posture === 'stand' && !this.sleeping) p.tilt += Math.sin(t * 5.3) * 1.6; // chwiejne łapki
     if (c.wet > 0) p.wet = Math.max(p.wet, c.wet);
     // w wannie siedzi (plamy brudu są w układzie pozy siedzącej); wyjątek: otrząsanie
     if (c.room === 'bath' && this.cur.id !== 'shake_off') p.posture = 'sit';

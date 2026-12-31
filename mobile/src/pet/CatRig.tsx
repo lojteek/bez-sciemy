@@ -4,7 +4,7 @@ import { memo, useId } from 'react';
 import Svg, { ClipPath, Defs, Ellipse, G, Path } from 'react-native-svg';
 
 import { fur, FUR, INK, IRIS, MOUTH, NOSE, TONGUE } from './palette';
-import { Blush, Brow, Dirt, Drops, Eye, rot, SW, Zz } from './parts';
+import { Blush, Brow, Dirt, Drops, Eye, rot, SW, Zz, Ruff, Tuft } from './parts';
 import { BUILD, type RigProps } from './types';
 import { BodyTrim, Shoe, WearBehind, WearBody, WearBow, WearFace, WearHead, WearHeadBack, WearNeck, type WearGeo } from './wear';
 
@@ -93,7 +93,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
       return (
         <G transform={rot(angle + side * 26, sx, neckY + 26)}>
           <Path d={`M ${sx - 9} ${neckY + 26} L ${sx - 9} ${neckY - 16} L ${sx + 9} ${neckY - 16} L ${sx + 9} ${neckY + 26} Z`} fill={f.fill} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-          {paw(sx, neckY - 18, 11)}
+          {paw(sx, neckY - 18, 11 * b.paw)}
         </G>
       );
     }
@@ -104,7 +104,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
         <Path d={`M ${sx - 10} ${top} C ${sx - 11} ${(top + endY) / 2} ${sx - 9} ${endY - 16} ${sx - 9} ${endY - 4} L ${sx + 9} ${endY - 4} C ${sx + 9} ${endY - 16} ${sx + 11} ${(top + endY) / 2} ${sx + 10} ${top} Z`} fill={tux ? FUR.white.fill : f.fill} />
         <Path d={`M ${sx - 10} ${top + 6} C ${sx - 11} ${(top + endY) / 2} ${sx - 9} ${endY - 16} ${sx - 9} ${endY - 4} M ${sx + 9} ${endY - 4} C ${sx + 9} ${endY - 16} ${sx + 11} ${(top + endY) / 2} ${sx + 10} ${top + 6}`} fill="none" stroke={INK} strokeWidth={SW} strokeLinecap="round" />
         {pat === 'tabby' ? <Path d={`M ${sx - 9} ${top + 24} h 8 M ${sx + 9} ${top + 36} h -8`} stroke={f.patch} strokeWidth={4} strokeLinecap="round" /> : null}
-        {paw(sx, endY, 12.5)}
+        {paw(sx, endY, 12.5 * b.paw)}
       </G>
     );
   };
@@ -116,7 +116,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
       return [-1, 1].map((side) => (
         <G key={side} transform={rot((side === -1 ? p.legBL : p.legBR) - side * 30, 150 + side * bw * 1.2, bodyBot - 10)}>
           <Path d={`M ${150 + side * bw * 1.2 - 10} ${bodyBot - 10} L ${150 + side * bw * 1.25 - 10} ${bodyBot - 50} L ${150 + side * bw * 1.25 + 10} ${bodyBot - 50} L ${150 + side * bw * 1.2 + 10} ${bodyBot - 10} Z`} fill={f.fill} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-          {paw(150 + side * bw * 1.25, bodyBot - 52, 12)}
+          {paw(150 + side * bw * 1.25, bodyBot - 52, 12 * b.paw)}
         </G>
       ));
     }
@@ -126,7 +126,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
         return (
           <G key={side} transform={rot(side === -1 ? p.legBL : p.legBR, x, bodyBot - 8)}>
             <Path d={`M ${x - 10} ${bodyBot - 10} L ${x - 9} ${GROUND - 6} L ${x + 9} ${GROUND - 6} L ${x + 10} ${bodyBot - 10} Z`} fill={f.shade} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-            {paw(x, GROUND - 4, 12, f.shade)}
+            {paw(x, GROUND - 4, 12 * b.paw, f.shade)}
           </G>
         );
       });
@@ -134,7 +134,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
     return [-1, 1].map((side) => (
       <G key={side}>
         <Path d={`M ${150 + side * bw * 0.6} ${bodyBot - 6} C ${150 + side * bw * 0.7} ${bodyBot - 58} ${150 + side * bw * 1.5} ${bodyBot - 54} ${150 + side * bw * 1.42} ${bodyBot - 4} Z`} fill={f.fill} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-        {paw(150 + side * bw * 1.05, bodyBot - 1, 14)}
+        {paw(150 + side * bw * 1.05, bodyBot - 1, 14 * b.paw)}
       </G>
     ));
   };
@@ -215,10 +215,11 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
         </G>
         {frontLeg(-1, p.legFL, p.pawFLy)}
         {frontLeg(1, -p.legFR, p.pawFRy)}
+        {b.ruff && !loaf && !curl && !belly && !outfit.body && !outfit.neck ? <Ruff cx={150} y={neckY + 18 - breathY} w={bw * 0.5} fill={light} /> : null}
         {loaf ? (
           <G>
-            {paw(150 - 18, bodyBot - 2, 12)}
-            {paw(150 + 18, bodyBot - 2, 12)}
+            {paw(150 - 18, bodyBot - 2, 12 * b.paw)}
+            {paw(150 + 18, bodyBot - 2, 12 * b.paw)}
           </G>
         ) : null}
         <WearNeck outfit={outfit} g={wg} />
@@ -253,6 +254,7 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
             {p.wet > 0.05 ? <Path d={headD} fill={INK} opacity={wetDim} /> : null}
           </G>
           <Path d={headD} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+          {!outfit.head ? <Tuft x={hcx} y={hcy - hh * 0.96} n={b.tuft} fill={calico ? patchA : f.fill} s={0.9} /> : null}
           <Dirt spots={CAT_DIRT.slice(0, 6)} dirt={dirt?.slice(0, 6)} />
           {([-1, 1] as const).map((side) => (
             <Eye
@@ -264,7 +266,8 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
               ry={eyeRy}
               gazeX={p.gazeX}
               gazeY={p.gazeY}
-              lid={p.lid}
+              lid={Math.max(p.lid, b.droop)}
+              sparkle={b.sparkle}
               happy={p.lidHappy}
               pupil={p.pupil}
               iris={side === 1 ? iris2 : iris}
@@ -273,8 +276,8 @@ function CatRigImpl({ pose: p, look, stage, dirt, outfit = {}, size, name }: Rig
               mirror={side === -1}
             />
           ))}
-          <Brow cx={hcx - eyeDX} cy={eyeY - eyeRy - 8} w={8} brow={p.brow} side={-1} />
-          <Brow cx={hcx + eyeDX} cy={eyeY - eyeRy - 8} w={8} brow={p.brow} side={1} />
+          <Brow cx={hcx - eyeDX} cy={eyeY - eyeRy - 8} w={8} brow={p.brow} side={-1} grey={b.grey} />
+          <Brow cx={hcx + eyeDX} cy={eyeY - eyeRy - 8} w={8} brow={p.brow} side={1} grey={b.grey} />
           <Blush cx={hcx - hw * 0.62} cy={noseY + 2} r={9} a={p.blush} />
           <Blush cx={hcx + hw * 0.62} cy={noseY + 2} r={9} a={p.blush} />
           {mouthOpen > 0.08 ? (

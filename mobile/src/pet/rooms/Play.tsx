@@ -15,8 +15,9 @@ import { trickTreat, trickTry, type PetGame } from '../api';
 import type { PetBrain } from '../brain';
 import { headBox } from '../geometry';
 import { INK } from '../palette';
+import { stageName } from '../Growth';
 import { PetStage } from '../PetStage';
-import type { Pose, Species } from '../types';
+import { stageOf, type Pose, type Species } from '../types';
 import { Floor, SW, Window } from './common';
 import { DecorLayer } from './DecorLayer';
 import { FloorSkin, Wallpaper } from './DecorArt';
@@ -252,7 +253,7 @@ export function Play({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
           const locked = lvl > g.pet_level.level;
           const on = sel === id;
           return (
-            <Pressable key={id} onPress={() => (locked ? toast(t('pg.shop.level_n', { n: lvl })) : (setSel(on ? null : id), setPhase('gesture')))} testID={`trick-${id}`} accessibilityRole="button" accessibilityState={{ selected: on, disabled: locked }}
+            <Pressable key={id} onPress={() => (locked ? toast(t('pg.trick.locked', { stage: stageName(g, stageOf(lvl)), n: lvl })) : (setSel(on ? null : id), setPhase('gesture')))} testID={`trick-${id}`} accessibilityRole="button" accessibilityState={{ selected: on, disabled: locked }}
               accessibilityLabel={`${t(`pg.trick.${id}` as Key)} ${m}%`}
               style={{ width: 92, height: 68, borderRadius: 16, borderWidth: 3, borderColor: INK, backgroundColor: on ? C.butter : '#FFF7E8', padding: 6, justifyContent: 'space-between', opacity: locked ? 0.5 : 1 }}>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>

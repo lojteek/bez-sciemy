@@ -20,7 +20,7 @@ from ..petgame import needs as PN
 from ..petgame import shop as SH
 from ..premium import couple_premium
 from ..security import now
-from .pet import _adopted, _care_reward, _event, _idem, _locked, _pet, pet_out
+from .pet import _adopted, _care_reward, _event, _idem, _locked, _pet, grew_push, pet_out
 
 router = APIRouter(prefix="/pet", tags=["pet"])
 
@@ -325,5 +325,6 @@ async def trick_treat(b: TrickTry, c: Ctx = Depends(ctx)):
     reward = await _care_reward(c, p, "trick", f"trick:{b.idem}")
     p.version += 1
     await c.db.commit()
+    await grew_push(c, reward)
     await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "trick"})
     return {**await pet_out(c, p), "trick": {"id": b.trick, "gain": gain, "mastery": tricks.get(b.trick, 0)}, "reward": reward}

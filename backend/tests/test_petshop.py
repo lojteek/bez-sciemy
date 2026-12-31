@@ -143,7 +143,7 @@ async def test_decor_version_ownership_and_move(pair):
 async def test_tricks_need_success_then_treat(pair, monkeypatch):
     a, b, _ = pair
     await adopt_pair(a, b)
-    await a.post("/pet/trick/try", {"trick": "high_five", "idem": idem()}, expect=403)  # od poziomu 9
+    await a.post("/pet/trick/try", {"trick": "high_five", "idem": idem()}, expect=403)  # od etapu dorosłego (poziom 25)
     await a.post("/pet/trick/treat", {"trick": "sit", "idem": idem()}, expect=409)  # nic nie wykonał
     monkeypatch.setattr(PS.random, "random", lambda: 0.99)  # nie wyszło
     r = await a.post("/pet/trick/try", {"trick": "sit", "idem": idem()})

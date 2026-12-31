@@ -1,6 +1,6 @@
 // Biblioteka zachowań. Każde zachowanie modyfikuje pozę w funkcji postępu (0..1) i czasu,
 // ma własną długość, wagę wyboru (potrzeby, charakter, pokój) i dotyczy psa, kota lub obu.
-import type { Pose, Posture, Species } from './types';
+import type { Pose, Posture, Species, Stage } from './types';
 
 export type Room = 'kitchen' | 'bath' | 'bedroom' | 'living' | 'wardrobe' | 'garden' | 'play' | 'adopt';
 export type Interaction = 'none' | 'pet_head' | 'pet_back' | 'pet_belly' | 'chin' | 'tickle' | 'lifted' | 'food_near' | 'brush' | 'soap' | 'shower' | 'towel';
@@ -16,6 +16,7 @@ export type Ctx = {
   reduce: boolean;
   bed?: boolean; // leży w łóżku (sypialnia)
   move?: number; // -1..1: zwierzak przemieszcza się po pokoju (bieg w stronę zabawki)
+  stage?: Stage; // etap rozwoju: inne zachowania, tempo i wysokość skoków
 };
 export type Behavior = {
   id: string;
@@ -23,6 +24,7 @@ export type Behavior = {
   dur: [number, number];
   posture?: Posture;
   idle?: boolean; // może zostać wybrane samo, bez interakcji
+  stages?: Stage[]; // tylko na tych etapach rozwoju (brak = na każdym)
   weight?: (c: Ctx) => number;
   apply: (p: Pose, t: number, time: number, c: Ctx) => void;
 };
@@ -32,6 +34,7 @@ export const bell = (t: number) => Math.sin(Math.PI * Math.min(1, Math.max(0, t)
 const osc = (time: number, hz: number, a = 1) => Math.sin(time * Math.PI * 2 * hz) * a;
 const ramp = (t: number, a = 0.15) => Math.min(1, t / a, (1 - t) / a);
 const pers = (c: Ctx, k: string, w: number) => (c.personality === k ? w : 1);
+const roomy = (c: Ctx) => (c.room === 'bath' || c.bed ? 0 : 1); // nie w wannie ani w łóżku
 
 export const BEHAVIORS: Behavior[] = [
   // ---------------- wspólne: bezczynność ----------------
@@ -641,7 +644,158 @@ export const BEHAVIORS: Behavior[] = [
     p.brow = 0.6 * k;
     p.gazeY = -0.3;
   } },
+
+  // ---------------- etapy rozwoju: maluch ----------------
+  { id: 'tumble', stages: ['baby', 'toddler'], dur: [1.8, 2.2], idle: true, weight: (c) => roomy(c) * (c.stage === 'baby' ? 2.4 : 1.2) * pers(c, 'energetic', 1.5), apply: (p, t) => {
+    // niezdarny maluch: chwieje się, przewraca na bok i z trudem siada z powrotem
+    const fall = t < 0.35 ? ease(t / 0.35) : t < 0.6 ? 1 : 1 - ease((t - 0.6) / 0.4);
+    p.tilt = Math.sin(t * 30) * 4 * (1 - fall) + fall * 62;
+    p.y = fall * 10;
+    p.squashY = 1 - fall * 0.06;
+    p.brow = fall * 0.8;
+    p.mouth = t > 0.3 && t < 0.62 ? 0.6 : 0;
+    p.gazeX = -fall * 0.6;
+    p.legFL = p.legFR = fall * 26;
+    p.earL = p.earR = fall * 18;
+    p.sweat = t > 0.6 ? 0.5 * bell((t - 0.6) / 0.4) : 0;
+    p.smile = t > 0.75 ? 0.8 : 0.2;
+  } },
+  { id: 'hiccup', stages: ['baby', 'toddler'], dur: [2, 2.6], idle: true, weight: (c) => (c.stage === 'baby' ? 1.6 : 0.8), apply: (p, t) => {
+    // czkawka: trzy podskoki z zaskoczoną miną
+    const h = [0.15, 0.45, 0.75].reduce((a, at) => Math.max(a, bell((t - at) / 0.1)), 0);
+    p.y = -h * 9;
+    p.squashY = 1 + h * 0.06;
+    p.lid = 0;
+    p.pupil = 1 + h * 0.25;
+    p.brow = 0.4 + h * 0.6;
+    p.mouth = h * 0.35;
+    p.earL = p.earR = -h * 16;
+    p.smile = 0.1;
+  } },
+  { id: 'nod_off', stages: ['baby', 'toddler'], dur: [3.2, 4], idle: true, weight: (c) => (c.mood === 'tired' ? 5 : 1.3) * (c.stage === 'baby' ? 1.6 : 1) * pers(c, 'lazy', 2), apply: (p, t) => {
+    // zasypia na siedząco: głowa opada, oczy się kleją, nagłe przebudzenie
+    const drop = t < 0.8 ? ease(t / 0.8) : 0;
+    const jolt = t >= 0.8 ? bell((t - 0.8) / 0.2) : 0;
+    p.lid = Math.max(p.lid, drop * 0.96);
+    p.headY = drop * 9 - jolt * 4;
+    p.headRot = drop * 10 * Math.sin(t * 6);
+    p.earL = p.earR = drop * 14;
+    p.zz = drop > 0.85 ? (drop - 0.85) * 6 : 0;
+    p.pupil = 1 + jolt * 0.3;
+    p.brow = jolt * 0.9;
+    p.smile = 0.3;
+  } },
+  { id: 'squeak', stages: ['baby'], dur: [1, 1.3], idle: true, weight: (c) => 1.1 * pers(c, 'curious', 1.4), apply: (p, t) => {
+    // pierwsze „hau” / „miau”: wielka buzia, mały dźwięk, sam siebie zaskakuje
+    const k = bell(t / 0.45);
+    p.mouth = k;
+    p.headRot = -k * 6;
+    p.y = -bell((t - 0.4) / 0.25) * 7;
+    p.pupil = t > 0.45 ? 1.3 : 1;
+    p.brow = t > 0.45 ? 0.8 : 0;
+    p.earL = p.earR = -k * 12;
+  } },
+  // ---------------- etapy rozwoju: młody (nastolatek pełen energii) ----------------
+  { id: 'zoomies', stages: ['toddler', 'young'], dur: [2.2, 2.8], idle: true, posture: 'walk', weight: (c) => roomy(c) * (c.mood === 'happy' ? 2.2 : 1) * (c.stage === 'young' ? 1.8 : 1) * pers(c, 'energetic', 2.4) * pers(c, 'lazy', 0.3), apply: (p, t, time) => {
+    // szaleńcze bieganie tam i z powrotem po pokoju
+    const leg = Math.floor(t * 3);
+    p.facing = leg % 2 ? -1 : 1;
+    p.x = Math.sin(t * Math.PI * 3) * 28;
+    p.run = 1;
+    p.gait = (time * 2.8) % 1;
+    p.earL = p.earR = -14;
+    p.tongue = 0.6;
+    p.gazeX = p.facing * 0.8;
+    p.tail = Math.sin(time * 18) * 20;
+  } },
+  { id: 'pounce', stages: ['toddler', 'young'], dur: [1.6, 2], idle: true, weight: (c) => roomy(c) * 1.3 * pers(c, 'mischief', 2) * pers(c, 'curious', 1.4), apply: (p, t) => {
+    // czai się na niewidzialną muchę i skacze; maluch ląduje na nosie
+    const crouch = t < 0.5 ? ease(t / 0.5) : 0;
+    const jump = t >= 0.5 && t < 0.8 ? bell((t - 0.5) / 0.3) : 0;
+    p.squashY = 1 - crouch * 0.1;
+    p.squashX = 1 + crouch * 0.06;
+    p.headY = crouch * 8;
+    p.gazeY = -0.4 + crouch * 0.3;
+    p.gazeX = Math.sin(t * 9) * 0.5 * crouch;
+    p.pupil = 1 + crouch * 0.4;
+    p.tail = crouch * Math.sin(t * 40) * 14;
+    p.y = -jump * 34;
+    p.legFL = p.legFR = -jump * 40;
+    p.mouth = jump * 0.5;
+    p.tilt = t > 0.8 ? bell((t - 0.8) / 0.2) * -10 : 0;
+    p.smile = t > 0.85 ? 0.9 : 0.3;
+  } },
+  { id: 'show_off', stages: ['young'], dur: [1.8, 2.2], idle: true, posture: 'stand', weight: (c) => roomy(c) * (c.mood === 'happy' ? 2 : 0.8) * pers(c, 'energetic', 1.6), apply: (p, t) => {
+    // pokazuje, co już potrafi: obrót w miejscu i dumna poza
+    const spin = t < 0.55 ? ease(t / 0.55) : 1;
+    p.facing = Math.cos(spin * Math.PI * 2) >= 0 ? 1 : -1;
+    p.squashX = Math.max(0.35, Math.abs(Math.cos(spin * Math.PI * 2)));
+    p.y = -bell(t / 0.55) * 10;
+    p.headRot = t > 0.6 ? -8 : 0;
+    p.lidHappy = t > 0.6 ? 1 : 0;
+    p.tail = 30;
+    p.smile = 1;
+  } },
+  // ---------------- etapy rozwoju: dojrzały (spokojny, mądry) ----------------
+  { id: 'doze', stages: ['mature'], dur: [4, 6], idle: true, weight: (c) => 2.6 * pers(c, 'lazy', 1.6), apply: (p, t, time) => {
+    // błoga drzemka na siedząco z uśmiechem; co jakiś czas uchyla oko
+    const peek = bell((t - 0.6) / 0.12);
+    p.lid = Math.max(0.15, 0.9 - peek * 0.6);
+    p.smile = 0.9;
+    p.headY = 4 + osc(time, 0.25, 1.5);
+    p.breath = (Math.sin(time * Math.PI * 2 * 0.25) + 1) / 2;
+    p.earL = p.earR = 8;
+  } },
+  { id: 'sigh', stages: ['adult', 'mature'], dur: [1.8, 2.2], idle: true, weight: (c) => (c.stage === 'mature' ? 1.8 : 0.6), apply: (p, t) => {
+    // zadowolone westchnienie: wdech, wypuszczenie powietrza, oklapnięte uszy
+    const inh = t < 0.4 ? ease(t / 0.4) : 1 - ease((t - 0.4) / 0.6);
+    p.squashY = 1 + inh * 0.05;
+    p.squashX = 1 + inh * 0.03;
+    p.headY = -inh * 4;
+    p.lid = 0.25 + (1 - inh) * 0.3 * (t > 0.4 ? 1 : 0);
+    p.mouth = t > 0.4 && t < 0.7 ? 0.2 : 0;
+    p.earL = p.earR = t > 0.45 ? 12 : 0;
+    p.smile = 0.7;
+  } },
+  { id: 'wise_watch', stages: ['adult', 'mature'], dur: [3, 4], idle: true, weight: (c) => (c.stage === 'mature' ? 1.8 : 0.5) * pers(c, 'shy', 1.4), apply: (p, t) => {
+    // powolne, uważne rozglądanie i porozumiewawcze skinięcie
+    p.gazeX = Math.sin(t * Math.PI) * 0.6;
+    p.headRot = Math.sin(t * Math.PI) * 5;
+    p.lid = 0.2;
+    const nod = bell((t - 0.78) / 0.2);
+    p.headY = nod * 6;
+    p.lidHappy = nod > 0.4 ? 1 : 0;
+    p.smile = 0.6;
+  } },
+  { id: 'careful_lie', stages: ['mature'], dur: [5, 8], idle: true, posture: 'lie', weight: (c) => 1.6 * pers(c, 'lazy', 1.5), apply: (p, t, time) => {
+    // dojrzały kładzie się powoli (squash przy kładzeniu) i spokojnie obserwuje
+    const down = Math.min(1, t / 0.12);
+    p.squashY = 0.94 + down * 0.06;
+    p.lid = 0.35;
+    p.gazeX = osc(time, 0.1, 0.4);
+    p.smile = 0.6;
+    p.tail = osc(time, 0.4, 6);
+  } },
 ];
 
 export const BY_ID: Record<string, Behavior> = Object.fromEntries(BEHAVIORS.map((b) => [b.id, b]));
 export const countFor = (s: Species) => BEHAVIORS.filter((b) => !b.species || b.species === s).length;
+
+// Etap rozwoju zmienia, jak często zwierzak wybiera dane zachowanie (maluch więcej śpi i się przewraca,
+// młody ciągle biega, dojrzały jest spokojniejszy). Mnożnik do wagi zachowania bezczynności.
+const STAGE_W: Record<Stage, Record<string, number>> = {
+  baby: { yawn: 1.8, lie_down: 1.6, loaf: 1.6, run: 0.4, dance: 0.2, chase_tail: 0.3, dig: 0.3, knock_item: 0.4, hunt_crouch: 0.5, beg_play: 0.6 },
+  toddler: { yawn: 1.3, run: 0.7, dance: 0.5, chase_tail: 1.3, hop: 1.3 },
+  young: { run: 1.8, hop: 1.6, dance: 1.5, beg_play: 1.8, chase_tail: 1.6, walk: 1.4, lie_down: 0.6, loaf: 0.6, bored: 1.4 },
+  adult: {},
+  mature: { run: 0.3, hop: 0.35, dance: 0.25, chase_tail: 0.3, beg_play: 0.6, lie_down: 1.6, loaf: 1.8, slow_blink: 1.6, look_around: 1.3, bored: 0.6 },
+};
+export const stageWeight = (stage: Stage | undefined, id: string) => (stage ? STAGE_W[stage][id] ?? 1 : 1);
+/** Wysokość skoków i tempo zależne od etapu: maluch skacze nisko, młody najwyżej, dojrzały ostrożnie. */
+export const STAGE_MOTION: Record<Stage, { jump: number; speed: number }> = {
+  baby: { jump: 0.55, speed: 0.92 },
+  toddler: { jump: 0.8, speed: 0.96 },
+  young: { jump: 1.15, speed: 0.9 },
+  adult: { jump: 1, speed: 1 },
+  mature: { jump: 0.7, speed: 1.25 },
+};

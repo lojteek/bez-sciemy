@@ -108,6 +108,15 @@ COOK_LEVEL = 7
 MAX_LEVEL = 50
 LEVEL_XP = [0] + [round(12 * (n ** 1.55)) for n in range(1, MAX_LEVEL)]  # próg łącznego XP dla poziomu n+1
 STAGES = [(1, "baby"), (5, "toddler"), (12, "young"), (25, "adult"), (40, "mature")]
+# Etap zmienia tempo potrzeb: maluch szybciej się męczy i głodnieje, młody szybciej się nudzi,
+# dojrzały ma więcej spokoju. Mnożnik do DECAY (łączy się z charakterem).
+STAGE_NEEDS = {
+    "baby": {"energy": 1.3, "fullness": 1.25, "closeness": 1.2},
+    "toddler": {"energy": 1.15, "fullness": 1.1},
+    "young": {"fun": 1.25},
+    "adult": {},
+    "mature": {"energy": 0.85, "fun": 0.8},
+}
 REWARDS = {2: "toy_ball", 3: "wardrobe", 5: "stage", 7: "cooking", 10: "furniture", 15: "animations", 20: "decor",
            30: "special_look", 40: "unique_furniture", 50: "final_form"}
 

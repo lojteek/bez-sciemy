@@ -8,7 +8,7 @@ import { memo, useId } from 'react';
 import Svg, { Circle, ClipPath, Defs, Ellipse, G, Path } from 'react-native-svg';
 
 import { fur, FUR, INK, IRIS, MOUTH, NOSE, TONGUE } from './palette';
-import { Blush, Brow, Dirt, Drops, Eye, rot, SW } from './parts';
+import { Blush, Brow, Dirt, Drops, Eye, rot, SW, Tuft } from './parts';
 import { BUILD, type RigProps, type Species } from './types';
 import { BodyTrim, Shoe, WearBehind, WearBody, WearBow, WearFace, WearHead, WearHeadBack, WearNeck, WearOver, type WearGeo } from './wear';
 
@@ -95,7 +95,7 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size, n
     const foot = pts[2];
     if (foot.y > GROUND - 6) pts[2] = { ...foot, y: GROUND - 6 };
     const color = near ? (tux ? white : f.fill) : f.shade;
-    const limb = <Limb key={k} pts={pts} w={lw} color={color} paw={lw * 0.78} pawColor={near ? sockC : pat === 'socks' || tux ? '#E3DCCD' : f.shade} shoe={outfit.feet} />;
+    const limb = <Limb key={k} pts={pts} w={lw} color={color} paw={lw * 0.78 * b.paw} pawColor={near ? sockC : pat === 'socks' || tux ? '#E3DCCD' : f.shade} shoe={outfit.feet} />;
     return limb;
   };
 
@@ -303,9 +303,10 @@ function SideRigImpl({ species, pose: p, look, stage, dirt, outfit = {}, size, n
             </G>
             <Path d={headD} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
             {ear(true)}
+            {!outfit.head ? <Tuft x={hx - R * 0.1} y={hy - R * 0.96} n={b.tuft} fill={calico ? patchA : tux ? FUR.black.fill : f.fill} s={0.9} /> : null}
             <Dirt spots={spots.slice(0, 6)} dirt={dirt?.slice(0, 6)} />
-            <Eye id={`${id}e`} cx={eyeX} cy={eyeY} rx={erx} ry={ery} gazeX={Math.max(0.35, p.gazeX * p.facing)} gazeY={p.gazeY} lid={p.lid} happy={p.lidHappy} pupil={p.pupil} iris={iris} lidColor={pat === 'patch_eye' ? f.patch : calico ? patchA : tux ? FUR.black.fill : f.fill} slit={cat} />
-            <Brow cx={eyeX} cy={eyeY - ery - 8} w={8} brow={p.brow} side={1} />
+            <Eye id={`${id}e`} cx={eyeX} cy={eyeY} rx={erx} ry={ery} gazeX={Math.max(0.35, p.gazeX * p.facing)} gazeY={p.gazeY} lid={Math.max(p.lid, b.droop)} sparkle={b.sparkle} happy={p.lidHappy} pupil={p.pupil} iris={iris} lidColor={pat === 'patch_eye' ? f.patch : calico ? patchA : tux ? FUR.black.fill : f.fill} slit={cat} />
+            <Brow cx={eyeX} cy={eyeY - ery - 8} w={8} brow={p.brow} side={1} grey={b.grey} />
             <Blush cx={hx + R * (cat ? 0.62 : 0.7)} cy={hy + R * 0.38} r={8} a={p.blush} />
             {/* pyszczek */}
             {mouthOpen > 0.08 ? (

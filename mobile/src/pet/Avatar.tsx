@@ -16,10 +16,11 @@ export function PetAvatar({ pet, size, sleeping, live = true }: { pet?: Partial<
   }, [species, pet?.personality, live]);
   const asleep = !!(sleeping ?? pet?.asleep);
   const mood = pet?.mood ?? 'calm';
+  const stage = pet?.stage ?? 'young';
   useEffect(() => {
     brain.setSleeping(asleep);
-    brain.set({ mood });
-  }, [brain, asleep, mood]);
+    brain.set({ mood, stage });
+  }, [brain, asleep, mood, stage]);
   const pose = usePetPose(live ? brain : null, 20);
   return <PetRig species={species} pose={pose} look={pet?.look && Object.keys(pet.look).length ? pet.look : DEFAULT_LOOK[species]} stage={pet?.stage ?? 'young'} outfit={pet?.outfit} size={size} />;
 }

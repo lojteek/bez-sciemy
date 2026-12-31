@@ -7,8 +7,8 @@ Status **gotowe** znaczy, że element jest narysowany i widoczny na zrzucie. **S
 
 | Asset | Warianty | Status |
 |---|---|---|
-| Pies — rig (`DogRig.tsx`) | 6 postur, 5 etapów, 10 sierści, 6 umaszczeń, 3 uszy, 4 ogony, 5 oczu, 3 noski | gotowe |
-| Kot — rig (`CatRig.tsx`) | 6 postur, 5 etapów, 10 sierści, 6 umaszczeń, 3 uszy, 3 ogony, 5 oczu, 3 noski, 3 wąsy | gotowe |
+| Pies — rig (`DogRig.tsx`) | 6 postur, 5 etapów (własna budowa i detale: loki, błysk w oku, duże łapy, smukły nastolatek, siwe brwi i pyszczek, kryza), 10 sierści, 6 umaszczeń, 3 uszy, 4 ogony, 5 oczu, 3 noski | gotowe |
+| Kot — rig (`CatRig.tsx`) | 6 postur, 5 etapów (jak pies, z kocimi proporcjami), 10 sierści, 6 umaszczeń, 3 uszy, 3 ogony, 5 oczu, 3 noski, 3 wąsy | gotowe |
 | Oczy, brwi, powieki, rumieńce (`parts.tsx`) | kropka/pionowa źrenica, radosne łuki, zamknięte, odblask | gotowe |
 | Brud (plamy) | 18 punktów na zwierzaka, krycie na plamę | gotowe (rysunek); pomiar pokrycia: E3 |
 | Krople (mokra sierść), Zz (sen) | — | gotowe |
@@ -84,3 +84,5 @@ Ikony potrzeb (sytość, energia, higiena, zabawa, bliskość) i moneta są goto
 ## Dźwięki
 
 Brak: chrupanie, picie, mruczenie, szczekanie, miauczenie, piszczałka, plusk i UI (E9).
+
+| Etapy rozwoju: ekran „Rozwój” i animacja nowego etapu (`Growth.tsx`), 12 zachowań zależnych od etapu | pies i kot | gotowe |

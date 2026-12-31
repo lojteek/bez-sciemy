@@ -53,7 +53,7 @@ def _decay(p: Pet) -> None:
         p.needs_at = t
         return
     cur = {"fullness": p.fullness, "energy": p.energy, "hygiene": p.hygiene, "fun": p.joy, "closeness": p.closeness}
-    n = PN.advance(cur, p.needs_at, t, p.personality, asleep=p.sleep_since is not None)
+    n = PN.advance(cur, p.needs_at, t, p.personality, asleep=p.sleep_since is not None, stage=PN.stage_of(PN.level_of(p.care_xp)["level"]))
     p.fullness, p.energy, p.hygiene, p.joy, p.closeness = n["fullness"], n["energy"], n["hygiene"], n["fun"], n["closeness"]
     if t > p.needs_at:
         p.needs_at = t
@@ -81,13 +81,26 @@ async def _care_reward(c: Ctx, p: Pet, kind: str, idem: str) -> dict:
     if used > meta["daily"]:
         return {"xp": 0, "coins": 0}
     before = PN.level_of(p.care_xp)["level"]
+    grew = None
     p.care_xp += meta["xp"]
     after = PN.level_of(p.care_xp)["level"]
     await award(c.db, c.couple.id, "pet", idem, meta["xp"], coins=meta["coins"])
     for lv in range(before + 1, after + 1):  # nagroda za poziom zwierzaka — jednorazowo
         await award(c.db, c.couple.id, "pet_level", str(lv), 0, coins=5 + lv)
         await _event(c, "level", {"level": lv, "reward": PK.REWARDS.get(lv)}, user=False)
-    return {"xp": meta["xp"], "coins": meta["coins"], "level_up": after if after > before else None}
+        if PN.stage_of(lv) != PN.stage_of(lv - 1):  # nowy etap rozwoju: wpis w historii i powiadomienie dla obu osób
+            await _event(c, "grow", {"stage": PN.stage_of(lv), "level": lv}, user=False)
+            grew = PN.stage_of(lv)
+    return {"xp": meta["xp"], "coins": meta["coins"], "level_up": after if after > before else None, "grew": grew}
+
+
+async def grew_push(c: Ctx, rew: dict | None) -> None:
+    """Po zapisie opieki (notify sam zatwierdza transakcję, więc dopiero po commit): powiadomienie o nowym etapie."""
+    if not rew or not rew.get("grew"):
+        return
+    from ..notify import notify
+    for uid in {c.user.id, c.partner_id} - {None}:
+        await notify(c.db, uid, c.couple.id, "pet", "pet_grew", "/us/pet")
 
 
 async def apply_together(couple_id: uuid.UUID, kind: str, at: float) -> bool:
@@ -301,6 +314,7 @@ async def feed(b: Feed, c: Ctx = Depends(ctx)):
     rew = await _care_reward(c, p, "feed", b.idem)
     await _event(c, "fed", {"food": b.food, "taste": taste})
     await c.db.commit()
+    await grew_push(c, rew)
     await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "feed", "food": b.food})
     return {**await pet_out(c, p), "result": taste, "reward": rew}
 
@@ -360,9 +374,10 @@ async def cook(b: Cook, c: Ctx = Depends(ctx)):
     pantry[b.recipe] = pantry.get(b.recipe, 0) + 1
     p.pantry = pantry
     p.version += 1
-    await _care_reward(c, p, "cook", b.idem)
+    rew = await _care_reward(c, p, "cook", b.idem)
     await _event(c, "cooked", {"recipe": b.recipe})
     await c.db.commit()
+    await grew_push(c, rew)
     await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": "cook"})
     return await pet_out(c, p)
 
@@ -424,6 +439,7 @@ async def care(b: Care, c: Ctx = Depends(ctx)):
             await _event(c, b.kind, {"toy": b.toy} if b.toy else {})
     p.version += 1
     await c.db.commit()
+    await grew_push(c, rew)
     await emit(c.couple.id, "pet", {"by": str(c.user.id), "act": b.kind})
     return {**await pet_out(c, p), "reward": rew}
 

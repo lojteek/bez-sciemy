@@ -8,6 +8,7 @@ import Svg, { Path } from 'react-native-svg';
 
 import { useLive, useLiveStatus } from '@/api/live';
 import { t, type Key } from '@/i18n';
+import { cache } from '@/lib/store';
 import { Txt, toast } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
@@ -24,8 +25,10 @@ import { Kitchen } from './rooms/Kitchen';
 import { Living } from './rooms/Living';
 import { Play, TRICK_ANIM } from './rooms/Play';
 import { Wardrobe } from './rooms/Wardrobe';
+import { GrowthSheet, GrowUp, stageName } from './Growth';
 import { History, PartnerHandView, PresenceChip, TogetherBurst } from './PartnerLayer';
 import { petLive, usePetLive, type Doing } from './together';
+import { STAGES, type Stage } from './types';
 
 export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom', 'wardrobe', 'play'];
 // w przeglądarce przeciąganie palcem/myszą nie może zaznaczać tekstu (zaznaczenie przewija i przerywa gest)
@@ -49,6 +52,8 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   const live = usePetLive(me, room, draft ? 'decor' : DOING[room] ?? '');
   const status = useLiveStatus();
   const [hist, setHist] = useState(false);
+  const [growth, setGrowth] = useState(false);
+  const [grewFrom, setGrewFrom] = useState<Stage | null>(null);
   const [burst, setBurst] = useState(0);
   // wspólna czynność na dwóch telefonach: zwierzak cieszy się podwójnie
   useEffect(
@@ -123,9 +128,23 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
   }, [brain, g.tricks, g.asleep, room]);
 
   useEffect(() => {
-    brain.set({ mood: g.mood, room });
+    brain.set({ mood: g.mood, room, stage: g.stage });
     brain.setSleeping(g.asleep);
-  }, [brain, g.mood, g.asleep, room]);
+  }, [brain, g.mood, g.asleep, room, g.stage]);
+  // nowy etap rozwoju: uroczyste wejście raz na urządzenie (także gdy urósł przy opiece drugiej osoby)
+  useEffect(() => {
+    let off = false;
+    void cache.get<Stage>('pet.stage.seen').then((seen) => {
+      if (off) return;
+      const was = seen ? STAGES.indexOf(seen) : -1;
+      if (was >= STAGES.indexOf(g.stage)) return; // zapamiętany etap nigdy się nie cofa (np. stary stan z pamięci podręcznej)
+      if (was >= 0) setGrewFrom(seen);
+      void cache.set('pet.stage.seen', g.stage);
+    });
+    return () => {
+      off = true;
+    };
+  }, [g.stage]);
   // obecność i czynności drugiej osoby
   useLive((e) => {
     if (e.type === 'presence' && e.data.here && e.data.user_id !== me) brain.play('partner_arrive');
@@ -219,8 +238,10 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
           </Pressable>
           <View style={{ flex: 1, gap: 3 }}>
             <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
-              <Txt v="title" numberOfLines={1} testID="pet-name" style={{ flexShrink: 1 }}>{g.name}</Txt>
-              <Txt v="small" color={C.muted} numberOfLines={1}>{t('pg.level', { n: g.pet_level.level })} · {t(`pg.stage.${g.stage}` as Key)}</Txt>
+              <Txt v="title" numberOfLines={1} testID="pet-name" style={{ flexShrink: 0, maxWidth: '62%' }}>{g.name}</Txt>
+              <Pressable onPress={() => setGrowth(true)} testID="pet-level" accessibilityRole="button" accessibilityLabel={t('pg.grow.open')} hitSlop={8} style={{ flexShrink: 1 }}>
+                <Txt v="small" color={C.muted} numberOfLines={1} style={{ textDecorationLine: 'underline', textDecorationStyle: 'dotted' }}>{t('pg.level', { n: g.pet_level.level })} · {stageName(g, g.stage)}</Txt>
+              </Pressable>
             </View>
             <View style={{ height: 6, borderRadius: 3, backgroundColor: '#E6DFCF', overflow: 'hidden', maxWidth: 180 }} accessibilityLabel={`${Math.round(g.pet_level.progress * 100)}%`}>
               <View style={{ width: `${g.pet_level.progress * 100}%`, height: 6, backgroundColor: C.tomato }} />
@@ -265,7 +286,8 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
               <Txt v="small" style={{ fontSize: 11 }}>{live.queued ? t('pg.live.queued', { n: live.queued }) : t('pg.live.offline')}</Txt>
             </View>
           ) : null}
-          {hist ? <History me={me} partnerName={partnerName} petName={g.name} onClose={() => setHist(false)} /> : null}
+          {hist ? <History me={me} partnerName={partnerName} petName={g.name} species={g.species!} onClose={() => setHist(false)} /> : null}
+          {growth ? <GrowthSheet g={g} onClose={() => setGrowth(false)} /> : null}
           {draft ? <Decorator g={g} room={editRoom} w={box.w} h={sceneH} draft={draft} setDraft={setDraft} onClose={() => { setDraft(null); setDragDecor(null); }} onDragging={setDragDecor} /> : null}
         </Animated.View>
         {/* mała nawigacja pokoi */}
@@ -291,6 +313,7 @@ export function Game({ g, me, partnerName }: { g: PetGame; me: string; partnerNa
         </Pressable>
         </View>
       </View>
+      {grewFrom ? <GrowUp g={g} from={grewFrom} onDone={() => { setGrewFrom(null); brain.play('hop'); }} /> : null}
     </View>
   );
 }
