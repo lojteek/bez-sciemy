@@ -67,7 +67,7 @@ const tc = async (p, id) => {
   return center(l);
 };
 
-const XP = (lvl) => (lvl <= 1 ? 0 : Math.round(12 * (lvl - 1) ** 1.55)); // jak LEVEL_XP w backend/app/petgame/catalog.py
+const XP = (lvl) => (lvl <= 1 ? 0 : Math.round(7.5 * (lvl - 1) ** 2.1)); // jak LEVEL_XP w backend/app/petgame/catalog.py
 const STAGES = [['baby', 1], ['toddler', 5], ['young', 12], ['adult', 25], ['mature', 40]];
 const NAMES = { dog: ['Szczeniak', 'Mały piesek', 'Młody pies', 'Dorosły pies', 'Dojrzały pies'], cat: ['Kociątko', 'Mały kotek', 'Młody kot', 'Dorosły kot', 'Dojrzały kot'] };
 

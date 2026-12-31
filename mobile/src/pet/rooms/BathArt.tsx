@@ -76,7 +76,7 @@ export const TubFront = memo(TubFrontImpl);
 export type BathTool = 'soap' | 'shower' | 'towel' | 'brush';
 export const BATH_TOOLS: BathTool[] = ['soap', 'shower', 'towel', 'brush'];
 
-export function ToolArt({ id, size = 50, active }: { id: BathTool; size?: number; active?: boolean }) {
+function ToolArtDraw({ id, size = 50, active }: { id: BathTool; size?: number; active?: boolean }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 64 64">
       {id === 'soap' ? (
@@ -109,3 +109,6 @@ export function ToolArt({ id, size = 50, active }: { id: BathTool; size?: number
     </Svg>
   );
 }
+
+// rysunki zależą tylko od prostych propsów — nie przerysowują się przy każdym kroku fizyki pokoju
+export const ToolArt = memo(ToolArtDraw);

@@ -221,6 +221,7 @@ const tc = async (p, id) => {
 
   // ---------------- sztuczki
   sql(`update pets set tricks='{\\"sit\\": 96}' where couple_id='${cid}'`);
+  sql(`delete from usage_counters where couple_id='${cid}' and key like 'trick:%'`); // ponowne uruchomienie tego samego dnia: dzienny limit nagród sztuczki od zera
   await go(w, '/us/pet');
   await tid(w, 'room-play').click();
   await w.waitForTimeout(800);

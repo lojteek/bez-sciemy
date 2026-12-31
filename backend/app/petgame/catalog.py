@@ -106,7 +106,9 @@ COOK_LEVEL = 7
 
 # --- rozwój: 50 poziomów zwierzaka z XP opieki; etapy zmieniają rig (proporcje, animacje), nie tylko skalę ---
 MAX_LEVEL = 50
-LEVEL_XP = [0] + [round(12 * (n ** 1.55)) for n in range(1, MAX_LEVEL)]  # próg łącznego XP dla poziomu n+1
+# E9: krzywa po symulacji (tools/pet_sim.py): przy codziennej opiece dorosły ok. 2,5 mies., dojrzały ok. pół roku,
+# poziom 50 po ok. roku; przy grze raz w tygodniu pierwsze etapy nadal przychodzą w pierwszych tygodniach.
+LEVEL_XP = [0] + [round(7.5 * (n ** 2.1)) for n in range(1, MAX_LEVEL)]  # próg łącznego XP dla poziomu n+1
 STAGES = [(1, "baby"), (5, "toddler"), (12, "young"), (25, "adult"), (40, "mature")]
 # Etap zmienia tempo potrzeb: maluch szybciej się męczy i głodnieje, młody szybciej się nudzi,
 # dojrzały ma więcej spokoju. Mnożnik do DECAY (łączy się z charakterem).
@@ -123,6 +125,8 @@ REWARDS = {2: "toy_ball", 3: "wardrobe", 5: "stage", 7: "cooking", 10: "furnitur
 # XP i monety za opiekę: dzienny limit na rodzaj (żeby nie farmić), monety tylko w ramach limitu
 # wspólna czynność na dwóch telefonach naraz (głaskanie, kąpiel, gotowanie): raz na wspólną chwilę
 TOGETHER_COINS = 3
+REST_XP_PER_DAY = 60  # pula „wypoczęty” za każdy pełny dzień bez opieki (pierwszy dzień przerwy się nie liczy)
+REST_XP_CAP = 240  # maks. pula; wydawana jako drugie tyle XP przy kolejnych czynnościach opieki
 TOGETHER_CLOSENESS = 5
 TOGETHER_DAILY = 6  # dziennie; dalej wspólne chwile są tylko radością zwierzaka, bez monet
 

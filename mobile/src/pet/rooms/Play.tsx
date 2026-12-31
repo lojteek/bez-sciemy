@@ -2,7 +2,8 @@
 // zwierzak próbuje (szansa rośnie z opanowaniem i zależy od charakteru), a po udanej próbie podajesz
 // smakołyk do pyszczka — dopiero to liczy się jako nagroda. Opanowanie (0–100%) jest wspólne dla pary.
 import * as Haptics from 'expo-haptics';
-import { useEffect, useRef, useState } from 'react';
+import { sfx } from '../sfx';
+import { useEffect, useRef, useState, memo } from 'react';
 import { Animated, PanResponder, Platform, Pressable, ScrollView, View } from 'react-native';
 import Svg, { Circle, Ellipse, Path, Polyline, Rect } from 'react-native-svg';
 
@@ -101,6 +102,7 @@ export function Play({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
       const r = await trickTry(trick);
       if (r.trick.ok) {
         if (Platform.OS !== 'web') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
+        sfx('happy');
         treatPos.setValue(treatHome);
         setTimeout(() => setPhase('treat'), 900);
       } else {
@@ -294,7 +296,7 @@ export function GestureIcon({ g, small }: { g: Gesture; small?: boolean }) {
   );
 }
 
-function PlayArt({ w, h, floorY, night, wall, floor }: { w: number; h: number; floorY: number; night: boolean; wall?: string; floor?: string }) {
+function PlayArtDraw({ w, h, floorY, night, wall, floor }: { w: number; h: number; floorY: number; night: boolean; wall?: string; floor?: string }) {
   return (
     <Svg width={w} height={h} style={{ position: 'absolute' }}>
       <Rect x={0} y={0} width={w} height={floorY} fill={night ? '#DCE8D2' : '#E9F5DF'} />
@@ -325,3 +327,6 @@ function PlayArt({ w, h, floorY, night, wall, floor }: { w: number; h: number; f
     </Svg>
   );
 }
+
+// rysunki zależą tylko od prostych propsów — nie przerysowują się przy każdym kroku fizyki pokoju
+const PlayArt = memo(PlayArtDraw);

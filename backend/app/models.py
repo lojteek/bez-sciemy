@@ -360,6 +360,9 @@ class Pet(Base):
     decor: Mapped[dict] = mapped_column(J, default=dict, server_default="{}")
     looks: Mapped[list] = mapped_column(J, default=list, server_default="[]")
     decor_version: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
+    # E9: pula „wypoczęty” — XP opieki x2 po przerwie (rzadziej grające pary nie zostają w tyle); rested_on = dzień pary
+    rested: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
+    rested_on: Mapped[date | None] = mapped_column(Date, nullable=True)
     __table_args__ = (UniqueConstraint("couple_id"),)
 
 

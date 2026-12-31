@@ -1,4 +1,5 @@
 // Elementy wspólne pomieszczeń: okno z porą dnia, listwa, podłoga z deskami, ramka na zdjęcie.
+import { memo } from 'react';
 import { Circle, G, Path, Rect } from 'react-native-svg';
 
 import { INK } from '../palette';
@@ -7,7 +8,7 @@ import { FloorSkin } from './DecorArt';
 export const SW = 3.4;
 export const isNight = (d = new Date()) => d.getHours() >= 21 || d.getHours() < 6;
 
-export function Window({ x, y, w, h, night }: { x: number; y: number; w: number; h: number; night: boolean }) {
+function WindowDraw({ x, y, w, h, night }: { x: number; y: number; w: number; h: number; night: boolean }) {
   return (
     <G>
       <Rect x={x} y={y} width={w} height={h} rx={10} fill={night ? '#2B3566' : '#BFE3F7'} stroke={INK} strokeWidth={SW} />
@@ -29,7 +30,7 @@ export function Window({ x, y, w, h, night }: { x: number; y: number; w: number;
   );
 }
 
-export function Floor({ w, y, h, color, line, skin }: { w: number; y: number; h: number; color: string; line: string; skin?: string }) {
+function FloorDraw({ w, y, h, color, line, skin }: { w: number; y: number; h: number; color: string; line: string; skin?: string }) {
   const rows = 4;
   if (skin) {
     return (
@@ -52,3 +53,7 @@ export function Floor({ w, y, h, color, line, skin }: { w: number; y: number; h:
     </G>
   );
 }
+
+// rysunki zależą tylko od prostych propsów — nie przerysowują się przy każdym kroku fizyki pokoju
+export const Window = memo(WindowDraw);
+export const Floor = memo(FloorDraw);

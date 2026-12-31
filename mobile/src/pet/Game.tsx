@@ -35,6 +35,7 @@ import { Arcade } from './games/Arcade';
 import { joinRun, startRun, type GameId, type GamesInfo, type Run } from './games/kit';
 import { GamePlay } from './games/Play';
 import { Garden } from './rooms/Garden';
+import { releaseSfx, setMuted, useMuted } from './sfx';
 
 export const ROOMS: Room[] = ['kitchen', 'living', 'bath', 'bedroom', 'wardrobe', 'garden', 'play', 'games'];
 // w przeglądarce przeciąganie palcem/myszą nie może zaznaczać tekstu (zaznaczenie przewija i przerywa gest)
@@ -78,6 +79,8 @@ export function Game({ g, me, partnerName, initialRoom }: { g: PetGame; me: stri
   // druga osoba wchodzi do tego samego pokoju
   const partnerRoom = live.partner?.room ?? null;
   const prevPartnerRoom = useRef<string | null>(null);
+  const muted = useMuted();
+  useEffect(() => releaseSfx, []);
   useEffect(() => {
     if (partnerRoom === room && prevPartnerRoom.current !== room && partnerName) {
       brain.play('partner_arrive');
@@ -273,16 +276,14 @@ export function Game({ g, me, partnerName, initialRoom }: { g: PetGame; me: stri
             style={{ width: 40, height: 40, borderRadius: 20, borderWidth: 3, borderColor: INK, backgroundColor: C.white, alignItems: 'center', justifyContent: 'center' }}>
             <Svg width={18} height={18} viewBox="0 0 24 24"><Path d="M 15 4 L 7 12 L 15 20" stroke={INK} strokeWidth={3.4} fill="none" strokeLinecap="round" strokeLinejoin="round" /></Svg>
           </Pressable>
-          <View style={{ flex: 1, gap: 3 }}>
-            <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
-              <Txt v="title" numberOfLines={1} testID="pet-name" style={{ flexShrink: 0, maxWidth: '62%' }}>{g.name}</Txt>
-              <Pressable onPress={() => setGrowth(true)} testID="pet-level" accessibilityRole="button" accessibilityLabel={t('pg.grow.open')} hitSlop={8} style={{ flexShrink: 1 }}>
-                <Txt v="small" color={C.muted} numberOfLines={1} style={{ textDecorationLine: 'underline', textDecorationStyle: 'dotted' }}>{t('pg.level', { n: g.pet_level.level })} · {stageName(g, g.stage)}</Txt>
-              </Pressable>
-            </View>
-            <View style={{ height: 6, borderRadius: 3, backgroundColor: '#E6DFCF', overflow: 'hidden', maxWidth: 180 }} accessibilityLabel={`${Math.round(g.pet_level.progress * 100)}%`}>
-              <View style={{ width: `${g.pet_level.progress * 100}%`, height: 6, backgroundColor: C.tomato }} />
-            </View>
+          <View style={{ flex: 1, gap: 2, minWidth: 0 }}>
+            <Txt v="title" numberOfLines={1} testID="pet-name">{g.name}</Txt>
+            <Pressable onPress={() => setGrowth(true)} testID="pet-level" accessibilityRole="button" accessibilityLabel={t('pg.grow.open')} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+              <View style={{ width: box.w < 360 ? 34 : 56, height: 6, borderRadius: 3, backgroundColor: '#E6DFCF', overflow: 'hidden' }} accessibilityLabel={`${Math.round(g.pet_level.progress * 100)}%`}>
+                <View style={{ width: `${g.pet_level.progress * 100}%`, height: 6, backgroundColor: C.tomato }} />
+              </View>
+              <Txt v="small" color={C.muted} numberOfLines={1} style={{ flexShrink: 1, fontSize: 12, textDecorationLine: 'underline', textDecorationStyle: 'dotted' }}>{t('pg.level', { n: g.pet_level.level })}{box.w < 360 ? '' : ` · ${stageName(g, g.stage)}`}</Txt>
+            </Pressable>
           </View>
           {room === 'games' || room === 'garden' ? null : <Pressable onPress={() => (draft ? setDraft(null) : startDecor())} testID="pet-decorate" accessibilityRole="button" accessibilityLabel={t('pg.decor.open')} hitSlop={6}
             style={{ width: 40, height: 40, borderRadius: 20, borderWidth: 3, borderColor: INK, backgroundColor: draft ? C.butter : C.white, alignItems: 'center', justifyContent: 'center' }}>
@@ -344,6 +345,13 @@ export function Game({ g, me, partnerName, initialRoom }: { g: PetGame; me: stri
             </Pressable>
           ))}
         </ScrollView>
+        <Pressable onPress={() => setMuted(!muted)} testID="pet-sound" accessibilityRole="switch" accessibilityState={{ checked: !muted }} aria-checked={!muted} accessibilityLabel={t('pg.sound')} hitSlop={6}
+          style={{ width: 34, height: 34, marginRight: 6, borderRadius: 17, borderWidth: 2.6, borderColor: INK, backgroundColor: C.white, alignItems: 'center', justifyContent: 'center' }}>
+          <Svg width={18} height={18} viewBox="0 0 24 24">
+            <Path d="M 4 9 H 8 L 13 5 V 19 L 8 15 H 4 Z" fill={INK} stroke={INK} strokeWidth={1.6} strokeLinejoin="round" />
+            {muted ? <Path d="M 16 9 L 21 15 M 21 9 L 16 15" stroke={C.tomato} strokeWidth={2.6} strokeLinecap="round" /> : <Path d="M 16 9 Q 18.5 12 16 15 M 18.5 6.5 Q 23 12 18.5 17.5" stroke={INK} strokeWidth={2.2} fill="none" strokeLinecap="round" />}
+          </Svg>
+        </Pressable>
         <Pressable onPress={() => setHist((v) => !v)} testID="pet-history-btn" accessibilityRole="button" accessibilityLabel={t('pg.hist.title')} hitSlop={6}
           style={{ width: 34, height: 34, marginRight: 8, borderRadius: 17, borderWidth: 2.6, borderColor: INK, backgroundColor: hist ? C.butter : C.white, alignItems: 'center', justifyContent: 'center' }}>
           <Svg width={18} height={18} viewBox="0 0 24 24">

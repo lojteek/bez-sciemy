@@ -48,6 +48,12 @@ export function GrowthSheet({ g, onClose }: { g: PetGame; onClose: () => void })
           <Svg width={22} height={22} viewBox="0 0 24 24"><Path d="M 5 5 L 19 19 M 19 5 L 5 19" stroke={INK} strokeWidth={3} strokeLinecap="round" /></Svg>
         </Pressable>
       </View>
+      {g.rested ? (
+        <View testID="growth-rested" style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 10, paddingVertical: 6, borderRadius: 12, borderWidth: 2, borderColor: INK, backgroundColor: C.butter }}>
+          <Svg width={18} height={18} viewBox="0 0 24 24"><Path d="M 15 3 A 9 9 0 1 0 21 15 A 7 7 0 0 1 15 3 Z" fill={INK} /></Svg>
+          <Txt v="small" style={{ flex: 1, fontSize: 12 }}>{t('pg.grow.rested', { pet: g.name, n: g.rested })}</Txt>
+        </View>
+      ) : null}
       <ScrollView contentContainerStyle={{ gap: 8, paddingBottom: 10 }}>
         {STAGES.map((s, i) => {
           const done = i < cur;

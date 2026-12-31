@@ -18,6 +18,8 @@ export type PetGame = {
   mood: string;
   asleep: boolean;
   pet_level: { level: number; xp: number; from: number; to: number; progress: number };
+  /** pula „wypoczęty”: tyle XP opieki zostanie jeszcze podwojone po przerwie */
+  rested?: number;
   stage: Stage;
   rewards: Record<string, string>;
   pantry: Record<string, number>;

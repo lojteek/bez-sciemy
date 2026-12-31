@@ -3,8 +3,9 @@
 // na roślinę — woda idzie z tej samej puli co w ogródku), kopie w dzisiejszym miejscu (kopczyk pociera się palcem,
 // znalezisko przyznaje serwer raz dziennie), odpoczywa pod drzewem i chowa się w swoim domku.
 import * as Haptics from 'expo-haptics';
+import { sfx } from '../sfx';
 import { router } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, memo } from 'react';
 import { Platform, Pressable, View } from 'react-native';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
 
@@ -12,7 +13,7 @@ import { ApiError } from '@/api/client';
 import { useQuery } from '@/api/query';
 import { gardenAct, type Garden as GardenT, type PlantT } from '@/features/garden';
 import { t, type Key } from '@/i18n';
-import { DecoArt, PlantArt, TreeArt } from '@/ui/garden/art';
+import { DecoArt as DecoArtDraw, PlantArt as PlantArtDraw, TreeArt as TreeArtDraw } from '@/ui/garden/art';
 import { Txt, toast } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
@@ -22,6 +23,7 @@ import { INK } from '../palette';
 import { PetStage } from '../PetStage';
 import type { Pose } from '../types';
 import { TouchArea } from '../games/kit';
+import { startLoop } from '../loop';
 import { Tray, TraySlot, TRAY_H } from './Tray';
 
 const ND = Platform.OS !== 'web';
@@ -92,6 +94,7 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
     try {
       await care('play', { toy: 'butterfly' });
       hap('ok');
+      sfx('happy');
     } catch (e) {
       const c = (e as ApiError).code;
       if (c === 'pet_tired') toast(t('pg.tired', { name: g.name }));
@@ -106,6 +109,7 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
       setFound(r.found && Object.keys(r.found).length ? r.found : null);
       brain.play(species === 'dog' ? 'wag' : 'slow_blink');
       hap('ok');
+      sfx('surprise');
     } catch (e) {
       toast((e as ApiError).offline ? t('pg.offline') : t('common.error'));
     } finally {
@@ -120,11 +124,7 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
 
   // pętla: ruch zwierzaka do celu, motyle, cel po dotarciu
   useEffect(() => {
-    let raf = 0;
-    let last = performance.now();
-    const loop = (now: number) => {
-      const dt = Math.min(0.05, (now - last) / 1000);
-      last = now;
+    const stop = startLoop((now, dt, draw) => {
       const E = env.current;
       const P = sim.current;
       const sec = now / 1000;
@@ -167,6 +167,7 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
             f.vx = (f.x > P.x ? 1 : -1) * 70;
             P.catches += 1;
             hap();
+            sfx('tap');
             if (P.catches >= 3) {
               P.catches = 0;
               P.goal = null;
@@ -205,12 +206,10 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
       }
       P.x = Math.max(E.size * 0.3, Math.min(E.w - E.size * 0.3, P.x));
       brain.set({ move, ...(brain.ctx.interaction === 'none' ? { focus } : {}) });
-      setView({ x: P.x, flies: flies.current.map((f) => ({ ...f })), can: can.current ? { ...can.current } : null, inHouse: P.inHouse, rub: P.rub, time: sec });
-      raf = requestAnimationFrame(loop);
-    };
-    raf = requestAnimationFrame(loop);
+      if (draw) setView({ x: P.x, flies: flies.current.map((f) => ({ ...f })), can: can.current ? { ...can.current } : null, inHouse: P.inHouse, rub: P.rub, time: sec });
+    });
     return () => {
-      cancelAnimationFrame(raf);
+      stop();
       brain.set({ move: 0, focus: null });
     };
   }, [brain]);
@@ -265,6 +264,7 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
     if (P.rubDir && dir !== P.rubDir) {
       P.rub = Math.min(1, P.rub + RUB_STEP);
       hap();
+      sfx('dig');
       if (Math.abs(P.x - digX) < 40) brain.play(species === 'dog' ? 'dig' : 'swat');
       if (P.rub >= 1) void fns.current.digDone();
     }
@@ -298,6 +298,7 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
     try {
       await gardenAct('water', { plant_id: s.p.id });
       hap('ok');
+      sfx('splash');
       brain.play(species === 'dog' ? 'wag' : 'slow_blink');
     } catch (e) {
       const c = (e as ApiError).code;
@@ -308,34 +309,13 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
   const petLeft = view.x - size / 2;
   const petTop = petFloor - size * 0.95;
   const pouring = pour && pour.until > view.time ? pour : null;
-  const sky = night ? '#2B3566' : '#CDEBF8';
   const hint = !gd ? null : !spots.length ? 'pg.gd.empty' : !dug ? 'pg.gd.hintDig' : 'pg.gd.hint';
   return (
     <View style={{ width: w, height: h }}>
       <View ref={scene} collapsable={false} onLayout={measure} style={{ width: w, height: sceneH, overflow: 'hidden' }}>
         <TouchArea onDown={onDown} onMove={onMove} onUp={onUp} style={{ width: w, height: sceneH }} testID="garden-scene">
           <Svg width={w} height={sceneH} style={{ position: 'absolute' }}>
-            <Rect x={0} y={0} width={w} height={sceneH} fill={sky} />
-            {night ? (
-              <G>
-                <Circle cx={w * 0.8} cy={sceneH * 0.12} r={16} fill="#FCE699" stroke={INK} strokeWidth={2.4} />
-                {[[0.2, 0.1], [0.4, 0.18], [0.62, 0.08], [0.9, 0.24]].map(([a, b], i) => <Circle key={i} cx={w * a} cy={sceneH * b} r={2} fill="#FFFFFF" />)}
-              </G>
-            ) : (
-              <G>
-                <Circle cx={w * 0.82} cy={sceneH * 0.12} r={18} fill="#FCE699" stroke={INK} strokeWidth={2.4} />
-                <Path d={`M ${w * 0.32} ${sceneH * 0.14} q 14 -16 30 -4 q 12 -10 24 4 Z`} fill="#FFFFFF" stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
-              </G>
-            )}
-            {/* wzgórza, płotek i trawa */}
-            <Path d={`M 0 ${groundY} Q ${w * 0.25} ${groundY - sceneH * 0.12} ${w * 0.5} ${groundY - 6} T ${w} ${groundY - 10} V ${sceneH} H 0 Z`} fill={night ? '#3F6B48' : '#A8D88B'} stroke={INK} strokeWidth={2.6} />
-            {Array.from({ length: Math.ceil(w / 34) + 1 }, (_, i) => (
-              <Rect key={i} x={i * 34 + 6} y={groundY - 30} width={12} height={36} rx={3} fill="#FFFFFF" stroke={INK} strokeWidth={2} />
-            ))}
-            <Rect x={0} y={groundY - 20} width={w} height={8} fill="#FFFFFF" stroke={INK} strokeWidth={2} />
-            <Rect x={0} y={groundY + 4} width={w} height={sceneH - groundY} fill={night ? '#4C7D52' : '#9BD07D'} />
-            {/* ścieżka, po której chodzi zwierzak */}
-            <Path d={`M 0 ${sceneH * 0.8} Q ${w * 0.5} ${sceneH * 0.76} ${w} ${sceneH * 0.8} V ${sceneH} H 0 Z`} fill={night ? '#8C7A5E' : '#E8D2A6'} stroke={INK} strokeWidth={2.4} />
+            <GardenBackdrop w={w} h={sceneH} groundY={groundY} night={night} />
             <TreeArt stage={tree.data?.stage_idx ?? 1} cx={treeX} by={groundY + 26} s={sceneH * 0.5} />
             {hasHouse ? <DecoArt id="pet_house" cx={houseX} by={bedY + 6} tile={w * 0.15} /> : null}
             {spots.map((o) => (
@@ -422,7 +402,7 @@ export function Garden({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
   );
 }
 
-function CanArt({ size }: { size: number }) {
+function CanArtDraw({ size }: { size: number }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 60 60">
       <Path d="M 14 24 H 40 V 48 a 4 4 0 0 1 -4 4 H 18 a 4 4 0 0 1 -4 -4 Z" fill="#7CC4EF" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
@@ -432,3 +412,39 @@ function CanArt({ size }: { size: number }) {
     </Svg>
   );
 }
+
+// rysunki zależą tylko od prostych propsów — nie przerysowują się przy każdym kroku fizyki pokoju
+const CanArt = memo(CanArtDraw);
+
+/** Niebo, wzgórza, płotek i ścieżka — zależą tylko od rozmiaru i pory dnia. */
+function GardenBackdropDraw({ w, h, groundY, night }: { w: number; h: number; groundY: number; night: boolean }) {
+  return (
+    <G>
+      <Rect x={0} y={0} width={w} height={h} fill={night ? '#2B3566' : '#CDEBF8'} />
+      {night ? (
+        <G>
+          <Circle cx={w * 0.8} cy={h * 0.12} r={16} fill="#FCE699" stroke={INK} strokeWidth={2.4} />
+          {[[0.2, 0.1], [0.4, 0.18], [0.62, 0.08], [0.9, 0.24]].map(([a, b], i) => <Circle key={i} cx={w * a} cy={h * b} r={2} fill="#FFFFFF" />)}
+        </G>
+      ) : (
+        <G>
+          <Circle cx={w * 0.82} cy={h * 0.12} r={18} fill="#FCE699" stroke={INK} strokeWidth={2.4} />
+          <Path d={`M ${w * 0.32} ${h * 0.14} q 14 -16 30 -4 q 12 -10 24 4 Z`} fill="#FFFFFF" stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
+        </G>
+      )}
+      {/* wzgórza, płotek i trawa */}
+      <Path d={`M 0 ${groundY} Q ${w * 0.25} ${groundY - h * 0.12} ${w * 0.5} ${groundY - 6} T ${w} ${groundY - 10} V ${h} H 0 Z`} fill={night ? '#3F6B48' : '#A8D88B'} stroke={INK} strokeWidth={2.6} />
+      {Array.from({ length: Math.ceil(w / 34) + 1 }, (_, i) => (
+        <Rect key={i} x={i * 34 + 6} y={groundY - 30} width={12} height={36} rx={3} fill="#FFFFFF" stroke={INK} strokeWidth={2} />
+      ))}
+      <Rect x={0} y={groundY - 20} width={w} height={8} fill="#FFFFFF" stroke={INK} strokeWidth={2} />
+      <Rect x={0} y={groundY + 4} width={w} height={h - groundY} fill={night ? '#4C7D52' : '#9BD07D'} />
+      {/* ścieżka, po której chodzi zwierzak */}
+      <Path d={`M 0 ${h * 0.8} Q ${w * 0.5} ${h * 0.76} ${w} ${h * 0.8} V ${h} H 0 Z`} fill={night ? '#8C7A5E' : '#E8D2A6'} stroke={INK} strokeWidth={2.4} />
+    </G>
+  );
+}
+const GardenBackdrop = memo(GardenBackdropDraw);
+const TreeArt = memo(TreeArtDraw);
+const DecoArt = memo(DecoArtDraw);
+const PlantArt = memo(PlantArtDraw);

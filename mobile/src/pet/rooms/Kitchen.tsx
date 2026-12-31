@@ -2,6 +2,7 @@
 // je wzrokiem, otwiera pyszczek, gryzie i przeżuwa (jedzenie znika kęsami, lecą okruszki), reaguje na smak,
 // a najedzony odmawia. Upuszczone obok wraca na półkę; ze spiżarni znika dopiero po potwierdzeniu serwera.
 import * as Haptics from 'expo-haptics';
+import { sfx } from '../sfx';
 import { useRef, useState } from 'react';
 import { Animated, Platform, Pressable, View } from 'react-native';
 
@@ -66,6 +67,7 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
       scale.setValue(1);
       setDrag({ food, from: { x: p.x - 28, y: sceneH + 10 } });
       hap('light');
+      sfx('tap');
     });
   };
   const moveDrag = (pageX: number, pageY: number) => {
@@ -106,6 +108,7 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
           Animated.timing(scale, { toValue: s, duration: 120, useNativeDriver: ND }).start();
           if (!drink) spawnCrumbs(3);
           hap('light');
+          sfx('eat');
         }, 350 + i * 520),
       );
       setTimeout(() => {
@@ -114,6 +117,7 @@ export function Kitchen({ g, brain, pose, w, h, night, onPetted, onTapPet, busy 
         const taste = r.result;
         brain.play(taste === 'love' ? 'love_food' : taste === 'dislike' ? 'dislike_food' : taste === 'like' ? (g.species === 'dog' ? 'wag' : 'slow_blink') : 'sit_still');
         if (taste === 'love') hap('ok');
+        sfx('happy');
         if (r.reward?.level_up) toast(t('pg.level_up', { n: r.reward.level_up }));
       }, 350 + bites.length * 520);
     } catch (e) {

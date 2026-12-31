@@ -84,16 +84,25 @@ async def _care_reward(c: Ctx, p: Pet, kind: str, idem: str) -> dict:
         return {"xp": 0, "coins": 0}
     before = PN.level_of(p.care_xp)["level"]
     grew = None
-    p.care_xp += meta["xp"]
+    today = c.today()
+    if p.rested_on is None:
+        p.rested_on = today
+    elif p.rested_on < today:  # dzień przerwy po ostatniej opiece dopisuje pulę (bez pierwszego, więc codzienna gra nic nie zmienia)
+        gap = (today - p.rested_on).days - 1
+        p.rested = min(PK.REST_XP_CAP, p.rested + max(0, gap) * PK.REST_XP_PER_DAY)
+        p.rested_on = today
+    bonus = min(p.rested, meta["xp"])
+    p.rested -= bonus
+    p.care_xp += meta["xp"] + bonus
     after = PN.level_of(p.care_xp)["level"]
-    await award(c.db, c.couple.id, "pet", idem, meta["xp"], coins=meta["coins"])
+    await award(c.db, c.couple.id, "pet", idem, meta["xp"], coins=meta["coins"])  # XP pary bez premii — premia tylko rozwija zwierzaka
     for lv in range(before + 1, after + 1):  # nagroda za poziom zwierzaka — jednorazowo
         await award(c.db, c.couple.id, "pet_level", str(lv), 0, coins=5 + lv)
         await _event(c, "level", {"level": lv, "reward": PK.REWARDS.get(lv)}, user=False)
         if PN.stage_of(lv) != PN.stage_of(lv - 1):  # nowy etap rozwoju: wpis w historii i powiadomienie dla obu osób
             await _event(c, "grow", {"stage": PN.stage_of(lv), "level": lv}, user=False)
             grew = PN.stage_of(lv)
-    return {"xp": meta["xp"], "coins": meta["coins"], "level_up": after if after > before else None, "grew": grew}
+    return {"xp": meta["xp"] + bonus, "rested_bonus": bonus, "coins": meta["coins"], "level_up": after if after > before else None, "grew": grew}
 
 
 async def grew_push(c: Ctx, rew: dict | None) -> None:
@@ -177,7 +186,7 @@ async def pet_out(c: Ctx, p: Pet) -> dict:
         "look": {**PK.DEFAULT_LOOK.get(p.species, {}), **(p.look or {})} if _adopted(p) else {},
         "adopted_at": p.adopted_at.isoformat() if p.adopted_at else None,
         "needs": n, "mood": PN.mood(n, asleep), "asleep": asleep, "sleep_since": p.sleep_since.isoformat() if asleep else None,
-        "pet_level": plv, "stage": PN.stage_of(plv["level"]), "rewards": {str(k): v for k, v in PK.REWARDS.items()},
+        "pet_level": plv, "rested": p.rested, "stage": PN.stage_of(plv["level"]), "rewards": {str(k): v for k, v in PK.REWARDS.items()},
         "pantry": pantry, "free_food": [k for k, v in PK.FOOD.items() if v["price"] == 0],
         "foods": {k: {**v} for k, v in PK.FOOD.items()}, "recipes": PK.RECIPES, "cook_level": PK.COOK_LEVEL,
         "tricks": {k: v for k, v in (p.tricks or {}).items() if not k.startswith("_")},

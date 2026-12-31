@@ -6,6 +6,7 @@
 //  - karton: kot do niego wchodzi, pies go obwąchuje.
 // Każda ukończona zabawa to jedno wywołanie /pet/care play (serwer liczy energię, radość i nagrody).
 import * as Haptics from 'expo-haptics';
+import { sfx } from '../sfx';
 import { useEffect, useRef, useState } from 'react';
 import { PanResponder, Platform, Pressable, ScrollView, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
@@ -26,6 +27,7 @@ import type { Pose } from '../types';
 import { ShopToyArt } from './DecorArt';
 import { LivingArt, ToyArt, TOYS, type ToyId } from './ToyArt';
 import { Surprise } from './Surprise';
+import { startLoop } from '../loop';
 import { Tray, TraySlot, TRAY_H } from './Tray';
 import { petLive, type ThrowMsg } from '../together';
 
@@ -110,6 +112,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
     try {
       await care('play', { toy });
       hap('ok');
+      sfx('happy');
     } catch (e) {
       if ((e as ApiError).code === 'pet_tired') {
         sim.current.tired = true;
@@ -130,6 +133,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
     try {
       await buyItem(it.id);
       hap('ok');
+      sfx('coin');
       brain.play(species === 'dog' ? 'wag' : 'slow_blink');
       toast(t('pg.toyshop.bought', { item: t(`pet.item.${it.id}` as Key) }));
     } catch (e) {
@@ -143,11 +147,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
 
   // pętla fizyki i „rozumu” zabawy
   useEffect(() => {
-    let raf = 0;
-    let last = performance.now();
-    const loop = (now: number) => {
-      const dt = Math.min(0.05, (now - last) / 1000);
-      last = now;
+    const stop = startLoop((now, dt, draw) => {
       const E = env.current;
       const P = sim.current;
       const head = headBox(E.species, E.stage);
@@ -195,6 +195,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
           P.lastAct = now;
           brain.play(E.species === 'dog' && Math.random() < 0.4 ? 'catch_jump' : 'swat');
           hap();
+          sfx('squeak');
           P.feather += 1;
           if (P.feather >= 5) {
             P.feather = 0;
@@ -224,6 +225,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
               bodies.current = bodies.current.filter((b) => b.id !== cand.id);
               P.pops += 1;
               hap();
+              sfx('tap');
             }
           } else if (cand.kind === 'balloon') {
             if (dx < reach && cand.y > E.petFloor - E.size * 0.7 && now - P.lastAct > 600) {
@@ -238,6 +240,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
             cand.held = 'pet';
             brain.play('catch_jump');
             hap('ok');
+            sfx('happy');
           } else if (dx < reach && low) {
             if (E.species === 'dog' && cand.kind !== 'yarn' && resting(cand, world)) {
               P.carrying = cand.id;
@@ -250,6 +253,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
               cand.vy = -220 - Math.random() * 120;
               brain.play('swat');
               hap();
+              sfx('bounce');
               P.swats += 1;
             }
           }
@@ -276,12 +280,10 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
       }
       P.x = Math.max(E.size * 0.32, Math.min(E.w - E.size * 0.32, P.x));
       brain.set({ move, ...(brain.ctx.interaction === 'none' ? { focus } : {}) });
-      setView({ bodies: bodies.current.map((b) => ({ ...b })), x: P.x, boxed: P.boxed, tired: P.tired, ptr: pointer.current ? { ...pointer.current } : null, time: now / 1000 });
-      raf = requestAnimationFrame(loop);
-    };
-    raf = requestAnimationFrame(loop);
+      if (draw) setView({ bodies: bodies.current.map((b) => ({ ...b })), x: P.x, boxed: P.boxed, tired: P.tired, ptr: pointer.current ? { ...pointer.current } : null, time: now / 1000 });
+    });
     return () => {
-      cancelAnimationFrame(raf);
+      stop();
       brain.set({ move: 0, focus: null });
     };
     // świat zależy tylko od rozmiaru sceny
@@ -367,6 +369,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
     if (E.partner && b.kind !== 'box' && v.vy < -1300 && Math.abs(v.vy) > Math.abs(v.vx)) {
       b.flying = true; // poleci przez sufit na drugi telefon
       hap('ok');
+      sfx('squeak');
     } else if (E.partner) {
       petLive.throw({ toy: b.art ?? b.kind, x: b.x / w, y: b.y / sceneH, vx: v.vx / w, vy: v.vy / sceneH, to_partner: false });
     }
@@ -382,6 +385,7 @@ export function Living({ g, brain, pose, w, h, night, onPetted, onTapPet, partne
         bodies.current = bodies.current.filter((q) => q.id !== id);
         sim.current.pops += 1;
         hap();
+        sfx('tap');
         return;
       }
       const by = petLive.heldBy(itemKey(b));

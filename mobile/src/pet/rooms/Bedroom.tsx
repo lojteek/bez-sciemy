@@ -3,7 +3,7 @@
 // Usypianie gestami: przytrzymaj zwierzaka i przenieś do łóżka → naciągnij kołdrę palcem w górę →
 // zgaś lampkę → zwierzak ziewa i zasypia (sen na serwerze: energia rośnie także przy zamkniętej aplikacji).
 // Stuknięcie w śpiącego budzi go.
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, memo } from 'react';
 import { PanResponder, Pressable, View } from 'react-native';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
 
@@ -202,7 +202,7 @@ function BedroomArt({ w, h, floorY, bed, night, light, wall, floor, bedId }: { w
   );
 }
 
-export function PlushArt({ id, size = 40 }: { id: Plush; size?: number }) {
+function PlushArtDraw({ id, size = 40 }: { id: Plush; size?: number }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 48 48">
       {id === 'bear' ? (
@@ -237,3 +237,6 @@ export function PlushArt({ id, size = 40 }: { id: Plush; size?: number }) {
     </Svg>
   );
 }
+
+// rysunki zależą tylko od prostych propsów — nie przerysowują się przy każdym kroku fizyki pokoju
+export const PlushArt = memo(PlushArtDraw);

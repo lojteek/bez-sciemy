@@ -1,6 +1,7 @@
 // Niespodzianka od zwierzaka: prezent w salonie. Odpakowuje się go, ciągnąc wstążkę palcem w górę
 // (wieczko unosi się razem z palcem). Zawartość i jednorazową nagrodę wyznacza serwer.
 import * as Haptics from 'expo-haptics';
+import { sfx } from '../sfx';
 import { useEffect, useRef, useState } from 'react';
 import { Animated, PanResponder, Platform, Pressable, View } from 'react-native';
 import Svg, { Path, Rect } from 'react-native-svg';
@@ -30,6 +31,7 @@ export function Surprise({ g, brain, x, y }: { g: PetGame; brain: PetBrain; x: n
       if (!r.gift) toast(t('pg.sur.taken'));
       brain.play(g.species === 'dog' ? 'hop' : 'slow_blink');
       if (Platform.OS !== 'web') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
+      sfx('surprise');
     } catch (e) {
       busy.current = false;
       Animated.spring(lift, { toValue: 0, useNativeDriver: false }).start();

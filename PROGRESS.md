@@ -1,5 +1,15 @@
 # PROGRESS — Bez Ściemy
 
+## Zwierzak E9: dźwięki, balans, optymalizacja (2026-12-31)
+
+- **Dźwięki:** 10 autorskich efektów, podpiętych do gestów w grze, z wyciszeniem zapamiętywanym na urządzeniu (`mobile/src/pet/sfx.ts`).
+- **Balans:** wolniejsza krzywa poziomów (dorosły ok. 2 mies. przy codziennej grze) i pula „wypoczęty” dla par grających rzadziej. Migracja `9d3e4f506172` zachowuje poziom i postęp. Symulacja: `backend/tools/pet_sim.py`.
+- **Wydajność (Chromium):** salon −47% i ogródek −35% czasu JS, pętle zatrzymane w tle, rzadsze klatki przy ograniczeniu ruchu.
+- **Górny pasek gry** mieści się na ekranach od 320 px.
+- **Testy:** backend 178 ✅, mobile tsc, lint i 14 testów ✅, e2e zwierzaka (7) i Love Touch ✅.
+- **Urządzenie:** aplikacja zainstalowana i uruchomiona na iPhonie przez Maca (wersja z E8, Release, logowanie demo działa według zgłoszenia). E9 nie była jeszcze na telefonie, a FPS na telefonie nie był mierzony.
+- Szczegóły: `PET_PROGRESS.md` → „E9”.
+
 ## Logo „brew i oko” (2026-12-30)
 
 - Znak: kreska nad Ś = uniesiona brew, kropka nad i = oko z ukosa. Napis w języku aplikacji: bez ściemy / no kidding / ohne Witz / sin cuentos / sem mentira / sans mentir (`mobile/src/ui/Logo.tsx`, mruga na ekranie powitalnym, bez animacji przy ograniczeniu ruchu).

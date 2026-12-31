@@ -1,6 +1,7 @@
 // Interaktywny zwierzak w scenie: głaskanie stref (głowa, broda, grzbiet, brzuch), łaskotki (3 szybkie
 // stuknięcia), stuknięcie = reakcja na imię, przytrzymanie = podniesienie i przeniesienie (spada z odbiciem).
 import * as Haptics from 'expo-haptics';
+import { sfx } from './sfx';
 import { useEffect, useRef, useState } from 'react';
 import { Animated, PanResponder, Platform, View } from 'react-native';
 
@@ -65,6 +66,7 @@ export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygi
           s.lifting = true;
           setI('lifted');
           hap('light');
+          sfx('tap');
         }, 480);
       },
       onPanResponderMove: (e, gs) => {
@@ -106,6 +108,7 @@ export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygi
           Animated.spring(lift, { toValue: { x: 0, y: 0 }, friction: 4, tension: 90, useNativeDriver: Platform.OS !== 'web' }).start();
           brain.play('surprised');
           hap('light');
+          sfx('bounce');
           return;
         }
         setI('none');
@@ -116,6 +119,7 @@ export function PetStage({ brain, pose, species, look, stage, outfit, dirt, hygi
           s.taps = [];
           brain.play('tickle');
           hap('ok');
+          sfx('happy');
         } else {
           latest.current.onTap?.();
           setBurst((b) => b + 1);

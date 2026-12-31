@@ -3,6 +3,7 @@
 // Rzecz jeszcze nie kupiona zostaje przymierzona tylko na podglądzie — z paskiem „Kup” albo „Zdejmij”.
 // Stylizacje: losowanie, zapis, propozycja dla drugiej osoby, ulubione.
 import * as Haptics from 'expo-haptics';
+import { sfx } from '../sfx';
 import { useRef, useState } from 'react';
 import { Animated, Platform, Pressable, ScrollView, View } from 'react-native';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
@@ -133,6 +134,7 @@ export function Wardrobe({ g, brain, pose, w, h, me, onPetted, onTapPet }: {
   const put = async (it: ShopItem) => {
     const slot = it.slot as WearSlot;
     hap('ok');
+    sfx('ok');
     brain.play(g.species === 'dog' ? 'wag' : 'slow_blink');
     if (!it.owned) {
       setPreview((pr) => ({ ...pr, [slot]: it.id })); // przymiarka: tylko na podglądzie
@@ -183,6 +185,7 @@ export function Wardrobe({ g, brain, pose, w, h, me, onPetted, onTapPet }: {
     setPreview({});
     brain.play('dance');
     hap('ok');
+    sfx('coin');
   };
   const random = () => {
     const owned = g.catalog.filter((it) => it.owned && WEAR_SLOTS.includes(it.slot as WearSlot));

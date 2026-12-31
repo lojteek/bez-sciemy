@@ -1,4 +1,5 @@
 // Ilustracje zabawek salonu (ta sama kreska co postacie).
+import { memo } from 'react';
 import Svg, { Circle, Ellipse, G, Line, Path, Rect } from 'react-native-svg';
 
 import { INK } from '../palette';
@@ -8,7 +9,7 @@ export type ToyId = 'ball' | 'frisbee' | 'plush' | 'yarn' | 'balloon' | 'box' | 
 export const TOYS: ToyId[] = ['ball', 'frisbee', 'plush', 'laser', 'feather', 'yarn', 'bubbles', 'balloon', 'box'];
 const S = 3;
 
-export function ToyArt({ id, size = 48 }: { id: ToyId | 'bubble'; size?: number }) {
+function ToyArtDraw({ id, size = 48 }: { id: ToyId | 'bubble'; size?: number }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 64 64">
       {id === 'ball' ? (
@@ -80,7 +81,7 @@ export function ToyArt({ id, size = 48 }: { id: ToyId | 'bubble'; size?: number 
   );
 }
 
-export function LivingArt({ w, h, floorY, night, wall, floor }: { w: number; h: number; floorY: number; night: boolean; wall?: string; floor?: string }) {
+function LivingArtDraw({ w, h, floorY, night, wall, floor }: { w: number; h: number; floorY: number; night: boolean; wall?: string; floor?: string }) {
   return (
     <Svg width={w} height={h} style={{ position: 'absolute' }}>
       <Rect x={0} y={0} width={w} height={floorY} fill={night ? '#E3D9C2' : '#F6EEDB'} />
@@ -129,3 +130,7 @@ export function LivingArt({ w, h, floorY, night, wall, floor }: { w: number; h: 
     </Svg>
   );
 }
+
+// rysunki zależą tylko od prostych propsów — nie przerysowują się przy każdym kroku fizyki pokoju
+export const ToyArt = memo(ToyArtDraw);
+export const LivingArt = memo(LivingArtDraw);

@@ -22,12 +22,98 @@ Nic tutaj nie było testowane na fizycznym telefonie. Sprawdzone są tylko web (
 | E6 | Etapy rozwoju (tylko pies i kot, zgodnie ze zmianą specyfikacji) | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E7 | 10 minigier | gotowe (szczegóły niżej, znane braki na końcu sekcji) |
 | E8 | Ogródek, widżety, powiadomienia, Premium | gotowe w aplikacji i na serwerze; widżety natywne bez kompilacji iOS (szczegóły niżej) |
-| E9 | Testy, balans, optymalizacja | częściowo |
+| E9 | Testy, balans, optymalizacja, dźwięki | gotowe w web i na serwerze; brak pomiaru na telefonie (szczegóły niżej) |
 
 Szczegóły statusów częściowych:
-- **E9**: jest test balansu potrzeb na serwerze. Brak: pomiaru FPS na telefonie.
+- **E9**: płynność i zużycie procesora zmierzone w Chromium (Playwright). Na telefonie aplikacja tylko działa (zainstalowana przez Maca), bez pomiaru FPS.
 
 **Uwaga 1.** Stary sklepik ubranek (PATCH `/pet` z `outfit`/`home`) nadal działa na serwerze dla zgodności. Stare ubranka przechodzą do nowych slotów (`normalize_outfit`), a stare przedmioty z nagród zostają w ekwipunku.
+
+## E9 — co jest zrobione
+
+### Dźwięki (`sfx.ts`, `assets/sfx/`)
+- 10 krótkich, autorskich efektów, syntezowanych skryptem `mobile/scripts/make-sfx.py` (bez cudzych próbek): pyk, dzwonek, chrupanie, chlup z bąbelkami, piszczałka, moneta, szuranie w ziemi, radosne „ćwir” zwierzaka, odbicie piłki i fanfara niespodzianki. Razem ok. 120 KB.
+- Podpięte do 24 miejsc w grze: karmienie (chrupanie przy każdym kęsie, „ćwir” przy ulubionym jedzeniu), kąpiel, zabawki w salonie (piszczałka, odbicie, bańki), kopanie, podlewanie, motyle, prezent, sztuczki, łaskotki, podniesienie i upuszczenie zwierzaka, zakupy.
+- Przełącznik na dolnym pasku gry, obok historii. Wyciszenie zapamiętuje się na urządzeniu.
+- Na iOS dźwięki szanują fizyczny przełącznik wyciszenia (`playsInSilentMode: false`) i nie przerywają muzyki z innych aplikacji (`mixWithOthers`).
+- Ten sam dźwięk gra najwyżej co 70 ms, więc szybkie pocieranie nie robi „karabinu”. Odtwarzacze są zwalniane przy wyjściu z gry.
+- Haptyka została bez zmian (była od E2).
+
+### Balans rozwoju (`tools/pet_sim.py`, `catalog.LEVEL_XP`, pula „wypoczęty”)
+Symulacja z E8 pokazała, że przy codziennej opiece zwierzak był dorosły po 19 dniach, a poziom 50 miał po 40 dniach. To za szybko jak na rozwój, który ma trwać miesiące. Zmiany:
+- **Krzywa poziomów:** `7.5 · n^2.1` zamiast `12 · n^1.55`.
+- **Pula „wypoczęty”:** za każdy pełny dzień bez opieki (bez pierwszego) zwierzak zbiera 60 XP, maksymalnie 240. Kolejne czynności opieki dostają drugie tyle XP, aż pula się skończy. Przy codziennej grze nic się nie zmienia, a pary grające rzadziej nie zostają daleko w tyle. XP pary i monety bez premii. W arkuszu „Rozwój” widać informację o premii.
+- **Migracja `9d3e4f506172`:** przelicza `care_xp`, więc żaden zwierzak nie traci poziomu ani postępu do następnego. Działa w obie strony (sprawdzone `alembic downgrade -1` i `upgrade head`).
+
+Wynik symulacji (Free; Premium daje te same liczby rozwoju, bo dotyczy tylko kosmetyki):
+
+| profil | wersja | dni | poziom | etapy (dzień: mały/młody/dorosły/dojrzały) | sklep kupione | monety zwierzaka | + ogródek |
+|---|---|---|---|---|---|---|---|
+| codziennie | Free | 30 | 17 | 1 / 13 / — / — | 56/167 | 59 | 1910 |
+| codziennie | Free | 90 | 28 | 1 / 13 / 68 / — | 117/167 | 92 | 528 |
+| codziennie | Free | 365 | 50 | 1 / 13 / 68 / 189 | 167/167 | 12049 | 26430 |
+| 3× w tygodniu | Free | 30 | 12 | 2 / 28 / — / — | 18/167 | 41 | 1105 |
+| 3× w tygodniu | Free | 90 | 20 | 2 / 28 / — / — | 45/167 | 28 | 2335 |
+| 3× w tygodniu | Free | 365 | 38 | 2 / 28 / 142 / — | 115/167 | 46 | 4242 |
+| 1× w tygodniu | Free | 30 | 7 | 12 / — / — / — | 6/167 | 36 | 306 |
+| 1× w tygodniu | Free | 90 | 12 | 12 / 89 / — / — | 19/167 | 18 | 1100 |
+| 1× w tygodniu | Free | 365 | 23 | 12 / 89 / — / — | 56/167 | 18 | 1627 |
+
+- Kolumna etapów podaje dzień, w którym zwierzak wchodzi w etap mały / młody / dorosły / dojrzały.
+- Przy codziennej grze: dorosły ok. 2 miesiące, dojrzały ok. pół roku, poziom 50 po ok. roku.
+- Przy grze 3× w tygodniu: młody po miesiącu, dorosły po ok. 5 miesiącach.
+- Przy grze raz w tygodniu: mały po 2 tygodniach, młody po ok. 3 miesiącach.
+- Sklep wystarcza na mniej więcej cały rok codziennej gry (sklep zwierzaka 11 840 monet w wersji Free).
+- **Problem, który został:** po roku codziennej gry portfel (zwierzak i ogródek razem) ma ok. 26 tys. niewydanych monet. Ten sam problem był już opisany przy ogródku. Potrzebne są nowe sposoby wydawania, np. sezonowe przedmioty. Nie dodawałem ich w E9.
+
+### Optymalizacja
+- **Wspólna pętla (`loop.ts`)** dla salonu, ogródka i łazienki:
+  - fizyka liczy się w każdej klatce, więc gesty są płynne, ale stan do Reacta idzie najwyżej 30 razy na sekundę;
+  - w tle aplikacji pętla stoi całkiem, a po powrocie rusza bez skoku czasu;
+  - przy ograniczeniu ruchu rysowanie spada do 15 kl./s (rig zwierzaka do 12 kl./s, jak wcześniej).
+- **`React.memo`** dla statycznych rysunków: tło salonu, tapety, podłogi, meble, zabawki na tacce, przybory łazienki, pluszaki, tło ogródka (niebo, płotek, ścieżka), drzewo, rośliny, domek. Krok fizyki nie przerysowuje już całego pokoju.
+- Pomiar: Chromium, czas JavaScriptu na sekundę przy bezczynnym zwierzaku, mediana z 3 pomiarów po 3 s. Wersja E8 (commit `069aa33`) zbudowana obok w osobnym katalogu:
+
+| Pokój | E8 (przed) | E9 (po) |
+|---|---|---|
+| Salon | 268–284 ms/s | 149 ms/s (−47%) |
+| Ogródek | 218–227 ms/s | 141 ms/s (−35%) |
+| Łazienka | 93–108 ms/s | 100 ms/s (bez zmian) |
+| Kuchnia | 103–104 ms/s | 100 ms/s (bez zmian) |
+| Pętle w tle | 60 wywołań/s | 0 |
+
+- Klatki: 60 kl./s, 95. percentyl czasu klatki 17 ms, zero długich zadań (>50 ms) w salonie, łazience i ogródku. Liczba zmian DOM w scenie zwierzaka wynosi ok. 22/s, a przy ograniczeniu ruchu ok. 10/s.
+- To pomiar w przeglądarce na komputerze. Telefon może wyglądać inaczej. Na iPhonie aplikacja działa, ale nie mierzyłem tam FPS.
+
+### Poprawki wizualne
+- Górny pasek gry: imię ma własną linijkę, a poziom z etapem stoi obok paska postępu. Wcześniej na 390 px obcinało się „Poziom 7 · Ma...”, a na 320 px nawet imię („Pest...”).
+- Na ekranach węższych niż 360 px pasek pokazuje sam poziom bez nazwy etapu. Sprawdzone na 320×568, 390×844 i 430×932.
+
+### Testy E9
+- Backend: `tests/test_pet_e9.py` (3 testy):
+  - migracja zachowuje poziom i postęp dla każdej ilości XP i działa w obie strony;
+  - rozwój trwa miesiące nawet przy maksymalnej opiece;
+  - pula „wypoczęty” działa tylko po przerwie, ma sufit i jest wydawana.
+- Cały backend: **178 testów przechodzi**, ruff czysty.
+- Mobile: tsc, eslint (0 ostrzeżeń) i 14 testów przechodzą.
+- `mobile/e2e/petpolish.cjs` (nowy, wszystko ok):
+  - łaskotki grają dźwięk, wyciszenie działa i zapamiętuje się po przeładowaniu;
+  - 60 kl./s i ograniczone przerysowania w salonie, łazience i ogródku;
+  - pętle stoją w tle i ruszają po powrocie;
+  - informacja o premii „wypoczęty”;
+  - ograniczenie ruchu zmniejsza liczbę przerysowań o połowę;
+  - górny pasek mieści się na 320 i 430 px;
+  - brak błędów konsoli.
+- Regresja: `pet`, `petstage`, `petshop`, `petlive`, `petgames`, `petgarden` i `touch` (Love Touch) przechodzą.
+- Poprawione testy:
+  - `petstage` miał wpisaną na sztywno starą krzywą;
+  - `petshop` i `petgarden` nie przechodziły przy drugim uruchomieniu tego samego dnia (dzienny limit nagród sztuczki, wymagany poziom efektu). Teraz same czyszczą ten stan.
+- Zrzuty: `design-audit/pet/e9/`.
+
+### Znane braki E9
+- Brak pomiaru FPS i pamięci na fizycznym telefonie.
+- Monety po roku codziennej gry tracą wartość (opis wyżej).
+- Dźwięki są proste, syntezowane. Brak szczekania, miauczenia i mruczenia: syntezowane brzmiały sztucznie, więc zwierzak ma jeden neutralny, radosny dźwięk.
 
 ## E8 — co jest zrobione
 
@@ -576,6 +662,6 @@ Pokoje w grze: Kuchnia → Salon → Łazienka → Sypialnia (zakładki u dołu 
 
 ### Znane braki E2
 - Na webie przeciąganie jest testowane myszą. Na telefonie gest powinien działać tak samo (PanResponder), ale nie był sprawdzony fizycznie.
-- Brak dźwięków (expo-audio jest w projekcie, plików dźwięków jeszcze nie ma). Dźwięki z przełącznikiem wyciszenia dochodzą w E9.
+- Dźwięki doszły w E9 (`sfx.ts`).
 - 54 produkty mają własne rysunki, ale zbudowane z 31 szablonów. Np. kurczak, indyk i kaczka mają ten sam kształt udka w innych kolorach. Szczegóły w PET_ASSETS.md.
 - Na webie nie ma haptyki (to oczekiwane).

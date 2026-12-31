@@ -1,5 +1,6 @@
 // Wystrój pokoi: tapety, podłogi, meble i dekoracje, łóżka, zabawki ze sklepu. Ta sama kreska co postacie
 // (płaskie kolory, jeden kontur). Id = backend/app/petgame/shop.py.
+import { memo } from 'react';
 import Svg, { Circle, Ellipse, G, Line, Path, Rect } from 'react-native-svg';
 
 import { INK } from '../palette';
@@ -8,7 +9,7 @@ const S = 3.4;
 const W = '#FFFFFF';
 
 // ------------------------------------------------------------------ tapety (obszar ściany 0..w × 0..h)
-export function Wallpaper({ id, w, h, night }: { id: string; w: number; h: number; night?: boolean }) {
+function WallpaperDraw({ id, w, h, night }: { id: string; w: number; h: number; night?: boolean }) {
   const dim = night ? 0.12 : 0;
   const cols = Math.ceil(w / 40) + 1;
   const rows = Math.ceil(h / 40) + 1;
@@ -58,7 +59,7 @@ export function Wallpaper({ id, w, h, night }: { id: string; w: number; h: numbe
 }
 
 // ------------------------------------------------------------------ podłogi (obszar y..y+h)
-export function FloorSkin({ id, w, y, h }: { id: string; w: number; y: number; h: number }) {
+function FloorSkinDraw({ id, w, y, h }: { id: string; w: number; y: number; h: number }) {
   const tile = (size: number, a: string, b: string) =>
     Array.from({ length: Math.ceil(w / size) + 1 }, (_, i) =>
       Array.from({ length: Math.ceil(h / size) + 1 }, (_, j) => <Rect key={`${i}-${j}`} x={i * size} y={y + j * size} width={size} height={size} fill={(i + j) % 2 ? a : b} />));
@@ -554,7 +555,7 @@ function itemBody(id: string) {
   }
 }
 
-export function ItemArt({ id, size = 64 }: { id: string; size?: number }) {
+function ItemArtDraw({ id, size = 64 }: { id: string; size?: number }) {
   return <Svg width={size} height={size} viewBox="0 0 100 100">{itemBody(id)}</Svg>;
 }
 
@@ -657,7 +658,7 @@ export function BedVariant({ id, x1, x2, y, h }: { id: string; x1: number; x2: n
 }
 
 // ------------------------------------------------------------------ zabawki ze sklepu (viewBox 64)
-export function ShopToyArt({ id, size = 48 }: { id: string; size?: number }) {
+function ShopToyArtDraw({ id, size = 48 }: { id: string; size?: number }) {
   const ball = (c: string, deco: React.ReactNode) => <G><Circle cx={32} cy={32} r={24} fill={c} stroke={INK} strokeWidth={3} />{deco}<Ellipse cx={22} cy={20} rx={5} ry={3} fill={W} opacity={0.6} /></G>;
   const body = (() => {
     switch (id) {
@@ -690,3 +691,8 @@ export function ShopToyArt({ id, size = 48 }: { id: string; size?: number }) {
   return <Svg width={size} height={size} viewBox="0 0 64 64">{body}</Svg>;
 }
 
+// rysunki zależą tylko od prostych propsów — nie przerysowują się przy każdym kroku fizyki pokoju
+export const Wallpaper = memo(WallpaperDraw);
+export const FloorSkin = memo(FloorSkinDraw);
+export const ItemArt = memo(ItemArtDraw);
+export const ShopToyArt = memo(ShopToyArtDraw);

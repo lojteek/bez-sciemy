@@ -93,7 +93,9 @@ Ikony potrzeb (sytość, energia, higiena, zabawa, bliskość) i moneta są goto
 
 ## Dźwięki
 
-Brak: chrupanie, picie, mruczenie, szczekanie, miauczenie, piszczałka, plusk i UI (E9).
+Gotowe (E9, `mobile/assets/sfx/`, syntezowane skryptem `mobile/scripts/make-sfx.py`, autorskie, odtwarzalne bit w bit): pyk (`tap`), dzwonek (`ok`), chrupanie (`eat`), chlup z bąbelkami (`splash`), piszczałka (`squeak`), moneta (`coin`), szuranie w ziemi (`dig`), radosne „ćwir” (`happy`), odbicie (`bounce`) i fanfara (`surprise`).
+
+Brak: szczekanie, miauczenie, mruczenie i picie. Syntezowane brzmiały sztucznie. Do zrobienia przez sound designera albo z licencjonowanej biblioteki.
 
 | Etapy rozwoju: ekran „Rozwój” i animacja nowego etapu (`Growth.tsx`), 12 zachowań zależnych od etapu | pies i kot | gotowe |
 | Minigry: zwierzak z gotowymi minami (`games/GamePet.tsx`), serca, moneta, gwiazdka, kamyk, kasztan, chmura, deski 4 rodzajów, karton, kałuża, płotek, koszyki, miska, karty memory, klocki, ikony 10 gier (`games/art.tsx`, `games/Arcade.tsx`) | pies i kot | gotowe |

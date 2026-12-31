@@ -167,8 +167,12 @@ async function openRoom(p, room) {
     await wait(p, 450);
     await shot(p, 'e8-09-effect-burst');
   }
+  const xp0 = sql(`select care_xp from pets where couple_id='${cid}'`);
+  sql(`update pets set care_xp=greatest(care_xp, 20000) where couple_id='${cid}'`); // konfetti wymaga poziomu 10 — sprawdzamy tu tylko blokadę Premium
+  sql(`delete from inventory where couple_id='${cid}' and item_id='fx_confetti'`);
   const prem = (await p.api('/pet')).body.premium;
   const conf = await p.api('/pet/shop/buy', { item: 'fx_confetti', idem: idem() });
+  sql(`update pets set care_xp=${xp0} where couple_id='${cid}'`);
   ok(prem ? conf.status === 200 : conf.status === 403, `efekty: konfetti tylko w Premium (premium=${prem}, status=${conf.status})`);
   await p.api('/pet/wear', { outfit: { aura: null } });
   ok(p.errs.length === 0, `salon i garderoba: bez błędów konsoli ${p.errs.slice(0, 2).join(' | ')}`);

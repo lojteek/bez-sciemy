@@ -5,6 +5,7 @@
 //  4) szczotka — czesanie suchej sierści (osobna czynność, bliskość).
 // Pokrycie = odsetek plam naprawdę umytych; serwer przyjmuje kąpiel od 85% pokrycia i 12 s.
 import * as Haptics from 'expo-haptics';
+import { sfx } from '../sfx';
 import { useEffect, useRef, useState } from 'react';
 import { Platform, View } from 'react-native';
 import Svg, { Circle, G, Path } from 'react-native-svg';
@@ -25,6 +26,7 @@ import { PetStage } from '../PetStage';
 import { DecorLayer } from './DecorLayer';
 import type { Pose } from '../types';
 import { BATH, BATH_TOOLS, BathArt, ToolArt, TubFront, type BathTool } from './BathArt';
+import { startLoop } from '../loop';
 import { Tray, TraySlot, TRAY_H } from './Tray';
 
 const MIN_COVER = 0.85;
@@ -75,13 +77,9 @@ export function Bath({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
   // animacja kropli prysznica i piany tylko wtedy, gdy przybór jest w ręce
   useEffect(() => {
     if (!tool) return;
-    let raf = 0;
-    const loop = () => {
-      setTick((x) => x + 1);
-      raf = requestAnimationFrame(loop);
-    };
-    raf = requestAnimationFrame(loop);
-    return () => cancelAnimationFrame(raf);
+    return startLoop((_now, _dt, draw) => {
+      if (draw) setTick((x) => x + 1);
+    });
   }, [tool]);
 
   // zakończenie kąpieli: czysto i sucho → serwer (z odczekaniem do minimalnego czasu)
@@ -126,6 +124,7 @@ export function Bath({ g, brain, pose, w, h, night, onPetted, onTapPet }: {
     const now = Date.now();
     if (now - st.current.lastHap > 260) {
       hap();
+      sfx('splash');
       st.current.lastHap = now;
     }
     if (id === 'brush') {
